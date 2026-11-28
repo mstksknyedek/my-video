@@ -66,6 +66,13 @@
       "giris_token": 53,
       "ses_token": 227,
       "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 74,
+      "ses_token": 195,
+      "not": ""
     }
   ]
 }
