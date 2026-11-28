@@ -171,7 +171,7 @@ SARI ceket (krem tişört), koyu kot, kırmızı spor ayakkabı. Ses: canlı, h�
 Nermin (60'lar, topuz, gözlük, mavi hırka) ve Anne (50'ler, kısa dalgalı saç, kırmızı önlük) ile karışmaz: ikisi de genç,
 tam boy ve sahnede; Derya sarı, Barış yeşil.
 
-Ortak props: `size`, `ifade`, `konusuyor`, `mikrofon` ("elde" | "agizda" | "standda"), `omuzSilk` (bool | 0-1), `yuru`,
+Ortak props: `size`, `ifade`, `konusuyor`, `mikrofon` ("elde" | "agizda"), `omuzSilk` (bool | 0-1), `yuru`,
 `yon`, `kirpmaGecikmesi`.
 
 | ifade | görünüm |
@@ -185,7 +185,7 @@ Ortak props: `size`, `ifade`, `konusuyor`, `mikrofon` ("elde" | "agizda" | "stan
 **Seçim kuralı:** hangisinin çıkacağını espriyi yaşayan kişinin bakış açısı belirler. "Kadın esprisi / erkek esprisi"
 diye ayrım yok; konu ikisine de ait olabilir. İkisi de gerçek bir komedyene benzemez, özgün metinle konuşur.
 
-**Sahne (sabit):** tuğla duvar, uydurma neon "KISACASI SAHNE", mikrofon sehpası, tabure + su bardağı, seyirci silüetleri.
+**Sahne (sabit):** tuğla duvar, uydurma sürekli yanıp sönen neon "KISACASI SAHNE", KIRMIZI DERİ KOLTUK (espri objesi), tabure + su bardağı; AYAKLI MİKROFON YOK (karakter mikrofonu hep elinde tutar), seyirci silüetleri.
 Değişen yalnızca `kadraj` (genis | orta | yakin, yavaş zoom), `spot` ışığı, `kahkaha` (0-1) ve konuşan karakter.
 
 - **2026-11-28** — İlk çizim. StandupOnizleme kareleri 20, 70, 110, 135, 180, 225 incelendi. Bulunan ve düzeltilen: kadraj

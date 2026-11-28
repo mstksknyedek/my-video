@@ -6,7 +6,7 @@ import { agizAcikligi, KONTUR, MUREKKEP, nefes } from "./animasyon";
 // each character's own file. Full-body drawing: viewBox 600x1000, feet at y=985, head centre (300,200).
 
 export type StandupIfade = "kendinden-emin" | "saskin" | "sinirli" | "ciddi" | "kahkaha";
-export type MikrofonModu = "elde" | "agizda" | "standda";
+export type MikrofonModu = "elde" | "agizda";
 
 export const STANDUP_GENISLIK = 600;
 export const STANDUP_YUKSEKLIK = 1000;
@@ -252,8 +252,7 @@ export const hareketHesapla = (
 
   // right (mic side) hand when there is no mic in it
   const sagDinlen: [number, number] = yuru ? [440 + sallan * 20, 640 + sallan * 30] : [440, 640 + b * 3];
-  const sagJest: [number, number] = [472 - jx, 505 - jy * 0.8];
-  const sagTaban: [number, number] = p.mikrofon === "standda" && p.konusuyor ? sagJest : sagDinlen;
+  const sagTaban: [number, number] = sagDinlen;
   const sagEl: [number, number] = [karis(sagTaban[0], 504, sh), karis(sagTaban[1], 540, sh)];
   const sagDirsek: [number, number] = [karis(482, 520, sh), karis(500, 430, sh)];
 
@@ -350,8 +349,7 @@ export const StandupKol: React.FC<KolProps> = ({ omuz, dirsek, el, kol, ten, man
 export const mikrofonKonumu = (
   mod: MikrofonModu,
   hareket: Hareket,
-): { readonly el: readonly [number, number]; readonly dirsek: readonly [number, number]; readonly aci: number } | null => {
-  if (mod === "standda") return null;
+): { readonly el: readonly [number, number]; readonly dirsek: readonly [number, number]; readonly aci: number } => {
   const salin = hareket.sallan * 6;
   if (mod === "agizda") {
     return { el: [378, 336 + hareket.b * 2], dirsek: [470, 500], aci: -56 };

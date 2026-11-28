@@ -4,15 +4,15 @@ import { HEADLINE_FONT } from "./fonts";
 import { MUREKKEP } from "./karakterler/animasyon";
 
 // The one and only KISACASI SAHNE comedy club. Every stand-up video uses this same component, so the wall, the neon
-// sign, the mic stand, stool, water glass and audience never change. Variety comes only from `kadraj` (camera
+// sign, the red leather armchair, stool, water glass and audience never change. Variety comes only from `kadraj` (camera
 // closeness), `spot` (where the spotlight sits), `kahkaha` (audience laughter) and who stands on stage.
 
 export type Kadraj = "genis" | "orta" | "yakin";
 
 /** Floor line (y) the characters' feet rest on. */
 export const SAHNE_ZEMIN_Y = 1235;
-/** Where the mic stand is (x); a "standda" character stands next to it. */
-export const MIKROFON_STANDI_X = 760;
+/** Where the red leather armchair is (x). There is never a mic stand: performers always hold the mic. */
+export const KOLTUK_X = 800;
 /** Where the stool is (x). */
 export const TABURE_X = 235;
 
@@ -90,7 +90,10 @@ export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kahkaha = 0,
   const yavas = 1 + 0.04 * interpolate(frame, [0, durationInFrames], [0, 1], { extrapolateRight: "clamp" });
   const olcek = k.olcek * yavas;
   const spotX = spot + Math.sin(frame / 38) * 14;
-  const neon = 0.9 + 0.1 * Math.sin(frame * 0.7) * (frame % 97 > 90 ? 0.6 : 0.15);
+  // constant blinking: lit 14 frames, dark 8, lit 6, dark 6 (34-frame loop)
+  const nf = frame % 34;
+  const neonAcik = nf < 14 || (nf >= 22 && nf < 28);
+  const neon = neonAcik ? 1 : 0.28;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#1A0A08", overflow: "hidden" }}>
@@ -135,7 +138,7 @@ export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kahkaha = 0,
           {/* neon sign */}
           <g transform="translate(540 214)" opacity={neon}>
             <rect x={-360} y={-92} width={720} height={184} rx={40} fill="#1A0D12" stroke="#3A1F2A" strokeWidth={8} />
-            <g filter={`url(#parilti${kimlik})`}>
+            <g filter={neonAcik ? `url(#parilti${kimlik})` : undefined}>
               <rect x={-336} y={-68} width={672} height={136} rx={30} fill="none" stroke="#FF3B7A" strokeWidth={7} />
               <text x={0} y={-6} textAnchor="middle" fontFamily={HEADLINE_FONT} fontWeight={700} fontSize={92} fill="#FFE27A" stroke="#FFD13B" strokeWidth={2}>
                 KISACASI
@@ -148,14 +151,19 @@ export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kahkaha = 0,
             <line x1={200} y1={-92} x2={200} y2={-190} stroke="#111" strokeWidth={6} />
           </g>
 
-          {/* mic stand: round base, pole, boom, clip */}
-          <g stroke={MUREKKEP} strokeWidth={7} strokeLinecap="round" strokeLinejoin="round">
-            <ellipse cx={MIKROFON_STANDI_X} cy={SAHNE_ZEMIN_Y + 14} rx={62} ry={16} fill="#2B2B33" />
-            <line x1={MIKROFON_STANDI_X} y1={SAHNE_ZEMIN_Y} x2={MIKROFON_STANDI_X} y2={640} stroke="#9AA0AA" strokeWidth={14} />
-            <line x1={MIKROFON_STANDI_X} y1={640} x2={MIKROFON_STANDI_X} y2={640} />
-            <path d={`M ${MIKROFON_STANDI_X} 650 L ${MIKROFON_STANDI_X - 70} 600`} stroke="#9AA0AA" strokeWidth={12} fill="none" />
-            <rect x={MIKROFON_STANDI_X - 104} y={560} width={40} height={72} rx={16} transform={`rotate(-58 ${MIKROFON_STANDI_X - 84} 596)`} fill="#2B2B33" />
-            <circle cx={MIKROFON_STANDI_X - 118} cy={554} r={26} fill="#C9CED6" />
+          {/* red leather armchair (a joke prop): back, arms, seat cushion, stubby legs */}
+          <g stroke={MUREKKEP} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round">
+            <rect x={KOLTUK_X - 78} y={SAHNE_ZEMIN_Y - 22} width={22} height={34} rx={6} fill="#2A150E" />
+            <rect x={KOLTUK_X + 56} y={SAHNE_ZEMIN_Y - 22} width={22} height={34} rx={6} fill="#2A150E" />
+            <rect x={KOLTUK_X - 100} y={930} width={200} height={230} rx={70} fill="#B3130A" />
+            <path d={`M ${KOLTUK_X - 70} 960 Q ${KOLTUK_X} 940 ${KOLTUK_X + 70} 960`} stroke="#E8574A" strokeWidth={8} fill="none" opacity={0.7} />
+            <circle cx={KOLTUK_X - 40} cy={1010} r={7} fill="#6E0B05" />
+            <circle cx={KOLTUK_X + 40} cy={1010} r={7} fill="#6E0B05" />
+            <circle cx={KOLTUK_X} cy={1050} r={7} fill="#6E0B05" />
+            <rect x={KOLTUK_X - 152} y={1040} width={64} height={170} rx={30} fill="#CC1A10" />
+            <rect x={KOLTUK_X + 88} y={1040} width={64} height={170} rx={30} fill="#CC1A10" />
+            <rect x={KOLTUK_X - 110} y={1110} width={220} height={96} rx={34} fill="#DB2A1E" />
+            <path d={`M ${KOLTUK_X - 84} 1128 Q ${KOLTUK_X - 20} 1116 ${KOLTUK_X + 40} 1124`} stroke="#FF8B7E" strokeWidth={7} fill="none" opacity={0.7} />
           </g>
 
           {/* stool + water glass */}
