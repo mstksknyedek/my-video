@@ -11,12 +11,15 @@ const OLCEK = 1920 / 1448;
 const RESIM_GENISLIK = 1086 * OLCEK;
 const RESIM_X = (1080 - RESIM_GENISLIK) / 2;
 
-/** Floor line (y) the characters' feet rest on (middle of the wooden stage). */
-export const SAHNE_ZEMIN_Y = 1010;
+/** The wooden boards run from y=940 (back) to y=1060 (front edge); feet may stand between these. */
+export const SAHNE_ARKA_Y = 952;
+export const SAHNE_ON_Y = 1034;
+/** Floor line used when a character just stands (middle of the boards). */
+export const SAHNE_ZEMIN_Y = 996;
 /** Centre of the stage (x). */
 export const SAHNE_ORTA_X = 540;
 /** Where the audience starts in the picture (source y), the part that bobs when they laugh. */
-const SEYIRCI_Y = 715;
+const SEYIRCI_Y = 782;
 
 type Props = {
   readonly kadraj?: Kadraj;
@@ -24,6 +27,8 @@ type Props = {
   readonly kahkaha?: number;
   /** Spotlight pool centre x (default centre stage). */
   readonly spot?: number;
+  /** x the camera follows on the zoomed framings (a character walking across the stage). */
+  readonly odakX?: number;
   readonly children?: React.ReactNode;
 };
 
@@ -33,12 +38,15 @@ const KADRAJ: Record<Kadraj, { readonly olcek: number; readonly ox: number; read
   yakin: { olcek: 1.85, ox: 540, oy: 660 },
 };
 
-export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kahkaha = 0, spot = SAHNE_ORTA_X, children }) => {
+export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kahkaha = 0, spot = SAHNE_ORTA_X, odakX = SAHNE_ORTA_X, children }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const k = KADRAJ[kadraj];
   const yavas = 1 + 0.04 * interpolate(frame, [0, durationInFrames], [0, 1], { extrapolateRight: "clamp" });
   const olcek = k.olcek * yavas;
+  // the zoomed framings drift after the walker (the wide one stays put)
+  const takip = kadraj === "genis" ? 0 : Math.max(-260, Math.min(260, (odakX - 540) * 0.7));
+  const ox = k.ox + takip;
 
   // constant sign blinking: lit 14 frames, dark 8, lit 6, dark 6 (34-frame loop)
   const nf = frame % 34;
@@ -52,7 +60,7 @@ export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kahkaha = 0,
       <AbsoluteFill
         style={{
           transformOrigin: "0 0",
-          transform: `translate(${k.ox}px, ${k.oy}px) scale(${olcek}) translate(${-k.ox}px, ${-k.oy}px)`,
+          transform: `translate(540px, ${k.oy}px) scale(${olcek}) translate(${-ox}px, ${-k.oy}px)`,
         }}
       >
         <Img src={staticFile("standup/sahne.webp")} style={resim} />

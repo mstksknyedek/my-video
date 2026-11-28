@@ -206,3 +206,11 @@ eski sahne) YERİNE geçer; SVG dosyaları depoda arşiv olarak duruyor.
   bileşene eklenir.
 - Sahnede içki bardakları (şarap, viski, bira) görünüyor; YouTube'da sorun değil ama çocuklara yönelik algısını önlemek için
   başlık/açıklamada çocuk ifadesi kullanma.
+
+### Sahnede dolaşma (28.11.2026)
+`karakterler/StandupSahneKisi.tsx`: karakter bir **plan**la dolaşır: duraklar `{kare, x, d (derinlik 0 arka..1 ön), ton, bekle}`.
+Duraklar arasında yürür (yönüne döner, öne gelince büyür, arkaya gidince küçülür, ayağının altında gölge), durakta durur.
+Ton = vücut dilinin enerjisi: `sakin` (yavaş, küçük), `heyecan` (büyük, hızlı), `vurgu` (seyirciye doğru kararlı adım),
+`punchline` (ön kenarda sabit bekleme), `kahkaha` (kendi esprisine gülme). Plan, senaryodaki cümle zamanlamasından
+(`zamanlama.json`) üretilir: yeni bölüm = yeni durak. Sahne zemini: ayaklar y=952 (arka) ile y=1034 (ön kenar) arası, x 150-930.
+Kamera yakın/orta kadrajda yürüyeni yumuşakça takip eder (`odakX`). Seyirci bandı yalnızca y>1034'ten başlar (ayakkabıları örtmez).

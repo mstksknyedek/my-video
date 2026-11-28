@@ -24,11 +24,13 @@ type Props = {
   /** 0..1 shrug-like squash (shoulders up, a little lower). */
   readonly omuzSilk?: number;
   readonly yon?: "sag" | "sol";
+  /** Energy of the body language 0..1 (tone of the story): scales the nod, sway and walk bounce. Default 0.6. */
+  readonly enerji?: number;
 };
 
 export const standupResimEni = (kim: StandupKisi, boy: number): number => (boy * RESIMLER[kim].en) / RESIMLER[kim].boy;
 
-export const StandupResimKarakter: React.FC<Props> = ({ kim, boy, konusuyor, kahkaha = false, yuru = false, omuzSilk = 0, yon = "sag" }) => {
+export const StandupResimKarakter: React.FC<Props> = ({ kim, boy, konusuyor, kahkaha = false, yuru = false, omuzSilk = 0, yon = "sag", enerji = 0.6 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const r = RESIMLER[kim];
@@ -38,10 +40,11 @@ export const StandupResimKarakter: React.FC<Props> = ({ kim, boy, konusuyor, kah
 
   const nefesOlcek = 1 + b * 0.006;
   const konus = konusuyor ? 1 : 0;
-  const baslik = konus * Math.abs(Math.sin(sn * Math.PI * 2 * 2.1)) * 5;
-  const sallan = konus * Math.sin(sn * Math.PI * 2 * 1.3) * 0.8 + (yuru ? Math.sin(frame * 0.3) * 1.6 : 0);
+  const e = 0.4 + enerji * 1.2;
+  const baslik = konus * Math.abs(Math.sin(sn * Math.PI * 2 * (1.6 + enerji))) * 5 * e;
+  const sallan = konus * Math.sin(sn * Math.PI * 2 * 1.3) * 0.8 * e + (yuru ? Math.sin(frame * (0.22 + 0.12 * enerji)) * 1.6 * e : 0);
   const sarsinti = kk * Math.sin(frame * 1.15);
-  const zipla = (yuru ? Math.abs(Math.sin(frame * 0.3)) * 14 : 0) + kk * Math.abs(sarsinti) * 10 + baslik;
+  const zipla = (yuru ? Math.abs(Math.sin(frame * (0.22 + 0.12 * enerji))) * 14 * e : 0) + kk * Math.abs(sarsinti) * 10 + baslik;
   const aci = sallan + kk * (-2.5 + sarsinti * 1.4);
   const ezil = 1 - omuzSilk * 0.03;
   const en = (boy * r.en) / r.boy;
