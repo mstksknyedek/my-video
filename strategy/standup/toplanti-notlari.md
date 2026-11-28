@@ -57,3 +57,48 @@ Hiçbir aday siyaset, kurum, politika, ideoloji ima etmiyor. Tek işaret: SİYAS
 1. Poşetin Poşeti (Derya), 2. Buzdolabı Turu (Barış), 3. Alarm Matematiği (Derya).
 Denge: 2 Derya, 1 Barış. Barış'ın tek güçlü adayı Buzdolabı; Asansör düzelmeden listeye girmez. Öneri yayın sırası: Derya (Poşet), Barış (Buzdolabı), Derya (Alarm), ardışık iki Derya olmasın. Alarm'ı ancak punchline değişirse öneririm; değişmezse yerine, düzeltilmiş Yüzde 3 ya da Asansör alınabilir. Barış için bir yedek fikir lazım.
 Tur 1'den farklar: Poşet 1. sıraya çıktı, Alarm 3. sıraya indi (kalıp punchline), Yüzde 3 ve Asansör biraz yukarı. Sıralama değişti, ilk 3 aynı.
+
+## Kural denetimi
+Tarih: 2026-11-28 · Denetlenen: Poşetin Poşeti, Buzdolabı Turu, Alarm Matematiği (tek cümle + punchline + tag taslakları) · Dayanak: `strategy/research/01-kurallar.md` ve CALISMA-DUZENI.md "SİYASET HASSASİYETİ". Bu bir hukuk görüşü değildir; kesin hukuki hüküm için avukata danışılmalı.
+
+### Kanal sahibine kısa özet
+- Üçü de yayına uygun görünüyor; hiçbirinde gerçek kişi, kurum, parti, din, felaket ya da suçlayıcı ekonomi cümlesi yok. Güldüğümüz kişi hep kendimiz.
+- Tek küçük düzeltme: Buzdolabı punchline'ındaki "umutluydum". "Umut" Türkiye'de siyasi slogan dilinde çok kullanılan bir sözcük, "boş dolap" ile yan yana gelince "geçim sıkıntısı" okunabilir. Kural "tereddüt edersen çıkar" olduğu için sözcüğü değiştirmeyi öneriyorum.
+- Poşet fikrinin kasa/poşet ücreti versiyonu çıkarıldığı için temiz. Yeniden eklenmesin.
+- Yapay ses için "yapay içerik" etiketi gerekmiyor (çizgi karakter + metin-okuma sesi, gerçek kişi sesi yok). Çocuk içeriği değil olarak işaretlenecek.
+
+### Karar tablosu
+| Fikir | Karar | SİYASET RİSKİ | Not |
+|---|---|---|---|
+| 1. Poşetin Poşeti (Derya) | GEÇTİ | yok | Görselde market logosu/fiyat/ücret olmasın |
+| 2. Buzdolabı Turu (Barış) | DÜZELT (küçük) | düşük, yorum riski | "umutluydum" ve "boş dolap" okuması |
+| 3. Alarm Matematiği (Derya) | GEÇTİ | yok | "kâr/muhasebe" yalnızca zaman şakası kalsın |
+
+### 1. Poşetin Poşeti: GEÇTİ
+- Punchline "Poşet için poşet aradım. Hepsi poşetin içindeydi." ve tag "Bir poşet açtım, içinden poşet çıktı." taranan sözcükler: poşet, biriktirmek, aramak. Siyaset, ima, kurum, fiyat, ekonomi yok.
+- Dikkat edilecek yan yollar (metne ya da görsele girmesin): "kasa, poşet ücreti, poşet parası, çevre yasası, belediye, geri dönüşüm kampanyası, market zinciri adı/logosu". Poşetler markasız ve kendi çizimimiz olsun (telif ve marka).
+- Yanlış bilgi/hakaret: iddia ya da kişi yok. Etiket: gerekmiyor. Çocuk: yetişkin gündelik mizahı, sorun yok.
+- Sahne tekrarı: diğer iki videoyla aynı oda/poz şablonu kullanılmasın (özgün olmayan içerik riski).
+
+### 2. Buzdolabı Turu: DÜZELT (küçük)
+SİYASET RİSKİ (düşük): "bir şey yok" + "Ben daha umutluydum."
+- Neden: Kurulum "dolapta bir şey yok" der, punchline "umut" der. Kötü niyetsiz izleyici "tembel/canı çeken yok" okur; ama yorumlarda "ay sonu, pahalılık, geçim" okuması çıkabilir. "Umut" ayrıca siyasi kampanya sloganlarında sık geçer. Bu hat, kuralın "herkes anlar" yasağına yaklaşır.
+- Güvenli kurulum: "Yiyecek bir şey yok" yerine "canım bir şey çekmiyor ama bakayım" ya da "ne yiyeceğime karar veremiyorum". Dolap görselde DOLU olsun (yarım limon, turşu, ayran, yumurta); sorun yiyeceğin yokluğu değil, kararsızlık olsun.
+- Güvenli punchline alternatifleri: "Dolap aynıydı. Ben daha ısrarcıydım." / "Dolap aynıydı. Ben daha iddialıydım." / "Dolap aynıydı. Ben daha heyecanlıydım."
+- Tag "Işık yanıyor; sanki beni bekliyormuş." temiz, kalabilir.
+- Kaçınılacak sözcükler: pahalı, para, maaş, ay sonu, zam, kıtlık, boş cüzdan, "umut" (slogan çağrışımı).
+- Diğer kontroller: yapay içerik etiketi gerekmez, çocuk değil, telif yok (buzdolabı kapısı/uğultu sesi için `sounds/generated/` ya da CC0 tercih edilsin; CC BY ise açıklamaya kredi).
+
+### 3. Alarm Matematiği: GEÇTİ
+- "Uyanmadan muhasebe yapan tek insanım." ve "Hâlâ yedi dakika kârdayım." Finans kelimeleri (muhasebe, kâr) yalnızca kendi uyku süresine gülüyor; ekonomi politikası, vergi, enflasyon, faiz ya da kurum göndermesi yok. Şaka "zamanla hesap" olarak okunuyor.
+- Dikkat edilecek yan yollar: borsa/döviz/grafik görseli, "zam", "faiz", "vergi", "maaş" kelimeleri, kırmızı-yeşil piyasa ekranı. Hesap yapan görseller kâğıt/çizgi karakter hesap makinesi olsun, kur ekranı olmasın.
+- Telif: alarm sesi için telefonların hazır zil melodisi ya da tanınmış bir şarkı kullanılmasın; kendi üretilen (`sounds/generated/`) bip kullanılsın.
+- Etiket: gerekmiyor. Çocuk: değil. Benzerlik: Seyirci turundaki "kalıp" uyarısı geçerli, punchline yeni haliyle özgün.
+
+### Üçü için ortak kontrol (01-kurallar.md bölüm 8)
+- Para kazanma: Her videonun tek cümlelik fikri farklı (poşet biriktirme / dolaba bakma / alarm erteleme). Ama "stand-up format" üç videoda aynı arka plan + aynı poz + sadece metin değişirse "özgün olmayan/şablon" sınıfına girebilir. Sahne, kamera ve karakter hareketi her videoda farklı olsun. Karakter konuşmayı tavsiye/uzman gibi sunmuyor, sorun yok.
+- Yapay içerik etiketi: stilize çizgi + metin-okuma (TTS) sesi + gerçek kişi sesi/yüzü yok = etiket KAPALI kalabilir (01-kurallar bölüm 3). Gerçekçi bir fotoğraf-gibi sahne eklenirse açılmalı.
+- Çocuklara özel: "Hayır, çocuklara özel değil." Başlık/açıklama/etiketlerde "çocuk, çizgi film" yok; açıklamada "Yetişkinler için kısa animasyon mizahı. Karakterler ve olaylar kurgusaldır."
+- Türk hukuku (hakaret TCK 125, dezenformasyon TCK 217/A): gerçek kişi, kurum ya da gerçek bilgi iddiası olmadığı için risk yok. "Yedi dakika", "14 ürün" gibi sayılar açıkça abartı/şaka; haber gibi sunulmuyor.
+- Başlık/kapak: Tık tuzağı yok; başlıklar videonun içeriğiyle birebir ("Poşetin Poşeti" vb.). Kapakta sahte "son dakika" bandı ya da fiyat etiketi olmasın.
+- Yayınlanmadı, commit/push yapılmadı. Bu denetim bağımsız kural-denetçisi okumasıdır; yayın öncesi son metinler (kurulum cümleleri dahil) değişirse yeniden taranmalı, çünkü yalnızca punchline ve tag'ler verildi.
