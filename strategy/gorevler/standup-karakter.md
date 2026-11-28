@@ -13,7 +13,9 @@ Ajan: `kanal-karakter-animasyon`. Proje: /home/user/my-video (Remotion). Kanal s
 - Dosyalar: `src/kisacasi/karakterler/Derya.tsx`, `Baris.tsx` (dosya adında Türkçe karakter yok).
 
 ## Sahne seti
+**KURAL (kanal sahibi, 28.11.2026): stand-up ortamı TÜM videolarda AYNI olacak.** Aynı kulüp: aynı tuğla duvar, aynı neon yazı, aynı mikrofon sehpası, tabure, su bardağı ve seyirci. Sahne, kanalın bir mekân/marka öğesi gibi tasarlanır ve TEK bileşenden gelir. Videolar arasındaki çeşitlilik yalnızca şunlardan gelir: kamera yakınlığı (`kadraj`: "genis" | "orta" | "yakin", yavaş zoom), spot ışığı oynaması, seyircinin tepkisi (`kahkaha` 0-1) ve konuşan karakter. Duvarı/renkleri video başına değiştirme.
 - `src/kisacasi/StandupSahnesi.tsx`: 1080x1920 dikey stand-up kulübü sahnesi: tuğla duvar, spot ışığı (yumuşak koni), mikrofon sehpası, tabure ve su bardağı, duvarda uydurma neon yazı (gerçek bir kulüp/marka adı YOK; "KISACASI SAHNE" gibi), altta seyirci silüetleri (kadın/erkek, yaş karışık; `kahkaha` 0-1 prop'u ile zıplama). Karakter ekranın orta-üst bölümüne tam boy sığsın; altyazı alanı (y≈1250-1430) ve LogoBadge (sol üst) boş kalsın; önemli içerik x 80-940, y 100-1450 içinde.
+- `StandupSahnesi` props: `kadraj`, `kahkaha`, `spot` (isteğe bağlı), `children` (sahnedeki karakterler). Karakterlerin ayakları sahne zeminine oturur.
 - Önizleme: `src/kisacasi/StandupOnizleme.tsx`, 8 sn (240 kare): önce Derya sahneye girer, mikrofonu alır, konuşur, ciddi bekler, kahkaha atar; sonra aynı sahnede Barış deadpan bir an yaşar. `src/Root.tsx`'e `<Folder name="Kisacasi">` içine `<Composition id="StandupOnizleme" ...>` ekle (literal durationInFrames, sadece kendi satırın).
 
 ## Doğrulama
