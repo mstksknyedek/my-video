@@ -192,6 +192,83 @@
       "giris_token": 37,
       "ses_token": 65,
       "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 43,
+      "ses_token": 119,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 55,
+      "ses_token": 288,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 36,
+      "ses_token": 159,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 50,
+      "ses_token": 130,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 29,
+      "ses_token": 40,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 22,
+      "ses_token": 45,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 98,
+      "ses_token": 234,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 78,
+      "ses_token": 288,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 46,
+      "ses_token": 235,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 56,
+      "ses_token": 203,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 44,
+      "ses_token": 150,
+      "not": ""
     }
   ],
   "_not_limit": "Kanal sahibi 28.11.2026: 250 TL'ye kadar yetki; 240 TL güvenlik payıyla durulur."

@@ -210,3 +210,71 @@ SİYASET RİSKİ: yok. DİN RİSKİ: yok.
 - Yapay ses/içerik etiketi kapalı kalır; çocuk hayır; trafik güvenliği, siyaset, din, hakaret, dezenformasyon sorunu yok.
 - Yayın öncesi: benzer-espri araması, açıklamaya "Karakterler ve olaylar kurgusaldır.", düğmeler/tabela/araç kendi çizimimiz, ses efektlerinin lisansı kayıtlı.
 - Yayınlanmadı, commit/push yapılmadı.
+
+## Toplu denetim: 8 metin
+Tarih: 2026-11-28 · Denetlenen: `metinler-06-trafik-derya.md` (1. Olmayan Pedal, 3. Üçüncü Yol; "(bip)" bölümü bip'siz "Ulan ne halt ediyorsunuz ikiniz de!" olarak değerlendirildi), `metinler-04-hikaye-seviyesi.md` (Saksıya Günaydın, Bir Lokma, Su İç Geçer), `metinler-05-ayna.md` (Smokinli Toplantı, Kıdemli Uzman), `metinler-02-hikaye.md` (Eşya Değil, Kutu) · Dayanak: CALISMA-DUZENI.md (SİYASET kesin; dil ölçeği, din, Kadıköy enerjisi, YAŞANMIŞLIK, ZORUNLU KAPANIŞ) ve `strategy/research/01-kurallar.md`. Hukuk görüşü değildir. Tek denetçinin okumasıdır; web'de benzer-espri taraması yapılmadı. Yayınlanmadı, commit/push yapılmadı.
+
+### Tablo
+| # | Metin | Karar | SİYASET | DİN | Dil | Ana neden |
+|---|---|---|---|---|---|---|
+| 1 | Olmayan Pedal (Derya) | GEÇTİ | yok | yok | 1 ("lan") | Baba sevecen, kusurlu taraf anlatıcı; otopark dersi, tehlike özendirilmiyor. |
+| 2 | Üçüncü Yol (Derya) | DÜZELT | yok | yok | 2 (bip'siz "ulan ne halt") | "gelin bey" satırı cinsiyet/yönelim okumasına açık; "(bip)" işareti kalkmalı. |
+| 3 | Saksıya Günaydın (Derya) | GEÇTİ | yok | yok | 1 ("yav") | "Bitki duyar/marul çığlık atıyor" kurgusal saçmalık, sağlık iddiası değil. |
+| 4 | Bir Lokma (Barış) | DÜZELT (küçük) | yok | düşük | 0 | TTS stil satırı "kutsal bir yazı okur gibi" kutsal metin taklidine kayıyor. |
+| 5 | Su İç, Geçer (Derya) | DÜZELT | yok | yok | 1 ("kahretsin") | Tag "Başım geçti" su ile baş ağrısı iyileşti iddiası; stil "kutsal mantra" yumuşatılmalı. |
+| 6 | Smokinli Toplantı (Derya) | ENGELLE (mevcut hâl) | YÜKSEK | yok | 1 ("lan") | "Penguen belgeseli + kimse atlamıyor + ben karışmam" 2013 CNN Türk/Gezi penguen göndermesi gibi okunur. |
+| 7 | Kıdemli Uzman (Barış) | GEÇTİ | yok | yok | 1 ("salak", kediye) | Hedef anlatıcı ve kedi; "Selin" kurgusal. Benzerlik DİKKAT (viral kedi-bardak). |
+| 8 | Eşya Değil, Kutu (Barış) | DÜZELT | yok | yok | 1-2 ("Ne Halt Bu" etiketi) | `(kapanış)` satırı yok, ZORUNLU KAPANIŞ eksik. |
+
+Ortak kontrol, sekizinde de aynı: yapay içerik etiketi KAPALI (stilize çizgi, TTS, gerçek kişi sesi/yüzü yok; `derya-erkek`, `baris-kadin`, `derya-nesne` vb. sentetik karakter tonları, klon değil). Çocuklara özel: "Hayır" (yetişkin gündelik mizahı, argo; başlık/açıklamada "çocuk" yok). Gerçek kişi/marka/kurum yok (navigasyon, uygulama, kitap, kutu, kablo generik ve markasız). Irk/etnik yok. Cinsiyet genellemesi yok (anne, abla, Selin, baba hepsi tekil kurgusal karakter). Hakaret/aile sövgüsü yok. Açıklamaya "Karakterler ve olaylar kurgusaldır." yazılacak. Kapanışlar: 1, 2, 3, 4, 5, 6, 7'de var ve hikâyeye bağlı (beğen/yorum/abone ol; tehdit, ödül, yalvarma yok); 8'de eksik.
+
+### Gerekli düzeltmeler
+**1. Üçüncü Yol: DÜZELT (iki küçük satır)**
+- Bip'siz değerlendirme: `Ulan ne halt ediyorsunuz ikiniz de!` seviye 2, serbest; anneye ve navigasyona bir ünlem, aile sövgüsü ya da kişiye hakaret değil; anne sevecen yazılmış. Satır ilk 5 sn dışında (yaklaşık 15. sn). GEÇER. Yalnızca bip'in izleri temizlenmeli:
+  - Metin satırı: `Ulan ne halt ediyorsunuz ikiniz de! (bip)` yerine `Ulan ne halt ediyorsunuz ikiniz de!`
+  - Stil 8: "bip sert ses efekti ... cümle yarıda kesilir" yerine "cümle tam biter, anlatıcı nefes nefese kalır".
+  - Sahne planı "(bip)" maddesi: "ağzı hareket eder, ses yok, yıldız" yerine "yakın kadraj, poz: sinirli, ağzı tam açık"; "Argo/bip" notu: bip yok, seviye 2.
+- Zorunlu satır: `Kapıda takım elbiseli bir amca: "Hoş geldiniz, gelin bey bekliyor!"` yerine `Kapıda takım elbiseli bir amca: "Hoş geldiniz, damat bey bekliyor!"` Gerekçe: "gelin bey" cinsiyet/cinsel yönelim üzerinden bir şaka gibi okunabilir ve gereksiz risk; muhtemelen "damat" yazım yanlışı. Stil 12'deki "gelin bey abartılı" ifadesi de "damat bey abartılı" olsun.
+- Not (zorunlu değil): sahne "gaza basış jesti, direksiyonu hızlı çevirir" çizgi film düzeyinde kalsın; öfkeyle sert direksiyon/hız özendirilmesin.
+
+**2. Bir Lokma: DÜZELT (tek stil satırı)**
+- Tıbbi iddia yok (yemek reddi/sağlık üzerine bilgi, tavsiye ya da teşhis içermiyor; "üç tabak yedim" abartı, gülünen yer Barış'ın tutarsızlığı). Anne aşağılanmıyor.
+- Tablo satır 9 stil: `ciddi, kutsal bir yazı okur gibi yavaş ve ağırbaşlı` yerine `ciddi, kalın kapaklı bir ders kitabından okur gibi yavaş ve ağırbaşlı`. Gerekçe: kutsal metin okuma tonuyla uydurma bir "söz" söyletmek, "ayet/hadis iddiası ve kutsalı taklit etme" sınırına yaklaşıyor (Güncelleme 2). Sayfa 42 / "tok kalkan masayı masa unutmaz" cümlesi kalabilir (markasız, atasözü gibi sunulmuyor). DİN RİSKİ: düşük, düzeltmeyle yok.
+
+**3. Su İç, Geçer: DÜZELT (tag + bir stil satırı)**
+- Tıbbi iddia kontrolü: kurulumda "Başım ağrıyor / Su iç, geçer" abla klişesi ve Derya buna itiraz ediyor; asıl şaka bu. Ama tag `Üç bardak içtim. Başım geçti. Ablaya söylemedim, Merkür'e teşekkür ettim.` su ile baş ağrısı geçtiğini gerçek sonuç gibi doğruluyor. Baş ağrısı ciddi bir belirti de olabilir; videonun "su iç geçer" demesi tıbbi tavsiye gibi okunabilir.
+- Tag yerine: `Üç bardak içtim. Su güzelmiş. Ablaya söylemedim, Merkür'e teşekkür ettim.` (gezegen callback'i bozulmaz.)
+- Stil 8: `kutsal bir mantra gibi` yerine `hiç yorulmayan bir slogan gibi`.
+- Kapanış `Sonra su iç, geçer.` genel deyiş olarak kalabilir; yeni bir sağlık cümlesi eklenmesin.
+- Astroloji/gezegen: din değil, anlatıcının kendi saçma inancı; yedek punchline gerekmiyor. Benzerlik DİKKAT: "Merkür retrosu" memi çok yaygın; cümle özgün ama web taraması yapılmadı.
+
+**4. Smokinli Toplantı: ENGELLE (mevcut hâliyle yayınlanmasın)**
+- SİYASET RİSKİ: YÜKSEK. "Penguen belgeseli" Türkiye'de 2013 Gezi olayları sırasında CNN Türk'ün protesto yayını yerine penguen belgeseli göstermesiyle bilinen bir medya/siyaset göndermesi; penguen o günden beri "sessiz kalan medya/toplum" simgesi (kaynaklar: https://haber.sol.org.tr/medya/cnn-turk-penguenlendi-haberi-75863, https://en.wikipedia.org/wiki/Media_censorship_and_disinformation_during_the_Gezi_Park_protests, https://cpj.org/tr/2014/02/turkiyede-daha-bagimsiz-bir-medya-icin-bir-umut-ki/). Metindeki "gece yarısı penguen belgeseli", "Hangi kanal?", "kimse atlamıyor", "BEN KARIŞMAM DİYENLER" birleşince "herkes anlar" tipi ima oluşuyor; kanal sahibinin kesin kararına (dolaylı gönderme dahil dışarıda) aykırı. Niyet apartman olsa da okuma kontrolümüzde değil. "Penguen" aynı zamanda bir mizah dergisinin adı.
+- Kurtarma (kısa, hayvan değişimi; punchline mantığı korunur). Aynı hayvan davranışı (kenarda bekleyip ilk atlayanı kollama) gnu sürüsüyle de var, çağrışımı yok:
+  - `Geçen hafta gece yarısı penguen belgeseli açtım.` yerine `Geçen hafta gece yarısı gnu belgeseli açtım.`
+  - `Buz kenarında yüz tane penguen. Hepsi suya bakıyor.` yerine `Nehir kenarında yüz tane gnu. Hepsi suya bakıyor.`
+  - `Suda fok var, biliyorlar. Kimse atlamıyor.` yerine `Suda timsah var, biliyorlar. Kimse atlamıyor.`
+  - `Hangi kanal?` yerine `Hangi belgesel?` (kanal/TV çağrışımını da keser.)
+  - `Smokinli bir aynaya.` yerine `Boynuzlu bir aynaya.`
+  - Punchline: `PENGUEN DEĞİL BUNLAR. "BEN KARIŞMAM" DİYENLER. SMOKİNLİ.` yerine `GNU DEĞİL BUNLAR. "BEN KARIŞMAM" DİYENLER. BOYNUZLU.` Başlık "Smokinli Toplantı" yerine "Nehir Kenarı Toplantısı". Sahne/stil notlarındaki penguen/buz/smokin sözcükleri aynı şekilde değişir.
+  - Düzeltilmiş hâl yeniden taranmalı (punchline "boynuzlu" şaka olarak biraz zayıf; zanaat gözü isteyebilir). Alternatif: fikri tamamen bırakmak.
+- DİN: yok. Dil: "lan" (1), hitap, seviye 1. Yapay etiket/çocuk: genel kural.
+
+**5. Eşya Değil, Kutu: DÜZELT (kapanış eksik)**
+- Metin ve sahne planında `(kapanış)` satırı yok; ZORUNLU KAPANIŞ (2-4 sn, hikâyeye bağlı mizahi beğen/yorum/abone ol) eksik. Tag'den sonra eklenecek satır:
+  - `(kapanış)` [kameraya dön, omuz-silk] "Beğen, yorum yap, abone ol. Bu video da on beşinci kutu olsun."
+  - Sahne planı satırı: "Kapanış: orta kadraj, omuz-silk, kameraya, AboneHatirlatma."
+- Diğer: "Ne Halt Bu" kutu etiketi seviye 1-2, ilk 5 sn ve başlıkta yok; ekranda yazılı olsa da temiz. İstenirse güvenli alternatif `Ne Bu Şimdi`. Hakaret, sağlık/hoarding iddiası yok; "minimalizm" yaşam tarzı, korunan grup değil. Kutu, kablo markasız.
+
+**Geçenlere notlar (düzeltme gerekmiyor)**
+- Olmayan Pedal: trafik güvenliği temiz (bomboş otopark, saatte 10, dersin kendisi komik, tehlikeli manevra yok); "yürüyen teyze geçti beni" hız şakası, yaşlı kalıbı değil anlatıcının kendine gülmesi. Benzerlik DİKKAT düşük ("yan koltukta baba freni"); yayın öncesi arama önerilir.
+- Saksıya Günaydın: "belgesel/marul çığlık atıyormuş" bilimsel iddia değil, karakterin saçma inancı; kurgusal. İsteğe bağlı: roller satırındaki "mesihvari" kelimesi (dinî çağrışımlı) TTS yönergesine girmesin; "sakin, hiç pes etmeyen" denebilir.
+- Kıdemli Uzman: "salak" bir kediye; "Selin" kurgusal ve tekil, genelleme yok. Kapanış "Kenara itme, bas." anlaşılırlığı için "bas" kelimesinin "butona bas" olduğu görselle (beğen/abone düğmesi) netleşsin. Benzerlik DİKKAT: "kedi bardağı iter" çok yaygın internet gözlemi; ayna ters köşesi ve "kıdemli uzman" etiketi özgün.
+
+### Ortak risk: şablon
+- Saksıya Günaydın, Bir Lokma, Su İç Geçer aynı iskeleti (imza laf üç kez, "hadi şimdi ... de gör", "X'e inandım/yaptım, Y'ye mi ...?" punchline) kullanıyor. Üçü peş peşe çıkarsa "genel geçer/şablon" sınıfına girme riski (01-kurallar bölüm 2). Araya farklı yapılı videolar (Olmayan Pedal, Kıdemli Uzman) serpiştirilsin; sahne, kamera, prop her videoda farklı olsun. Anatomi kanal sahibinin örneğinden alındığı için, o örnekteki bir komedyenin imza yapısına yakınlık riski ayrıca düşünülmeli; web taraması yapılmadı.
+
+### Kanal sahibine özet
+- Doğrudan geçen: 3 (Olmayan Pedal, Saksıya Günaydın, Kıdemli Uzman). Küçük düzeltmeyle geçen: 4 (Üçüncü Yol, Bir Lokma, Su İç Geçer, Eşya Değil Kutu). Engellenen: 1 (Smokinli Toplantı, penguen göndermesi nedeniyle SİYASET RİSKİ).
+- Hukuki risk görülmedi; avukat gerektiren durum yok. Smokinli için karar riski siyasi okuma; hayvan değişimi uygulanmazsa yayınlanmasın.
+- Yayınlanmadı, commit/push yapılmadı.

@@ -1,0 +1,124 @@
+{
+  "id": "12-standup-bir-lokma",
+  "kompozisyon": "Video12StandupBirLokma",
+  "ana": "baris",
+  "satirlar": [
+    {
+      "kim": "baris",
+      "metin": "Annem için tokum diye bir kelime yok.",
+      "stil": "Düz, kuru, bir gerçeği tespit eder gibi.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Anne, tokum.",
+      "stil": "Sakin, kibar, kararlı.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Bir lokma.",
+      "stil": "Tatlı, ısrarcı, hiç pazarlık kabul etmeyen, gülümseyen bir anne sesi.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Anne, yemin ederim tokum.",
+      "stil": "Deadpan, hafif yalvaran.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Bir lokma.",
+      "stil": "Aynı laf, daha ısrarcı, hiç pazarlık yok.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Pazarlıkta lokma kaşığa döndü.",
+      "stil": "Bitkin, 'döndü' kelimesinde dalga geçer gibi.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Ben iyi niyetle tokum derim, sonra kendimi tabağın başında buluyorum.",
+      "stil": "İtiraf havasında, kendine şaşarak.",
+      "ton": "sakin",
+      "tempo": 1.22
+    },
+    {
+      "kim": "baris",
+      "metin": "Bu sefer kitap çıkardı, kapağında tencere.",
+      "stil": "Alçak, merakla ve hafif korkuyla.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Sayfa kırk iki: tok kalkan masayı masa unutmaz.",
+      "stil": "Kalın kapaklı bir ders kitabından okur gibi yavaş ve ağırbaşlı.",
+      "ton": "sakin",
+      "tempo": 1.1,
+      "kadraj": "yakin"
+    },
+    {
+      "kim": "baris",
+      "metin": "Masa beni unutsun, ben memnunum.",
+      "stil": "Kuru, omuz silkerek; yenik ama kendinden emin gibi yapıyor.",
+      "ton": "sakin",
+      "tempo": 1.2,
+      "kadraj": "orta"
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Bir lokma. Hadi şimdi tok de da gör.",
+      "stil": "Üçüncü kez, zaferini bilen, hiç yükselmeden; sonra tatlı ama çelik gibi meydan okuyan.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Dedim ki: anne, ben otuz yıldır asansörde kapat tuşuna basıyorum, kapanıyor sanıyorum. Çalışmıyormuş. Kendi kapanıyormuş. Kimse söylemedi.",
+      "stil": "Ağırbaşlı; 'otuz yıl' vurgulu; 'Kimse söylemedi' gücenmiş.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Tuşa otuz yıl inandım, [pause short] bir lokmaya inanmayayım mı?",
+      "stil": "Tamamen ciddi, yüz düz, kahkaha yok; sonda kısacık bir duraklama ve 'inanmayayım mı' sakin bir sorgu.",
+      "ton": "punchline",
+      "tempo": 1.1
+    },
+    {
+      "kim": "baris",
+      "metin": "Üç tabak yedim. Çıkarken asansörün tuşuna bastım. Kapanmadı. Alıştım.",
+      "stil": "Yenik ve huzurlu; son kelime omuz silkerek.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Beğen, yorum yap, abone ol. Bir lokma, o kadar.",
+      "stil": "Anne tonunu hafifçe taklit ederek, kaşlar havada, kameraya.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 12,
+    "yazilar": [
+      "TUŞA OTUZ YIL İNANDIM,",
+      "BİR LOKMAYA İNANMAYAYIM MI?"
+    ],
+    "ikinci_kelime": "bir"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 14
+}

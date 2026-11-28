@@ -1,0 +1,585 @@
+[
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/01-baris.mp3",
+    "kim": "baris",
+    "metin": "Eski ev arkadaşım Selin'in kedisi masada bir bardak buldu.",
+    "sure": 3.84,
+    "kelimeler": [
+      {
+        "kelime": "Eski",
+        "baslangic": 0.0,
+        "bitis": 0.331
+      },
+      {
+        "kelime": "ev",
+        "baslangic": 0.331,
+        "bitis": 0.53
+      },
+      {
+        "kelime": "arkadaşım",
+        "baslangic": 0.53,
+        "bitis": 1.192
+      },
+      {
+        "kelime": "Selin'in",
+        "baslangic": 1.192,
+        "bitis": 1.788
+      },
+      {
+        "kelime": "kedisi",
+        "baslangic": 1.788,
+        "bitis": 2.251
+      },
+      {
+        "kelime": "masada",
+        "baslangic": 2.251,
+        "bitis": 2.714
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 2.714,
+        "bitis": 2.979
+      },
+      {
+        "kelime": "bardak",
+        "baslangic": 2.979,
+        "bitis": 3.443
+      },
+      {
+        "kelime": "buldu.",
+        "baslangic": 3.443,
+        "bitis": 3.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/02-baris.mp3",
+    "kim": "baris",
+    "metin": "Önce koklar. Patisini koyar. Santim santim iter. Bana bakar.",
+    "sure": 8.064,
+    "kelimeler": [
+      {
+        "kelime": "Önce",
+        "baslangic": 0.0,
+        "bitis": 0.707
+      },
+      {
+        "kelime": "koklar.",
+        "baslangic": 0.707,
+        "bitis": 1.698
+      },
+      {
+        "kelime": "Patisini",
+        "baslangic": 1.698,
+        "bitis": 2.971
+      },
+      {
+        "kelime": "koyar.",
+        "baslangic": 2.971,
+        "bitis": 3.82
+      },
+      {
+        "kelime": "Santim",
+        "baslangic": 3.82,
+        "bitis": 4.81
+      },
+      {
+        "kelime": "santim",
+        "baslangic": 4.81,
+        "bitis": 5.8
+      },
+      {
+        "kelime": "iter.",
+        "baslangic": 5.8,
+        "bitis": 6.508
+      },
+      {
+        "kelime": "Bana",
+        "baslangic": 6.508,
+        "bitis": 7.215
+      },
+      {
+        "kelime": "bakar.",
+        "baslangic": 7.215,
+        "bitis": 8.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/03-baris.mp3",
+    "kim": "baris",
+    "metin": "Ben bakarım. İter. Bakar. Bardak kenarda.",
+    "sure": 4.8,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.505
+      },
+      {
+        "kelime": "bakarım.",
+        "baslangic": 0.505,
+        "bitis": 1.516
+      },
+      {
+        "kelime": "İter.",
+        "baslangic": 1.516,
+        "bitis": 2.147
+      },
+      {
+        "kelime": "Bakar.",
+        "baslangic": 2.147,
+        "bitis": 2.905
+      },
+      {
+        "kelime": "Bardak",
+        "baslangic": 2.905,
+        "bitis": 3.789
+      },
+      {
+        "kelime": "kenarda.",
+        "baslangic": 3.789,
+        "bitis": 4.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/04-baris.mp3",
+    "kim": "baris",
+    "metin": "Bir tane daha itti, düştü. Kedi kalkıp çıktı, kuyruk dik.",
+    "sure": 2.616,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.194
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 0.194,
+        "bitis": 0.436
+      },
+      {
+        "kelime": "daha",
+        "baslangic": 0.436,
+        "bitis": 0.678
+      },
+      {
+        "kelime": "itti,",
+        "baslangic": 0.678,
+        "bitis": 0.92
+      },
+      {
+        "kelime": "düştü.",
+        "baslangic": 0.92,
+        "bitis": 1.211
+      },
+      {
+        "kelime": "Kedi",
+        "baslangic": 1.211,
+        "bitis": 1.453
+      },
+      {
+        "kelime": "kalkıp",
+        "baslangic": 1.453,
+        "bitis": 1.792
+      },
+      {
+        "kelime": "çıktı,",
+        "baslangic": 1.792,
+        "bitis": 2.083
+      },
+      {
+        "kelime": "kuyruk",
+        "baslangic": 2.083,
+        "bitis": 2.422
+      },
+      {
+        "kelime": "dik.",
+        "baslangic": 2.422,
+        "bitis": 2.616
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/05-baris-kadin.mp3",
+    "kim": "baris-kadin",
+    "metin": "Bu kedi salak.",
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.262
+      },
+      {
+        "kelime": "kedi",
+        "baslangic": 0.262,
+        "bitis": 0.699
+      },
+      {
+        "kelime": "salak.",
+        "baslangic": 0.699,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/06-baris.mp3",
+    "kim": "baris",
+    "metin": "Ben ses çıkarmadım.",
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.328
+      },
+      {
+        "kelime": "ses",
+        "baslangic": 0.328,
+        "bitis": 0.657
+      },
+      {
+        "kelime": "çıkarmadım.",
+        "baslangic": 0.657,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/07-baris.mp3",
+    "kim": "baris",
+    "metin": "Çünkü geçen salı ofis mutfağında kirli kupamı lavabonun kenarına koydum. Çarşamba biraz sağa. Perşembe iyice ucuna.",
+    "sure": 7.56,
+    "kelimeler": [
+      {
+        "kelime": "Çünkü",
+        "baslangic": 0.0,
+        "bitis": 0.401
+      },
+      {
+        "kelime": "geçen",
+        "baslangic": 0.401,
+        "bitis": 0.803
+      },
+      {
+        "kelime": "salı",
+        "baslangic": 0.803,
+        "bitis": 1.137
+      },
+      {
+        "kelime": "ofis",
+        "baslangic": 1.137,
+        "bitis": 1.472
+      },
+      {
+        "kelime": "mutfağında",
+        "baslangic": 1.472,
+        "bitis": 2.208
+      },
+      {
+        "kelime": "kirli",
+        "baslangic": 2.208,
+        "bitis": 2.609
+      },
+      {
+        "kelime": "kupamı",
+        "baslangic": 2.609,
+        "bitis": 3.078
+      },
+      {
+        "kelime": "lavabonun",
+        "baslangic": 3.078,
+        "bitis": 3.747
+      },
+      {
+        "kelime": "kenarına",
+        "baslangic": 3.747,
+        "bitis": 4.349
+      },
+      {
+        "kelime": "koydum.",
+        "baslangic": 4.349,
+        "bitis": 4.817
+      },
+      {
+        "kelime": "Çarşamba",
+        "baslangic": 4.817,
+        "bitis": 5.419
+      },
+      {
+        "kelime": "biraz",
+        "baslangic": 5.419,
+        "bitis": 5.821
+      },
+      {
+        "kelime": "sağa.",
+        "baslangic": 5.821,
+        "bitis": 6.155
+      },
+      {
+        "kelime": "Perşembe",
+        "baslangic": 6.155,
+        "bitis": 6.757
+      },
+      {
+        "kelime": "iyice",
+        "baslangic": 6.757,
+        "bitis": 7.159
+      },
+      {
+        "kelime": "ucuna.",
+        "baslangic": 7.159,
+        "bitis": 7.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/08-baris.mp3",
+    "kim": "baris",
+    "metin": "Cuma günü koridorda dolandım, kimin yıkayacağına baktım. Kupa hâlâ oradaydı. Ben de kedi gibi baktım. Kimseye.",
+    "sure": 9.288,
+    "kelimeler": [
+      {
+        "kelime": "Cuma",
+        "baslangic": 0.0,
+        "bitis": 0.438
+      },
+      {
+        "kelime": "günü",
+        "baslangic": 0.438,
+        "bitis": 0.876
+      },
+      {
+        "kelime": "koridorda",
+        "baslangic": 0.876,
+        "bitis": 1.752
+      },
+      {
+        "kelime": "dolandım,",
+        "baslangic": 1.752,
+        "bitis": 2.541
+      },
+      {
+        "kelime": "kimin",
+        "baslangic": 2.541,
+        "bitis": 3.067
+      },
+      {
+        "kelime": "yıkayacağına",
+        "baslangic": 3.067,
+        "bitis": 4.206
+      },
+      {
+        "kelime": "baktım.",
+        "baslangic": 4.206,
+        "bitis": 4.819
+      },
+      {
+        "kelime": "Kupa",
+        "baslangic": 4.819,
+        "bitis": 5.257
+      },
+      {
+        "kelime": "hâlâ",
+        "baslangic": 5.257,
+        "bitis": 5.695
+      },
+      {
+        "kelime": "oradaydı.",
+        "baslangic": 5.695,
+        "bitis": 6.484
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 6.484,
+        "bitis": 6.835
+      },
+      {
+        "kelime": "de",
+        "baslangic": 6.835,
+        "bitis": 7.097
+      },
+      {
+        "kelime": "kedi",
+        "baslangic": 7.097,
+        "bitis": 7.536
+      },
+      {
+        "kelime": "gibi",
+        "baslangic": 7.536,
+        "bitis": 7.974
+      },
+      {
+        "kelime": "baktım.",
+        "baslangic": 7.974,
+        "bitis": 8.587
+      },
+      {
+        "kelime": "Kimseye.",
+        "baslangic": 8.587,
+        "bitis": 9.288
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/09-baris.mp3",
+    "kim": "baris",
+    "metin": "Önce komik geldi. Sonra tüyüm diken diken oldu: o kedi bendim.",
+    "sure": 7.104,
+    "kelimeler": [
+      {
+        "kelime": "Önce",
+        "baslangic": 0.0,
+        "bitis": 0.592
+      },
+      {
+        "kelime": "komik",
+        "baslangic": 0.592,
+        "bitis": 1.302
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 1.302,
+        "bitis": 2.013
+      },
+      {
+        "kelime": "Sonra",
+        "baslangic": 2.013,
+        "bitis": 2.723
+      },
+      {
+        "kelime": "tüyüm",
+        "baslangic": 2.723,
+        "bitis": 3.434
+      },
+      {
+        "kelime": "diken",
+        "baslangic": 3.434,
+        "bitis": 4.144
+      },
+      {
+        "kelime": "diken",
+        "baslangic": 4.144,
+        "bitis": 4.854
+      },
+      {
+        "kelime": "oldu:",
+        "baslangic": 4.854,
+        "bitis": 5.446
+      },
+      {
+        "kelime": "o",
+        "baslangic": 5.446,
+        "bitis": 5.683
+      },
+      {
+        "kelime": "kedi",
+        "baslangic": 5.683,
+        "bitis": 6.275
+      },
+      {
+        "kelime": "bendim.",
+        "baslangic": 6.275,
+        "bitis": 7.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/10-baris.mp3",
+    "kim": "baris",
+    "metin": "Kedi değil bu. [pause long] Ben koymadım kategorisinde kıdemli uzman.",
+    "sure": 5.04,
+    "kelimeler": [
+      {
+        "kelime": "Kedi",
+        "baslangic": 0.0,
+        "bitis": 0.458
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 0.458,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "bu.",
+        "baslangic": 1.008,
+        "bitis": 1.283
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 1.283,
+        "bitis": 1.649
+      },
+      {
+        "kelime": "koymadım",
+        "baslangic": 1.649,
+        "bitis": 2.474
+      },
+      {
+        "kelime": "kategorisinde",
+        "baslangic": 2.474,
+        "bitis": 3.757
+      },
+      {
+        "kelime": "kıdemli",
+        "baslangic": 3.757,
+        "bitis": 4.49
+      },
+      {
+        "kelime": "uzman.",
+        "baslangic": 4.49,
+        "bitis": 5.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/10-standup-kidemli-uzman/11-baris.mp3",
+    "kim": "baris",
+    "metin": "Beğen, yorum yap, abone ol. Kenara itme, bas.",
+    "sure": 4.896,
+    "kelimeler": [
+      {
+        "kelime": "Beğen,",
+        "baslangic": 0.0,
+        "bitis": 0.716
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 0.716,
+        "bitis": 1.433
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.433,
+        "bitis": 1.911
+      },
+      {
+        "kelime": "abone",
+        "baslangic": 1.911,
+        "bitis": 2.627
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 2.627,
+        "bitis": 2.985
+      },
+      {
+        "kelime": "Kenara",
+        "baslangic": 2.985,
+        "bitis": 3.821
+      },
+      {
+        "kelime": "itme,",
+        "baslangic": 3.821,
+        "bitis": 4.418
+      },
+      {
+        "kelime": "bas.",
+        "baslangic": 4.418,
+        "bitis": 4.896
+      }
+    ]
+  }
+]

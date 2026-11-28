@@ -54,5 +54,9 @@
     "perde": 1.35,
     "tempo": 1.08,
     "_not": "Barış anlatırken çocuk sesi rolü. Rol sesleri kendi karakterimizin sesi değiştirilerek üretilir; gerçek kişi sesi klonlanmaz."
+  },
+  "derya-navigasyon": {
+    "ses": "tr-TR-Chirp3-HD-Aoede",
+    "_not": "Nesne/cihaz rolü (navigasyon sesi). Gerçek kişi sesi değil."
   }
 }

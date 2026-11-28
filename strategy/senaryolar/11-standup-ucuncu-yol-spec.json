@@ -1,0 +1,141 @@
+{
+  "id": "11-standup-ucuncu-yol",
+  "kompozisyon": "Video11StandupUcuncuYol",
+  "ana": "derya",
+  "satirlar": [
+    {
+      "kim": "derya",
+      "metin": "Annemle yola çıktık. Yan koltukta komutan, ön ekranda komutan. İkisi de emin. İkisi de çok emin.",
+      "stil": "Kuru, tespit eder gibi, hafif yorgun; 'çok emin'i vurgulayarak.",
+      "ton": "sakin",
+      "tempo": 1.25
+    },
+    {
+      "kim": "derya-navigasyon",
+      "metin": "Elli metre sonra sağa dönün.",
+      "stil": "Düz, duygusuz, robot gibi bir navigasyon sesi; hiç duygu katma.",
+      "ton": "sakin",
+      "tempo": 1.1,
+      "yazi": {
+        "metin": "SAĞA!",
+        "oran": 0.2,
+        "sure": 30,
+        "renk": "#4F7CC4",
+        "ust": 480,
+        "boyut": 130
+      }
+    },
+    {
+      "kim": "derya-anne",
+      "metin": "Sola gir, kızım. Hep oradan gittik.",
+      "stil": "Sevecen ama hiç pes etmeyen, kendinden çok emin bir anne sesi.",
+      "ton": "sakin",
+      "tempo": 1.2,
+      "yazi": {
+        "metin": "SOLA!",
+        "oran": 0.2,
+        "sure": 30,
+        "renk": "#F7C600",
+        "ust": 480,
+        "boyut": 130
+      }
+    },
+    {
+      "kim": "derya-navigasyon",
+      "metin": "Yeniden hesaplanıyor.",
+      "stil": "Düz, duygusuz, robot gibi bir navigasyon sesi; hiç duygu katma.",
+      "ton": "sakin",
+      "tempo": 1.1
+    },
+    {
+      "kim": "derya-anne",
+      "metin": "Aaa, hesaplasın hesaplasın. Ben dedim.",
+      "stil": "Alıngan ama zafer havasında, kaşları havada bir anne.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "derya",
+      "metin": "Ulan ne halt ediyorsunuz ikiniz de! Hadi lan! Ben düz gittim. Üçüncü yoldan.",
+      "stil": "Patlama: 'Ulan' bağır, nefes nefese, öfkeyle; 'Hadi lan' meydan okuyan; 'Üçüncü yoldan' gururlu ve kendinden emin.",
+      "ton": "heyecan",
+      "tempo": 1.28
+    },
+    {
+      "kim": "derya",
+      "metin": "Sessizlik. Navigasyon sustu. Annem sustu. Uzaktan davul sesi.",
+      "stil": "Fısıltıya yakın, gerilimli, her cümle bir adım; 'davul sesi' merakla ve alçak.",
+      "ton": "sakin",
+      "tempo": 1.2,
+      "kadraj": "yakin"
+    },
+    {
+      "kim": "derya-erkek",
+      "metin": "Hoş geldiniz, damat bey bekliyor!",
+      "stil": "Neşeli, tok bir erkek sesi, kapıda karşılayan bir amca gibi.",
+      "ton": "sakin",
+      "tempo": 1.2,
+      "kadraj": "orta",
+      "yazi": {
+        "metin": "DÜĞÜN?!",
+        "oran": 0.4,
+        "sure": 50,
+        "renk": "#E51C0F",
+        "ust": 480,
+        "boyut": 130
+      }
+    },
+    {
+      "kim": "derya",
+      "metin": "Annem bana baktı. Ben anneme.",
+      "stil": "Çok kısa, dondu kalmış, gözler fal taşı gibi.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "derya-anne",
+      "metin": "Hediye almadık.",
+      "stil": "Çok ciddi, telaşlı, hemen pratik düşünen bir anne.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "derya",
+      "metin": "İçeri girdik, yedik, içtik. Gelin ağlıyor, annem de ağlıyor, ben ağlıyorum, kimin düğünü bilmiyoruz.",
+      "stil": "Hızlanan bir sayış; 'kimin düğünü bilmiyoruz' çaresiz ve gülerek.",
+      "ton": "heyecan",
+      "tempo": 1.3
+    },
+    {
+      "kim": "derya",
+      "metin": "İkisi de yanlıştı. [pause long] Üçüncü yol düğüne çıktı.",
+      "stil": "İlk cümle ciddi ve tok; uzun bir sessizlik; 'Üçüncü yol düğüne çıktı' zafer ve çaresizlik karışık, kendi kendine gülmeye başlayarak.",
+      "ton": "punchline",
+      "tempo": 1.12
+    },
+    {
+      "kim": "derya",
+      "metin": "Navigasyon dönüşte yeniden hesaplanıyor dedi. Sanırım benim hayatımı.",
+      "stil": "Omuz silkerek, kendi hâline gülerek, sevimli ve yenik.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "derya",
+      "metin": "Beğen, yorum yap, abone ol. İkisi de doğruysa üçüncü yol benim.",
+      "stil": "Kameraya dönüp samimi, neşeli, göz kırparak; 'üçüncü yol benim' muzip.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 11,
+    "yazilar": [
+      "İKİSİ DE YANLIŞTI.",
+      "ÜÇÜNCÜ YOL DÜĞÜNE ÇIKTI."
+    ],
+    "ikinci_kelime": "Üçüncü"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 13
+}

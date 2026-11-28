@@ -1,0 +1,96 @@
+{
+  "id": "10-standup-kidemli-uzman",
+  "kompozisyon": "Video10StandupKidemliUzman",
+  "ana": "baris",
+  "satirlar": [
+    {
+      "kim": "baris",
+      "metin": "Eski ev arkadaşım Selin'in kedisi masada bir bardak buldu.",
+      "stil": "Düz, deadpan, hafif yorgun; bir belgesel anlatıcısı gibi ağırbaşlı.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Önce koklar. Patisini koyar. Santim santim iter. Bana bakar.",
+      "stil": "Yavaş, adım adım; her cümle ayrı bir hareket. 'Santim santim' fiziksel olarak yavaş, 'bana bakar' kısık ve dikkatli.",
+      "ton": "sakin",
+      "tempo": 1.2,
+      "kadraj": "yakin"
+    },
+    {
+      "kim": "baris",
+      "metin": "Ben bakarım. İter. Bakar. Bardak kenarda.",
+      "stil": "Ritim hızlanır, kısa vuruşlar; sonda 'kenarda' ciddi ve ağır.",
+      "ton": "vurgu",
+      "tempo": 1.2,
+      "kadraj": "orta"
+    },
+    {
+      "kim": "baris",
+      "metin": "Bir tane daha itti, düştü. Kedi kalkıp çıktı, kuyruk dik.",
+      "stil": "'Düştü' kısa, sonra bir sessizlik; 'kuyruk dik' hafif imrenerek, kuru bir hayranlıkla.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Bu kedi salak.",
+      "stil": "Sinirli, kısa, pes etmiş bir kadın sesi; Barış'ın sesinden net ayrılsın.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Ben ses çıkarmadım.",
+      "stil": "Çok kısık, suçlu, kendi kendine itiraf eder gibi.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Çünkü geçen salı ofis mutfağında kirli kupamı lavabonun kenarına koydum. Çarşamba biraz sağa. Perşembe iyice ucuna.",
+      "stil": "İtiraf tonu, düz ve cesur, hiçbir şey olmamış gibi. 'Çarşamba biraz sağa, perşembe iyice ucuna' kuru sayarak, her gün bir tık daha kendinden emin, 'ucuna' yarı gururlu.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Cuma günü koridorda dolandım, kimin yıkayacağına baktım. Kupa hâlâ oradaydı. Ben de kedi gibi baktım. Kimseye.",
+      "stil": "Fısıltıya yakın, şüpheci; 'ben de kedi gibi baktım' tek gözünü kısıp yavaşça; 'Kimseye' omuz silkerek.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Önce komik geldi. Sonra tüyüm diken diken oldu: o kedi bendim.",
+      "stil": "Ciddi, ağırlaşan bir itiraf; 'o kedi bendim' kısık ve pes etmiş.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Kedi değil bu. [pause long] Ben koymadım kategorisinde kıdemli uzman.",
+      "stil": "İlk cümle düz ve tok; uzun bir sessizlik; ikinci cümleyi resmî bir unvan okur gibi, sıfır gülüşle, gözler kamerada söyle.",
+      "ton": "punchline",
+      "tempo": 1.1
+    },
+    {
+      "kim": "baris",
+      "metin": "Beğen, yorum yap, abone ol. Kenara itme, bas.",
+      "stil": "Kameraya dönüp kuru, 'bas' kelimesi vurgulu; son kelimeyi omuz silkerek söyle.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 9,
+    "yazilar": [
+      "KEDİ DEĞİL BU.",
+      "BEN KOYMADIM KATEGORİSİNDE KIDEMLİ UZMAN."
+    ],
+    "ikinci_kelime": "Ben"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 10
+}
