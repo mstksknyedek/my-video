@@ -22,13 +22,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFTER = ROOT / "strategy" / "maliyet" / "gemini-kullanim.json"
-MODEL = "gemini-2.5-flash-preview-tts"  # try "gemini-2.5-pro-preview-tts" if the delivery is not convincing
-URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+MODELS = ["gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview"]  # fall back to the next one when a daily free limit is hit
+MODEL = MODELS[0]
+
+
+def url():
+    return f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 
 
 def tahmini_tl(d):
-    f = d["fiyat_usd_milyon_token"][MODEL]
-    usd = sum(k["giris_token"] * f["giris"] + k["ses_token"] * f["ses_cikis"] for k in d["kayitlar"]) / 1e6
+    usd = sum(k["giris_token"] * d["fiyat_usd_milyon_token"][k["model"]]["giris"]
+              + k["ses_token"] * d["fiyat_usd_milyon_token"][k["model"]]["ses_cikis"] for k in d["kayitlar"]) / 1e6
     return usd * d["kur_tl_usd"]
 
 
@@ -51,7 +55,8 @@ def limit_kontrol():
         sys.exit(f"STOP: spending estimate reached the {d['limit_tl']} TL limit. Ask the owner before any more calls.")
 
 
-def synth(text, stil, voice):
+def synth(text, stil, voice, bos=0):
+    global MODEL
     limit_kontrol()
     # Gemini TTS performs from natural language: the direction goes in front of the text.
     text = re.sub(r"\[pause long\]", "...", text)
@@ -60,7 +65,7 @@ def synth(text, stil, voice):
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
-    req = urllib.request.Request(URL, data=json.dumps(body).encode(),
+    req = urllib.request.Request(url(), data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json", "x-goog-api-key": "placeholder"})
     # the free tier allows only a few requests per minute: wait and retry on 429
     for deneme in range(8):
@@ -68,12 +73,26 @@ def synth(text, stil, voice):
             r = json.load(urllib.request.urlopen(req, timeout=120))
             break
         except urllib.error.HTTPError as e:
-            govde = e.read()[:300].decode("utf8", "ignore")
+            govde = e.read().decode("utf8", "ignore")
+            if e.code == 429 and "per day" in govde.lower() and MODELS.index(MODEL) + 1 < len(MODELS):
+                MODEL = MODELS[MODELS.index(MODEL) + 1]
+                print(f"  daily limit hit, switching model to {MODEL}", flush=True)
+                req = urllib.request.Request(url(), data=json.dumps(body).encode(),
+                                             headers={"Content-Type": "application/json", "x-goog-api-key": "placeholder"})
+                continue
             if e.code == 429 and deneme < 7:
                 print(f"  rate limit, waiting 30 s (try {deneme + 1}/8)", flush=True)
                 time.sleep(30)
                 continue
-            sys.exit(f"Gemini TTS error {e.code}: {govde}")
+            sys.exit(f"Gemini TTS error {e.code}: {govde[:400]}")
+    if "content" not in r["candidates"][0]:  # the model sometimes answers with no audio: ask again
+        # a SAFETY block repeats for the same wording and every try uses up quota: try once more with a calmer direction
+        sebep = r["candidates"][0].get("finishReason")
+        print(f"  empty answer ({sebep})", flush=True)
+        if bos >= 1:
+            sys.exit(f"The model refused this line twice ({sebep}); reword it: {text[:80]}")
+        time.sleep(3)
+        return synth(text, "Doğal ve rahat bir tonla oku." if sebep == "SAFETY" else stil, voice, bos + 1)
     kullanim = r.get("usageMetadata", {})
     ses_token = sum(x.get("tokenCount", 0) for x in kullanim.get("candidatesTokensDetails", []) if x.get("modality") == "AUDIO")
     kayit_et(kullanim.get("promptTokenCount", 0), ses_token)
@@ -111,6 +130,12 @@ def main():
         voice = cfg.get("gemini") or cfg["ses"].split("-")[-1]
         pcm = out_dir / f"{i:02d}-{kim}.pcm"
         f = out_dir / f"{i:02d}-{kim}.mp3"
+        if f.exists():  # resume: do not spend quota on a line that is already done
+            d = duration(f)
+            result.append({"dosya": f"voice/{sys.argv[2]}/{f.name}", "kim": kim, "metin": metin, "sure": round(d, 3),
+                           "kelimeler": word_times(metin, d)})
+            print(f"{f.name}: {d:.2f}s (kept)")
+            continue
         pcm.write_bytes(synth(metin, line.get("stil", ""), voice))
         af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
         if "perde" in cfg or "tempo" in cfg:
