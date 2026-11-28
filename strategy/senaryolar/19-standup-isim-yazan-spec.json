@@ -1,0 +1,88 @@
+{
+  "id": "19-standup-isim-yazan",
+  "kompozisyon": "Video19StandupIsimYazan",
+  "ana": "baris",
+  "satirlar": [
+    {
+      "kim": "baris",
+      "metin": "Ev arkadaşım yemeğimi yiyip duruyordu. Kural koydum: üstünde isim yazan şeye kimse dokunmaz. Kâğıdı dolaba yapıştırdım.",
+      "stil": "Düz, kuru, gururlu bir yönetmelik yazarı gibi; 'kural koydum' ağır ve ciddi.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Güzel kural. Çok mantıklı.",
+      "stil": "Sakin, fazla tatlı, hafif şüphe uyandıran kadın ev arkadaşı sesi.",
+      "ton": "sakin",
+      "tempo": 1.1
+    },
+    {
+      "kim": "baris",
+      "metin": "Ertesi gün dolabı açtım. Her şeyin üstünde bir isim. Onun adı. Yoğurt, domates, benim süt.",
+      "stil": "Yavaş yavaş anlayan, yüz sabit; 'benim süt' kuru ve şaşkın.",
+      "ton": "sakin",
+      "tempo": 1.15,
+      "kadraj": "yakin"
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Kural ne diyor? İsim yazan şeye dokunulmaz. Bu süt benim.",
+      "stil": "Sakin, haklı, hiç sesini yükseltmeden; 'benim' hafif vurgulu.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Benim sütüm. Ben aldım. Fişi duruyor. Üstünde senin ismin yazıyor ya, onu nasıl açıklarsın?",
+      "stil": "Savunmacı ama kuru; her cümle biraz daha çaresiz; son soru bitkin.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Kuralı sen koydun.",
+      "stil": "Kısa, sakin, bitirici.",
+      "ton": "sakin",
+      "tempo": 1.1
+    },
+    {
+      "kim": "baris-dolap",
+      "metin": "Süt kimin? Ben de bilmiyorum, ben sadece soğuk tutuyorum.",
+      "stil": "Boğuk, yorgun, tarafsız bir buzdolabı sesi; hafif vızıltılı.",
+      "ton": "sakin",
+      "tempo": 1.05
+    },
+    {
+      "kim": "baris",
+      "metin": "Kural benim, [pause short] süt onun.",
+      "stil": "Tamamen düz yüz, omuz silkerek, sıfır duygu; duraklamada bir an bakışı kaçır; 'süt onun' çok kısa.",
+      "ton": "punchline",
+      "tempo": 1.1
+    },
+    {
+      "kim": "baris",
+      "metin": "Şimdi kahveyi sade içiyorum. Kahvenin üstünde de onun ismi var.",
+      "stil": "Teslim olmuş, kuru bir itiraf.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Beğen, yorum yap, abone ol. Adımı yazdım, süt yine onun.",
+      "stil": "Kameraya dönüp kuru ve ciddi; son cümle omuz silkerek.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 7,
+    "yazilar": [
+      "KURAL BENİM,",
+      "SÜT ONUN."
+    ],
+    "ikinci_kelime": "süt"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 9
+}

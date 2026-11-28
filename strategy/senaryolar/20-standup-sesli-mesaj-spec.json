@@ -1,0 +1,95 @@
+{
+  "id": "20-standup-sesli-mesaj",
+  "kompozisyon": "Video20StandupSesliMesaj",
+  "ana": "baris",
+  "satirlar": [
+    {
+      "kim": "baris",
+      "metin": "Geçen hafta yeğenim bana sesli mesaj attı. Yedi yaşında. Nefes almadan konuşuyor, noktası virgülü yok.",
+      "stil": "Düz, kuru bir şikâyet; 'noktası virgülü yok' omuz silkerek.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-cocuk",
+      "metin": "Dayı hemen gel babam eline bir şey yaptı annem bağırdı her yer kırmızı kırmızı...",
+      "stil": "Yedi yaşında bir çocuk, nefessiz, telaşlı ve çok hızlı; noktalama yok; sonunda nefesi biter.",
+      "ton": "heyecan",
+      "tempo": 1.3
+    },
+    {
+      "kim": "baris",
+      "metin": "Dinlemeyi kestim. Ceket yok, anahtar yok, terlik var. Dört kat merdiveni on saniyede indim.",
+      "stil": "Yüz sabit ama hızlı, kuru; 'terlik var' ciddi; sonda hafif gurur.",
+      "ton": "sakin",
+      "tempo": 1.25
+    },
+    {
+      "kim": "baris",
+      "metin": "Her kırmızı ışığa bip, bip, bip dedim. Yirmi dakikada vardım. Normalde kırk beş.",
+      "stil": "Düz anlatım; 'bip' kelimesini bir küfür gibi sertçe söyle (sonradan bip sesiyle örtülecek); son cümle gururlu ve kuru.",
+      "ton": "vurgu",
+      "tempo": 1.25
+    },
+    {
+      "kim": "baris",
+      "metin": "Kapıyı yumrukladım. Ablam açtı, elinde kaşık.",
+      "stil": "Gerilimli, alçak; 'elinde kaşık' şaşkın ve kuru.",
+      "ton": "sakin",
+      "tempo": 1.15,
+      "kadraj": "yakin"
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Ne bu hal, Barış? Neden geldin?",
+      "stil": "Şaşkın ama sakin, kadın abla sesi; mutfaktan seslenir gibi.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Eline bir şey olmuş... kan... bağırma...",
+      "stil": "Nefes nefese, kuru ve parçalı; ciddiyetle.",
+      "ton": "sakin",
+      "tempo": 1.1
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Soğan doğradık, kırmızı biber de vardı. Mesajın sonunu dinlemedin mi?",
+      "stil": "Gülmemeye çalışan, hafif dalga geçen, tatlı ablalık.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Mesajın başı ölüm kalım, [pause short] sonu soğan.",
+      "stil": "Tamamen düz yüz, hiç duygu yok; duraklamada derin bir iç çekiş; 'sonu soğan' çok kısa, omuz silkerek.",
+      "ton": "punchline",
+      "tempo": 1.1
+    },
+    {
+      "kim": "baris",
+      "metin": "Tek terlikle girdim içeri. Soğan ağlattı, terlik güldürdü.",
+      "stil": "Bitkin ve kuru, omuz silkerek.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris",
+      "metin": "Beğen, yorum yap, abone ol. Sesli mesajların sonunu da dinleyin.",
+      "stil": "Kameraya dönüp deadpan, öğüt verir gibi; son kelimeyi omuz silkerek.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 8,
+    "yazilar": [
+      "BAŞI ÖLÜM KALIM,",
+      "SONU SOĞAN"
+    ],
+    "ikinci_kelime": "sonu"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 10
+}

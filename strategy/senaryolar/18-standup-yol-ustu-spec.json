@@ -1,0 +1,96 @@
+{
+  "id": "18-standup-yol-ustu",
+  "kompozisyon": "Video18StandupYolUstu",
+  "ana": "derya",
+  "satirlar": [
+    {
+      "kim": "derya",
+      "metin": "Pazartesi spora başlıyorum dedim. Geçen pazartesi de demiştim. Neyse, bu sefer arabayla çıktım, kararlıyım, ulan sporcuyum ben.",
+      "stil": "Kendinden emin başla, 'geçen pazartesi de demiştim' hızlı ve kendini ele veren; son kısım şişinerek, kendine gülmeye yakın.",
+      "ton": "heyecan",
+      "tempo": 1.28
+    },
+    {
+      "kim": "derya-navigasyon",
+      "metin": "Hedefe iki yüz metre. Sağdan devam edin.",
+      "stil": "Düz, robotik, duygusuz kadın navigasyon sesi.",
+      "ton": "sakin",
+      "tempo": 1.05
+    },
+    {
+      "kim": "derya",
+      "metin": "Tamam, sağdan. Ama sağda pastane var. Girmem. Sadece bakarım. Bakmak serbest, değil mi?",
+      "stil": "Kendini ikna ederek, her cümle daha az inandırıcı; sonda küçük bir kızgın soru.",
+      "ton": "sakin",
+      "tempo": 1.25
+    },
+    {
+      "kim": "derya",
+      "metin": "Aç karnına spor zararlıymış. Bir yerde okumuştum. Hangi yerde? Önemli değil, okumuştum işte.",
+      "stil": "Bilgiç başla, 'Hangi yerde?' kendi kendine sorarak duraksa, sonra savuşturarak ve gülerek.",
+      "ton": "heyecan",
+      "tempo": 1.28
+    },
+    {
+      "kim": "derya-navigasyon",
+      "metin": "Yeniden hesaplanıyor.",
+      "stil": "Düz, robotik; hafif ağır.",
+      "ton": "sakin",
+      "tempo": 1.05
+    },
+    {
+      "kim": "derya",
+      "metin": "Poğaçayı aldım, peynirli, sıcacık. Salonun önünde park ettim. Güzel gün, kuş sesleri, tek bir poğaça. Hımm.",
+      "stil": "Keyiften eriyerek, fısıltıya yakın; 'Hımm' ağzı dolu, mutlu.",
+      "ton": "sakin",
+      "tempo": 1.2,
+      "kadraj": "orta"
+    },
+    {
+      "kim": "derya",
+      "metin": "Üçüncü poğaçada haritayı açtım, hesap yaptım. Sakin kafayla, çok bilimsel.",
+      "stil": "Ciddi bilim insanı taklidi, burnundan konuşur gibi; 'çok bilimsel' kendine güvenen.",
+      "ton": "vurgu",
+      "tempo": 1.25
+    },
+    {
+      "kim": "derya-navigasyon",
+      "metin": "Hedefe vardınız.",
+      "stil": "Düz, robotik, tamamlanmış gibi.",
+      "ton": "sakin",
+      "tempo": 1.05
+    },
+    {
+      "kim": "derya",
+      "metin": "Spor salonu, [pause short] pastanenin yol üstüymüş.",
+      "stil": "Sonuca varmış ciddi bir ses; duraklamada gülüş sızar; ikinci yarı zafer ilan eder gibi, 'yol üstüymüş' vurgulu.",
+      "ton": "punchline",
+      "tempo": 1.1,
+      "kadraj": "yakin"
+    },
+    {
+      "kim": "derya",
+      "metin": "Poğaça güzeldi. Yarın pazartesi. Yine.",
+      "stil": "Mutlu ve pişmanlıksız, omuz silkerek; 'Yine' kısa ve umursamaz.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "derya",
+      "metin": "Beğen, yorum yap, abone ol. Siz hemen, ben pazartesi.",
+      "stil": "Kameraya dönük, muzip göz kırparak.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 8,
+    "yazilar": [
+      "SPOR SALONU,",
+      "PASTANE YOL ÜSTÜ"
+    ],
+    "ikinci_kelime": "pastanenin"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 10
+}
