@@ -9,6 +9,7 @@ import { MesajEkraniOnizleme } from "./kisacasi/MesajEkraniOnizleme";
 import { Video01AileGrubu } from "./kisacasi/videolar/Video01AileGrubu";
 import { Video01SesliMesaj } from "./kisacasi/videolar/Video01SesliMesaj";
 import { Video02Sinek } from "./kisacasi/videolar/Video02Sinek";
+import { Video09StandupTabela } from "./kisacasi/videolar/Video09StandupTabela";
 import { Video08StandupPoset } from "./kisacasi/videolar/Video08StandupPoset";
 import { Video07DugunTakiDefteri } from "./kisacasi/videolar/Video07DugunTakiDefteri";
 import { Video05AnneninKaplari } from "./kisacasi/videolar/Video05AnneninKaplari";
@@ -72,6 +73,14 @@ export const RemotionRoot: React.FC = () => {
           id="Video02Sinek"
           component={Video02Sinek}
           durationInFrames={780}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Video09StandupTabela"
+          component={Video09StandupTabela}
+          durationInFrames={2067}
           fps={30}
           width={1080}
           height={1920}

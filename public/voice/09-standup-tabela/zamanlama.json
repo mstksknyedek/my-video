@@ -1,0 +1,701 @@
+[
+  {
+    "dosya": "voice/09-standup-tabela/01-derya.mp3",
+    "kim": "derya",
+    "metin": "Geçen hafta Kadıköy'de bir sokak. Araba sığıyor, ama sadece iyi niyetle.",
+    "sure": 7.224,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "hafta",
+        "baslangic": 0.619,
+        "bitis": 1.238
+      },
+      {
+        "kelime": "Kadıköy'de",
+        "baslangic": 1.238,
+        "bitis": 2.374
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 2.374,
+        "bitis": 2.786
+      },
+      {
+        "kelime": "sokak.",
+        "baslangic": 2.786,
+        "bitis": 3.406
+      },
+      {
+        "kelime": "Araba",
+        "baslangic": 3.406,
+        "bitis": 4.025
+      },
+      {
+        "kelime": "sığıyor,",
+        "baslangic": 4.025,
+        "bitis": 4.85
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 4.85,
+        "bitis": 5.263
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 5.263,
+        "bitis": 5.986
+      },
+      {
+        "kelime": "iyi",
+        "baslangic": 5.986,
+        "bitis": 6.398
+      },
+      {
+        "kelime": "niyetle.",
+        "baslangic": 6.398,
+        "bitis": 7.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/02-derya.mp3",
+    "kim": "derya",
+    "metin": "Karşıdan bir abi geldi. Siyah, kocaman. Burun buruna! Tıııt!",
+    "sure": 6.984,
+    "kelimeler": [
+      {
+        "kelime": "Karşıdan",
+        "baslangic": 0.0,
+        "bitis": 1.122
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.122,
+        "bitis": 1.621
+      },
+      {
+        "kelime": "abi",
+        "baslangic": 1.621,
+        "bitis": 2.12
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 2.12,
+        "bitis": 2.868
+      },
+      {
+        "kelime": "Siyah,",
+        "baslangic": 2.868,
+        "bitis": 3.617
+      },
+      {
+        "kelime": "kocaman.",
+        "baslangic": 3.617,
+        "bitis": 4.614
+      },
+      {
+        "kelime": "Burun",
+        "baslangic": 4.614,
+        "bitis": 5.363
+      },
+      {
+        "kelime": "buruna!",
+        "baslangic": 5.363,
+        "bitis": 6.236
+      },
+      {
+        "kelime": "Tıııt!",
+        "baslangic": 6.236,
+        "bitis": 6.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/03-derya.mp3",
+    "kim": "derya",
+    "metin": "Ben durdum. O durdu. Camı açmadım, o da açmadı. Direksiyona yapışmışız, göz göze.",
+    "sure": 6.984,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.368
+      },
+      {
+        "kelime": "durdum.",
+        "baslangic": 0.368,
+        "bitis": 1.011
+      },
+      {
+        "kelime": "O",
+        "baslangic": 1.011,
+        "bitis": 1.195
+      },
+      {
+        "kelime": "durdu.",
+        "baslangic": 1.195,
+        "bitis": 1.746
+      },
+      {
+        "kelime": "Camı",
+        "baslangic": 1.746,
+        "bitis": 2.205
+      },
+      {
+        "kelime": "açmadım,",
+        "baslangic": 2.205,
+        "bitis": 2.941
+      },
+      {
+        "kelime": "o",
+        "baslangic": 2.941,
+        "bitis": 3.124
+      },
+      {
+        "kelime": "da",
+        "baslangic": 3.124,
+        "bitis": 3.4
+      },
+      {
+        "kelime": "açmadı.",
+        "baslangic": 3.4,
+        "bitis": 4.043
+      },
+      {
+        "kelime": "Direksiyona",
+        "baslangic": 4.043,
+        "bitis": 5.146
+      },
+      {
+        "kelime": "yapışmışız,",
+        "baslangic": 5.146,
+        "bitis": 6.157
+      },
+      {
+        "kelime": "göz",
+        "baslangic": 6.157,
+        "bitis": 6.525
+      },
+      {
+        "kelime": "göze.",
+        "baslangic": 6.525,
+        "bitis": 6.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/04-derya.mp3",
+    "kim": "derya",
+    "metin": "Ulan geri git! Geri git lan! Gitmeyecek. Biliyorum.",
+    "sure": 7.272,
+    "kelimeler": [
+      {
+        "kelime": "Ulan",
+        "baslangic": 0.0,
+        "bitis": 0.757
+      },
+      {
+        "kelime": "geri",
+        "baslangic": 0.757,
+        "bitis": 1.515
+      },
+      {
+        "kelime": "git!",
+        "baslangic": 1.515,
+        "bitis": 2.121
+      },
+      {
+        "kelime": "Geri",
+        "baslangic": 2.121,
+        "bitis": 2.878
+      },
+      {
+        "kelime": "git",
+        "baslangic": 2.878,
+        "bitis": 3.484
+      },
+      {
+        "kelime": "lan!",
+        "baslangic": 3.484,
+        "bitis": 4.09
+      },
+      {
+        "kelime": "Gitmeyecek.",
+        "baslangic": 4.09,
+        "bitis": 5.757
+      },
+      {
+        "kelime": "Biliyorum.",
+        "baslangic": 5.757,
+        "bitis": 7.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/05-derya.mp3",
+    "kim": "derya",
+    "metin": "Altı dakika. Altı! Arkadaki motorcu ayağını yere koydu, çay söyledi.",
+    "sure": 7.68,
+    "kelimeler": [
+      {
+        "kelime": "Altı",
+        "baslangic": 0.0,
+        "bitis": 0.591
+      },
+      {
+        "kelime": "dakika.",
+        "baslangic": 0.591,
+        "bitis": 1.418
+      },
+      {
+        "kelime": "Altı!",
+        "baslangic": 1.418,
+        "bitis": 2.009
+      },
+      {
+        "kelime": "Arkadaki",
+        "baslangic": 2.009,
+        "bitis": 3.072
+      },
+      {
+        "kelime": "motorcu",
+        "baslangic": 3.072,
+        "bitis": 4.017
+      },
+      {
+        "kelime": "ayağını",
+        "baslangic": 4.017,
+        "bitis": 4.962
+      },
+      {
+        "kelime": "yere",
+        "baslangic": 4.962,
+        "bitis": 5.553
+      },
+      {
+        "kelime": "koydu,",
+        "baslangic": 5.553,
+        "bitis": 6.262
+      },
+      {
+        "kelime": "çay",
+        "baslangic": 6.262,
+        "bitis": 6.735
+      },
+      {
+        "kelime": "söyledi.",
+        "baslangic": 6.735,
+        "bitis": 7.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/06-derya.mp3",
+    "kim": "derya",
+    "metin": "Sonunda abi camı indirdi.",
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Sonunda",
+        "baslangic": 0.0,
+        "bitis": 0.791
+      },
+      {
+        "kelime": "abi",
+        "baslangic": 0.791,
+        "bitis": 1.187
+      },
+      {
+        "kelime": "camı",
+        "baslangic": 1.187,
+        "bitis": 1.681
+      },
+      {
+        "kelime": "indirdi.",
+        "baslangic": 1.681,
+        "bitis": 2.472
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/07-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "Hanımefendi, burası tek yön!",
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Hanımefendi,",
+        "baslangic": 0.0,
+        "bitis": 1.237
+      },
+      {
+        "kelime": "burası",
+        "baslangic": 1.237,
+        "bitis": 1.959
+      },
+      {
+        "kelime": "tek",
+        "baslangic": 1.959,
+        "bitis": 2.372
+      },
+      {
+        "kelime": "yön!",
+        "baslangic": 2.372,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/08-derya.mp3",
+    "kim": "derya",
+    "metin": "Evet abi, ben de diyorum, SEN ters geliyorsun!",
+    "sure": 3.864,
+    "kelimeler": [
+      {
+        "kelime": "Evet",
+        "baslangic": 0.0,
+        "bitis": 0.439
+      },
+      {
+        "kelime": "abi,",
+        "baslangic": 0.439,
+        "bitis": 0.79
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.79,
+        "bitis": 1.142
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.142,
+        "bitis": 1.405
+      },
+      {
+        "kelime": "diyorum,",
+        "baslangic": 1.405,
+        "bitis": 2.108
+      },
+      {
+        "kelime": "SEN",
+        "baslangic": 2.108,
+        "bitis": 2.459
+      },
+      {
+        "kelime": "ters",
+        "baslangic": 2.459,
+        "bitis": 2.898
+      },
+      {
+        "kelime": "geliyorsun!",
+        "baslangic": 2.898,
+        "bitis": 3.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/09-derya.mp3",
+    "kim": "derya",
+    "metin": "Abi sakin sakin parmağını kaldırdı, arkamı gösterdi. Döndüm. Kırmızı tabela. Girilmez. Tam üstümde.",
+    "sure": 13.992,
+    "kelimeler": [
+      {
+        "kelime": "Abi",
+        "baslangic": 0.0,
+        "bitis": 0.595
+      },
+      {
+        "kelime": "sakin",
+        "baslangic": 0.595,
+        "bitis": 1.489
+      },
+      {
+        "kelime": "sakin",
+        "baslangic": 1.489,
+        "bitis": 2.382
+      },
+      {
+        "kelime": "parmağını",
+        "baslangic": 2.382,
+        "bitis": 3.87
+      },
+      {
+        "kelime": "kaldırdı,",
+        "baslangic": 3.87,
+        "bitis": 5.21
+      },
+      {
+        "kelime": "arkamı",
+        "baslangic": 5.21,
+        "bitis": 6.252
+      },
+      {
+        "kelime": "gösterdi.",
+        "baslangic": 6.252,
+        "bitis": 7.591
+      },
+      {
+        "kelime": "Döndüm.",
+        "baslangic": 7.591,
+        "bitis": 8.633
+      },
+      {
+        "kelime": "Kırmızı",
+        "baslangic": 8.633,
+        "bitis": 9.824
+      },
+      {
+        "kelime": "tabela.",
+        "baslangic": 9.824,
+        "bitis": 10.866
+      },
+      {
+        "kelime": "Girilmez.",
+        "baslangic": 10.866,
+        "bitis": 12.206
+      },
+      {
+        "kelime": "Tam",
+        "baslangic": 12.206,
+        "bitis": 12.801
+      },
+      {
+        "kelime": "üstümde.",
+        "baslangic": 12.801,
+        "bitis": 13.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/10-derya.mp3",
+    "kim": "derya",
+    "metin": "Altı dakikadır haklıydım, ulan, tabelaya hiç bakmadan!",
+    "sure": 4.632,
+    "kelimeler": [
+      {
+        "kelime": "Altı",
+        "baslangic": 0.0,
+        "bitis": 0.445
+      },
+      {
+        "kelime": "dakikadır",
+        "baslangic": 0.445,
+        "bitis": 1.336
+      },
+      {
+        "kelime": "haklıydım,",
+        "baslangic": 1.336,
+        "bitis": 2.227
+      },
+      {
+        "kelime": "ulan,",
+        "baslangic": 2.227,
+        "bitis": 2.672
+      },
+      {
+        "kelime": "tabelaya",
+        "baslangic": 2.672,
+        "bitis": 3.474
+      },
+      {
+        "kelime": "hiç",
+        "baslangic": 3.474,
+        "bitis": 3.83
+      },
+      {
+        "kelime": "bakmadan!",
+        "baslangic": 3.83,
+        "bitis": 4.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/11-derya.mp3",
+    "kim": "derya",
+    "metin": "Altı dakika haklıydım. Sadece bakmamıştım.",
+    "sure": 3.576,
+    "kelimeler": [
+      {
+        "kelime": "Altı",
+        "baslangic": 0.0,
+        "bitis": 0.436
+      },
+      {
+        "kelime": "dakika",
+        "baslangic": 0.436,
+        "bitis": 1.047
+      },
+      {
+        "kelime": "haklıydım.",
+        "baslangic": 1.047,
+        "bitis": 1.919
+      },
+      {
+        "kelime": "Sadece",
+        "baslangic": 1.919,
+        "bitis": 2.529
+      },
+      {
+        "kelime": "bakmamıştım.",
+        "baslangic": 2.529,
+        "bitis": 3.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/12-derya.mp3",
+    "kim": "derya",
+    "metin": "Geri geri çıktım, abi selam verdi, ben de verdim. Yirmi metre geri vites, sağ ol demeyi unutmadım.",
+    "sure": 8.112,
+    "kelimeler": [
+      {
+        "kelime": "Geri",
+        "baslangic": 0.0,
+        "bitis": 0.431
+      },
+      {
+        "kelime": "geri",
+        "baslangic": 0.431,
+        "bitis": 0.863
+      },
+      {
+        "kelime": "çıktım,",
+        "baslangic": 0.863,
+        "bitis": 1.467
+      },
+      {
+        "kelime": "abi",
+        "baslangic": 1.467,
+        "bitis": 1.812
+      },
+      {
+        "kelime": "selam",
+        "baslangic": 1.812,
+        "bitis": 2.33
+      },
+      {
+        "kelime": "verdi,",
+        "baslangic": 2.33,
+        "bitis": 2.848
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 2.848,
+        "bitis": 3.193
+      },
+      {
+        "kelime": "de",
+        "baslangic": 3.193,
+        "bitis": 3.452
+      },
+      {
+        "kelime": "verdim.",
+        "baslangic": 3.452,
+        "bitis": 4.056
+      },
+      {
+        "kelime": "Yirmi",
+        "baslangic": 4.056,
+        "bitis": 4.574
+      },
+      {
+        "kelime": "metre",
+        "baslangic": 4.574,
+        "bitis": 5.092
+      },
+      {
+        "kelime": "geri",
+        "baslangic": 5.092,
+        "bitis": 5.523
+      },
+      {
+        "kelime": "vites,",
+        "baslangic": 5.523,
+        "bitis": 6.041
+      },
+      {
+        "kelime": "sağ",
+        "baslangic": 6.041,
+        "bitis": 6.386
+      },
+      {
+        "kelime": "ol",
+        "baslangic": 6.386,
+        "bitis": 6.645
+      },
+      {
+        "kelime": "demeyi",
+        "baslangic": 6.645,
+        "bitis": 7.249
+      },
+      {
+        "kelime": "unutmadım.",
+        "baslangic": 7.249,
+        "bitis": 8.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/09-standup-tabela/13-derya.mp3",
+    "kim": "derya",
+    "metin": "Beğen, yorum yap, abone ol. Önce tabelaya bak, sonra sinirlen.",
+    "sure": 5.592,
+    "kelimeler": [
+      {
+        "kelime": "Beğen,",
+        "baslangic": 0.0,
+        "bitis": 0.578
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 0.578,
+        "bitis": 1.157
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.157,
+        "bitis": 1.543
+      },
+      {
+        "kelime": "abone",
+        "baslangic": 1.543,
+        "bitis": 2.121
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 2.121,
+        "bitis": 2.41
+      },
+      {
+        "kelime": "Önce",
+        "baslangic": 2.41,
+        "bitis": 2.892
+      },
+      {
+        "kelime": "tabelaya",
+        "baslangic": 2.892,
+        "bitis": 3.76
+      },
+      {
+        "kelime": "bak,",
+        "baslangic": 3.76,
+        "bitis": 4.146
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 4.146,
+        "bitis": 4.724
+      },
+      {
+        "kelime": "sinirlen.",
+        "baslangic": 4.724,
+        "bitis": 5.592
+      }
+    ]
+  }
+]
