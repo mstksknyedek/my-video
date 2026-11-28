@@ -13,3 +13,17 @@ UYARI: Bu turda Türkiye'ye özgü ölçüm (yt-dlp ile izlenme/süre) YAPILMADI
 7. Hikâye tadı korunur ama 3 aşamaya iner: durum, tırmanma, ters köşe.
 
 Bizim için dışarıda: siyaset, din, etnik, felaket, gerçek kişi, kamu eleştirisi, suçlayıcı ekonomi.
+
+## 2026-11-28 (kanal sahibinin örnek anlatıları üzerinden SOYUT ilkeler; metin/konu/kişi kaydedilmedi)
+Kanal sahibi canlı stand-up'tan örnek anlatılar paylaştı: ev arkadaşı çatışması, aile/üçüncü kişi anlatısı, hayvan videosu üzerinden
+insana benzetme. Ortak anatomi (bizim özgün metinlerimize uygulanacak, kimsenin metni kullanılmaz):
+1. Somut kişi + çatışma açılışı (kurgusal ev arkadaşı, akraba, komşu), anlatıcının kendi hayatından bir sahne gibi.
+2. Anlatıcının komik refleksi/huyu (kendi aleyhine), karşı tarafın tekrar eden imza lafı.
+3. Tırmanış: "kanıt/otorite" getirme, abartılı somut ayrıntılar; karşı tarafın "hadi şimdi konuş" meydan okuması.
+4. Ters köşe: anlatıcı kendi daha saçma inancı/huyunu gösterip meydan okumayı etkisiz kılar (kendine gülme).
+5. AYNA BENZETMESİ: hayvan/çocuk/nesne davranışında bizi görmek ("bir süre sonra sevimli değil, rahatsız edici derecede bize benziyorlar").
+6. Aile tanığı: "abim gibi" gibi akrabaya bağlayarak karşılaştırmayı inandırıcı yapmak.
+7. Çok somut, fiziksel, adım adım tarif; soyut "komikti" yok. Kısa cümleler, hızlı tempo.
+8. Son vuruş: kısa, şaşırtıcı bir KATEGORİ ETİKETİ cümlesi ("bunlar da şu grup gibi"), kelime seçimi sonda zirve yapar. Dikkat: etiket
+   bir insan grubunu (cinsiyet, okul türü, bölge, inanç) aşağılamamalı; hedef anlatıcı, durum ya da hayvan olsun.
+Bizim eski tek-cümle fikirlerimiz (eşya gözlemi) bu seviyenin altında kaldı; yeni metinler bu anatomiyle yazılır.
