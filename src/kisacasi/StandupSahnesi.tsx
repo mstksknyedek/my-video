@@ -35,52 +35,128 @@ const DUVAR = "#7A2E22";
 const DUVAR_KOYU = "#5A1F17";
 const HARC = "#2E100C";
 
-const Seyirci: React.FC<{ readonly frame: number; readonly kahkaha: number }> = ({ frame, kahkaha }) => {
-  // [x, head radius, shoulder width, row (0 = back), phase, tone]
-  const kisiler: ReadonlyArray<readonly [number, number, number, 0 | 1, number, "kadin" | "erkek"]> = [
-    [40, 54, 190, 0, 0.3, "erkek"],
-    [210, 52, 180, 0, 1.4, "kadin"],
-    [390, 56, 196, 0, 2.2, "erkek"],
-    [560, 52, 182, 0, 0.9, "kadin"],
-    [730, 55, 192, 0, 2.9, "erkek"],
-    [900, 52, 182, 0, 1.9, "kadin"],
-    [1050, 54, 190, 0, 0.6, "erkek"],
-    [120, 64, 220, 1, 2.5, "kadin"],
-    [320, 66, 230, 1, 0.2, "erkek"],
-    [540, 64, 224, 1, 1.7, "kadin"],
-    [760, 66, 232, 1, 3.1, "erkek"],
-    [960, 64, 222, 1, 1.1, "kadin"],
-  ];
-  return (
-    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
-      {kisiler.map(([x, r, w, sira, faz, tur]) => {
-        const sek = kahkaha * Math.abs(Math.sin(frame * 0.32 + faz * 3)) * 22;
-        const egim = -kahkaha * 7 * Math.sin(frame * 0.2 + faz);
-        const taban = sira === 0 ? 1690 : 1800;
-        const y = taban - sek;
-        const renk = sira === 0 ? "#241B3A" : "#120E22";
+type Sac = "kisa" | "uzun" | "topuz" | "kivircik" | "kel" | "tutam" | "sapka" | "bob";
+type Kisi = {
+  readonly x: number;
+  readonly sira: 0 | 1;
+  readonly sac: Sac;
+  readonly sacRenk: string;
+  readonly ten: string;
+  readonly giysi: string;
+  readonly faz: number;
+};
+
+const SEYIRCI: readonly Kisi[] = [
+  { x: 60, sira: 0, sac: "kisa", sacRenk: "#1E1A1A", ten: "#C98E62", giysi: "#3B4A6B", faz: 0.3 },
+  { x: 215, sira: 0, sac: "uzun", sacRenk: "#6B4423", ten: "#E8B48A", giysi: "#6B3B3B", faz: 1.4 },
+  { x: 370, sira: 0, sac: "kel", sacRenk: "#1E1A1A", ten: "#D9A074", giysi: "#3F5F4F", faz: 2.2 },
+  { x: 525, sira: 0, sac: "topuz", sacRenk: "#2A1A14", ten: "#EBBB96", giysi: "#5A4A6B", faz: 0.9 },
+  { x: 680, sira: 0, sac: "sapka", sacRenk: "#2F3F55", ten: "#C2865A", giysi: "#4A4A52", faz: 2.9 },
+  { x: 835, sira: 0, sac: "bob", sacRenk: "#B08A4A", ten: "#EBBB96", giysi: "#2F3F55", faz: 1.9 },
+  { x: 990, sira: 0, sac: "kisa", sacRenk: "#8A8A90", ten: "#E8B48A", giysi: "#6A5A50", faz: 0.6 },
+  { x: 135, sira: 1, sac: "kivircik", sacRenk: "#2A1A14", ten: "#9A6A48", giysi: "#7A6A4A", faz: 2.5 },
+  { x: 330, sira: 1, sac: "tutam", sacRenk: "#3A2418", ten: "#E8B48A", giysi: "#3B4A6B", faz: 0.2 },
+  { x: 540, sira: 1, sac: "kel", sacRenk: "#1E1A1A", ten: "#EBBB96", giysi: "#6B3B3B", faz: 1.7 },
+  { x: 750, sira: 1, sac: "uzun", sacRenk: "#1E1A1A", ten: "#C98E62", giysi: "#4A4A52", faz: 3.1 },
+  { x: 950, sira: 1, sac: "kisa", sacRenk: "#6B4423", ten: "#D9A074", giysi: "#3F5F4F", faz: 1.1 },
+];
+
+// One audience member seen from behind: shoulders, neck, ears, and a hairstyle (or a bare head).
+const KisiCiz: React.FC<{ readonly k: Kisi; readonly frame: number; readonly kahkaha: number }> = ({ k, frame, kahkaha }) => {
+  const on = k.sira === 1;
+  const r = on ? 64 : 52;
+  const genis = on ? 230 : 188;
+  const taban = on ? 1795 : 1700;
+  const sek = kahkaha * Math.abs(Math.sin(frame * 0.32 + k.faz * 3)) * (on ? 24 : 18);
+  const egim = kahkaha * 6 * Math.sin(frame * 0.2 + k.faz);
+  const y = taban - sek; // head centre y
+  const x = k.x;
+  const hy = y;
+  const O = { stroke: MUREKKEP, strokeWidth: on ? 6 : 5, strokeLinejoin: "round" as const };
+  const tamBas = (alt: number) =>
+    `M ${x - r * 1.02} ${hy} Q ${x - r * 1.08} ${hy - r * 1.12} ${x} ${hy - r * 1.09} Q ${x + r * 1.08} ${hy - r * 1.12} ${x + r * 1.02} ${hy} Q ${x + r * 0.95} ${hy + r * alt} ${x} ${hy + r * (alt + 0.05)} Q ${x - r * 0.95} ${hy + r * alt} ${x - r * 1.02} ${hy} Z`;
+  const sacCiz = () => {
+    switch (k.sac) {
+      case "kel":
+        return <path d={`M ${x - r * 0.5} ${hy - r * 0.78} Q ${x - r * 0.1} ${hy - r * 0.95} ${x + r * 0.2} ${hy - r * 0.88}`} stroke="#fff" strokeWidth={5} opacity={0.35} fill="none" strokeLinecap="round" />;
+      case "kisa":
         return (
-          <g key={x} transform={`rotate(${egim} ${x} ${y + 120})`}>
-            <path
-              d={`M ${x - w / 2} 1920 L ${x - w / 2} ${y + 90} Q ${x - w / 2} ${y + 20} ${x} ${y + 20} Q ${x + w / 2} ${y + 20} ${x + w / 2} ${y + 90} L ${x + w / 2} 1920 Z`}
-              fill={renk}
-            />
-            <circle cx={x} cy={y - r * 0.5} r={r} fill={renk} />
-            {tur === "kadin" ? (
-              <path
-                d={`M ${x - r} ${y - r * 0.4} Q ${x - r - 24} ${y + 70} ${x - r + 8} ${y + 80} L ${x - r + 20} ${y - r * 0.2} Z M ${x + r} ${y - r * 0.4} Q ${x + r + 24} ${y + 70} ${x + r - 8} ${y + 80} L ${x + r - 20} ${y - r * 0.2} Z`}
-                fill={renk}
-              />
-            ) : null}
-            {kahkaha > 0.45 ? (
-              <ellipse cx={x} cy={y - r * 0.35} rx={r * 0.3} ry={r * 0.18 + kahkaha * 6} fill="#050310" opacity={0.0} />
-            ) : null}
+          <g>
+            <path d={tamBas(0.8)} fill={k.sacRenk} {...O} />
+            <path d={`M ${x - 8} ${hy - r * 0.2} Q ${x + 10} ${hy - r * 0.35} ${x + 14} ${hy - r * 0.1}`} stroke="#fff" strokeWidth={4} opacity={0.25} fill="none" strokeLinecap="round" />
           </g>
         );
-      })}
-    </svg>
+      case "uzun":
+        return <path d={`M ${x - r * 1.04} ${hy + r * 0.2} Q ${x - r * 1.12} ${hy - r * 1.1} ${x} ${hy - r * 1.06} Q ${x + r * 1.12} ${hy - r * 1.1} ${x + r * 1.04} ${hy + r * 0.2} L ${x + r * 1.1} ${hy + r * 1.35} Q ${x} ${hy + r * 1.55} ${x - r * 1.1} ${hy + r * 1.35} Z`} fill={k.sacRenk} {...O} />;
+      case "bob":
+        return <path d={`M ${x - r * 1.06} ${hy + r * 0.55} Q ${x - r * 1.14} ${hy - r * 1.1} ${x} ${hy - r * 1.06} Q ${x + r * 1.14} ${hy - r * 1.1} ${x + r * 1.06} ${hy + r * 0.55} Q ${x} ${hy + r * 0.8} ${x - r * 1.06} ${hy + r * 0.55} Z`} fill={k.sacRenk} {...O} />;
+      case "topuz":
+        return (
+          <g>
+            <circle cx={x} cy={hy - r * 1.25} r={r * 0.42} fill={k.sacRenk} {...O} />
+            <path d={tamBas(0.75)} fill={k.sacRenk} {...O} />
+          </g>
+        );
+      case "tutam":
+        return (
+          <g>
+            <path d={`M ${x + r * 0.2} ${hy - r * 0.6} Q ${x + r * 1.5} ${hy - r * 0.3} ${x + r * 0.9} ${hy + r * 1.1} Q ${x + r * 0.6} ${hy + r * 0.2} ${x} ${hy - r * 0.2} Z`} fill={k.sacRenk} {...O} />
+            <path d={tamBas(0.75)} fill={k.sacRenk} {...O} />
+          </g>
+        );
+      case "kivircik":
+        return (
+          <g fill={k.sacRenk} {...O}>
+            {[-0.8, -0.4, 0, 0.4, 0.8].map((d, i) => (
+              <circle key={d} cx={x + d * r * 1.15} cy={hy - r * (i % 2 === 0 ? 0.55 : 0.85)} r={r * 0.5} />
+            ))}
+            <circle cx={x} cy={hy - r * 0.15} r={r * 0.95} stroke="none" />
+            <circle cx={x - r * 0.95} cy={hy + r * 0.05} r={r * 0.4} />
+            <circle cx={x + r * 0.95} cy={hy + r * 0.05} r={r * 0.4} />
+          </g>
+        );
+      case "sapka":
+        return (
+          <g>
+            <path d={tamBas(0.72)} fill="#3A2418" {...O} />
+            <path d={`M ${x - r * 1.02} ${hy - r * 0.1} Q ${x - r * 1.05} ${hy - r * 1.1} ${x} ${hy - r * 1.08} Q ${x + r * 1.05} ${hy - r * 1.1} ${x + r * 1.02} ${hy - r * 0.1} Q ${x} ${hy + r * 0.12} ${x - r * 1.02} ${hy - r * 0.1} Z`} fill={k.sacRenk} {...O} />
+            <circle cx={x} cy={hy - r * 1.1} r={r * 0.1} fill="#111" />
+          </g>
+        );
+    }
+  };
+  return (
+    <g transform={`rotate(${egim} ${x} ${hy + r * 2})`}>
+      {/* shoulders */}
+      <path
+        d={`M ${x - genis / 2} 1920 L ${x - genis / 2} ${hy + r * 1.9} Q ${x - genis / 2} ${hy + r * 1.25} ${x - r * 0.5} ${hy + r * 1.15} L ${x + r * 0.5} ${hy + r * 1.15} Q ${x + genis / 2} ${hy + r * 1.25} ${x + genis / 2} ${hy + r * 1.9} L ${x + genis / 2} 1920 Z`}
+        fill={k.giysi}
+        {...O}
+      />
+      {/* neck */}
+      <rect x={x - r * 0.38} y={hy + r * 0.6} width={r * 0.76} height={r * 0.7} fill={k.ten} {...O} />
+      {/* ears + head */}
+      <ellipse cx={x - r * 0.98} cy={hy + r * 0.05} rx={r * 0.17} ry={r * 0.26} fill={k.ten} {...O} />
+      <ellipse cx={x + r * 0.98} cy={hy + r * 0.05} rx={r * 0.17} ry={r * 0.26} fill={k.ten} {...O} />
+      <ellipse cx={x} cy={hy} rx={r} ry={r * 1.08} fill={k.ten} {...O} />
+      {sacCiz()}
+    </g>
   );
 };
+
+const Seyirci: React.FC<{ readonly frame: number; readonly kahkaha: number }> = ({ frame, kahkaha }) => (
+  <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+    {SEYIRCI.filter((k) => k.sira === 0).map((k) => (
+      <KisiCiz key={k.x} k={k} frame={frame} kahkaha={kahkaha} />
+    ))}
+    {/* the back row sits in shadow */}
+    <rect y={1500} width={1080} height={420} fill="#0A0614" opacity={0.38} />
+    {SEYIRCI.filter((k) => k.sira === 1).map((k) => (
+      <KisiCiz key={k.x} k={k} frame={frame} kahkaha={kahkaha} />
+    ))}
+    <rect y={1560} width={1080} height={360} fill="#0A0614" opacity={0.28} />
+  </svg>
+);
 
 export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kahkaha = 0, spot = 540, children }) => {
   const frame = useCurrentFrame();
