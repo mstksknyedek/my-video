@@ -278,3 +278,59 @@ Ortak kontrol, sekizinde de aynı: yapay içerik etiketi KAPALI (stilize çizgi,
 - Doğrudan geçen: 3 (Olmayan Pedal, Saksıya Günaydın, Kıdemli Uzman). Küçük düzeltmeyle geçen: 4 (Üçüncü Yol, Bir Lokma, Su İç Geçer, Eşya Değil Kutu). Engellenen: 1 (Smokinli Toplantı, penguen göndermesi nedeniyle SİYASET RİSKİ).
 - Hukuki risk görülmedi; avukat gerektiren durum yok. Smokinli için karar riski siyasi okuma; hayvan değişimi uygulanmazsa yayınlanmasın.
 - Yayınlanmadı, commit/push yapılmadı.
+
+## Toplu denetim: yeni parti (17-20)
+Tarih: 2026-11-28 · Denetlenen: `strategy/senaryolar/17-standup-gelmiyor-spec.json`, `18-standup-yol-ustu-spec.json`, `19-standup-isim-yazan-spec.json`, `20-standup-sesli-mesaj-spec.json` (asıl denetim `satirlar[].metin` alanları; `metinler-07-yeni-parti.md` ile karşılaştırıldı, metinler birebir aynı) · Dayanak: CALISMA-DUZENI.md (SİYASET kesin; dil ölçeği, din, Kadıköy enerjisi, YAŞANMIŞLIK, ZORUNLU KAPANIŞ) ve `strategy/research/01-kurallar.md`. Hukuk görüşü değildir; avukata danışmayı gerektiren durum çıkmadı. Tek denetçinin okumasıdır; web'de benzer-espri taraması yapılmadı. Yayınlanmadı, commit/push yapılmadı.
+
+### Tablo
+| # | Skeç | Karar | SİYASET | DİN | Dil | Ana not |
+|---|---|---|---|---|---|---|
+| 17 | Gelmiyor (Derya) | GEÇTİ | yok | yok | 1-2 ("ulan", "lan") | Anne sevecen, teyze kurgusal tekil; "o kadın" için isteğe bağlı saygı yumuşatması. |
+| 18 | Yol Üstü (Derya) | GEÇTİ (notlu) | yok | yok | 1 ("ulan") | "Aç karnına spor" kendini kandırma bahanesi, sağlık iddiası değil; isteğe bağlı sigorta. |
+| 19 | İsim Yazan (Barış) | GEÇTİ | yok | yok | 0 (temiz) | Kadın ev arkadaşı tekil kurgusal; kural-aleyhine-döner şakası. Benzerlik orta. |
+| 20 | Sesli Mesaj (Barış) | GEÇTİ (notlu) | yok | yok | 0-3 ("bip" sözcüğü, gerçek küfür yok) | "bip" tek mekanizmayla çözülmeli; "anahtar yok" ile ulaşım biçimi netleşsin (isteğe bağlı). |
+
+Ortak kontrol, dördünde de aynı:
+- Gerçek kişi/marka/kurum: yok ("Ayşe teyze", "Selin" tipi adlar kurgusal, soyadsız; pastane, poğaça, navigasyon, salon, süt, yoğurt markasız ve generik). Navigasyon sesi sentetik robotik ton, gerçek uygulama sesi klonu değil; ekranda gerçek harita/uygulama arayüzü çizilmesin.
+- Irk/etnik/din: yok. Cinsiyet genellemesi: yok (hedef hep anlatıcı ya da tekil kurgusal karakter).
+- Hakaret/aile: yok. Anne (17) ve abla (20) sevecen, saygılı yazılmış; anne ve baba aşağılanmıyor.
+- Dil ilk 5 saniye kuralı: 17'de ilk "ulan" ~12. sn, 18'de ilk "ulan" 1. satırın sonu (yaklaşık 6-7. sn, seviye 1, ağır sövgü değil), 19 ve 20'de ilk 5 sn temiz. Başlık/kapak/açıklamada argo yok.
+- Yapay içerik etiketi: KAPALI (stilize çizgi, TTS, gerçek kişi sesi/yüzü yok; `derya-anne`, `derya-navigasyon`, `baris-kadin`, `baris-dolap`, `baris-cocuk` sentetik karakter tonları, klon değil).
+- Çocuklara özel: "Hayır". Yetişkin gündelik mizahı. Başlık/açıklama/etiketlerde "çocuk, yeğen, çizgi film" geçmesin; 20'de çocuk karakter yalnızca SES (çizilmesine gerek yok); kapakta çocuk figürü olmasın.
+- ZORUNLU KAPANIŞ: dördünde de punchline ve tag'den sonra, hikâyeye bağlı callback; yalnızca beğen/yorum/abone ol; yalvarma, tehdit, ödül, çocuk hitabı yok. `kapanis` indeksleri doğru (17: 9, 18: 10, 19: 9, 20: 10).
+- YAŞANMIŞLIK: dördü de 1. tekil, geçmiş zaman, somut ayrıntılı, anlatıcı kusurlu taraf.
+- Para kazanma/şablon: dört farklı iskelet (yanlış duyma zinciri / kendini kandırma / kural kendi aleyhine / tırmanan yanlış anlama). Risk üretimde: aynı sahne + aynı poz + sadece metin değişirse şablon sınıfına girer; sahne, kamera, prop her videoda farklı olsun. 19 ile önceki "Eşya Değil, Kutu" ardışık yayınlanmasın (ikisi de ev arkadaşı).
+
+### Skeç notları
+**17. Gelmiyor: GEÇTİ**
+- Telefon/asansör "çekmiyor" fiziksel durum; operatör, kurum, hizmet eleştirisi yok. "Tek bir harf" (geliyor/gelmiyor, "m" harfi) tutarlı.
+- Aile: anne telaşlı ve sevecen, Derya "sinirli" arar ama hakaret yok. Misafir tekil kurgusal kişi; "halıya bakar, perdeye bakar" kişisel huy, "teyzeler/kadınlar şöyle" genellemesi değil.
+- İsteğe bağlı küçük saygı yumuşatması (zorunlu DEĞİL): satır indeksi 2 (derya), mevcut `Geliyor! Ulan o kadın gelince halıya bakar, perdeye bakar, bana bakar. Gece on bir, ben halı yıkıyorum.` yerine `Geliyor! Ulan Ayşe teyze gelince halıya bakar, perdeye bakar, bana bakar. Gece on bir, ben halı yıkıyorum.` (yaşlı bir kişiye "o kadın" demek Türkçede biraz kaba kaçabilir; ad kullanmak hem sıcak hem yaşanmış tonunu güçlendirir.)
+- Benzerlik: düşük.
+
+**18. Yol Üstü: GEÇTİ (notlu)**
+- Sağlık iddiası: `Aç karnına spor zararlıymış. Bir yerde okumuştum. Hangi yerde? Önemli değil, okumuştum işte.` Kaynaksız/kendini çürüten bahane; karakter uzman değil, kendini kandırırken "çok bilimsel" diye kendi alay ediliyor; tavsiye, teşhis, tedavi yok; sonuç da tersi (poğaça yiyor, spora girmiyor). YouTube tıbbi yanlış bilgi politikası yerel sağlık otoritelerinin rehberine aykırı, ciddi zarar riski taşıyan iddiaları (zararlı "tedaviler", aşı/kanser yanlışları gibi) hedefliyor (https://support.google.com/youtube/answer/13813322); bu cümle o kapsamda değil. 01-kurallar bölüm 2 "sağlık konusunda uzman gibi duran AI persona" sınıfı da geçerli değil (Derya bilgiç değil, kendine gülen biri). Risk düşük.
+- İsteğe bağlı sigorta (zorunlu DEĞİL; kanal sahibi "sıfır sağlık cümlesi" isterse): satır indeksi 3 (derya), mevcut `Aç karnına spor zararlıymış. Bir yerde okumuştum. Hangi yerde? Önemli değil, okumuştum işte.` yerine `Aç karnına spor olmazmış. Bir yerde duymuştum. Kimden? Önemli değil, duymuştum işte.` ("zararlı" iddiası kalkar, bahane kalır; şaka aynı.)
+- Trafik güvenliği: telefon/hız/manevra yok; harita "park ettikten sonra" açılıyor, poğaça park halinde yeniyor. Görselde direksiyon başında yemek yeme ya da sürerken telefona bakma çizilmesin.
+- Navigasyon kalıpları ("Yeniden hesaplanıyor", "Hedefe vardınız") genel; gerçek uygulama sesi/arayüzü değil. Beden/kilo aşağılaması yok; gülünen şey Derya'nın erteleme alışkanlığı.
+- Benzerlik: orta-düşük ("spor yerine yemek" yaygın); navigasyon + "yol üstü" kurgusu özgün.
+
+**19. İsim Yazan: GEÇTİ**
+- Dil temiz. Çatışma kural-aleyhine-döner mantığı; anlatıcı kendi kuralına yakalanan taraf. Kadın ev arkadaşı tekil kurgusal karakter; "kadınlar kurnazdır" ya da "erkekler budala" genellemesi yok. "kural/süt" soyut; kamu kuralı/yasa göndermesi okunabilecek bir sözcük ("yasa", "yönetmelik" gibi) metinde yok. Dolap sesi ("ben sadece soğuk tutuyorum") "tarafsız cihaz" şakası, kurum/yönetim ima etmiyor. Not: stil satırı 0'daki "yönetmelik yazarı" yalnızca ses tonu yönergesi, ekrana/sese çıkmıyor; yine de görselde resmî tabela/mühür/belediye benzeri çizim olmasın.
+- Fiş/yoğurt/domates/süt markasız; ambalajda marka logosu çizilmesin.
+- Benzerlik: orta ("ev arkadaşı + buzdolabı yemeği" ve ofis buzdolabı etiketi sitcom'larda çok işlenmiş); cümleler özgün, imza replik yok. Yayın öncesi "buzdolabında isim yazmak" araması önerilir [yapılmadı].
+
+**20. Sesli Mesaj: GEÇTİ (notlu)**
+- "bip" sözcüğü: metin `Her kırmızı ışığa bip, bip, bip dedim.` TTS "bip" sözcüğünü söyler ve altyazıda "bip, bip, bip" görünür; gerçek bir küfür seslendirilmiyor/yazılmıyor, yani dil seviyesi fiilen 0 ve reklam uygunluğu açısından risk yok. Sorun teknik tutarlılık: `stil` satırı "sonradan bip sesiyle örtülecek" diyor; söylenen sözcüğün üstüne bip efekti bindirmek hem şakayı bulandırır hem altyazı ile (`metinler-07` notundaki "*** *** ***") çelişir. Tek mekanizma seçilmeli. Öneri: sözcük sesle "bip" olarak söylensin, efekt bindirilmesin, altyazı "bip, bip, bip" kalsın.
+  - İsteğe bağlı stil düzeltmesi (metin değil; zorunlu DEĞİL), satır indeksi 3 stil: mevcut `Düz anlatım; 'bip' kelimesini bir küfür gibi sertçe söyle (sonradan bip sesiyle örtülecek); son cümle gururlu ve kuru.` yerine `Düz anlatım; 'bip, bip, bip' kelimelerini söylenmemiş bir küfürün yerine geçiyormuş gibi, dişlerini sıkarak sertçe söyle (ayrıca bip efekti bindirilmeyecek); son cümle gururlu ve kuru.`
+- Sahne güvenliği (çocuk): çocuk gerçek değil, kurgusal ve yalnızca sentetik SES; ekranda çocuk çizimi gerekmiyor. Çocuk zarar görmüyor, tehlikede değil; "baba eline bir şey yaptı" sonu soğan çıkıyor, gerçek yaralanma yok. "kan" ve "ölüm kalım" abartı/deyim; görselde kan, yara, bandaj çizilmesin (yalnızca soğan, kırmızı biber, bıçak olmadan kesme tahtası). Çocuk sesi "yetişkin taklidi" yerine sentetik çocuk tonu olarak da klon değil; gerçekçi çocuk sesi kaydı kullanılmamalı. Aile saygısı: abla sevecen, baba/anne aşağılanmıyor, yeğen gülünç gösterilmiyor ("noktası virgülü yok" sevecen gözlem).
+- Ulaşım netliği (isteğe bağlı, zorunlu DEĞİL): `Ceket yok, anahtar yok, terlik var.` ile `Yirmi dakikada vardım. Normalde kırk beş.` birlikte okununca anahtarsız biri nasıl gitti belli değil; "araçla hızlı geldim" okuması çıkarsa trafik hızı övülüyor gibi görünür. Satır indeksi 3 (baris), mevcut `Her kırmızı ışığa bip, bip, bip dedim. Yirmi dakikada vardım. Normalde kırk beş.` yerine `Her kırmızı ışığa bip, bip, bip dedim. Koşarak yirmi dakikada vardım. Normalde kırk beş.` (koşma da şakayı güçlendirir; kelime sayısı +1, üst sınıra yakın olduğu için sığmazsa tag atılabilir.) Görselde kırmızı ışıkta karşıdan karşıya tehlikeli geçiş çizilmesin.
+- Benzerlik: düşük.
+
+### Düzeltme listesi (özet)
+- ZORUNLU düzeltme: yok. ENGEL: yok. Dört skeç mevcut hâliyle yayına uygun.
+- İsteğe bağlı (kanal sahibi karar verir), hepsi tek satır:
+  1. `17-standup-gelmiyor-spec.json`, satirlar[2].metin: `o kadın` yerine `Ayşe teyze`.
+  2. `18-standup-yol-ustu-spec.json`, satirlar[3].metin: `Aç karnına spor zararlıymış. Bir yerde okumuştum. Hangi yerde? Önemli değil, okumuştum işte.` yerine `Aç karnına spor olmazmış. Bir yerde duymuştum. Kimden? Önemli değil, duymuştum işte.`
+  3. `20-standup-sesli-mesaj-spec.json`, satirlar[3].stil (bip tek mekanizma) ve satirlar[3].metin (`Koşarak` eklenmesi), yukarıdaki tam metinlerle.
+- Yayın öncesi: açıklamaya "Karakterler ve olaylar kurgusaldır." ve "Yetişkinler için kısa animasyon mizahı."; kapakta çocuk/marka/uygulama arayüzü yok; ses efektleri (cızzz, tıııt, bip, kuş sesi, buzdolabı vızıltısı) `sounds/generated/` ya da CC0, CC BY ise açıklamada kredi; beğen/abone/zil düğmeleri YouTube arayüzünün kopyası olmasın.
