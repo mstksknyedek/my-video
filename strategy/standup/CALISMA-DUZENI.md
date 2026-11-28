@@ -41,3 +41,12 @@ Her stand-up videosu, punchline ve tag'den SONRA 2-4 saniyelik, karakterin seyir
 
 ## SES KALİTE KAPISI (kanal sahibi, 28.11.2026: "düz metin okur gibi seslendirmek en büyük hatamız")
 Seslendirme metindeki DUYGUYU aktarmak zorundadır; düz okuma kabul edilmez. Her video için önce `standup-rejisor` cümle cümle bir DUYGU HARİTASI yazar (heyecan, şaşkınlık, panik, yorgunluk, kendi esprisine gülme, deadpan; hangi kelime vurgulanır, nerede nefes/duraklama/gülüş). Ses yalnızca kanal sahibi dinleyip "duyguyu aktarıyor" demeden montaja GİRMEZ. Chirp 3 HD tek başına bu kapıyı geçemedi (video 8 taslağı). Yollar: (A) duygu yönergesi alan model (Gemini TTS; Google projesinde Vertex AI API açılmalı), (B) kanal sahibi veya bir ses sanatçısı kendi sesiyle kaydeder, animasyon ve altyazı kayda göre hizalanır. Yapay ses yalnızca kapıyı geçerse kullanılır.
+
+## KURAL: "YAŞANMIŞLIK" (kanal sahibi, 28.11.2026)
+Derya ve Barış, anlattıkları her olayı SANKİ KENDİLERİ YAŞAMIŞ gibi anlatır; hikâyeler buna göre kurulur:
+- Birinci tekil şahıs, geçmiş zaman, kişisel anı havasında ("geçen hafta", "eski ev arkadaşım", "annem", "bizim apartman"). "İnsanlar şöyle yapar" gibi uzaktan gözlem değil, "bana oldu" tonu.
+- Somut ve kişisel ayrıntı: saat, oda, nesne, kişinin lafı, anlatıcının o andaki hissi ve yanlış kararı; anlatıcı olayın İÇİNDE ve kusurlu/komik olan taraf.
+- Karşı taraftaki kişiler anlatıcının hayatından kurgusal, adsız ya da uydurma isimli kişiler (ev arkadaşı, anne, abla, komşu); gerçek kişi, marka, kurum yok.
+- Olayı yaşamış gibi anlatma, gerçek bir iddia ya da bilgi vermek anlamına GELMEZ: kurgusal olduğu bellidir; sağlık, hukuk, siyaset, kurum hakkında "başımdan geçti" diye gerçekmiş gibi bir iddia kurulmaz. Açıklamaya "Karakterler ve olaylar kurgusaldır." yazılır.
+- Seslendirme ve mimik de "yaşamış" biri gibidir: hatırlarken şaşırır, sinirlenir, utanır, kendi anısına gülerek tepki verir (SES KALİTE KAPISI geçerli).
+- Seyirci ve kural denetçisi her metni bu açıdan da puanlar: "bunu gerçekten yaşamış biri gibi mi anlatıyor?"

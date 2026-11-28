@@ -35,3 +35,12 @@ Kanal sahibi, hakaret içermedikçe dinin esprilerde geçebileceğini, canlı st
 
 ## ZORUNLU KAPANIŞ (kanal sahibi, 28.11.2026): her videonun sonunda "beğen, yorum yap, abone ol" hatırlatması
 Her stand-up videosu, punchline ve tag'den SONRA 2-4 saniyelik, karakterin seyirciye doğrudan (kameraya/seyirciye dönüp) yaptığı MİZAHİ bir hatırlatmayla biter: beğen, yorum yap, abone ol. Hatırlatma videonun kendi hikâyesine/punchline'ına bağlı bir geri dönüş (callback) olmalı, genel kalıp değil (örn. poşet videosunda "Beğen, yorum yap, abone ol. Bir gün lazım olur."). Kurallar: yalnızca bu üç eylem ve zil; yalvarma, "beğenmezsen ... " tehdidi, para/ödül/çekiliş vaadi, yanıltıcı iddia yok; çocuklara yönelik ifade yok; siyaset/din yok. Ekranda `AboneHatirlatma` bileşeni (beğen, yorum, abone ol, zil) çıkar. Bu 2-4 sn kanalın 18-25 sn hedefine ek sayılır (toplam en çok ~30 sn). Yazar her metne `(kapanış)` satırı yazar; seyirci/denetçi bunu da puanlar.
+
+## KURAL: "YAŞANMIŞLIK" (kanal sahibi, 28.11.2026)
+Derya ve Barış, anlattıkları her olayı SANKİ KENDİLERİ YAŞAMIŞ gibi anlatır; hikâyeler buna göre kurulur:
+- Birinci tekil şahıs, geçmiş zaman, kişisel anı havasında ("geçen hafta", "eski ev arkadaşım", "annem", "bizim apartman"). "İnsanlar şöyle yapar" gibi uzaktan gözlem değil, "bana oldu" tonu.
+- Somut ve kişisel ayrıntı: saat, oda, nesne, kişinin lafı, anlatıcının o andaki hissi ve yanlış kararı; anlatıcı olayın İÇİNDE ve kusurlu/komik olan taraf.
+- Karşı taraftaki kişiler anlatıcının hayatından kurgusal, adsız ya da uydurma isimli kişiler (ev arkadaşı, anne, abla, komşu); gerçek kişi, marka, kurum yok.
+- Olayı yaşamış gibi anlatma, gerçek bir iddia ya da bilgi vermek anlamına GELMEZ: kurgusal olduğu bellidir; sağlık, hukuk, siyaset, kurum hakkında "başımdan geçti" diye gerçekmiş gibi bir iddia kurulmaz. Açıklamaya "Karakterler ve olaylar kurgusaldır." yazılır.
+- Seslendirme ve mimik de "yaşamış" biri gibidir: hatırlarken şaşırır, sinirlenir, utanır, kendi anısına gülerek tepki verir (SES KALİTE KAPISI geçerli).
+- Seyirci ve kural denetçisi her metni bu açıdan da puanlar: "bunu gerçekten yaşamış biri gibi mi anlatıyor?"
