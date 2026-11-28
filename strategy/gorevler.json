@@ -112,6 +112,21 @@
       "sonra": "Aynı anda en fazla 2 ağır iş kuralı: video06-montaj veya video07-montaj biterse başlat. Bitince tsc + eslint, kareleri incele, commit + push, MP4'ü kanal sahibine ilet.",
       "not": "out/video05-kaplar.mp4 hazır (23,1 sn, -14,6 LUFS, -2,1 dBTP).",
       "bitis": "2026-11-27T23:05:00Z"
+    },
+    {
+      "id": "standup-karakter",
+      "baslik": "Stand-up karakteri 'Cırcır Cemil' + sahne seti",
+      "ajan": "kanal-karakter-animasyon",
+      "brif": "strategy/gorevler/standup-karakter.md",
+      "durum": "calisiyor",
+      "baslangic": "2026-11-28T17:10:00Z",
+      "son_isaret": "2026-11-28T17:10:00Z",
+      "beklenen_ciktilar": [
+        "src/kisacasi/karakterler/Cirir.tsx",
+        "src/kisacasi/StandupSahnesi.tsx",
+        "src/kisacasi/CirirOnizleme.tsx"
+      ],
+      "sonra": "tsc + eslint, kareleri incele, Root.tsx'e kaydı kontrol et, commit + push, önizlemeyi kanal sahibine göster; sonra ses adayları (Chirp3 erkek sesleri) ve ilk stand-up senaryosu. Bu iş bitince nöbetçiyi KAPAT."
     }
   ],
   "tetikleyici_kayitlari": [],
@@ -134,6 +149,6 @@
     "karar": "27-28.11.2026, kanal sahibi",
     "kural": "Yeni video senaryosu/montajı BAŞLATMA. Hazır videolar yayınlanana ve ilk veri gelene kadar bekle. Kanal sahibi 'yeni video' ya da 'devam' derse bu kural kalkar.",
     "nobetci": "video05-montaj (Anne) bitince saat başı nöbetçi (trig_01VCssrZ1jX6prCJrPbJQsRn) KAPATILMALI; yeni iş başlayınca yeniden açılır.",
-    "not": "Tüm üretim işleri bitti (28.11.2026 02:05 TR). Saat başı nöbetçi ve tek seferlik uyandırmalar kapatıldı; yeni iş başlayınca nöbetçi yeniden açılır."
+    "not": "28.11.2026: kanal sahibi stand-up karakteri çizdirmek istedi (tek, küçük iş); veri bekleme kuralı diğer yeni üretimler için sürüyor."
   }
 }
