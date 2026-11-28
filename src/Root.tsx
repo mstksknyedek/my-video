@@ -79,7 +79,7 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="Video08StandupPoset"
           component={Video08StandupPoset}
-          durationInFrames={990}
+          durationInFrames={1335}
           fps={30}
           width={1080}
           height={1920}

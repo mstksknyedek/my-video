@@ -21,11 +21,38 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+DEFTER = ROOT / "strategy" / "maliyet" / "gemini-kullanim.json"
 MODEL = "gemini-2.5-flash-preview-tts"  # try "gemini-2.5-pro-preview-tts" if the delivery is not convincing
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 
 
+def tahmini_tl(d):
+    f = d["fiyat_usd_milyon_token"][MODEL]
+    usd = sum(k["giris_token"] * f["giris"] + k["ses_token"] * f["ses_cikis"] for k in d["kayitlar"]) / 1e6
+    return usd * d["kur_tl_usd"]
+
+
+def kayit_et(giris, ses):
+    """Add this call to the spending ledger and warn: 50 % and 90 % of the TL limit (the run stops at 100 %)."""
+    d = json.loads(DEFTER.read_text(encoding="utf-8"))
+    d["kayitlar"].append({"tarih": time.strftime("%Y-%m-%d"), "model": MODEL, "giris_token": giris, "ses_token": ses, "not": ""})
+    DEFTER.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+    tl, limit = tahmini_tl(d), d["limit_tl"]
+    print(f"  harcama tahmini: {tl:.2f} TL / {limit} TL (%{100 * tl / limit:.1f})", flush=True)
+    if tl >= 0.9 * limit:
+        print("  !!! UYARI: limitin %90'ına ulaşıldı, kanal sahibine HEMEN bildir.", flush=True)
+    elif tl >= 0.5 * limit:
+        print("  UYARI: limitin yarısı doldu, kanal sahibine bildir.", flush=True)
+
+
+def limit_kontrol():
+    d = json.loads(DEFTER.read_text(encoding="utf-8"))
+    if tahmini_tl(d) >= d["limit_tl"]:
+        sys.exit(f"STOP: spending estimate reached the {d['limit_tl']} TL limit. Ask the owner before any more calls.")
+
+
 def synth(text, stil, voice):
+    limit_kontrol()
     # Gemini TTS performs from natural language: the direction goes in front of the text.
     text = re.sub(r"\[pause long\]", "...", text)
     text = re.sub(r"\[pause[^\]]*\]", ",", text)
@@ -47,6 +74,9 @@ def synth(text, stil, voice):
                 time.sleep(30)
                 continue
             sys.exit(f"Gemini TTS error {e.code}: {govde}")
+    kullanim = r.get("usageMetadata", {})
+    ses_token = sum(x.get("tokenCount", 0) for x in kullanim.get("candidatesTokensDetails", []) if x.get("modality") == "AUDIO")
+    kayit_et(kullanim.get("promptTokenCount", 0), ses_token)
     return base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])  # 24 kHz mono PCM s16le
 
 

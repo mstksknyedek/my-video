@@ -1,0 +1,10 @@
+{
+  "_aciklama": "Gemini seslendirme harcama defteri. scripts/gemini_tts.py her çağrıda buraya yazar. Tahmin, Google'ın liste fiyatından hesaplanır; gerçek fatura Google'ın sayfasındadır.",
+  "limit_tl": 200,
+  "kur_tl_usd": 50,
+  "fiyat_usd_milyon_token": {"gemini-2.5-flash-preview-tts": {"giris": 0.5, "ses_cikis": 10}, "gemini-2.5-pro-preview-tts": {"giris": 1.0, "ses_cikis": 20}},
+  "kayitlar": [
+    {"tarih": "2026-11-28", "model": "gemini-2.5-flash-preview-tts", "giris_token": 1500, "ses_token": 2500,
+     "not": "Bugünkü denemeler ve Poşetin Poşeti ilk üretimi (yaklaşık, süreden kestirildi)"}
+  ]
+}
