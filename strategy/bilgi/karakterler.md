@@ -154,3 +154,40 @@ Kaynaklar: `strategy/research/04-konular.md` §1.2 (karakter tarifleri), `strate
 - **2026-11-26** — 150 px'te (önizleme alt satırı) Nermin'in 4 ifadesi ayırt ediliyor; en zayıfı sinirli/üzgün farkı
   (ikisinde de gözler açık, fark kaşta ve öfke işaretinde). Kaynak: KarakterOnizleme kare 20.
 - **2026-11-27** — Anne ve saklama kabı (`src/kisacasi/Kap.tsx`) çizildi; Video05 karelerinde (0, 40, 70, 110, 150, 200, 290, 372, 440, 520, 590, 640, 689) incelendi. Kapı boşluğunda kollar açıkken el kadrajın dışına taştığı için açık poz eli x=50/550'ye çekildi. Kaynak: kendi render'larımız.
+
+## Stand-up karakterleri: Derya ve Barış (çalışma adları)
+
+Dosyalar: `src/kisacasi/karakterler/Derya.tsx`, `Baris.tsx`, ortak parçalar `StandupParcalar.tsx` (ifade, göz, kaş, ağız,
+mikrofon, kol, bacak, hareket). Sahne: `src/kisacasi/StandupSahnesi.tsx` (TÜM stand-up videolarında aynı kulüp).
+Önizleme: `StandupOnizleme` (8 sn). Tam boy çizim 600x1000, ayaklar y=985; `size` genişliktir (yükseklik = size*5/3).
+Önerilen yerleşim: `size=540`, ayaklar `SAHNE_ZEMIN_Y` (1235) çizgisinde.
+
+**Derya** (28-32): enerjik, kendi esprisine ilk gülen. Gür bakır-kıvırcık saç, yuvarlak yüz, çil, küçük altın halka küpe,
+SARI ceket (krem tişört), koyu kot, kırmızı spor ayakkabı. Ses: canlı, hızlı genç kadın sesi.
+
+**Barış** (30-35): kuru, deadpan, omuz silker. Kısa siyah saç, hafif sakal, gözlüksüz, adaçayı yeşili düğmeli gömlek
+(kıvrık kol), gri pantolon, kahverengi ayakkabı. Ses: kuru, ölçülü genç erkek sesi.
+
+Nermin (60'lar, topuz, gözlük, mavi hırka) ve Anne (50'ler, kısa dalgalı saç, kırmızı önlük) ile karışmaz: ikisi de genç,
+tam boy ve sahnede; Derya sarı, Barış yeşil.
+
+Ortak props: `size`, `ifade`, `konusuyor`, `mikrofon` ("elde" | "agizda" | "standda"), `omuzSilk` (bool | 0-1), `yuru`,
+`yon`, `kirpmaGecikmesi`.
+
+| ifade | görünüm |
+|---|---|
+| kendinden-emin | geniş sırıtış, tek kaş havada, gözler hafif kısık |
+| saskin | yuvarlak "O" ağız, iri göz, küçük bebek, kaşlar çok yukarıda |
+| sinirli | ağız aşağı, kaşlar içe çatık |
+| ciddi | yarı kapalı göz kapağı, düz ağız (deadpan, kahkaha bekliyor), kafa hafif öne |
+| kahkaha | kapalı gülen gözler, geniş açık ağız, omuz/baş sarsıntısı, kafa geride |
+
+**Seçim kuralı:** hangisinin çıkacağını espriyi yaşayan kişinin bakış açısı belirler. "Kadın esprisi / erkek esprisi"
+diye ayrım yok; konu ikisine de ait olabilir. İkisi de gerçek bir komedyene benzemez, özgün metinle konuşur.
+
+**Sahne (sabit):** tuğla duvar, uydurma neon "KISACASI SAHNE", mikrofon sehpası, tabure + su bardağı, seyirci silüetleri.
+Değişen yalnızca `kadraj` (genis | orta | yakin, yavaş zoom), `spot` ışığı, `kahkaha` (0-1) ve konuşan karakter.
+
+- **2026-11-28** — İlk çizim. StandupOnizleme kareleri 20, 70, 110, 135, 180, 225 incelendi. Bulunan ve düzeltilen: kadraj
+  zoom'u çalışmıyordu (CSS `translate()` virgülsüz + `transform-origin` ortada); düzeltildi. Bilinen küçük kusur: Derya'nın
+  kahkaha karesinde sol arka bukle baş eğilince hafif ayrık görünüyor.
