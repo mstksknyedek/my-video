@@ -1,0 +1,52 @@
+[
+  {
+    "kim": "derya",
+    "metin": "Geçen hafta annem aradı. Bizim apartmanın asansöründe telefon çekmiyor ya, ses kesik kesik. Tıııt, cızzz.",
+    "stil": "Anıyı hatırlayarak, canlı ve hızlı; 'Tıııt, cızzz' onomatope, ağzıyla taklit eder gibi eğlenerek."
+  },
+  {
+    "kim": "derya-anne",
+    "metin": "Kızım, yarın Ayşe teyze gel... cızzz... yor, haberin olsun!",
+    "stil": "Telefonda, sesi kesik kesik; 'gel' net, ortası cızırtıyla boğuk, 'yor' zor duyulur; telaşlı ve sevecen anne."
+  },
+  {
+    "kim": "derya",
+    "metin": "Geliyor! Ulan Ayşe teyze gelince halıya bakar, perdeye bakar, bana bakar. Gece on bir, ben halı yıkıyorum.",
+    "stil": "Panik içinde bağırarak başla; 'bakar' üç kez artan vurgu; son cümle yorgun ve çaresiz."
+  },
+  {
+    "kim": "derya",
+    "metin": "Kanepeyi kaydırdım, buzdolabının arkasını sildim, kek yaptım, ağlayarak. Kabarmadı, lan! Yine de tabağa dizdim.",
+    "stil": "Nefes nefese sayma; 'ağlayarak' dramatik; 'Kabarmadı, lan!' sinirli; son kısım pes etmiş, kendine gülerek."
+  },
+  {
+    "kim": "derya",
+    "metin": "Sabah sekizde kapıya baktım. Dokuzda baktım. Öğlen oldu, ev ışıl ışıl, ben bitik.",
+    "stil": "Bekleyişi uzatarak, her 'baktım' daha umutsuz; 'ben bitik' kısa ve çökmüş."
+  },
+  {
+    "kim": "derya",
+    "metin": "Annemi aradım, sinirli: Teyze niye gelmedi?",
+    "stil": "Dişlerini sıkarak, kontrollü öfke."
+  },
+  {
+    "kim": "derya-anne",
+    "metin": "Kızım, ben sana dedim, gelmiyor! Gel-mi-yor!",
+    "stil": "Şaşkın ve sabırsız anne; 'Gel-mi-yor' hecelere bölerek, çocuğa anlatır gibi."
+  },
+  {
+    "kim": "derya",
+    "metin": "Tek bir harf, [pause short] evi yıkattı bana.",
+    "stil": "İlk yarı kendinden emin ve ağır; duraklamada kendi esprisine gülmeye başla; ikinci yarıda gülüşü zor tutarak, 'yıkattı' vurgulu."
+  },
+  {
+    "kim": "derya",
+    "metin": "Halı bembeyaz, kek taş. Teyze hâlâ gelmiyor, ben hâlâ hazırım.",
+    "stil": "Yarı küskün yarı gururlu, omuz silkerek."
+  },
+  {
+    "kim": "derya",
+    "metin": "Beğen, yorum yap, abone ol. Yanlış duymayın: gel, 'miyor' yok.",
+    "stil": "Göz kırparak, kameraya dönük, muzip; 'gel' net, 'miyor' alçalarak."
+  }
+]

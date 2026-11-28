@@ -1,0 +1,52 @@
+[
+  {
+    "kim": "baris",
+    "metin": "Ev arkadaşım yemeğimi yiyip duruyordu. Kural koydum: üstünde isim yazan şeye kimse dokunmaz. Kâğıdı dolaba yapıştırdım.",
+    "stil": "Düz, kuru, gururlu bir yönetmelik yazarı gibi; 'kural koydum' ağır ve ciddi."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Güzel kural. Çok mantıklı.",
+    "stil": "Sakin, fazla tatlı, hafif şüphe uyandıran kadın ev arkadaşı sesi."
+  },
+  {
+    "kim": "baris",
+    "metin": "Ertesi gün dolabı açtım. Her şeyin üstünde bir isim. Onun adı. Yoğurt, domates, benim süt.",
+    "stil": "Yavaş yavaş anlayan, yüz sabit; 'benim süt' kuru ve şaşkın."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Kural ne diyor? İsim yazan şeye dokunulmaz. Bu süt benim.",
+    "stil": "Sakin, haklı, hiç sesini yükseltmeden; 'benim' hafif vurgulu."
+  },
+  {
+    "kim": "baris",
+    "metin": "Benim sütüm. Ben aldım. Fişi duruyor. Üstünde senin ismin yazıyor ya, onu nasıl açıklarsın?",
+    "stil": "Savunmacı ama kuru; her cümle biraz daha çaresiz; son soru bitkin."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Kuralı sen koydun.",
+    "stil": "Kısa, sakin, bitirici."
+  },
+  {
+    "kim": "baris-dolap",
+    "metin": "Süt kimin? Ben de bilmiyorum, ben sadece soğuk tutuyorum.",
+    "stil": "Boğuk, yorgun, tarafsız bir buzdolabı sesi; hafif vızıltılı."
+  },
+  {
+    "kim": "baris",
+    "metin": "Kural benim, [pause short] süt onun.",
+    "stil": "Tamamen düz yüz, omuz silkerek, sıfır duygu; duraklamada bir an bakışı kaçır; 'süt onun' çok kısa."
+  },
+  {
+    "kim": "baris",
+    "metin": "Şimdi kahveyi sade içiyorum. Kahvenin üstünde de onun ismi var.",
+    "stil": "Teslim olmuş, kuru bir itiraf."
+  },
+  {
+    "kim": "baris",
+    "metin": "Beğen, yorum yap, abone ol. Adımı yazdım, süt yine onun.",
+    "stil": "Kameraya dönüp kuru ve ciddi; son cümle omuz silkerek."
+  }
+]

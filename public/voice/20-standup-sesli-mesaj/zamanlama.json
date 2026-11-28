@@ -1,0 +1,635 @@
+[
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/01-baris.mp3",
+    "kim": "baris",
+    "metin": "Geçen hafta yeğenim bana sesli mesaj attı. Yedi yaşında. Nefes almadan konuşuyor, noktası virgülü yok.",
+    "sure": 7.656,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.464
+      },
+      {
+        "kelime": "hafta",
+        "baslangic": 0.464,
+        "bitis": 0.928
+      },
+      {
+        "kelime": "yeğenim",
+        "baslangic": 0.928,
+        "bitis": 1.547
+      },
+      {
+        "kelime": "bana",
+        "baslangic": 1.547,
+        "bitis": 1.933
+      },
+      {
+        "kelime": "sesli",
+        "baslangic": 1.933,
+        "bitis": 2.397
+      },
+      {
+        "kelime": "mesaj",
+        "baslangic": 2.397,
+        "bitis": 2.861
+      },
+      {
+        "kelime": "attı.",
+        "baslangic": 2.861,
+        "bitis": 3.248
+      },
+      {
+        "kelime": "Yedi",
+        "baslangic": 3.248,
+        "bitis": 3.635
+      },
+      {
+        "kelime": "yaşında.",
+        "baslangic": 3.635,
+        "bitis": 4.253
+      },
+      {
+        "kelime": "Nefes",
+        "baslangic": 4.253,
+        "bitis": 4.717
+      },
+      {
+        "kelime": "almadan",
+        "baslangic": 4.717,
+        "bitis": 5.336
+      },
+      {
+        "kelime": "konuşuyor,",
+        "baslangic": 5.336,
+        "bitis": 6.109
+      },
+      {
+        "kelime": "noktası",
+        "baslangic": 6.109,
+        "bitis": 6.728
+      },
+      {
+        "kelime": "virgülü",
+        "baslangic": 6.728,
+        "bitis": 7.347
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 7.347,
+        "bitis": 7.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/02-baris-cocuk.mp3",
+    "kim": "baris-cocuk",
+    "metin": "Dayı hemen gel babam eline bir şey yaptı annem bağırdı her yer kırmızı kırmızı...",
+    "sure": 3.144,
+    "kelimeler": [
+      {
+        "kelime": "Dayı",
+        "baslangic": 0.0,
+        "bitis": 0.199
+      },
+      {
+        "kelime": "hemen",
+        "baslangic": 0.199,
+        "bitis": 0.438
+      },
+      {
+        "kelime": "gel",
+        "baslangic": 0.438,
+        "bitis": 0.597
+      },
+      {
+        "kelime": "babam",
+        "baslangic": 0.597,
+        "bitis": 0.836
+      },
+      {
+        "kelime": "eline",
+        "baslangic": 0.836,
+        "bitis": 1.075
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.075,
+        "bitis": 1.234
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 1.234,
+        "bitis": 1.393
+      },
+      {
+        "kelime": "yaptı",
+        "baslangic": 1.393,
+        "bitis": 1.632
+      },
+      {
+        "kelime": "annem",
+        "baslangic": 1.632,
+        "bitis": 1.87
+      },
+      {
+        "kelime": "bağırdı",
+        "baslangic": 1.87,
+        "bitis": 2.189
+      },
+      {
+        "kelime": "her",
+        "baslangic": 2.189,
+        "bitis": 2.348
+      },
+      {
+        "kelime": "yer",
+        "baslangic": 2.348,
+        "bitis": 2.507
+      },
+      {
+        "kelime": "kırmızı",
+        "baslangic": 2.507,
+        "bitis": 2.826
+      },
+      {
+        "kelime": "kırmızı...",
+        "baslangic": 2.826,
+        "bitis": 3.144
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/03-baris.mp3",
+    "kim": "baris",
+    "metin": "Dinlemeyi kestim. Ceket yok, anahtar yok, terlik var. Dört kat merdiveni on saniyede indim.",
+    "sure": 7.536,
+    "kelimeler": [
+      {
+        "kelime": "Dinlemeyi",
+        "baslangic": 0.0,
+        "bitis": 0.866
+      },
+      {
+        "kelime": "kestim.",
+        "baslangic": 0.866,
+        "bitis": 1.473
+      },
+      {
+        "kelime": "Ceket",
+        "baslangic": 1.473,
+        "bitis": 1.992
+      },
+      {
+        "kelime": "yok,",
+        "baslangic": 1.992,
+        "bitis": 2.339
+      },
+      {
+        "kelime": "anahtar",
+        "baslangic": 2.339,
+        "bitis": 3.032
+      },
+      {
+        "kelime": "yok,",
+        "baslangic": 3.032,
+        "bitis": 3.378
+      },
+      {
+        "kelime": "terlik",
+        "baslangic": 3.378,
+        "bitis": 3.985
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 3.985,
+        "bitis": 4.331
+      },
+      {
+        "kelime": "Dört",
+        "baslangic": 4.331,
+        "bitis": 4.764
+      },
+      {
+        "kelime": "kat",
+        "baslangic": 4.764,
+        "bitis": 5.111
+      },
+      {
+        "kelime": "merdiveni",
+        "baslangic": 5.111,
+        "bitis": 5.977
+      },
+      {
+        "kelime": "on",
+        "baslangic": 5.977,
+        "bitis": 6.237
+      },
+      {
+        "kelime": "saniyede",
+        "baslangic": 6.237,
+        "bitis": 7.016
+      },
+      {
+        "kelime": "indim.",
+        "baslangic": 7.016,
+        "bitis": 7.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/04-baris.mp3",
+    "kim": "baris",
+    "metin": "Her kırmızı ışığa bip, bip, bip dedim. Koşarak yirmi dakikada vardım. Normalde kırk beş.",
+    "sure": 8.76,
+    "kelimeler": [
+      {
+        "kelime": "Her",
+        "baslangic": 0.0,
+        "bitis": 0.417
+      },
+      {
+        "kelime": "kırmızı",
+        "baslangic": 0.417,
+        "bitis": 1.251
+      },
+      {
+        "kelime": "ışığa",
+        "baslangic": 1.251,
+        "bitis": 1.877
+      },
+      {
+        "kelime": "bip,",
+        "baslangic": 1.877,
+        "bitis": 2.294
+      },
+      {
+        "kelime": "bip,",
+        "baslangic": 2.294,
+        "bitis": 2.711
+      },
+      {
+        "kelime": "bip",
+        "baslangic": 2.711,
+        "bitis": 3.129
+      },
+      {
+        "kelime": "dedim.",
+        "baslangic": 3.129,
+        "bitis": 3.754
+      },
+      {
+        "kelime": "Koşarak",
+        "baslangic": 3.754,
+        "bitis": 4.589
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 4.589,
+        "bitis": 5.214
+      },
+      {
+        "kelime": "dakikada",
+        "baslangic": 5.214,
+        "bitis": 6.153
+      },
+      {
+        "kelime": "vardım.",
+        "baslangic": 6.153,
+        "bitis": 6.883
+      },
+      {
+        "kelime": "Normalde",
+        "baslangic": 6.883,
+        "bitis": 7.821
+      },
+      {
+        "kelime": "kırk",
+        "baslangic": 7.821,
+        "bitis": 8.343
+      },
+      {
+        "kelime": "beş.",
+        "baslangic": 8.343,
+        "bitis": 8.76
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/05-baris.mp3",
+    "kim": "baris",
+    "metin": "Kapıyı yumrukladım. Ablam açtı, elinde kaşık.",
+    "sure": 4.512,
+    "kelimeler": [
+      {
+        "kelime": "Kapıyı",
+        "baslangic": 0.0,
+        "bitis": 0.735
+      },
+      {
+        "kelime": "yumrukladım.",
+        "baslangic": 0.735,
+        "bitis": 1.994
+      },
+      {
+        "kelime": "Ablam",
+        "baslangic": 1.994,
+        "bitis": 2.623
+      },
+      {
+        "kelime": "açtı,",
+        "baslangic": 2.623,
+        "bitis": 3.148
+      },
+      {
+        "kelime": "elinde",
+        "baslangic": 3.148,
+        "bitis": 3.882
+      },
+      {
+        "kelime": "kaşık.",
+        "baslangic": 3.882,
+        "bitis": 4.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/06-baris-kadin.mp3",
+    "kim": "baris-kadin",
+    "metin": "Ne bu hal, Barış? Neden geldin?",
+    "sure": 4.08,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.422
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.422,
+        "bitis": 0.844
+      },
+      {
+        "kelime": "hal,",
+        "baslangic": 0.844,
+        "bitis": 1.407
+      },
+      {
+        "kelime": "Barış?",
+        "baslangic": 1.407,
+        "bitis": 2.251
+      },
+      {
+        "kelime": "Neden",
+        "baslangic": 2.251,
+        "bitis": 3.095
+      },
+      {
+        "kelime": "geldin?",
+        "baslangic": 3.095,
+        "bitis": 4.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/07-baris.mp3",
+    "kim": "baris",
+    "metin": "Eline bir şey olmuş... kan... bağırma...",
+    "sure": 5.448,
+    "kelimeler": [
+      {
+        "kelime": "Eline",
+        "baslangic": 0.0,
+        "bitis": 1.022
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.022,
+        "bitis": 1.703
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 1.703,
+        "bitis": 2.384
+      },
+      {
+        "kelime": "olmuş...",
+        "baslangic": 2.384,
+        "bitis": 3.405
+      },
+      {
+        "kelime": "kan...",
+        "baslangic": 3.405,
+        "bitis": 4.086
+      },
+      {
+        "kelime": "bağırma...",
+        "baslangic": 4.086,
+        "bitis": 5.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/08-baris-kadin.mp3",
+    "kim": "baris-kadin",
+    "metin": "Soğan doğradık, kırmızı biber de vardı. Mesajın sonunu dinlemedin mi?",
+    "sure": 7.872,
+    "kelimeler": [
+      {
+        "kelime": "Soğan",
+        "baslangic": 0.0,
+        "bitis": 0.705
+      },
+      {
+        "kelime": "doğradık,",
+        "baslangic": 0.705,
+        "bitis": 1.762
+      },
+      {
+        "kelime": "kırmızı",
+        "baslangic": 1.762,
+        "bitis": 2.702
+      },
+      {
+        "kelime": "biber",
+        "baslangic": 2.702,
+        "bitis": 3.407
+      },
+      {
+        "kelime": "de",
+        "baslangic": 3.407,
+        "bitis": 3.76
+      },
+      {
+        "kelime": "vardı.",
+        "baslangic": 3.76,
+        "bitis": 4.465
+      },
+      {
+        "kelime": "Mesajın",
+        "baslangic": 4.465,
+        "bitis": 5.405
+      },
+      {
+        "kelime": "sonunu",
+        "baslangic": 5.405,
+        "bitis": 6.227
+      },
+      {
+        "kelime": "dinlemedin",
+        "baslangic": 6.227,
+        "bitis": 7.52
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 7.52,
+        "bitis": 7.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/09-baris.mp3",
+    "kim": "baris",
+    "metin": "Mesajın başı ölüm kalım, [pause short] sonu soğan.",
+    "sure": 6.216,
+    "kelimeler": [
+      {
+        "kelime": "Mesajın",
+        "baslangic": 0.0,
+        "bitis": 1.421
+      },
+      {
+        "kelime": "başı",
+        "baslangic": 1.421,
+        "bitis": 2.309
+      },
+      {
+        "kelime": "ölüm",
+        "baslangic": 2.309,
+        "bitis": 3.197
+      },
+      {
+        "kelime": "kalım,",
+        "baslangic": 3.197,
+        "bitis": 4.262
+      },
+      {
+        "kelime": "sonu",
+        "baslangic": 4.262,
+        "bitis": 5.15
+      },
+      {
+        "kelime": "soğan.",
+        "baslangic": 5.15,
+        "bitis": 6.216
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/10-baris.mp3",
+    "kim": "baris",
+    "metin": "Tek terlikle girdim içeri. Soğan ağlattı, terlik güldürdü.",
+    "sure": 5.568,
+    "kelimeler": [
+      {
+        "kelime": "Tek",
+        "baslangic": 0.0,
+        "bitis": 0.398
+      },
+      {
+        "kelime": "terlikle",
+        "baslangic": 0.398,
+        "bitis": 1.293
+      },
+      {
+        "kelime": "girdim",
+        "baslangic": 1.293,
+        "bitis": 1.989
+      },
+      {
+        "kelime": "içeri.",
+        "baslangic": 1.989,
+        "bitis": 2.585
+      },
+      {
+        "kelime": "Soğan",
+        "baslangic": 2.585,
+        "bitis": 3.182
+      },
+      {
+        "kelime": "ağlattı,",
+        "baslangic": 3.182,
+        "bitis": 3.977
+      },
+      {
+        "kelime": "terlik",
+        "baslangic": 3.977,
+        "bitis": 4.673
+      },
+      {
+        "kelime": "güldürdü.",
+        "baslangic": 4.673,
+        "bitis": 5.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/20-standup-sesli-mesaj/11-baris.mp3",
+    "kim": "baris",
+    "metin": "Beğen, yorum yap, abone ol. Sesli mesajların sonunu da dinleyin.",
+    "sure": 8.112,
+    "kelimeler": [
+      {
+        "kelime": "Beğen,",
+        "baslangic": 0.0,
+        "bitis": 0.798
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 0.798,
+        "bitis": 1.596
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.596,
+        "bitis": 2.128
+      },
+      {
+        "kelime": "abone",
+        "baslangic": 2.128,
+        "bitis": 2.926
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 2.926,
+        "bitis": 3.325
+      },
+      {
+        "kelime": "Sesli",
+        "baslangic": 3.325,
+        "bitis": 4.122
+      },
+      {
+        "kelime": "mesajların",
+        "baslangic": 4.122,
+        "bitis": 5.585
+      },
+      {
+        "kelime": "sonunu",
+        "baslangic": 5.585,
+        "bitis": 6.516
+      },
+      {
+        "kelime": "da",
+        "baslangic": 6.516,
+        "bitis": 6.915
+      },
+      {
+        "kelime": "dinleyin.",
+        "baslangic": 6.915,
+        "bitis": 8.112
+      }
+    ]
+  }
+]

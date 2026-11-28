@@ -843,6 +843,300 @@
       "giris_token": 32,
       "ses_token": 141,
       "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 74,
+      "ses_token": 189,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 67,
+      "ses_token": 130,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 65,
+      "ses_token": 223,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 78,
+      "ses_token": 326,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 60,
+      "ses_token": 277,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 30,
+      "ses_token": 119,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 47,
+      "ses_token": 192,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 53,
+      "ses_token": 196,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 42,
+      "ses_token": 188,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 52,
+      "ses_token": 312,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 78,
+      "ses_token": 241,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 26,
+      "ses_token": 102,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 52,
+      "ses_token": 295,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 57,
+      "ses_token": 438,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 17,
+      "ses_token": 62,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 51,
+      "ses_token": 240,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 52,
+      "ses_token": 253,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 17,
+      "ses_token": 57,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 52,
+      "ses_token": 198,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 39,
+      "ses_token": 60,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 32,
+      "ses_token": 167,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 70,
+      "ses_token": 251,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 30,
+      "ses_token": 95,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 53,
+      "ses_token": 294,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 42,
+      "ses_token": 159,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 52,
+      "ses_token": 279,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 18,
+      "ses_token": 120,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 42,
+      "ses_token": 189,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 44,
+      "ses_token": 95,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 30,
+      "ses_token": 210,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 36,
+      "ses_token": 217,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 56,
+      "ses_token": 196,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 50,
+      "ses_token": 89,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 52,
+      "ses_token": 192,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 88,
+      "ses_token": 223,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 39,
+      "ses_token": 117,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 33,
+      "ses_token": 107,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 28,
+      "ses_token": 143,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 40,
+      "ses_token": 200,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 50,
+      "ses_token": 160,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 31,
+      "ses_token": 143,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-3.1-flash-tts-preview",
+      "giris_token": 43,
+      "ses_token": 208,
+      "not": ""
     }
   ],
   "_not_limit": "Kanal sahibi 28.11.2026: 250 TL'ye kadar yetki; 240 TL güvenlik payıyla durulur."

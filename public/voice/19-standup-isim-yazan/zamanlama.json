@@ -1,0 +1,557 @@
+[
+  {
+    "dosya": "voice/19-standup-isim-yazan/01-baris.mp3",
+    "kim": "baris",
+    "metin": "Ev arkadaşım yemeğimi yiyip duruyordu. Kural koydum: üstünde isim yazan şeye kimse dokunmaz. Kâğıdı dolaba yapıştırdım.",
+    "sure": 9.888,
+    "kelimeler": [
+      {
+        "kelime": "Ev",
+        "baslangic": 0.0,
+        "bitis": 0.256
+      },
+      {
+        "kelime": "arkadaşım",
+        "baslangic": 0.256,
+        "bitis": 1.108
+      },
+      {
+        "kelime": "yemeğimi",
+        "baslangic": 1.108,
+        "bitis": 1.875
+      },
+      {
+        "kelime": "yiyip",
+        "baslangic": 1.875,
+        "bitis": 2.387
+      },
+      {
+        "kelime": "duruyordu.",
+        "baslangic": 2.387,
+        "bitis": 3.239
+      },
+      {
+        "kelime": "Kural",
+        "baslangic": 3.239,
+        "bitis": 3.751
+      },
+      {
+        "kelime": "koydum:",
+        "baslangic": 3.751,
+        "bitis": 4.347
+      },
+      {
+        "kelime": "üstünde",
+        "baslangic": 4.347,
+        "bitis": 5.029
+      },
+      {
+        "kelime": "isim",
+        "baslangic": 5.029,
+        "bitis": 5.455
+      },
+      {
+        "kelime": "yazan",
+        "baslangic": 5.455,
+        "bitis": 5.967
+      },
+      {
+        "kelime": "şeye",
+        "baslangic": 5.967,
+        "bitis": 6.393
+      },
+      {
+        "kelime": "kimse",
+        "baslangic": 6.393,
+        "bitis": 6.905
+      },
+      {
+        "kelime": "dokunmaz.",
+        "baslangic": 6.905,
+        "bitis": 7.672
+      },
+      {
+        "kelime": "Kâğıdı",
+        "baslangic": 7.672,
+        "bitis": 8.268
+      },
+      {
+        "kelime": "dolaba",
+        "baslangic": 8.268,
+        "bitis": 8.865
+      },
+      {
+        "kelime": "yapıştırdım.",
+        "baslangic": 8.865,
+        "bitis": 9.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/02-baris-kadin.mp3",
+    "kim": "baris-kadin",
+    "metin": "Güzel kural. Çok mantıklı.",
+    "sure": 3.624,
+    "kelimeler": [
+      {
+        "kelime": "Güzel",
+        "baslangic": 0.0,
+        "bitis": 0.87
+      },
+      {
+        "kelime": "kural.",
+        "baslangic": 0.87,
+        "bitis": 1.74
+      },
+      {
+        "kelime": "Çok",
+        "baslangic": 1.74,
+        "bitis": 2.319
+      },
+      {
+        "kelime": "mantıklı.",
+        "baslangic": 2.319,
+        "bitis": 3.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/03-baris.mp3",
+    "kim": "baris",
+    "metin": "Ertesi gün dolabı açtım. Her şeyin üstünde bir isim. Onun adı. Yoğurt, domates, benim süt.",
+    "sure": 11.544,
+    "kelimeler": [
+      {
+        "kelime": "Ertesi",
+        "baslangic": 0.0,
+        "bitis": 0.951
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 0.951,
+        "bitis": 1.494
+      },
+      {
+        "kelime": "dolabı",
+        "baslangic": 1.494,
+        "bitis": 2.445
+      },
+      {
+        "kelime": "açtım.",
+        "baslangic": 2.445,
+        "bitis": 3.259
+      },
+      {
+        "kelime": "Her",
+        "baslangic": 3.259,
+        "bitis": 3.803
+      },
+      {
+        "kelime": "şeyin",
+        "baslangic": 3.803,
+        "bitis": 4.618
+      },
+      {
+        "kelime": "üstünde",
+        "baslangic": 4.618,
+        "bitis": 5.704
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 5.704,
+        "bitis": 6.247
+      },
+      {
+        "kelime": "isim.",
+        "baslangic": 6.247,
+        "bitis": 6.926
+      },
+      {
+        "kelime": "Onun",
+        "baslangic": 6.926,
+        "bitis": 7.605
+      },
+      {
+        "kelime": "adı.",
+        "baslangic": 7.605,
+        "bitis": 8.149
+      },
+      {
+        "kelime": "Yoğurt,",
+        "baslangic": 8.149,
+        "bitis": 9.099
+      },
+      {
+        "kelime": "domates,",
+        "baslangic": 9.099,
+        "bitis": 10.186
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 10.186,
+        "bitis": 11.001
+      },
+      {
+        "kelime": "süt.",
+        "baslangic": 11.001,
+        "bitis": 11.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/04-baris-kadin.mp3",
+    "kim": "baris-kadin",
+    "metin": "Kural ne diyor? İsim yazan şeye dokunulmaz. Bu süt benim.",
+    "sure": 6.144,
+    "kelimeler": [
+      {
+        "kelime": "Kural",
+        "baslangic": 0.0,
+        "bitis": 0.67
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.67,
+        "bitis": 1.005
+      },
+      {
+        "kelime": "diyor?",
+        "baslangic": 1.005,
+        "bitis": 1.676
+      },
+      {
+        "kelime": "İsim",
+        "baslangic": 1.676,
+        "bitis": 2.234
+      },
+      {
+        "kelime": "yazan",
+        "baslangic": 2.234,
+        "bitis": 2.904
+      },
+      {
+        "kelime": "şeye",
+        "baslangic": 2.904,
+        "bitis": 3.463
+      },
+      {
+        "kelime": "dokunulmaz.",
+        "baslangic": 3.463,
+        "bitis": 4.692
+      },
+      {
+        "kelime": "Bu",
+        "baslangic": 4.692,
+        "bitis": 5.027
+      },
+      {
+        "kelime": "süt",
+        "baslangic": 5.027,
+        "bitis": 5.474
+      },
+      {
+        "kelime": "benim.",
+        "baslangic": 5.474,
+        "bitis": 6.144
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/05-baris.mp3",
+    "kim": "baris",
+    "metin": "Benim sütüm. Ben aldım. Fişi duruyor. Üstünde senin ismin yazıyor ya, onu nasıl açıklarsın?",
+    "sure": 11.064,
+    "kelimeler": [
+      {
+        "kelime": "Benim",
+        "baslangic": 0.0,
+        "bitis": 0.763
+      },
+      {
+        "kelime": "sütüm.",
+        "baslangic": 0.763,
+        "bitis": 1.526
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 1.526,
+        "bitis": 2.035
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 2.035,
+        "bitis": 2.798
+      },
+      {
+        "kelime": "Fişi",
+        "baslangic": 2.798,
+        "bitis": 3.434
+      },
+      {
+        "kelime": "duruyor.",
+        "baslangic": 3.434,
+        "bitis": 4.451
+      },
+      {
+        "kelime": "Üstünde",
+        "baslangic": 4.451,
+        "bitis": 5.468
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 5.468,
+        "bitis": 6.231
+      },
+      {
+        "kelime": "ismin",
+        "baslangic": 6.231,
+        "bitis": 6.994
+      },
+      {
+        "kelime": "yazıyor",
+        "baslangic": 6.994,
+        "bitis": 8.012
+      },
+      {
+        "kelime": "ya,",
+        "baslangic": 8.012,
+        "bitis": 8.393
+      },
+      {
+        "kelime": "onu",
+        "baslangic": 8.393,
+        "bitis": 8.902
+      },
+      {
+        "kelime": "nasıl",
+        "baslangic": 8.902,
+        "bitis": 9.665
+      },
+      {
+        "kelime": "açıklarsın?",
+        "baslangic": 9.665,
+        "bitis": 11.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/06-baris-kadin.mp3",
+    "kim": "baris-kadin",
+    "metin": "Kuralı sen koydun.",
+    "sure": 4.656,
+    "kelimeler": [
+      {
+        "kelime": "Kuralı",
+        "baslangic": 0.0,
+        "bitis": 1.811
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.811,
+        "bitis": 2.845
+      },
+      {
+        "kelime": "koydun.",
+        "baslangic": 2.845,
+        "bitis": 4.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/07-baris-dolap.mp3",
+    "kim": "baris-dolap",
+    "metin": "Süt kimin? Ben de bilmiyorum, ben sadece soğuk tutuyorum.",
+    "sure": 8.664,
+    "kelimeler": [
+      {
+        "kelime": "Süt",
+        "baslangic": 0.0,
+        "bitis": 0.63
+      },
+      {
+        "kelime": "kimin?",
+        "baslangic": 0.63,
+        "bitis": 1.575
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 1.575,
+        "bitis": 2.205
+      },
+      {
+        "kelime": "de",
+        "baslangic": 2.205,
+        "bitis": 2.678
+      },
+      {
+        "kelime": "bilmiyorum,",
+        "baslangic": 2.678,
+        "bitis": 4.411
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 4.411,
+        "bitis": 5.041
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 5.041,
+        "bitis": 6.144
+      },
+      {
+        "kelime": "soğuk",
+        "baslangic": 6.144,
+        "bitis": 7.089
+      },
+      {
+        "kelime": "tutuyorum.",
+        "baslangic": 7.089,
+        "bitis": 8.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/08-baris.mp3",
+    "kim": "baris",
+    "metin": "Kural benim, [pause short] süt onun.",
+    "sure": 3.624,
+    "kelimeler": [
+      {
+        "kelime": "Kural",
+        "baslangic": 0.0,
+        "bitis": 1.035
+      },
+      {
+        "kelime": "benim,",
+        "baslangic": 1.035,
+        "bitis": 2.071
+      },
+      {
+        "kelime": "süt",
+        "baslangic": 2.071,
+        "bitis": 2.761
+      },
+      {
+        "kelime": "onun.",
+        "baslangic": 2.761,
+        "bitis": 3.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/09-baris.mp3",
+    "kim": "baris",
+    "metin": "Şimdi kahveyi sade içiyorum. Kahvenin üstünde de onun ismi var.",
+    "sure": 8.256,
+    "kelimeler": [
+      {
+        "kelime": "Şimdi",
+        "baslangic": 0.0,
+        "bitis": 0.799
+      },
+      {
+        "kelime": "kahveyi",
+        "baslangic": 0.799,
+        "bitis": 1.864
+      },
+      {
+        "kelime": "sade",
+        "baslangic": 1.864,
+        "bitis": 2.53
+      },
+      {
+        "kelime": "içiyorum.",
+        "baslangic": 2.53,
+        "bitis": 3.729
+      },
+      {
+        "kelime": "Kahvenin",
+        "baslangic": 3.729,
+        "bitis": 4.927
+      },
+      {
+        "kelime": "üstünde",
+        "baslangic": 4.927,
+        "bitis": 5.992
+      },
+      {
+        "kelime": "de",
+        "baslangic": 5.992,
+        "bitis": 6.392
+      },
+      {
+        "kelime": "onun",
+        "baslangic": 6.392,
+        "bitis": 7.058
+      },
+      {
+        "kelime": "ismi",
+        "baslangic": 7.058,
+        "bitis": 7.723
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 7.723,
+        "bitis": 8.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/19-standup-isim-yazan/10-baris.mp3",
+    "kim": "baris",
+    "metin": "Beğen, yorum yap, abone ol. Adımı yazdım, süt yine onun.",
+    "sure": 8.52,
+    "kelimeler": [
+      {
+        "kelime": "Beğen,",
+        "baslangic": 0.0,
+        "bitis": 0.983
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 0.983,
+        "bitis": 1.966
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.966,
+        "bitis": 2.622
+      },
+      {
+        "kelime": "abone",
+        "baslangic": 2.622,
+        "bitis": 3.605
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 3.605,
+        "bitis": 4.096
+      },
+      {
+        "kelime": "Adımı",
+        "baslangic": 4.096,
+        "bitis": 5.079
+      },
+      {
+        "kelime": "yazdım,",
+        "baslangic": 5.079,
+        "bitis": 6.226
+      },
+      {
+        "kelime": "süt",
+        "baslangic": 6.226,
+        "bitis": 6.882
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 6.882,
+        "bitis": 7.701
+      },
+      {
+        "kelime": "onun.",
+        "baslangic": 7.701,
+        "bitis": 8.52
+      }
+    ]
+  }
+]

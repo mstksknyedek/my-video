@@ -1,0 +1,57 @@
+[
+  {
+    "kim": "derya",
+    "metin": "Pazartesi spora başlıyorum dedim. Geçen pazartesi de demiştim. Neyse, bu sefer arabayla çıktım, kararlıyım, ulan sporcuyum ben.",
+    "stil": "Kendinden emin başla, 'geçen pazartesi de demiştim' hızlı ve kendini ele veren; son kısım şişinerek, kendine gülmeye yakın."
+  },
+  {
+    "kim": "derya-navigasyon",
+    "metin": "Hedefe iki yüz metre. Sağdan devam edin.",
+    "stil": "Düz, robotik, duygusuz kadın navigasyon sesi."
+  },
+  {
+    "kim": "derya",
+    "metin": "Tamam, sağdan. Ama sağda pastane var. Girmem. Sadece bakarım. Bakmak serbest, değil mi?",
+    "stil": "Kendini ikna ederek, her cümle daha az inandırıcı; sonda küçük bir kızgın soru."
+  },
+  {
+    "kim": "derya",
+    "metin": "Aç karnına spor olmazmış. Bir yerde duymuştum. Kimden? Önemli değil, duymuştum işte.",
+    "stil": "Bilgiç başla, 'Hangi yerde?' kendi kendine sorarak duraksa, sonra savuşturarak ve gülerek."
+  },
+  {
+    "kim": "derya-navigasyon",
+    "metin": "Yeniden hesaplanıyor.",
+    "stil": "Düz, robotik; hafif ağır."
+  },
+  {
+    "kim": "derya",
+    "metin": "Poğaçayı aldım, peynirli, sıcacık. Salonun önünde park ettim. Güzel gün, kuş sesleri, tek bir poğaça. Hımm.",
+    "stil": "Keyiften eriyerek, fısıltıya yakın; 'Hımm' ağzı dolu, mutlu."
+  },
+  {
+    "kim": "derya",
+    "metin": "Üçüncü poğaçada haritayı açtım, hesap yaptım. Sakin kafayla, çok bilimsel.",
+    "stil": "Ciddi bilim insanı taklidi, burnundan konuşur gibi; 'çok bilimsel' kendine güvenen."
+  },
+  {
+    "kim": "derya-navigasyon",
+    "metin": "Hedefe vardınız.",
+    "stil": "Düz, robotik, tamamlanmış gibi."
+  },
+  {
+    "kim": "derya",
+    "metin": "Spor salonu, [pause short] pastanenin yol üstüymüş.",
+    "stil": "Sonuca varmış ciddi bir ses; duraklamada gülüş sızar; ikinci yarı zafer ilan eder gibi, 'yol üstüymüş' vurgulu."
+  },
+  {
+    "kim": "derya",
+    "metin": "Poğaça güzeldi. Yarın pazartesi. Yine.",
+    "stil": "Mutlu ve pişmanlıksız, omuz silkerek; 'Yine' kısa ve umursamaz."
+  },
+  {
+    "kim": "derya",
+    "metin": "Beğen, yorum yap, abone ol. Siz hemen, ben pazartesi.",
+    "stil": "Kameraya dönük, muzip göz kırparak."
+  }
+]

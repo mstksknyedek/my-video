@@ -1,0 +1,57 @@
+[
+  {
+    "kim": "baris",
+    "metin": "Geçen hafta yeğenim bana sesli mesaj attı. Yedi yaşında. Nefes almadan konuşuyor, noktası virgülü yok.",
+    "stil": "Düz, kuru bir şikâyet; 'noktası virgülü yok' omuz silkerek."
+  },
+  {
+    "kim": "baris-cocuk",
+    "metin": "Dayı hemen gel babam eline bir şey yaptı annem bağırdı her yer kırmızı kırmızı...",
+    "stil": "Yedi yaşında bir çocuk, nefessiz, telaşlı ve çok hızlı; noktalama yok; sonunda nefesi biter."
+  },
+  {
+    "kim": "baris",
+    "metin": "Dinlemeyi kestim. Ceket yok, anahtar yok, terlik var. Dört kat merdiveni on saniyede indim.",
+    "stil": "Yüz sabit ama hızlı, kuru; 'terlik var' ciddi; sonda hafif gurur."
+  },
+  {
+    "kim": "baris",
+    "metin": "Her kırmızı ışığa bip, bip, bip dedim. Koşarak yirmi dakikada vardım. Normalde kırk beş.",
+    "stil": "Düz anlatım; 'bip, bip, bip' kelimelerini söylenmemiş bir küfürün yerine geçiyormuş gibi, dişlerini sıkarak sertçe söyle (ayrıca bip efekti bindirilmeyecek); son cümle gururlu ve kuru."
+  },
+  {
+    "kim": "baris",
+    "metin": "Kapıyı yumrukladım. Ablam açtı, elinde kaşık.",
+    "stil": "Gerilimli, alçak; 'elinde kaşık' şaşkın ve kuru."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Ne bu hal, Barış? Neden geldin?",
+    "stil": "Şaşkın ama sakin, kadın abla sesi; mutfaktan seslenir gibi."
+  },
+  {
+    "kim": "baris",
+    "metin": "Eline bir şey olmuş... kan... bağırma...",
+    "stil": "Nefes nefese, kuru ve parçalı; ciddiyetle."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Soğan doğradık, kırmızı biber de vardı. Mesajın sonunu dinlemedin mi?",
+    "stil": "Gülmemeye çalışan, hafif dalga geçen, tatlı ablalık."
+  },
+  {
+    "kim": "baris",
+    "metin": "Mesajın başı ölüm kalım, [pause short] sonu soğan.",
+    "stil": "Tamamen düz yüz, hiç duygu yok; duraklamada derin bir iç çekiş; 'sonu soğan' çok kısa, omuz silkerek."
+  },
+  {
+    "kim": "baris",
+    "metin": "Tek terlikle girdim içeri. Soğan ağlattı, terlik güldürdü.",
+    "stil": "Bitkin ve kuru, omuz silkerek."
+  },
+  {
+    "kim": "baris",
+    "metin": "Beğen, yorum yap, abone ol. Sesli mesajların sonunu da dinleyin.",
+    "stil": "Kameraya dönüp deadpan, öğüt verir gibi; son kelimeyi omuz silkerek."
+  }
+]
