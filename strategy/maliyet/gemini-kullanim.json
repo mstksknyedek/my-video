@@ -1,6 +1,6 @@
 {
   "_aciklama": "Gemini seslendirme harcama defteri. scripts/gemini_tts.py her çağrıda buraya yazar. Tahmin, Google'ın liste fiyatından hesaplanır; gerçek fatura Google'ın sayfasındadır.",
-  "limit_tl": 200,
+  "limit_tl": 240,
   "kur_tl_usd": 50,
   "fiyat_usd_milyon_token": {
     "gemini-2.5-flash-preview-tts": {
@@ -193,5 +193,6 @@
       "ses_token": 65,
       "not": ""
     }
-  ]
+  ],
+  "_not_limit": "Kanal sahibi 28.11.2026: 250 TL'ye kadar yetki; 240 TL güvenlik payıyla durulur."
 }
