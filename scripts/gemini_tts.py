@@ -15,6 +15,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -34,10 +35,18 @@ def synth(text, stil, voice):
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
     req = urllib.request.Request(URL, data=json.dumps(body).encode(),
                                  headers={"Content-Type": "application/json", "x-goog-api-key": "placeholder"})
-    try:
-        r = json.load(urllib.request.urlopen(req, timeout=120))
-    except urllib.error.HTTPError as e:
-        sys.exit(f"Gemini TTS error {e.code}: {e.read()[:300].decode('utf8', 'ignore')}")
+    # the free tier allows only a few requests per minute: wait and retry on 429
+    for deneme in range(8):
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=120))
+            break
+        except urllib.error.HTTPError as e:
+            govde = e.read()[:300].decode("utf8", "ignore")
+            if e.code == 429 and deneme < 7:
+                print(f"  rate limit, waiting 30 s (try {deneme + 1}/8)", flush=True)
+                time.sleep(30)
+                continue
+            sys.exit(f"Gemini TTS error {e.code}: {govde}")
     return base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])  # 24 kHz mono PCM s16le
 
 

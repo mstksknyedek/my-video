@@ -1,0 +1,398 @@
+[
+  {
+    "dosya": "voice/08-gemini-deneme/01-derya.mp3",
+    "kim": "derya",
+    "metin": "Poşetleri hep biriktiririm, bir gün lazım olur diye.",
+    "sure": 3.864,
+    "kelimeler": [
+      {
+        "kelime": "Poşetleri",
+        "baslangic": 0.0,
+        "bitis": 0.758
+      },
+      {
+        "kelime": "hep",
+        "baslangic": 0.758,
+        "bitis": 1.061
+      },
+      {
+        "kelime": "biriktiririm,",
+        "baslangic": 1.061,
+        "bitis": 2.046
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 2.046,
+        "bitis": 2.349
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 2.349,
+        "bitis": 2.652
+      },
+      {
+        "kelime": "lazım",
+        "baslangic": 2.652,
+        "bitis": 3.106
+      },
+      {
+        "kelime": "olur",
+        "baslangic": 3.106,
+        "bitis": 3.485
+      },
+      {
+        "kelime": "diye.",
+        "baslangic": 3.485,
+        "bitis": 3.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-gemini-deneme/02-derya.mp3",
+    "kim": "derya",
+    "metin": "O gün bugün geldi.",
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.224
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 0.224,
+        "bitis": 0.672
+      },
+      {
+        "kelime": "bugün",
+        "baslangic": 0.672,
+        "bitis": 1.344
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 1.344,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-gemini-deneme/03-derya.mp3",
+    "kim": "derya",
+    "metin": "Bütün poşetleri toplayıp tek yere koyacağım, düzenli insan olacağım. Tek eksik, onları koyacak poşet.",
+    "sure": 8.736,
+    "kelimeler": [
+      {
+        "kelime": "Bütün",
+        "baslangic": 0.0,
+        "bitis": 0.535
+      },
+      {
+        "kelime": "poşetleri",
+        "baslangic": 0.535,
+        "bitis": 1.426
+      },
+      {
+        "kelime": "toplayıp",
+        "baslangic": 1.426,
+        "bitis": 2.229
+      },
+      {
+        "kelime": "tek",
+        "baslangic": 2.229,
+        "bitis": 2.585
+      },
+      {
+        "kelime": "yere",
+        "baslangic": 2.585,
+        "bitis": 3.031
+      },
+      {
+        "kelime": "koyacağım,",
+        "baslangic": 3.031,
+        "bitis": 3.922
+      },
+      {
+        "kelime": "düzenli",
+        "baslangic": 3.922,
+        "bitis": 4.635
+      },
+      {
+        "kelime": "insan",
+        "baslangic": 4.635,
+        "bitis": 5.17
+      },
+      {
+        "kelime": "olacağım.",
+        "baslangic": 5.17,
+        "bitis": 5.973
+      },
+      {
+        "kelime": "Tek",
+        "baslangic": 5.973,
+        "bitis": 6.329
+      },
+      {
+        "kelime": "eksik,",
+        "baslangic": 6.329,
+        "bitis": 6.864
+      },
+      {
+        "kelime": "onları",
+        "baslangic": 6.864,
+        "bitis": 7.488
+      },
+      {
+        "kelime": "koyacak",
+        "baslangic": 7.488,
+        "bitis": 8.201
+      },
+      {
+        "kelime": "poşet.",
+        "baslangic": 8.201,
+        "bitis": 8.736
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-gemini-deneme/04-derya.mp3",
+    "kim": "derya",
+    "metin": "Lan, ben bu evde ne kadar poşet biriktirmişim! Çekmeceyi açtım, balkona baktım, dolabın üstüne çıktım. Yarım saat aradım.",
+    "sure": 9.216,
+    "kelimeler": [
+      {
+        "kelime": "Lan,",
+        "baslangic": 0.0,
+        "bitis": 0.318
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.318,
+        "bitis": 0.636
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.636,
+        "bitis": 0.874
+      },
+      {
+        "kelime": "evde",
+        "baslangic": 0.874,
+        "bitis": 1.271
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.271,
+        "bitis": 1.51
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 1.51,
+        "bitis": 1.986
+      },
+      {
+        "kelime": "poşet",
+        "baslangic": 1.986,
+        "bitis": 2.463
+      },
+      {
+        "kelime": "biriktirmişim!",
+        "baslangic": 2.463,
+        "bitis": 3.575
+      },
+      {
+        "kelime": "Çekmeceyi",
+        "baslangic": 3.575,
+        "bitis": 4.37
+      },
+      {
+        "kelime": "açtım,",
+        "baslangic": 4.37,
+        "bitis": 4.846
+      },
+      {
+        "kelime": "balkona",
+        "baslangic": 4.846,
+        "bitis": 5.482
+      },
+      {
+        "kelime": "baktım,",
+        "baslangic": 5.482,
+        "bitis": 6.038
+      },
+      {
+        "kelime": "dolabın",
+        "baslangic": 6.038,
+        "bitis": 6.674
+      },
+      {
+        "kelime": "üstüne",
+        "baslangic": 6.674,
+        "bitis": 7.23
+      },
+      {
+        "kelime": "çıktım.",
+        "baslangic": 7.23,
+        "bitis": 7.786
+      },
+      {
+        "kelime": "Yarım",
+        "baslangic": 7.786,
+        "bitis": 8.263
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 8.263,
+        "bitis": 8.66
+      },
+      {
+        "kelime": "aradım.",
+        "baslangic": 8.66,
+        "bitis": 9.216
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-gemini-deneme/05-derya.mp3",
+    "kim": "derya",
+    "metin": "Poşet için poşet aradım. ... Hepsi poşetin içindeydi.",
+    "sure": 5.856,
+    "kelimeler": [
+      {
+        "kelime": "Poşet",
+        "baslangic": 0.0,
+        "bitis": 0.717
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.717,
+        "bitis": 1.315
+      },
+      {
+        "kelime": "poşet",
+        "baslangic": 1.315,
+        "bitis": 2.032
+      },
+      {
+        "kelime": "aradım.",
+        "baslangic": 2.032,
+        "bitis": 2.868
+      },
+      {
+        "kelime": "...",
+        "baslangic": 2.868,
+        "bitis": 2.988
+      },
+      {
+        "kelime": "Hepsi",
+        "baslangic": 2.988,
+        "bitis": 3.705
+      },
+      {
+        "kelime": "poşetin",
+        "baslangic": 3.705,
+        "bitis": 4.661
+      },
+      {
+        "kelime": "içindeydi.",
+        "baslangic": 4.661,
+        "bitis": 5.856
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-gemini-deneme/06-derya.mp3",
+    "kim": "derya",
+    "metin": "Bir poşet açtım, içinden poşet çıktı.",
+    "sure": 4.584,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.509
+      },
+      {
+        "kelime": "poşet",
+        "baslangic": 0.509,
+        "bitis": 1.273
+      },
+      {
+        "kelime": "açtım,",
+        "baslangic": 1.273,
+        "bitis": 2.037
+      },
+      {
+        "kelime": "içinden",
+        "baslangic": 2.037,
+        "bitis": 3.056
+      },
+      {
+        "kelime": "poşet",
+        "baslangic": 3.056,
+        "bitis": 3.82
+      },
+      {
+        "kelime": "çıktı.",
+        "baslangic": 3.82,
+        "bitis": 4.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-gemini-deneme/07-derya.mp3",
+    "kim": "derya",
+    "metin": "Beğen, yorum yap, abone ol. ... Bir gün lazım olur.",
+    "sure": 5.304,
+    "kelimeler": [
+      {
+        "kelime": "Beğen,",
+        "baslangic": 0.0,
+        "bitis": 0.707
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 0.707,
+        "bitis": 1.414
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.414,
+        "bitis": 1.886
+      },
+      {
+        "kelime": "abone",
+        "baslangic": 1.886,
+        "bitis": 2.593
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 2.593,
+        "bitis": 2.947
+      },
+      {
+        "kelime": "...",
+        "baslangic": 2.947,
+        "bitis": 3.065
+      },
+      {
+        "kelime": "Bir",
+        "baslangic": 3.065,
+        "bitis": 3.536
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 3.536,
+        "bitis": 4.007
+      },
+      {
+        "kelime": "lazım",
+        "baslangic": 4.007,
+        "bitis": 4.715
+      },
+      {
+        "kelime": "olur.",
+        "baslangic": 4.715,
+        "bitis": 5.304
+      }
+    ]
+  }
+]
