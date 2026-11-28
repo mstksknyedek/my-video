@@ -10,5 +10,13 @@
   "kazim": "tr-TR-Chirp3-HD-Puck",
   "hamdi-bey": "tr-TR-Chirp3-HD-Charon",
   "anlatici": "tr-TR-Chirp3-HD-Orus",
-  "anne": "tr-TR-Chirp3-HD-Leda"
+  "anne": "tr-TR-Chirp3-HD-Leda",
+  "derya": {
+    "ses": "tr-TR-Chirp3-HD-Laomedeia",
+    "_not": "Kanal sahibi 28.11.2026'da Laomedeia ve Aoede'yi beğendi; Laomedeia geçici seçim, Aoede yedek (tr-TR-Chirp3-HD-Aoede)."
+  },
+  "baris": {
+    "ses": "tr-TR-Chirp3-HD-Schedar",
+    "_not": "Kanal sahibi 28.11.2026'da seçti."
+  }
 }
