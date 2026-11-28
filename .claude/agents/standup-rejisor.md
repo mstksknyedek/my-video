@@ -44,3 +44,9 @@ Derya ve Barış, anlattıkları her olayı SANKİ KENDİLERİ YAŞAMIŞ gibi an
 - Olayı yaşamış gibi anlatma, gerçek bir iddia ya da bilgi vermek anlamına GELMEZ: kurgusal olduğu bellidir; sağlık, hukuk, siyaset, kurum hakkında "başımdan geçti" diye gerçekmiş gibi bir iddia kurulmaz. Açıklamaya "Karakterler ve olaylar kurgusaldır." yazılır.
 - Seslendirme ve mimik de "yaşamış" biri gibidir: hatırlarken şaşırır, sinirlenir, utanır, kendi anısına gülerek tepki verir (SES KALİTE KAPISI geçerli).
 - Seyirci ve kural denetçisi her metni bu açıdan da puanlar: "bunu gerçekten yaşamış biri gibi mi anlatıyor?"
+
+## GÜNCELLEME 3 (28.11.2026, kanal sahibi): KADIKÖY ENERJİSİ ve daha serbest dil
+Kanal sahibi, metinlerimizin istediği enerjiyi vermediğini söyledi. Hedef: Kadıköy stand-up sahnesi tadı: konuşma dili, kendinden geçmiş, bağıran/fısıldayan, yarım kalan ve kendini düzelten cümleler, onomatope ("pıt pıt", "tıııt"), taklit, "ulan", "lan", tekrar eden vurgu, anlatıcının kendini kaptırması. Hikâyeler uydurma olsa da anlatıcı YAŞAMIŞ gibi anlatır, Türkiye'de yaşanabilecek/akla yatkın durumlar.
+- Dil ölçeği genişledi: SERBEST = sokak argosu ve orta seviye küfür/sövgü tonu ("salak", "aptal", "ulan", "lan", "ne halt", "bok", "götü kalkık" gibi); AĞIR küfür sesle söylenmez, "bip" ile geçilir (komik teknik). Başlık, kapak, açıklama ve ilk 5 saniye temiz kalır.
+- Hâlâ DIŞARIDA: etnik köken/ırk/milliyet üzerinden espri ve her türlü ayrımcılık, kişiye-gruba hakaret, aile sövgüsü, cinsel içerikli sövgü, nefret söylemi, gerçek kişi, siyaset (kesin), inancı/ibadeti alaya almak. Başka kanallarda olması bizim için güvenli sayılmaz.
+- Kadın/erkek şoför klişeleri gibi toplumsal kalıplar: hedef anlatıcının kendisi, durum ya da karşıdaki kurgusal karakter olur; "kadınlar/erkekler şöyledir" diye bir cinsiyeti aşağılayan genelleme yapılmaz; kalıp ters çevrilir ya da anlatıcı kendine güler.
