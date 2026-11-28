@@ -60,10 +60,10 @@ export const Video14StandupSaksiyaGunaydin: React.FC = () => {
 
       <Track name="Ekran yazıları">
         <Sequence name="Punchline 1" from={1377} durationInFrames={184}>
-          <PunchlineYazisi satir="MAKİNEDEN ÖZÜR DİLEYEN BEN," ust={1045} />
+          <PunchlineYazisi satir="MAKİNEDEN ÖZÜR DİLEYEN BEN," ust={1010} />
         </Sequence>
         <Sequence name="Punchline 2" from={1433} durationInFrames={128}>
-          <PunchlineYazisi satir="SAKSIYA GÜNAYDIN DEMEYE Mİ UTANACAĞIM?" ust={1251} />
+          <PunchlineYazisi satir="SAKSIYA GÜNAYDIN DEMEYE Mİ UTANACAĞIM?" ust={1210} />
         </Sequence>
       </Track>
 

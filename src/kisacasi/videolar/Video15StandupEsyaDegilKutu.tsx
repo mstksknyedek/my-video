@@ -59,10 +59,10 @@ export const Video15StandupEsyaDegilKutu: React.FC = () => {
 
       <Track name="Ekran yazıları">
         <Sequence name="Punchline 1" from={1238} durationInFrames={152}>
-          <PunchlineYazisi satir="EŞYAYI AZALTTIM," ust={1090} />
+          <PunchlineYazisi satir="EŞYAYI AZALTTIM," ust={1098} />
         </Sequence>
         <Sequence name="Punchline 2" from={1270} durationInFrames={120}>
-          <PunchlineYazisi satir="KUTUYU ÇOĞALTTIM." ust={1208} />
+          <PunchlineYazisi satir="KUTUYU ÇOĞALTTIM." ust={1210} />
         </Sequence>
       </Track>
 

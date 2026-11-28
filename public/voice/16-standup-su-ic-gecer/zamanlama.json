@@ -3,57 +3,57 @@
     "dosya": "voice/16-standup-su-ic-gecer/01-derya.mp3",
     "kim": "derya",
     "metin": "Masa komşum olan abla her derde aynı ilacı veriyor: su.",
-    "sure": 7.056,
+    "sure": 5.64,
     "kelimeler": [
       {
         "kelime": "Masa",
         "baslangic": 0.0,
-        "bitis": 0.653
+        "bitis": 0.522
       },
       {
         "kelime": "komşum",
-        "baslangic": 0.653,
-        "bitis": 1.568
+        "baslangic": 0.522,
+        "bitis": 1.253
       },
       {
         "kelime": "olan",
-        "baslangic": 1.568,
-        "bitis": 2.221
+        "baslangic": 1.253,
+        "bitis": 1.776
       },
       {
         "kelime": "abla",
-        "baslangic": 2.221,
-        "bitis": 2.875
+        "baslangic": 1.776,
+        "bitis": 2.298
       },
       {
         "kelime": "her",
-        "baslangic": 2.875,
-        "bitis": 3.397
+        "baslangic": 2.298,
+        "bitis": 2.716
       },
       {
         "kelime": "derde",
-        "baslangic": 3.397,
-        "bitis": 4.181
+        "baslangic": 2.716,
+        "bitis": 3.342
       },
       {
         "kelime": "aynı",
-        "baslangic": 4.181,
-        "bitis": 4.835
+        "baslangic": 3.342,
+        "bitis": 3.864
       },
       {
         "kelime": "ilacı",
-        "baslangic": 4.835,
-        "bitis": 5.619
+        "baslangic": 3.864,
+        "bitis": 4.491
       },
       {
         "kelime": "veriyor:",
-        "baslangic": 5.619,
-        "bitis": 6.664
+        "baslangic": 4.491,
+        "bitis": 5.327
       },
       {
         "kelime": "su.",
-        "baslangic": 6.664,
-        "bitis": 7.056
+        "baslangic": 5.327,
+        "bitis": 5.64
       }
     ]
   },
@@ -61,17 +61,17 @@
     "dosya": "voice/16-standup-su-ic-gecer/02-derya.mp3",
     "kim": "derya",
     "metin": "Başım ağrıyor.",
-    "sure": 1.992,
+    "sure": 1.752,
     "kelimeler": [
       {
         "kelime": "Başım",
         "baslangic": 0.0,
-        "bitis": 0.854
+        "bitis": 0.751
       },
       {
         "kelime": "ağrıyor.",
-        "baslangic": 0.854,
-        "bitis": 1.992
+        "baslangic": 0.751,
+        "bitis": 1.752
       }
     ]
   },
@@ -79,22 +79,22 @@
     "dosya": "voice/16-standup-su-ic-gecer/03-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Su iç, geçer.",
-    "sure": 11.472,
+    "sure": 9.648,
     "kelimeler": [
       {
         "kelime": "Su",
         "baslangic": 0.0,
-        "bitis": 2.868
+        "bitis": 2.412
       },
       {
         "kelime": "iç,",
-        "baslangic": 2.868,
-        "bitis": 5.736
+        "baslangic": 2.412,
+        "bitis": 4.824
       },
       {
         "kelime": "geçer.",
-        "baslangic": 5.736,
-        "bitis": 11.472
+        "baslangic": 4.824,
+        "bitis": 9.648
       }
     ]
   },
@@ -102,17 +102,17 @@
     "dosya": "voice/16-standup-su-ic-gecer/04-derya.mp3",
     "kim": "derya",
     "metin": "Moralim bozuk.",
-    "sure": 2.424,
+    "sure": 2.112,
     "kelimeler": [
       {
         "kelime": "Moralim",
         "baslangic": 0.0,
-        "bitis": 1.385
+        "bitis": 1.207
       },
       {
         "kelime": "bozuk.",
-        "baslangic": 1.385,
-        "bitis": 2.424
+        "baslangic": 1.207,
+        "bitis": 2.112
       }
     ]
   },
@@ -120,22 +120,22 @@
     "dosya": "voice/16-standup-su-ic-gecer/05-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Su iç, geçer.",
-    "sure": 3.0,
+    "sure": 2.712,
     "kelimeler": [
       {
         "kelime": "Su",
         "baslangic": 0.0,
-        "bitis": 0.75
+        "bitis": 0.678
       },
       {
         "kelime": "iç,",
-        "baslangic": 0.75,
-        "bitis": 1.5
+        "baslangic": 0.678,
+        "bitis": 1.356
       },
       {
         "kelime": "geçer.",
-        "baslangic": 1.5,
-        "bitis": 3.0
+        "baslangic": 1.356,
+        "bitis": 2.712
       }
     ]
   },
@@ -143,57 +143,57 @@
     "dosya": "voice/16-standup-su-ic-gecer/06-derya.mp3",
     "kim": "derya",
     "metin": "Ben günde altı kahve içerim; suyla yıllardır küsüz, kahveyle evliyiz.",
-    "sure": 8.04,
+    "sure": 6.456,
     "kelimeler": [
       {
         "kelime": "Ben",
         "baslangic": 0.0,
-        "bitis": 0.48
+        "bitis": 0.385
       },
       {
         "kelime": "günde",
-        "baslangic": 0.48,
-        "bitis": 1.2
+        "baslangic": 0.385,
+        "bitis": 0.964
       },
       {
         "kelime": "altı",
-        "baslangic": 1.2,
-        "bitis": 1.8
+        "baslangic": 0.964,
+        "bitis": 1.445
       },
       {
         "kelime": "kahve",
-        "baslangic": 1.8,
-        "bitis": 2.52
+        "baslangic": 1.445,
+        "bitis": 2.024
       },
       {
         "kelime": "içerim;",
-        "baslangic": 2.52,
-        "bitis": 3.36
+        "baslangic": 2.024,
+        "bitis": 2.698
       },
       {
         "kelime": "suyla",
-        "baslangic": 3.36,
-        "bitis": 4.08
+        "baslangic": 2.698,
+        "bitis": 3.276
       },
       {
         "kelime": "yıllardır",
-        "baslangic": 4.08,
-        "bitis": 5.28
+        "baslangic": 3.276,
+        "bitis": 4.24
       },
       {
         "kelime": "küsüz,",
-        "baslangic": 5.28,
-        "bitis": 6.0
+        "baslangic": 4.24,
+        "bitis": 4.818
       },
       {
         "kelime": "kahveyle",
-        "baslangic": 6.0,
-        "bitis": 7.08
+        "baslangic": 4.818,
+        "bitis": 5.685
       },
       {
         "kelime": "evliyiz.",
-        "baslangic": 7.08,
-        "bitis": 8.04
+        "baslangic": 5.685,
+        "bitis": 6.456
       }
     ]
   },
@@ -201,62 +201,62 @@
     "dosya": "voice/16-standup-su-ic-gecer/07-derya.mp3",
     "kim": "derya",
     "metin": "Dün şişe getirdi, kahretsin, üstünde saat yazıyor: onda yarısı, ikide bitmiş.",
-    "sure": 8.736,
+    "sure": 6.84,
     "kelimeler": [
       {
         "kelime": "Dün",
         "baslangic": 0.0,
-        "bitis": 0.479
+        "bitis": 0.375
       },
       {
         "kelime": "şişe",
-        "baslangic": 0.479,
-        "bitis": 1.077
+        "baslangic": 0.375,
+        "bitis": 0.843
       },
       {
         "kelime": "getirdi,",
-        "baslangic": 1.077,
-        "bitis": 2.034
+        "baslangic": 0.843,
+        "bitis": 1.593
       },
       {
         "kelime": "kahretsin,",
-        "baslangic": 2.034,
-        "bitis": 3.231
+        "baslangic": 1.593,
+        "bitis": 2.53
       },
       {
         "kelime": "üstünde",
-        "baslangic": 3.231,
-        "bitis": 4.188
+        "baslangic": 2.53,
+        "bitis": 3.279
       },
       {
         "kelime": "saat",
-        "baslangic": 4.188,
-        "bitis": 4.787
+        "baslangic": 3.279,
+        "bitis": 3.748
       },
       {
         "kelime": "yazıyor:",
-        "baslangic": 4.787,
-        "bitis": 5.744
+        "baslangic": 3.748,
+        "bitis": 4.498
       },
       {
         "kelime": "onda",
-        "baslangic": 5.744,
-        "bitis": 6.343
+        "baslangic": 4.498,
+        "bitis": 4.966
       },
       {
         "kelime": "yarısı,",
-        "baslangic": 6.343,
-        "bitis": 7.18
+        "baslangic": 4.966,
+        "bitis": 5.622
       },
       {
         "kelime": "ikide",
-        "baslangic": 7.18,
-        "bitis": 7.898
+        "baslangic": 5.622,
+        "bitis": 6.184
       },
       {
         "kelime": "bitmiş.",
-        "baslangic": 7.898,
-        "bitis": 8.736
+        "baslangic": 6.184,
+        "bitis": 6.84
       }
     ]
   },
@@ -264,27 +264,27 @@
     "dosya": "voice/16-standup-su-ic-gecer/08-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Uygulama diyor ki, susamışsın.",
-    "sure": 3.144,
+    "sure": 2.736,
     "kelimeler": [
       {
         "kelime": "Uygulama",
         "baslangic": 0.0,
-        "bitis": 0.976
+        "bitis": 0.849
       },
       {
         "kelime": "diyor",
-        "baslangic": 0.976,
-        "bitis": 1.626
+        "baslangic": 0.849,
+        "bitis": 1.415
       },
       {
         "kelime": "ki,",
-        "baslangic": 1.626,
-        "bitis": 1.951
+        "baslangic": 1.415,
+        "bitis": 1.698
       },
       {
         "kelime": "susamışsın.",
-        "baslangic": 1.951,
-        "bitis": 3.144
+        "baslangic": 1.698,
+        "bitis": 2.736
       }
     ]
   },
@@ -292,32 +292,32 @@
     "dosya": "voice/16-standup-su-ic-gecer/09-derya.mp3",
     "kim": "derya",
     "metin": "Ben susamamışım ama telefon susamış.",
-    "sure": 5.904,
+    "sure": 4.608,
     "kelimeler": [
       {
         "kelime": "Ben",
         "baslangic": 0.0,
-        "bitis": 0.656
+        "bitis": 0.512
       },
       {
         "kelime": "susamamışım",
-        "baslangic": 0.656,
-        "bitis": 2.624
+        "baslangic": 0.512,
+        "bitis": 2.048
       },
       {
         "kelime": "ama",
-        "baslangic": 2.624,
-        "bitis": 3.28
+        "baslangic": 2.048,
+        "bitis": 2.56
       },
       {
         "kelime": "telefon",
-        "baslangic": 3.28,
-        "bitis": 4.592
+        "baslangic": 2.56,
+        "bitis": 3.584
       },
       {
         "kelime": "susamış.",
-        "baslangic": 4.592,
-        "bitis": 5.904
+        "baslangic": 3.584,
+        "bitis": 4.608
       }
     ]
   },
@@ -325,57 +325,57 @@
     "dosya": "voice/16-standup-su-ic-gecer/10-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Su iç, geçer. Hadi şimdi bir şişe bitir de gör.",
-    "sure": 5.76,
+    "sure": 5.016,
     "kelimeler": [
       {
         "kelime": "Su",
         "baslangic": 0.0,
-        "bitis": 0.384
+        "bitis": 0.334
       },
       {
         "kelime": "iç,",
-        "baslangic": 0.384,
-        "bitis": 0.768
+        "baslangic": 0.334,
+        "bitis": 0.669
       },
       {
         "kelime": "geçer.",
-        "baslangic": 0.768,
-        "bitis": 1.536
+        "baslangic": 0.669,
+        "bitis": 1.338
       },
       {
         "kelime": "Hadi",
-        "baslangic": 1.536,
-        "bitis": 2.176
+        "baslangic": 1.338,
+        "bitis": 1.895
       },
       {
         "kelime": "şimdi",
-        "baslangic": 2.176,
-        "bitis": 2.944
+        "baslangic": 1.895,
+        "bitis": 2.564
       },
       {
         "kelime": "bir",
-        "baslangic": 2.944,
-        "bitis": 3.456
+        "baslangic": 2.564,
+        "bitis": 3.01
       },
       {
         "kelime": "şişe",
-        "baslangic": 3.456,
-        "bitis": 4.096
+        "baslangic": 3.01,
+        "bitis": 3.567
       },
       {
         "kelime": "bitir",
-        "baslangic": 4.096,
-        "bitis": 4.864
+        "baslangic": 3.567,
+        "bitis": 4.236
       },
       {
         "kelime": "de",
-        "baslangic": 4.864,
-        "bitis": 5.248
+        "baslangic": 4.236,
+        "bitis": 4.57
       },
       {
         "kelime": "gör.",
-        "baslangic": 5.248,
-        "bitis": 5.76
+        "baslangic": 4.57,
+        "bitis": 5.016
       }
     ]
   },
@@ -383,87 +383,87 @@
     "dosya": "voice/16-standup-su-ic-gecer/11-derya.mp3",
     "kim": "derya",
     "metin": "Abla, ben yanlış kişiye mail atınca suçu bir gezegene atarım. Bir gezegenin benim mailimle uğraştığına inanıyorum.",
-    "sure": 13.416,
+    "sure": 10.728,
     "kelimeler": [
       {
         "kelime": "Abla,",
         "baslangic": 0.0,
-        "bitis": 0.599
+        "bitis": 0.479
       },
       {
         "kelime": "ben",
-        "baslangic": 0.599,
-        "bitis": 1.078
+        "baslangic": 0.479,
+        "bitis": 0.862
       },
       {
         "kelime": "yanlış",
-        "baslangic": 1.078,
-        "bitis": 1.917
+        "baslangic": 0.862,
+        "bitis": 1.533
       },
       {
         "kelime": "kişiye",
-        "baslangic": 1.917,
-        "bitis": 2.755
+        "baslangic": 1.533,
+        "bitis": 2.203
       },
       {
         "kelime": "mail",
-        "baslangic": 2.755,
-        "bitis": 3.354
+        "baslangic": 2.203,
+        "bitis": 2.682
       },
       {
         "kelime": "atınca",
-        "baslangic": 3.354,
-        "bitis": 4.192
+        "baslangic": 2.682,
+        "bitis": 3.353
       },
       {
         "kelime": "suçu",
-        "baslangic": 4.192,
-        "bitis": 4.791
+        "baslangic": 3.353,
+        "bitis": 3.831
       },
       {
         "kelime": "bir",
-        "baslangic": 4.791,
-        "bitis": 5.271
+        "baslangic": 3.831,
+        "bitis": 4.215
       },
       {
         "kelime": "gezegene",
-        "baslangic": 5.271,
-        "bitis": 6.349
+        "baslangic": 4.215,
+        "bitis": 5.077
       },
       {
         "kelime": "atarım.",
-        "baslangic": 6.349,
-        "bitis": 7.187
+        "baslangic": 5.077,
+        "bitis": 5.747
       },
       {
         "kelime": "Bir",
-        "baslangic": 7.187,
-        "bitis": 7.666
+        "baslangic": 5.747,
+        "bitis": 6.13
       },
       {
         "kelime": "gezegenin",
-        "baslangic": 7.666,
-        "bitis": 8.864
+        "baslangic": 6.13,
+        "bitis": 7.088
       },
       {
         "kelime": "benim",
-        "baslangic": 8.864,
-        "bitis": 9.583
+        "baslangic": 7.088,
+        "bitis": 7.663
       },
       {
         "kelime": "mailimle",
-        "baslangic": 9.583,
-        "bitis": 10.661
+        "baslangic": 7.663,
+        "bitis": 8.525
       },
       {
         "kelime": "uğraştığına",
-        "baslangic": 10.661,
-        "bitis": 12.098
+        "baslangic": 8.525,
+        "bitis": 9.674
       },
       {
         "kelime": "inanıyorum.",
-        "baslangic": 12.098,
-        "bitis": 13.416
+        "baslangic": 9.674,
+        "bitis": 10.728
       }
     ]
   },
@@ -471,52 +471,52 @@
     "dosya": "voice/16-standup-su-ic-gecer/12-derya.mp3",
     "kim": "derya",
     "metin": "Gezegene suç atan ben, [pause short] bir bardak suya mı küseceğim?",
-    "sure": 7.2,
+    "sure": 6.552,
     "kelimeler": [
       {
         "kelime": "Gezegene",
         "baslangic": 0.0,
-        "bitis": 1.271
+        "bitis": 1.156
       },
       {
         "kelime": "suç",
-        "baslangic": 1.271,
-        "bitis": 1.835
+        "baslangic": 1.156,
+        "bitis": 1.67
       },
       {
         "kelime": "atan",
-        "baslangic": 1.835,
-        "bitis": 2.541
+        "baslangic": 1.67,
+        "bitis": 2.312
       },
       {
         "kelime": "ben,",
-        "baslangic": 2.541,
-        "bitis": 3.106
+        "baslangic": 2.312,
+        "bitis": 2.826
       },
       {
         "kelime": "bir",
-        "baslangic": 3.106,
-        "bitis": 3.671
+        "baslangic": 2.826,
+        "bitis": 3.34
       },
       {
         "kelime": "bardak",
-        "baslangic": 3.671,
-        "bitis": 4.659
+        "baslangic": 3.34,
+        "bitis": 4.24
       },
       {
         "kelime": "suya",
-        "baslangic": 4.659,
-        "bitis": 5.365
+        "baslangic": 4.24,
+        "bitis": 4.882
       },
       {
         "kelime": "mı",
-        "baslangic": 5.365,
-        "bitis": 5.788
+        "baslangic": 4.882,
+        "bitis": 5.267
       },
       {
         "kelime": "küseceğim?",
-        "baslangic": 5.788,
-        "bitis": 7.2
+        "baslangic": 5.267,
+        "bitis": 6.552
       }
     ]
   },
@@ -524,57 +524,57 @@
     "dosya": "voice/16-standup-su-ic-gecer/13-derya.mp3",
     "kim": "derya",
     "metin": "Üç bardak içtim. Su güzelmiş. Ablaya söylemedim, Merkür'e teşekkür ettim.",
-    "sure": 10.32,
+    "sure": 8.208,
     "kelimeler": [
       {
         "kelime": "Üç",
         "baslangic": 0.0,
-        "bitis": 0.442
+        "bitis": 0.352
       },
       {
         "kelime": "bardak",
-        "baslangic": 0.442,
-        "bitis": 1.474
+        "baslangic": 0.352,
+        "bitis": 1.173
       },
       {
         "kelime": "içtim.",
-        "baslangic": 1.474,
-        "bitis": 2.359
+        "baslangic": 1.173,
+        "bitis": 1.876
       },
       {
         "kelime": "Su",
-        "baslangic": 2.359,
-        "bitis": 2.801
+        "baslangic": 1.876,
+        "bitis": 2.228
       },
       {
         "kelime": "güzelmiş.",
-        "baslangic": 2.801,
-        "bitis": 4.128
+        "baslangic": 2.228,
+        "bitis": 3.283
       },
       {
         "kelime": "Ablaya",
-        "baslangic": 4.128,
-        "bitis": 5.16
+        "baslangic": 3.283,
+        "bitis": 4.104
       },
       {
         "kelime": "söylemedim,",
-        "baslangic": 5.16,
-        "bitis": 6.782
+        "baslangic": 4.104,
+        "bitis": 5.394
       },
       {
         "kelime": "Merkür'e",
-        "baslangic": 6.782,
-        "bitis": 8.109
+        "baslangic": 5.394,
+        "bitis": 6.449
       },
       {
         "kelime": "teşekkür",
-        "baslangic": 8.109,
-        "bitis": 9.435
+        "baslangic": 6.449,
+        "bitis": 7.504
       },
       {
         "kelime": "ettim.",
-        "baslangic": 9.435,
-        "bitis": 10.32
+        "baslangic": 7.504,
+        "bitis": 8.208
       }
     ]
   },
@@ -582,52 +582,52 @@
     "dosya": "voice/16-standup-su-ic-gecer/14-derya.mp3",
     "kim": "derya",
     "metin": "Beğen, yorum yap, abone ol. Sonra su iç, geçer.",
-    "sure": 5.52,
+    "sure": 4.608,
     "kelimeler": [
       {
         "kelime": "Beğen,",
         "baslangic": 0.0,
-        "bitis": 0.77
+        "bitis": 0.643
       },
       {
         "kelime": "yorum",
-        "baslangic": 0.77,
-        "bitis": 1.54
+        "baslangic": 0.643,
+        "bitis": 1.286
       },
       {
         "kelime": "yap,",
-        "baslangic": 1.54,
-        "bitis": 2.054
+        "baslangic": 1.286,
+        "bitis": 1.715
       },
       {
         "kelime": "abone",
-        "baslangic": 2.054,
-        "bitis": 2.824
+        "baslangic": 1.715,
+        "bitis": 2.358
       },
       {
         "kelime": "ol.",
-        "baslangic": 2.824,
-        "bitis": 3.209
+        "baslangic": 2.358,
+        "bitis": 2.679
       },
       {
         "kelime": "Sonra",
-        "baslangic": 3.209,
-        "bitis": 3.98
+        "baslangic": 2.679,
+        "bitis": 3.322
       },
       {
         "kelime": "su",
-        "baslangic": 3.98,
-        "bitis": 4.365
+        "baslangic": 3.322,
+        "bitis": 3.644
       },
       {
         "kelime": "iç,",
-        "baslangic": 4.365,
-        "bitis": 4.75
+        "baslangic": 3.644,
+        "bitis": 3.965
       },
       {
         "kelime": "geçer.",
-        "baslangic": 4.75,
-        "bitis": 5.52
+        "baslangic": 3.965,
+        "bitis": 4.608
       }
     ]
   }

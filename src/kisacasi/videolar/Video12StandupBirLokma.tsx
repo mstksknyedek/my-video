@@ -62,10 +62,10 @@ export const Video12StandupBirLokma: React.FC = () => {
 
       <Track name="Ekran yazıları">
         <Sequence name="Punchline 1" from={1640} durationInFrames={194}>
-          <PunchlineYazisi satir="TUŞA OTUZ YIL İNANDIM," ust={1090} />
+          <PunchlineYazisi satir="TUŞA OTUZ YIL İNANDIM," ust={1054} />
         </Sequence>
         <Sequence name="Punchline 2" from={1693} durationInFrames={141}>
-          <PunchlineYazisi satir="BİR LOKMAYA İNANMAYAYIM MI?" ust={1260} />
+          <PunchlineYazisi satir="BİR LOKMAYA İNANMAYAYIM MI?" ust={1254} />
         </Sequence>
       </Track>
 

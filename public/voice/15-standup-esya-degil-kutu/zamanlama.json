@@ -3,47 +3,47 @@
     "dosya": "voice/15-standup-esya-degil-kutu/01-baris.mp3",
     "kim": "baris",
     "metin": "Ev arkadaşım minimalist oldu ve evi denetlemeye başladı.",
-    "sure": 3.936,
+    "sure": 3.288,
     "kelimeler": [
       {
         "kelime": "Ev",
         "baslangic": 0.0,
-        "bitis": 0.211
+        "bitis": 0.176
       },
       {
         "kelime": "arkadaşım",
-        "baslangic": 0.211,
-        "bitis": 0.914
+        "baslangic": 0.176,
+        "bitis": 0.763
       },
       {
         "kelime": "minimalist",
-        "baslangic": 0.914,
-        "bitis": 1.687
+        "baslangic": 0.763,
+        "bitis": 1.409
       },
       {
         "kelime": "oldu",
-        "baslangic": 1.687,
-        "bitis": 2.038
+        "baslangic": 1.409,
+        "bitis": 1.703
       },
       {
         "kelime": "ve",
-        "baslangic": 2.038,
-        "bitis": 2.249
+        "baslangic": 1.703,
+        "bitis": 1.879
       },
       {
         "kelime": "evi",
-        "baslangic": 2.249,
-        "bitis": 2.53
+        "baslangic": 1.879,
+        "bitis": 2.114
       },
       {
         "kelime": "denetlemeye",
-        "baslangic": 2.53,
-        "bitis": 3.374
+        "baslangic": 2.114,
+        "bitis": 2.818
       },
       {
         "kelime": "başladı.",
-        "baslangic": 3.374,
-        "bitis": 3.936
+        "baslangic": 2.818,
+        "bitis": 3.288
       }
     ]
   },
@@ -51,32 +51,32 @@
     "dosya": "voice/15-standup-esya-degil-kutu/02-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Bu kablo ne işe yarıyor?",
-    "sure": 1.848,
+    "sure": 1.608,
     "kelimeler": [
       {
         "kelime": "Bu",
         "baslangic": 0.0,
-        "bitis": 0.231
+        "bitis": 0.201
       },
       {
         "kelime": "kablo",
-        "baslangic": 0.231,
-        "bitis": 0.693
+        "baslangic": 0.201,
+        "bitis": 0.603
       },
       {
         "kelime": "ne",
-        "baslangic": 0.693,
-        "bitis": 0.924
+        "baslangic": 0.603,
+        "bitis": 0.804
       },
       {
         "kelime": "işe",
-        "baslangic": 0.924,
-        "bitis": 1.232
+        "baslangic": 0.804,
+        "bitis": 1.072
       },
       {
         "kelime": "yarıyor?",
-        "baslangic": 1.232,
-        "bitis": 1.848
+        "baslangic": 1.072,
+        "bitis": 1.608
       }
     ]
   },
@@ -84,12 +84,12 @@
     "dosya": "voice/15-standup-esya-degil-kutu/03-baris.mp3",
     "kim": "baris",
     "metin": "Bilmiyorum.",
-    "sure": 1.848,
+    "sure": 1.608,
     "kelimeler": [
       {
         "kelime": "Bilmiyorum.",
         "baslangic": 0.0,
-        "bitis": 1.848
+        "bitis": 1.608
       }
     ]
   },
@@ -97,32 +97,32 @@
     "dosya": "voice/15-standup-esya-degil-kutu/04-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Peki bu on iki kablo?",
-    "sure": 2.472,
+    "sure": 2.16,
     "kelimeler": [
       {
         "kelime": "Peki",
         "baslangic": 0.0,
-        "bitis": 0.589
+        "bitis": 0.514
       },
       {
         "kelime": "bu",
-        "baslangic": 0.589,
-        "bitis": 0.942
+        "baslangic": 0.514,
+        "bitis": 0.823
       },
       {
         "kelime": "on",
-        "baslangic": 0.942,
-        "bitis": 1.295
+        "baslangic": 0.823,
+        "bitis": 1.131
       },
       {
         "kelime": "iki",
-        "baslangic": 1.295,
-        "bitis": 1.766
+        "baslangic": 1.131,
+        "bitis": 1.543
       },
       {
         "kelime": "kablo?",
-        "baslangic": 1.766,
-        "bitis": 2.472
+        "baslangic": 1.543,
+        "bitis": 2.16
       }
     ]
   },
@@ -130,32 +130,32 @@
     "dosya": "voice/15-standup-esya-degil-kutu/05-baris.mp3",
     "kim": "baris",
     "metin": "Bilmiyorum ama atarsam lazım olacak.",
-    "sure": 7.752,
+    "sure": 6.288,
     "kelimeler": [
       {
         "kelime": "Bilmiyorum",
         "baslangic": 0.0,
-        "bitis": 2.369
+        "bitis": 1.921
       },
       {
         "kelime": "ama",
-        "baslangic": 2.369,
-        "bitis": 3.23
+        "baslangic": 1.921,
+        "bitis": 2.62
       },
       {
         "kelime": "atarsam",
-        "baslangic": 3.23,
-        "bitis": 4.953
+        "baslangic": 2.62,
+        "bitis": 4.017
       },
       {
         "kelime": "lazım",
-        "baslangic": 4.953,
-        "bitis": 6.245
+        "baslangic": 4.017,
+        "bitis": 5.065
       },
       {
         "kelime": "olacak.",
-        "baslangic": 6.245,
-        "bitis": 7.752
+        "baslangic": 5.065,
+        "bitis": 6.288
       }
     ]
   },
@@ -163,22 +163,22 @@
     "dosya": "voice/15-standup-esya-degil-kutu/06-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Eşyalar seni yönetiyor!",
-    "sure": 3.192,
+    "sure": 2.784,
     "kelimeler": [
       {
         "kelime": "Eşyalar",
         "baslangic": 0.0,
-        "bitis": 1.11
+        "bitis": 0.968
       },
       {
         "kelime": "seni",
-        "baslangic": 1.11,
-        "bitis": 1.804
+        "baslangic": 0.968,
+        "bitis": 1.574
       },
       {
         "kelime": "yönetiyor!",
-        "baslangic": 1.804,
-        "bitis": 3.192
+        "baslangic": 1.574,
+        "bitis": 2.784
       }
     ]
   },
@@ -186,107 +186,107 @@
     "dosya": "voice/15-standup-esya-degil-kutu/07-baris.mp3",
     "kim": "baris",
     "metin": "Haklıydı. Oturdum, nefes aldım, üç saatte bütün evi boşalttım. Her şeyi kutulara koyup etiketledim: Kablo, Kablo İki, Ne Halt Bu.",
-    "sure": 20.376,
+    "sure": 16.08,
     "kelimeler": [
       {
         "kelime": "Haklıydı.",
         "baslangic": 0.0,
-        "bitis": 1.503
+        "bitis": 1.186
       },
       {
         "kelime": "Oturdum,",
-        "baslangic": 1.503,
-        "bitis": 2.839
+        "baslangic": 1.186,
+        "bitis": 2.241
       },
       {
         "kelime": "nefes",
-        "baslangic": 2.839,
-        "bitis": 3.841
+        "baslangic": 2.241,
+        "bitis": 3.031
       },
       {
         "kelime": "aldım,",
-        "baslangic": 3.841,
-        "bitis": 4.843
+        "baslangic": 3.031,
+        "bitis": 3.822
       },
       {
         "kelime": "üç",
-        "baslangic": 4.843,
-        "bitis": 5.345
+        "baslangic": 3.822,
+        "bitis": 4.218
       },
       {
         "kelime": "saatte",
-        "baslangic": 5.345,
-        "bitis": 6.514
+        "baslangic": 4.218,
+        "bitis": 5.14
       },
       {
         "kelime": "bütün",
-        "baslangic": 6.514,
-        "bitis": 7.516
+        "baslangic": 5.14,
+        "bitis": 5.931
       },
       {
         "kelime": "evi",
-        "baslangic": 7.516,
-        "bitis": 8.184
+        "baslangic": 5.931,
+        "bitis": 6.458
       },
       {
         "kelime": "boşalttım.",
-        "baslangic": 8.184,
-        "bitis": 9.854
+        "baslangic": 6.458,
+        "bitis": 7.776
       },
       {
         "kelime": "Her",
-        "baslangic": 9.854,
-        "bitis": 10.522
+        "baslangic": 7.776,
+        "bitis": 8.304
       },
       {
         "kelime": "şeyi",
-        "baslangic": 10.522,
-        "bitis": 11.357
+        "baslangic": 8.304,
+        "bitis": 8.963
       },
       {
         "kelime": "kutulara",
-        "baslangic": 11.357,
-        "bitis": 12.86
+        "baslangic": 8.963,
+        "bitis": 10.149
       },
       {
         "kelime": "koyup",
-        "baslangic": 12.86,
-        "bitis": 13.862
+        "baslangic": 10.149,
+        "bitis": 10.94
       },
       {
         "kelime": "etiketledim:",
-        "baslangic": 13.862,
-        "bitis": 15.867
+        "baslangic": 10.94,
+        "bitis": 12.521
       },
       {
         "kelime": "Kablo,",
-        "baslangic": 15.867,
-        "bitis": 16.869
+        "baslangic": 12.521,
+        "bitis": 13.312
       },
       {
         "kelime": "Kablo",
-        "baslangic": 16.869,
-        "bitis": 17.871
+        "baslangic": 13.312,
+        "bitis": 14.103
       },
       {
         "kelime": "İki,",
-        "baslangic": 17.871,
-        "bitis": 18.539
+        "baslangic": 14.103,
+        "bitis": 14.63
       },
       {
         "kelime": "Ne",
-        "baslangic": 18.539,
-        "bitis": 19.04
+        "baslangic": 14.63,
+        "bitis": 15.026
       },
       {
         "kelime": "Halt",
-        "baslangic": 19.04,
-        "bitis": 19.875
+        "baslangic": 15.026,
+        "bitis": 15.685
       },
       {
         "kelime": "Bu.",
-        "baslangic": 19.875,
-        "bitis": 20.376
+        "baslangic": 15.685,
+        "bitis": 16.08
       }
     ]
   },
@@ -294,27 +294,27 @@
     "dosya": "voice/15-standup-esya-degil-kutu/08-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Bunlar on dört kutu!",
-    "sure": 2.76,
+    "sure": 2.4,
     "kelimeler": [
       {
         "kelime": "Bunlar",
         "baslangic": 0.0,
-        "bitis": 0.966
+        "bitis": 0.84
       },
       {
         "kelime": "on",
-        "baslangic": 0.966,
-        "bitis": 1.38
+        "baslangic": 0.84,
+        "bitis": 1.2
       },
       {
         "kelime": "dört",
-        "baslangic": 1.38,
-        "bitis": 2.07
+        "baslangic": 1.2,
+        "bitis": 1.8
       },
       {
         "kelime": "kutu!",
-        "baslangic": 2.07,
-        "bitis": 2.76
+        "baslangic": 1.8,
+        "bitis": 2.4
       }
     ]
   },
@@ -322,27 +322,27 @@
     "dosya": "voice/15-standup-esya-degil-kutu/09-baris.mp3",
     "kim": "baris",
     "metin": "Eşya yok, kutu var.",
-    "sure": 2.736,
+    "sure": 2.4,
     "kelimeler": [
       {
         "kelime": "Eşya",
         "baslangic": 0.0,
-        "bitis": 0.76
+        "bitis": 0.667
       },
       {
         "kelime": "yok,",
-        "baslangic": 0.76,
-        "bitis": 1.368
+        "baslangic": 0.667,
+        "bitis": 1.2
       },
       {
         "kelime": "kutu",
-        "baslangic": 1.368,
-        "bitis": 2.128
+        "baslangic": 1.2,
+        "bitis": 1.867
       },
       {
         "kelime": "var.",
-        "baslangic": 2.128,
-        "bitis": 2.736
+        "baslangic": 1.867,
+        "bitis": 2.4
       }
     ]
   },
@@ -350,27 +350,27 @@
     "dosya": "voice/15-standup-esya-degil-kutu/10-baris.mp3",
     "kim": "baris",
     "metin": "Eşyayı azalttım, [pause short] kutuyu çoğalttım.",
-    "sure": 4.44,
+    "sure": 3.384,
     "kelimeler": [
       {
         "kelime": "Eşyayı",
         "baslangic": 0.0,
-        "bitis": 0.942
+        "bitis": 0.718
       },
       {
         "kelime": "azalttım,",
-        "baslangic": 0.942,
-        "bitis": 2.153
+        "baslangic": 0.718,
+        "bitis": 1.641
       },
       {
         "kelime": "kutuyu",
-        "baslangic": 2.153,
-        "bitis": 3.095
+        "baslangic": 1.641,
+        "bitis": 2.359
       },
       {
         "kelime": "çoğalttım.",
-        "baslangic": 3.095,
-        "bitis": 4.44
+        "baslangic": 2.359,
+        "bitis": 3.384
       }
     ]
   },
@@ -378,22 +378,22 @@
     "dosya": "voice/15-standup-esya-degil-kutu/11-baris-dolap.mp3",
     "kim": "baris-dolap",
     "metin": "Sıra bende mi?",
-    "sure": 2.64,
+    "sure": 2.52,
     "kelimeler": [
       {
         "kelime": "Sıra",
         "baslangic": 0.0,
-        "bitis": 0.943
+        "bitis": 0.9
       },
       {
         "kelime": "bende",
-        "baslangic": 0.943,
-        "bitis": 2.074
+        "baslangic": 0.9,
+        "bitis": 1.98
       },
       {
         "kelime": "mi?",
-        "baslangic": 2.074,
-        "bitis": 2.64
+        "baslangic": 1.98,
+        "bitis": 2.52
       }
     ]
   },
@@ -401,67 +401,67 @@
     "dosya": "voice/15-standup-esya-degil-kutu/12-baris.mp3",
     "kim": "baris",
     "metin": "Beğen, yorum yap, abone ol. Bu video da on beşinci kutu olsun.",
-    "sure": 7.608,
+    "sure": 6.048,
     "kelimeler": [
       {
         "kelime": "Beğen,",
         "baslangic": 0.0,
-        "bitis": 0.774
+        "bitis": 0.615
       },
       {
         "kelime": "yorum",
-        "baslangic": 0.774,
-        "bitis": 1.547
+        "baslangic": 0.615,
+        "bitis": 1.23
       },
       {
         "kelime": "yap,",
-        "baslangic": 1.547,
-        "bitis": 2.063
+        "baslangic": 1.23,
+        "bitis": 1.64
       },
       {
         "kelime": "abone",
-        "baslangic": 2.063,
-        "bitis": 2.837
+        "baslangic": 1.64,
+        "bitis": 2.255
       },
       {
         "kelime": "ol.",
-        "baslangic": 2.837,
-        "bitis": 3.224
+        "baslangic": 2.255,
+        "bitis": 2.563
       },
       {
         "kelime": "Bu",
-        "baslangic": 3.224,
-        "bitis": 3.611
+        "baslangic": 2.563,
+        "bitis": 2.87
       },
       {
         "kelime": "video",
-        "baslangic": 3.611,
-        "bitis": 4.384
+        "baslangic": 2.87,
+        "bitis": 3.485
       },
       {
         "kelime": "da",
-        "baslangic": 4.384,
-        "bitis": 4.771
+        "baslangic": 3.485,
+        "bitis": 3.793
       },
       {
         "kelime": "on",
-        "baslangic": 4.771,
-        "bitis": 5.158
+        "baslangic": 3.793,
+        "bitis": 4.1
       },
       {
         "kelime": "beşinci",
-        "baslangic": 5.158,
-        "bitis": 6.19
+        "baslangic": 4.1,
+        "bitis": 4.92
       },
       {
         "kelime": "kutu",
-        "baslangic": 6.19,
-        "bitis": 6.834
+        "baslangic": 4.92,
+        "bitis": 5.433
       },
       {
         "kelime": "olsun.",
-        "baslangic": 6.834,
-        "bitis": 7.608
+        "baslangic": 5.433,
+        "bitis": 6.048
       }
     ]
   }

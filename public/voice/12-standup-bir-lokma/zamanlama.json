@@ -3,42 +3,42 @@
     "dosya": "voice/12-standup-bir-lokma/01-baris.mp3",
     "kim": "baris",
     "metin": "Annem için tokum diye bir kelime yok.",
-    "sure": 2.664,
+    "sure": 2.232,
     "kelimeler": [
       {
         "kelime": "Annem",
         "baslangic": 0.0,
-        "bitis": 0.432
+        "bitis": 0.362
       },
       {
         "kelime": "için",
-        "baslangic": 0.432,
-        "bitis": 0.792
+        "baslangic": 0.362,
+        "bitis": 0.664
       },
       {
         "kelime": "tokum",
-        "baslangic": 0.792,
-        "bitis": 1.224
+        "baslangic": 0.664,
+        "bitis": 1.026
       },
       {
         "kelime": "diye",
-        "baslangic": 1.224,
-        "bitis": 1.584
+        "baslangic": 1.026,
+        "bitis": 1.327
       },
       {
         "kelime": "bir",
-        "baslangic": 1.584,
-        "bitis": 1.872
+        "baslangic": 1.327,
+        "bitis": 1.568
       },
       {
         "kelime": "kelime",
-        "baslangic": 1.872,
-        "bitis": 2.376
+        "baslangic": 1.568,
+        "bitis": 1.991
       },
       {
         "kelime": "yok.",
-        "baslangic": 2.376,
-        "bitis": 2.664
+        "baslangic": 1.991,
+        "bitis": 2.232
       }
     ]
   },
@@ -46,17 +46,17 @@
     "dosya": "voice/12-standup-bir-lokma/02-baris.mp3",
     "kim": "baris",
     "metin": "Anne, tokum.",
-    "sure": 1.704,
+    "sure": 1.44,
     "kelimeler": [
       {
         "kelime": "Anne,",
         "baslangic": 0.0,
-        "bitis": 0.775
+        "bitis": 0.655
       },
       {
         "kelime": "tokum.",
-        "baslangic": 0.775,
-        "bitis": 1.704
+        "baslangic": 0.655,
+        "bitis": 1.44
       }
     ]
   },
@@ -64,17 +64,17 @@
     "dosya": "voice/12-standup-bir-lokma/03-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Bir lokma.",
-    "sure": 1.296,
+    "sure": 1.128,
     "kelimeler": [
       {
         "kelime": "Bir",
         "baslangic": 0.0,
-        "bitis": 0.518
+        "bitis": 0.451
       },
       {
         "kelime": "lokma.",
-        "baslangic": 0.518,
-        "bitis": 1.296
+        "baslangic": 0.451,
+        "bitis": 1.128
       }
     ]
   },
@@ -82,27 +82,27 @@
     "dosya": "voice/12-standup-bir-lokma/04-baris.mp3",
     "kim": "baris",
     "metin": "Anne, yemin ederim tokum.",
-    "sure": 2.28,
+    "sure": 1.92,
     "kelimeler": [
       {
         "kelime": "Anne,",
         "baslangic": 0.0,
-        "bitis": 0.475
+        "bitis": 0.4
       },
       {
         "kelime": "yemin",
-        "baslangic": 0.475,
-        "bitis": 1.045
+        "baslangic": 0.4,
+        "bitis": 0.88
       },
       {
         "kelime": "ederim",
-        "baslangic": 1.045,
-        "bitis": 1.71
+        "baslangic": 0.88,
+        "bitis": 1.44
       },
       {
         "kelime": "tokum.",
-        "baslangic": 1.71,
-        "bitis": 2.28
+        "baslangic": 1.44,
+        "bitis": 1.92
       }
     ]
   },
@@ -110,17 +110,17 @@
     "dosya": "voice/12-standup-bir-lokma/05-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Bir lokma.",
-    "sure": 1.272,
+    "sure": 1.128,
     "kelimeler": [
       {
         "kelime": "Bir",
         "baslangic": 0.0,
-        "bitis": 0.509
+        "bitis": 0.451
       },
       {
         "kelime": "lokma.",
-        "baslangic": 0.509,
-        "bitis": 1.272
+        "baslangic": 0.451,
+        "bitis": 1.128
       }
     ]
   },
@@ -128,27 +128,27 @@
     "dosya": "voice/12-standup-bir-lokma/06-baris.mp3",
     "kim": "baris",
     "metin": "Pazarlıkta lokma kaşığa döndü.",
-    "sure": 7.032,
+    "sure": 5.832,
     "kelimeler": [
       {
         "kelime": "Pazarlıkta",
         "baslangic": 0.0,
-        "bitis": 2.578
+        "bitis": 2.138
       },
       {
         "kelime": "lokma",
-        "baslangic": 2.578,
-        "bitis": 3.985
+        "baslangic": 2.138,
+        "bitis": 3.305
       },
       {
         "kelime": "kaşığa",
-        "baslangic": 3.985,
-        "bitis": 5.626
+        "baslangic": 3.305,
+        "bitis": 4.666
       },
       {
         "kelime": "döndü.",
-        "baslangic": 5.626,
-        "bitis": 7.032
+        "baslangic": 4.666,
+        "bitis": 5.832
       }
     ]
   },
@@ -156,57 +156,57 @@
     "dosya": "voice/12-standup-bir-lokma/07-baris.mp3",
     "kim": "baris",
     "metin": "Ben iyi niyetle tokum derim, sonra kendimi tabağın başında buluyorum.",
-    "sure": 6.048,
+    "sure": 4.968,
     "kelimeler": [
       {
         "kelime": "Ben",
         "baslangic": 0.0,
-        "bitis": 0.356
+        "bitis": 0.292
       },
       {
         "kelime": "iyi",
-        "baslangic": 0.356,
-        "bitis": 0.712
+        "baslangic": 0.292,
+        "bitis": 0.584
       },
       {
         "kelime": "niyetle",
-        "baslangic": 0.712,
-        "bitis": 1.423
+        "baslangic": 0.584,
+        "bitis": 1.169
       },
       {
         "kelime": "tokum",
-        "baslangic": 1.423,
-        "bitis": 1.957
+        "baslangic": 1.169,
+        "bitis": 1.607
       },
       {
         "kelime": "derim,",
-        "baslangic": 1.957,
-        "bitis": 2.49
+        "baslangic": 1.607,
+        "bitis": 2.046
       },
       {
         "kelime": "sonra",
-        "baslangic": 2.49,
-        "bitis": 3.024
+        "baslangic": 2.046,
+        "bitis": 2.484
       },
       {
         "kelime": "kendimi",
-        "baslangic": 3.024,
-        "bitis": 3.736
+        "baslangic": 2.484,
+        "bitis": 3.068
       },
       {
         "kelime": "tabağın",
-        "baslangic": 3.736,
-        "bitis": 4.447
+        "baslangic": 3.068,
+        "bitis": 3.653
       },
       {
         "kelime": "başında",
-        "baslangic": 4.447,
-        "bitis": 5.159
+        "baslangic": 3.653,
+        "bitis": 4.237
       },
       {
         "kelime": "buluyorum.",
-        "baslangic": 5.159,
-        "bitis": 6.048
+        "baslangic": 4.237,
+        "bitis": 4.968
       }
     ]
   },
@@ -214,37 +214,37 @@
     "dosya": "voice/12-standup-bir-lokma/08-baris.mp3",
     "kim": "baris",
     "metin": "Bu sefer kitap çıkardı, kapağında tencere.",
-    "sure": 3.96,
+    "sure": 3.312,
     "kelimeler": [
       {
         "kelime": "Bu",
         "baslangic": 0.0,
-        "bitis": 0.29
+        "bitis": 0.242
       },
       {
         "kelime": "sefer",
-        "baslangic": 0.29,
-        "bitis": 0.869
+        "baslangic": 0.242,
+        "bitis": 0.727
       },
       {
         "kelime": "kitap",
-        "baslangic": 0.869,
-        "bitis": 1.449
+        "baslangic": 0.727,
+        "bitis": 1.212
       },
       {
         "kelime": "çıkardı,",
-        "baslangic": 1.449,
-        "bitis": 2.221
+        "baslangic": 1.212,
+        "bitis": 1.858
       },
       {
         "kelime": "kapağında",
-        "baslangic": 2.221,
-        "bitis": 3.187
+        "baslangic": 1.858,
+        "bitis": 2.666
       },
       {
         "kelime": "tencere.",
-        "baslangic": 3.187,
-        "bitis": 3.96
+        "baslangic": 2.666,
+        "bitis": 3.312
       }
     ]
   },
@@ -252,47 +252,47 @@
     "dosya": "voice/12-standup-bir-lokma/09-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Sayfa kırk iki: tok kalkan masayı masa unutmaz.",
-    "sure": 7.248,
+    "sure": 6.504,
     "kelimeler": [
       {
         "kelime": "Sayfa",
         "baslangic": 0.0,
-        "bitis": 0.945
+        "bitis": 0.848
       },
       {
         "kelime": "kırk",
-        "baslangic": 0.945,
-        "bitis": 1.733
+        "baslangic": 0.848,
+        "bitis": 1.555
       },
       {
         "kelime": "iki:",
-        "baslangic": 1.733,
-        "bitis": 2.363
+        "baslangic": 1.555,
+        "bitis": 2.121
       },
       {
         "kelime": "tok",
-        "baslangic": 2.363,
-        "bitis": 2.994
+        "baslangic": 2.121,
+        "bitis": 2.686
       },
       {
         "kelime": "kalkan",
-        "baslangic": 2.994,
-        "bitis": 4.097
+        "baslangic": 2.686,
+        "bitis": 3.676
       },
       {
         "kelime": "masayı",
-        "baslangic": 4.097,
-        "bitis": 5.2
+        "baslangic": 3.676,
+        "bitis": 4.666
       },
       {
         "kelime": "masa",
-        "baslangic": 5.2,
-        "bitis": 5.987
+        "baslangic": 4.666,
+        "bitis": 5.373
       },
       {
         "kelime": "unutmaz.",
-        "baslangic": 5.987,
-        "bitis": 7.248
+        "baslangic": 5.373,
+        "bitis": 6.504
       }
     ]
   },
@@ -300,32 +300,32 @@
     "dosya": "voice/12-standup-bir-lokma/10-baris.mp3",
     "kim": "baris",
     "metin": "Masa beni unutsun, ben memnunum.",
-    "sure": 3.024,
+    "sure": 2.52,
     "kelimeler": [
       {
         "kelime": "Masa",
         "baslangic": 0.0,
-        "bitis": 0.488
+        "bitis": 0.406
       },
       {
         "kelime": "beni",
-        "baslangic": 0.488,
-        "bitis": 0.975
+        "baslangic": 0.406,
+        "bitis": 0.813
       },
       {
         "kelime": "unutsun,",
-        "baslangic": 0.975,
-        "bitis": 1.756
+        "baslangic": 0.813,
+        "bitis": 1.463
       },
       {
         "kelime": "ben",
-        "baslangic": 1.756,
-        "bitis": 2.146
+        "baslangic": 1.463,
+        "bitis": 1.788
       },
       {
         "kelime": "memnunum.",
-        "baslangic": 2.146,
-        "bitis": 3.024
+        "baslangic": 1.788,
+        "bitis": 2.52
       }
     ]
   },
@@ -333,47 +333,47 @@
     "dosya": "voice/12-standup-bir-lokma/11-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Bir lokma. Hadi şimdi tok de da gör.",
-    "sure": 12.768,
+    "sure": 9.288,
     "kelimeler": [
       {
         "kelime": "Bir",
         "baslangic": 0.0,
-        "bitis": 1.459
+        "bitis": 1.061
       },
       {
         "kelime": "lokma.",
-        "baslangic": 1.459,
-        "bitis": 3.648
+        "baslangic": 1.061,
+        "bitis": 2.654
       },
       {
         "kelime": "Hadi",
-        "baslangic": 3.648,
-        "bitis": 5.472
+        "baslangic": 2.654,
+        "bitis": 3.981
       },
       {
         "kelime": "şimdi",
-        "baslangic": 5.472,
-        "bitis": 7.661
+        "baslangic": 3.981,
+        "bitis": 5.573
       },
       {
         "kelime": "tok",
-        "baslangic": 7.661,
-        "bitis": 9.12
+        "baslangic": 5.573,
+        "bitis": 6.634
       },
       {
         "kelime": "de",
-        "baslangic": 9.12,
-        "bitis": 10.214
+        "baslangic": 6.634,
+        "bitis": 7.43
       },
       {
         "kelime": "da",
-        "baslangic": 10.214,
-        "bitis": 11.309
+        "baslangic": 7.43,
+        "bitis": 8.227
       },
       {
         "kelime": "gör.",
-        "baslangic": 11.309,
-        "bitis": 12.768
+        "baslangic": 8.227,
+        "bitis": 9.288
       }
     ]
   },
@@ -381,92 +381,92 @@
     "dosya": "voice/12-standup-bir-lokma/12-baris.mp3",
     "kim": "baris",
     "metin": "Dedim ki: anne, ben otuz yıldır asansörde kapat tuşuna basıyorum, kapanıyor sanıyorum. Çalışmıyormuş. Kendi kapanıyormuş. Kimse söylemedi.",
-    "sure": 13.08,
+    "sure": 10.896,
     "kelimeler": [
       {
         "kelime": "Dedim",
         "baslangic": 0.0,
-        "bitis": 0.595
+        "bitis": 0.495
       },
       {
         "kelime": "ki:",
-        "baslangic": 0.595,
-        "bitis": 0.892
+        "baslangic": 0.495,
+        "bitis": 0.743
       },
       {
         "kelime": "anne,",
-        "baslangic": 0.892,
-        "bitis": 1.387
+        "baslangic": 0.743,
+        "bitis": 1.156
       },
       {
         "kelime": "ben",
-        "baslangic": 1.387,
-        "bitis": 1.784
+        "baslangic": 1.156,
+        "bitis": 1.486
       },
       {
         "kelime": "otuz",
-        "baslangic": 1.784,
-        "bitis": 2.279
+        "baslangic": 1.486,
+        "bitis": 1.899
       },
       {
         "kelime": "yıldır",
-        "baslangic": 2.279,
-        "bitis": 2.973
+        "baslangic": 1.899,
+        "bitis": 2.476
       },
       {
         "kelime": "asansörde",
-        "baslangic": 2.973,
-        "bitis": 3.964
+        "baslangic": 2.476,
+        "bitis": 3.302
       },
       {
         "kelime": "kapat",
-        "baslangic": 3.964,
-        "bitis": 4.558
+        "baslangic": 3.302,
+        "bitis": 3.797
       },
       {
         "kelime": "tuşuna",
-        "baslangic": 4.558,
-        "bitis": 5.252
+        "baslangic": 3.797,
+        "bitis": 4.375
       },
       {
         "kelime": "basıyorum,",
-        "baslangic": 5.252,
-        "bitis": 6.243
+        "baslangic": 4.375,
+        "bitis": 5.2
       },
       {
         "kelime": "kapanıyor",
-        "baslangic": 6.243,
-        "bitis": 7.234
+        "baslangic": 5.2,
+        "bitis": 6.026
       },
       {
         "kelime": "sanıyorum.",
-        "baslangic": 7.234,
-        "bitis": 8.225
+        "baslangic": 6.026,
+        "bitis": 6.851
       },
       {
         "kelime": "Çalışmıyormuş.",
-        "baslangic": 8.225,
-        "bitis": 9.612
+        "baslangic": 6.851,
+        "bitis": 8.007
       },
       {
         "kelime": "Kendi",
-        "baslangic": 9.612,
-        "bitis": 10.206
+        "baslangic": 8.007,
+        "bitis": 8.502
       },
       {
         "kelime": "kapanıyormuş.",
-        "baslangic": 10.206,
-        "bitis": 11.495
+        "baslangic": 8.502,
+        "bitis": 9.575
       },
       {
         "kelime": "Kimse",
-        "baslangic": 11.495,
-        "bitis": 12.089
+        "baslangic": 9.575,
+        "bitis": 10.071
       },
       {
         "kelime": "söylemedi.",
-        "baslangic": 12.089,
-        "bitis": 13.08
+        "baslangic": 10.071,
+        "bitis": 10.896
       }
     ]
   },
@@ -474,47 +474,47 @@
     "dosya": "voice/12-standup-bir-lokma/13-baris.mp3",
     "kim": "baris",
     "metin": "Tuşa otuz yıl inandım, [pause short] bir lokmaya inanmayayım mı?",
-    "sure": 5.328,
+    "sure": 4.776,
     "kelimeler": [
       {
         "kelime": "Tuşa",
         "baslangic": 0.0,
-        "bitis": 0.544
+        "bitis": 0.487
       },
       {
         "kelime": "otuz",
-        "baslangic": 0.544,
-        "bitis": 1.087
+        "baslangic": 0.487,
+        "bitis": 0.975
       },
       {
         "kelime": "yıl",
-        "baslangic": 1.087,
-        "bitis": 1.522
+        "baslangic": 0.975,
+        "bitis": 1.365
       },
       {
         "kelime": "inandım,",
-        "baslangic": 1.522,
-        "bitis": 2.392
+        "baslangic": 1.365,
+        "bitis": 2.144
       },
       {
         "kelime": "bir",
-        "baslangic": 2.392,
-        "bitis": 2.827
+        "baslangic": 2.144,
+        "bitis": 2.534
       },
       {
         "kelime": "lokmaya",
-        "baslangic": 2.827,
-        "bitis": 3.697
+        "baslangic": 2.534,
+        "bitis": 3.314
       },
       {
         "kelime": "inanmayayım",
-        "baslangic": 3.697,
-        "bitis": 5.002
+        "baslangic": 3.314,
+        "bitis": 4.484
       },
       {
         "kelime": "mı?",
-        "baslangic": 5.002,
-        "bitis": 5.328
+        "baslangic": 4.484,
+        "bitis": 4.776
       }
     ]
   },
@@ -522,52 +522,52 @@
     "dosya": "voice/12-standup-bir-lokma/14-baris.mp3",
     "kim": "baris",
     "metin": "Üç tabak yedim. Çıkarken asansörün tuşuna bastım. Kapanmadı. Alıştım.",
-    "sure": 6.6,
+    "sure": 5.472,
     "kelimeler": [
       {
         "kelime": "Üç",
         "baslangic": 0.0,
-        "bitis": 0.3
+        "bitis": 0.249
       },
       {
         "kelime": "tabak",
-        "baslangic": 0.3,
-        "bitis": 0.9
+        "baslangic": 0.249,
+        "bitis": 0.746
       },
       {
         "kelime": "yedim.",
-        "baslangic": 0.9,
-        "bitis": 1.5
+        "baslangic": 0.746,
+        "bitis": 1.244
       },
       {
         "kelime": "Çıkarken",
-        "baslangic": 1.5,
-        "bitis": 2.4
+        "baslangic": 1.244,
+        "bitis": 1.99
       },
       {
         "kelime": "asansörün",
-        "baslangic": 2.4,
-        "bitis": 3.4
+        "baslangic": 1.99,
+        "bitis": 2.819
       },
       {
         "kelime": "tuşuna",
-        "baslangic": 3.4,
-        "bitis": 4.1
+        "baslangic": 2.819,
+        "bitis": 3.399
       },
       {
         "kelime": "bastım.",
-        "baslangic": 4.1,
-        "bitis": 4.8
+        "baslangic": 3.399,
+        "bitis": 3.98
       },
       {
         "kelime": "Kapanmadı.",
-        "baslangic": 4.8,
-        "bitis": 5.8
+        "baslangic": 3.98,
+        "bitis": 4.809
       },
       {
         "kelime": "Alıştım.",
-        "baslangic": 5.8,
-        "bitis": 6.6
+        "baslangic": 4.809,
+        "bitis": 5.472
       }
     ]
   },
@@ -575,52 +575,52 @@
     "dosya": "voice/12-standup-bir-lokma/15-baris.mp3",
     "kim": "baris",
     "metin": "Beğen, yorum yap, abone ol. Bir lokma, o kadar.",
-    "sure": 4.416,
+    "sure": 3.696,
     "kelimeler": [
       {
         "kelime": "Beğen,",
         "baslangic": 0.0,
-        "bitis": 0.616
+        "bitis": 0.516
       },
       {
         "kelime": "yorum",
-        "baslangic": 0.616,
-        "bitis": 1.232
+        "baslangic": 0.516,
+        "bitis": 1.031
       },
       {
         "kelime": "yap,",
-        "baslangic": 1.232,
-        "bitis": 1.643
+        "baslangic": 1.031,
+        "bitis": 1.375
       },
       {
         "kelime": "abone",
-        "baslangic": 1.643,
-        "bitis": 2.259
+        "baslangic": 1.375,
+        "bitis": 1.891
       },
       {
         "kelime": "ol.",
-        "baslangic": 2.259,
-        "bitis": 2.567
+        "baslangic": 1.891,
+        "bitis": 2.149
       },
       {
         "kelime": "Bir",
-        "baslangic": 2.567,
-        "bitis": 2.978
+        "baslangic": 2.149,
+        "bitis": 2.493
       },
       {
         "kelime": "lokma,",
-        "baslangic": 2.978,
-        "bitis": 3.594
+        "baslangic": 2.493,
+        "bitis": 3.008
       },
       {
         "kelime": "o",
-        "baslangic": 3.594,
-        "bitis": 3.8
+        "baslangic": 3.008,
+        "bitis": 3.18
       },
       {
         "kelime": "kadar.",
-        "baslangic": 3.8,
-        "bitis": 4.416
+        "baslangic": 3.18,
+        "bitis": 3.696
       }
     ]
   }

@@ -3,87 +3,87 @@
     "dosya": "voice/11-standup-ucuncu-yol/01-derya.mp3",
     "kim": "derya",
     "metin": "Annemle yola çıktık. Yan koltukta komutan, ön ekranda komutan. İkisi de emin. İkisi de çok emin.",
-    "sure": 7.8,
+    "sure": 6.24,
     "kelimeler": [
       {
         "kelime": "Annemle",
         "baslangic": 0.0,
-        "bitis": 0.678
+        "bitis": 0.543
       },
       {
         "kelime": "yola",
-        "baslangic": 0.678,
-        "bitis": 1.102
+        "baslangic": 0.543,
+        "bitis": 0.882
       },
       {
         "kelime": "çıktık.",
-        "baslangic": 1.102,
-        "bitis": 1.696
+        "baslangic": 0.882,
+        "bitis": 1.357
       },
       {
         "kelime": "Yan",
-        "baslangic": 1.696,
-        "bitis": 2.035
+        "baslangic": 1.357,
+        "bitis": 1.628
       },
       {
         "kelime": "koltukta",
-        "baslangic": 2.035,
-        "bitis": 2.798
+        "baslangic": 1.628,
+        "bitis": 2.238
       },
       {
         "kelime": "komutan,",
-        "baslangic": 2.798,
-        "bitis": 3.476
+        "baslangic": 2.238,
+        "bitis": 2.781
       },
       {
         "kelime": "ön",
-        "baslangic": 3.476,
-        "bitis": 3.73
+        "baslangic": 2.781,
+        "bitis": 2.984
       },
       {
         "kelime": "ekranda",
-        "baslangic": 3.73,
-        "bitis": 4.409
+        "baslangic": 2.984,
+        "bitis": 3.527
       },
       {
         "kelime": "komutan.",
-        "baslangic": 4.409,
-        "bitis": 5.087
+        "baslangic": 3.527,
+        "bitis": 4.07
       },
       {
         "kelime": "İkisi",
-        "baslangic": 5.087,
-        "bitis": 5.596
+        "baslangic": 4.07,
+        "bitis": 4.477
       },
       {
         "kelime": "de",
-        "baslangic": 5.596,
-        "bitis": 5.85
+        "baslangic": 4.477,
+        "bitis": 4.68
       },
       {
         "kelime": "emin.",
-        "baslangic": 5.85,
-        "bitis": 6.274
+        "baslangic": 4.68,
+        "bitis": 5.019
       },
       {
         "kelime": "İkisi",
-        "baslangic": 6.274,
-        "bitis": 6.783
+        "baslangic": 5.019,
+        "bitis": 5.426
       },
       {
         "kelime": "de",
-        "baslangic": 6.783,
-        "bitis": 7.037
+        "baslangic": 5.426,
+        "bitis": 5.63
       },
       {
         "kelime": "çok",
-        "baslangic": 7.037,
-        "bitis": 7.376
+        "baslangic": 5.63,
+        "bitis": 5.901
       },
       {
         "kelime": "emin.",
-        "baslangic": 7.376,
-        "bitis": 7.8
+        "baslangic": 5.901,
+        "bitis": 6.24
       }
     ]
   },
@@ -91,32 +91,32 @@
     "dosya": "voice/11-standup-ucuncu-yol/02-derya-navigasyon.mp3",
     "kim": "derya-navigasyon",
     "metin": "Elli metre sonra sağa dönün.",
-    "sure": 3.384,
+    "sure": 3.072,
     "kelimeler": [
       {
         "kelime": "Elli",
         "baslangic": 0.0,
-        "bitis": 0.604
+        "bitis": 0.549
       },
       {
         "kelime": "metre",
-        "baslangic": 0.604,
-        "bitis": 1.329
+        "baslangic": 0.549,
+        "bitis": 1.207
       },
       {
         "kelime": "sonra",
-        "baslangic": 1.329,
-        "bitis": 2.055
+        "baslangic": 1.207,
+        "bitis": 1.865
       },
       {
         "kelime": "sağa",
-        "baslangic": 2.055,
-        "bitis": 2.659
+        "baslangic": 1.865,
+        "bitis": 2.414
       },
       {
         "kelime": "dönün.",
-        "baslangic": 2.659,
-        "bitis": 3.384
+        "baslangic": 2.414,
+        "bitis": 3.072
       }
     ]
   },
@@ -124,37 +124,37 @@
     "dosya": "voice/11-standup-ucuncu-yol/03-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Sola gir, kızım. Hep oradan gittik.",
-    "sure": 3.768,
+    "sure": 3.168,
     "kelimeler": [
       {
         "kelime": "Sola",
         "baslangic": 0.0,
-        "bitis": 0.571
+        "bitis": 0.48
       },
       {
         "kelime": "gir,",
-        "baslangic": 0.571,
-        "bitis": 1.028
+        "baslangic": 0.48,
+        "bitis": 0.864
       },
       {
         "kelime": "kızım.",
-        "baslangic": 1.028,
-        "bitis": 1.713
+        "baslangic": 0.864,
+        "bitis": 1.44
       },
       {
         "kelime": "Hep",
-        "baslangic": 1.713,
-        "bitis": 2.169
+        "baslangic": 1.44,
+        "bitis": 1.824
       },
       {
         "kelime": "oradan",
-        "baslangic": 2.169,
-        "bitis": 2.969
+        "baslangic": 1.824,
+        "bitis": 2.496
       },
       {
         "kelime": "gittik.",
-        "baslangic": 2.969,
-        "bitis": 3.768
+        "baslangic": 2.496,
+        "bitis": 3.168
       }
     ]
   },
@@ -162,17 +162,17 @@
     "dosya": "voice/11-standup-ucuncu-yol/04-derya-navigasyon.mp3",
     "kim": "derya-navigasyon",
     "metin": "Yeniden hesaplanıyor.",
-    "sure": 2.424,
+    "sure": 2.208,
     "kelimeler": [
       {
         "kelime": "Yeniden",
         "baslangic": 0.0,
-        "bitis": 0.923
+        "bitis": 0.841
       },
       {
         "kelime": "hesaplanıyor.",
-        "baslangic": 0.923,
-        "bitis": 2.424
+        "baslangic": 0.841,
+        "bitis": 2.208
       }
     ]
   },
@@ -180,32 +180,32 @@
     "dosya": "voice/11-standup-ucuncu-yol/05-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Aaa, hesaplasın hesaplasın. Ben dedim.",
-    "sure": 4.152,
+    "sure": 3.456,
     "kelimeler": [
       {
         "kelime": "Aaa,",
         "baslangic": 0.0,
-        "bitis": 0.461
+        "bitis": 0.384
       },
       {
         "kelime": "hesaplasın",
-        "baslangic": 0.461,
-        "bitis": 1.73
+        "baslangic": 0.384,
+        "bitis": 1.44
       },
       {
         "kelime": "hesaplasın.",
-        "baslangic": 1.73,
-        "bitis": 2.999
+        "baslangic": 1.44,
+        "bitis": 2.496
       },
       {
         "kelime": "Ben",
-        "baslangic": 2.999,
-        "bitis": 3.46
+        "baslangic": 2.496,
+        "bitis": 2.88
       },
       {
         "kelime": "dedim.",
-        "baslangic": 3.46,
-        "bitis": 4.152
+        "baslangic": 2.88,
+        "bitis": 3.456
       }
     ]
   },
@@ -213,72 +213,72 @@
     "dosya": "voice/11-standup-ucuncu-yol/06-derya.mp3",
     "kim": "derya",
     "metin": "Ulan ne halt ediyorsunuz ikiniz de! Hadi lan! Ben düz gittim. Üçüncü yoldan.",
-    "sure": 6.384,
+    "sure": 4.896,
     "kelimeler": [
       {
         "kelime": "Ulan",
         "baslangic": 0.0,
-        "bitis": 0.437
+        "bitis": 0.335
       },
       {
         "kelime": "ne",
-        "baslangic": 0.437,
-        "bitis": 0.7
+        "baslangic": 0.335,
+        "bitis": 0.537
       },
       {
         "kelime": "halt",
-        "baslangic": 0.7,
-        "bitis": 1.137
+        "baslangic": 0.537,
+        "bitis": 0.872
       },
       {
         "kelime": "ediyorsunuz",
-        "baslangic": 1.137,
-        "bitis": 2.186
+        "baslangic": 0.872,
+        "bitis": 1.677
       },
       {
         "kelime": "ikiniz",
-        "baslangic": 2.186,
-        "bitis": 2.798
+        "baslangic": 1.677,
+        "bitis": 2.146
       },
       {
         "kelime": "de!",
-        "baslangic": 2.798,
-        "bitis": 3.061
+        "baslangic": 2.146,
+        "bitis": 2.347
       },
       {
         "kelime": "Hadi",
-        "baslangic": 3.061,
-        "bitis": 3.498
+        "baslangic": 2.347,
+        "bitis": 2.683
       },
       {
         "kelime": "lan!",
-        "baslangic": 3.498,
-        "bitis": 3.848
+        "baslangic": 2.683,
+        "bitis": 2.951
       },
       {
         "kelime": "Ben",
-        "baslangic": 3.848,
-        "bitis": 4.198
+        "baslangic": 2.951,
+        "bitis": 3.219
       },
       {
         "kelime": "düz",
-        "baslangic": 4.198,
-        "bitis": 4.548
+        "baslangic": 3.219,
+        "bitis": 3.488
       },
       {
         "kelime": "gittim.",
-        "baslangic": 4.548,
-        "bitis": 5.16
+        "baslangic": 3.488,
+        "bitis": 3.957
       },
       {
         "kelime": "Üçüncü",
-        "baslangic": 5.16,
-        "bitis": 5.772
+        "baslangic": 3.957,
+        "bitis": 4.427
       },
       {
         "kelime": "yoldan.",
-        "baslangic": 5.772,
-        "bitis": 6.384
+        "baslangic": 4.427,
+        "bitis": 4.896
       }
     ]
   },
@@ -286,47 +286,47 @@
     "dosya": "voice/11-standup-ucuncu-yol/07-derya.mp3",
     "kim": "derya",
     "metin": "Sessizlik. Navigasyon sustu. Annem sustu. Uzaktan davul sesi.",
-    "sure": 7.824,
+    "sure": 6.528,
     "kelimeler": [
       {
         "kelime": "Sessizlik.",
         "baslangic": 0.0,
-        "bitis": 1.349
+        "bitis": 1.126
       },
       {
         "kelime": "Navigasyon",
-        "baslangic": 1.349,
-        "bitis": 2.833
+        "baslangic": 1.126,
+        "bitis": 2.364
       },
       {
         "kelime": "sustu.",
-        "baslangic": 2.833,
-        "bitis": 3.642
+        "baslangic": 2.364,
+        "bitis": 3.039
       },
       {
         "kelime": "Annem",
-        "baslangic": 3.642,
-        "bitis": 4.452
+        "baslangic": 3.039,
+        "bitis": 3.714
       },
       {
         "kelime": "sustu.",
-        "baslangic": 4.452,
-        "bitis": 5.261
+        "baslangic": 3.714,
+        "bitis": 4.39
       },
       {
         "kelime": "Uzaktan",
-        "baslangic": 5.261,
-        "bitis": 6.34
+        "baslangic": 4.39,
+        "bitis": 5.29
       },
       {
         "kelime": "davul",
-        "baslangic": 6.34,
-        "bitis": 7.15
+        "baslangic": 5.29,
+        "bitis": 5.965
       },
       {
         "kelime": "sesi.",
-        "baslangic": 7.15,
-        "bitis": 7.824
+        "baslangic": 5.965,
+        "bitis": 6.528
       }
     ]
   },
@@ -334,32 +334,32 @@
     "dosya": "voice/11-standup-ucuncu-yol/08-derya-erkek.mp3",
     "kim": "derya-erkek",
     "metin": "Hoş geldiniz, damat bey bekliyor!",
-    "sure": 2.808,
+    "sure": 2.352,
     "kelimeler": [
       {
         "kelime": "Hoş",
         "baslangic": 0.0,
-        "bitis": 0.351
+        "bitis": 0.294
       },
       {
         "kelime": "geldiniz,",
-        "baslangic": 0.351,
-        "bitis": 1.141
+        "baslangic": 0.294,
+        "bitis": 0.956
       },
       {
         "kelime": "damat",
-        "baslangic": 1.141,
-        "bitis": 1.667
+        "baslangic": 0.956,
+        "bitis": 1.397
       },
       {
         "kelime": "bey",
-        "baslangic": 1.667,
-        "bitis": 2.018
+        "baslangic": 1.397,
+        "bitis": 1.691
       },
       {
         "kelime": "bekliyor!",
-        "baslangic": 2.018,
-        "bitis": 2.808
+        "baslangic": 1.691,
+        "bitis": 2.352
       }
     ]
   },
@@ -367,32 +367,32 @@
     "dosya": "voice/11-standup-ucuncu-yol/09-derya.mp3",
     "kim": "derya",
     "metin": "Annem bana baktı. Ben anneme.",
-    "sure": 2.664,
+    "sure": 2.328,
     "kelimeler": [
       {
         "kelime": "Annem",
         "baslangic": 0.0,
-        "bitis": 0.571
+        "bitis": 0.499
       },
       {
         "kelime": "bana",
-        "baslangic": 0.571,
-        "bitis": 1.047
+        "baslangic": 0.499,
+        "bitis": 0.915
       },
       {
         "kelime": "baktı.",
-        "baslangic": 1.047,
-        "bitis": 1.617
+        "baslangic": 0.915,
+        "bitis": 1.413
       },
       {
         "kelime": "Ben",
-        "baslangic": 1.617,
-        "bitis": 1.998
+        "baslangic": 1.413,
+        "bitis": 1.746
       },
       {
         "kelime": "anneme.",
-        "baslangic": 1.998,
-        "bitis": 2.664
+        "baslangic": 1.746,
+        "bitis": 2.328
       }
     ]
   },
@@ -400,17 +400,17 @@
     "dosya": "voice/11-standup-ucuncu-yol/10-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Hediye almadık.",
-    "sure": 1.392,
+    "sure": 1.224,
     "kelimeler": [
       {
         "kelime": "Hediye",
         "baslangic": 0.0,
-        "bitis": 0.65
+        "bitis": 0.571
       },
       {
         "kelime": "almadık.",
-        "baslangic": 0.65,
-        "bitis": 1.392
+        "baslangic": 0.571,
+        "bitis": 1.224
       }
     ]
   },
@@ -418,77 +418,77 @@
     "dosya": "voice/11-standup-ucuncu-yol/11-derya.mp3",
     "kim": "derya",
     "metin": "İçeri girdik, yedik, içtik. Gelin ağlıyor, annem de ağlıyor, ben ağlıyorum, kimin düğünü bilmiyoruz.",
-    "sure": 5.76,
+    "sure": 4.464,
     "kelimeler": [
       {
         "kelime": "İçeri",
         "baslangic": 0.0,
-        "bitis": 0.368
+        "bitis": 0.285
       },
       {
         "kelime": "girdik,",
-        "baslangic": 0.368,
-        "bitis": 0.797
+        "baslangic": 0.285,
+        "bitis": 0.617
       },
       {
         "kelime": "yedik,",
-        "baslangic": 0.797,
-        "bitis": 1.164
+        "baslangic": 0.617,
+        "bitis": 0.902
       },
       {
         "kelime": "içtik.",
-        "baslangic": 1.164,
-        "bitis": 1.532
+        "baslangic": 0.902,
+        "bitis": 1.187
       },
       {
         "kelime": "Gelin",
-        "baslangic": 1.532,
-        "bitis": 1.9
+        "baslangic": 1.187,
+        "bitis": 1.472
       },
       {
         "kelime": "ağlıyor,",
-        "baslangic": 1.9,
-        "bitis": 2.39
+        "baslangic": 1.472,
+        "bitis": 1.852
       },
       {
         "kelime": "annem",
-        "baslangic": 2.39,
-        "bitis": 2.757
+        "baslangic": 1.852,
+        "bitis": 2.137
       },
       {
         "kelime": "de",
-        "baslangic": 2.757,
-        "bitis": 2.941
+        "baslangic": 2.137,
+        "bitis": 2.279
       },
       {
         "kelime": "ağlıyor,",
-        "baslangic": 2.941,
-        "bitis": 3.431
+        "baslangic": 2.279,
+        "bitis": 2.659
       },
       {
         "kelime": "ben",
-        "baslangic": 3.431,
-        "bitis": 3.677
+        "baslangic": 2.659,
+        "bitis": 2.849
       },
       {
         "kelime": "ağlıyorum,",
-        "baslangic": 3.677,
-        "bitis": 4.289
+        "baslangic": 2.849,
+        "bitis": 3.324
       },
       {
         "kelime": "kimin",
-        "baslangic": 4.289,
-        "bitis": 4.657
+        "baslangic": 3.324,
+        "bitis": 3.609
       },
       {
         "kelime": "düğünü",
-        "baslangic": 4.657,
-        "bitis": 5.086
+        "baslangic": 3.609,
+        "bitis": 3.942
       },
       {
         "kelime": "bilmiyoruz.",
-        "baslangic": 5.086,
-        "bitis": 5.76
+        "baslangic": 3.942,
+        "bitis": 4.464
       }
     ]
   },
@@ -496,42 +496,42 @@
     "dosya": "voice/11-standup-ucuncu-yol/12-derya.mp3",
     "kim": "derya",
     "metin": "İkisi de yanlıştı. [pause long] Üçüncü yol düğüne çıktı.",
-    "sure": 10.296,
+    "sure": 4.872,
     "kelimeler": [
       {
         "kelime": "İkisi",
         "baslangic": 0.0,
-        "bitis": 1.471
+        "bitis": 0.696
       },
       {
         "kelime": "de",
-        "baslangic": 1.471,
-        "bitis": 2.206
+        "baslangic": 0.696,
+        "bitis": 1.044
       },
       {
         "kelime": "yanlıştı.",
-        "baslangic": 2.206,
-        "bitis": 4.413
+        "baslangic": 1.044,
+        "bitis": 2.088
       },
       {
         "kelime": "Üçüncü",
-        "baslangic": 4.413,
-        "bitis": 6.129
+        "baslangic": 2.088,
+        "bitis": 2.9
       },
       {
         "kelime": "yol",
-        "baslangic": 6.129,
-        "bitis": 7.109
+        "baslangic": 2.9,
+        "bitis": 3.364
       },
       {
         "kelime": "düğüne",
-        "baslangic": 7.109,
-        "bitis": 8.825
+        "baslangic": 3.364,
+        "bitis": 4.176
       },
       {
         "kelime": "çıktı.",
-        "baslangic": 8.825,
-        "bitis": 10.296
+        "baslangic": 4.176,
+        "bitis": 4.872
       }
     ]
   },
@@ -539,47 +539,47 @@
     "dosya": "voice/11-standup-ucuncu-yol/13-derya.mp3",
     "kim": "derya",
     "metin": "Navigasyon dönüşte yeniden hesaplanıyor dedi. Sanırım benim hayatımı.",
-    "sure": 7.032,
+    "sure": 5.856,
     "kelimeler": [
       {
         "kelime": "Navigasyon",
         "baslangic": 0.0,
-        "bitis": 1.138
+        "bitis": 0.947
       },
       {
         "kelime": "dönüşte",
-        "baslangic": 1.138,
-        "bitis": 1.965
+        "baslangic": 0.947,
+        "bitis": 1.636
       },
       {
         "kelime": "yeniden",
-        "baslangic": 1.965,
-        "bitis": 2.792
+        "baslangic": 1.636,
+        "bitis": 2.325
       },
       {
         "kelime": "hesaplanıyor",
-        "baslangic": 2.792,
-        "bitis": 4.136
+        "baslangic": 2.325,
+        "bitis": 3.445
       },
       {
         "kelime": "dedi.",
-        "baslangic": 4.136,
-        "bitis": 4.654
+        "baslangic": 3.445,
+        "bitis": 3.875
       },
       {
         "kelime": "Sanırım",
-        "baslangic": 4.654,
-        "bitis": 5.481
+        "baslangic": 3.875,
+        "bitis": 4.564
       },
       {
         "kelime": "benim",
-        "baslangic": 5.481,
-        "bitis": 6.101
+        "baslangic": 4.564,
+        "bitis": 5.081
       },
       {
         "kelime": "hayatımı.",
-        "baslangic": 6.101,
-        "bitis": 7.032
+        "baslangic": 5.081,
+        "bitis": 5.856
       }
     ]
   },
@@ -587,62 +587,62 @@
     "dosya": "voice/11-standup-ucuncu-yol/14-derya.mp3",
     "kim": "derya",
     "metin": "Beğen, yorum yap, abone ol. İkisi de doğruysa üçüncü yol benim.",
-    "sure": 4.968,
+    "sure": 4.152,
     "kelimeler": [
       {
         "kelime": "Beğen,",
         "baslangic": 0.0,
-        "bitis": 0.497
+        "bitis": 0.415
       },
       {
         "kelime": "yorum",
-        "baslangic": 0.497,
-        "bitis": 0.994
+        "baslangic": 0.415,
+        "bitis": 0.83
       },
       {
         "kelime": "yap,",
-        "baslangic": 0.994,
-        "bitis": 1.325
+        "baslangic": 0.83,
+        "bitis": 1.107
       },
       {
         "kelime": "abone",
-        "baslangic": 1.325,
-        "bitis": 1.822
+        "baslangic": 1.107,
+        "bitis": 1.522
       },
       {
         "kelime": "ol.",
-        "baslangic": 1.822,
-        "bitis": 2.07
+        "baslangic": 1.522,
+        "bitis": 1.73
       },
       {
         "kelime": "İkisi",
-        "baslangic": 2.07,
-        "bitis": 2.567
+        "baslangic": 1.73,
+        "bitis": 2.145
       },
       {
         "kelime": "de",
-        "baslangic": 2.567,
-        "bitis": 2.815
+        "baslangic": 2.145,
+        "bitis": 2.353
       },
       {
         "kelime": "doğruysa",
-        "baslangic": 2.815,
-        "bitis": 3.56
+        "baslangic": 2.353,
+        "bitis": 2.976
       },
       {
         "kelime": "üçüncü",
-        "baslangic": 3.56,
-        "bitis": 4.14
+        "baslangic": 2.976,
+        "bitis": 3.46
       },
       {
         "kelime": "yol",
-        "baslangic": 4.14,
-        "bitis": 4.471
+        "baslangic": 3.46,
+        "bitis": 3.737
       },
       {
         "kelime": "benim.",
-        "baslangic": 4.471,
-        "bitis": 4.968
+        "baslangic": 3.737,
+        "bitis": 4.152
       }
     ]
   }

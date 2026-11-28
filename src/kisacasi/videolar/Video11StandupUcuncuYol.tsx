@@ -70,10 +70,10 @@ export const Video11StandupUcuncuYol: React.FC = () => {
           <SesYazisi yazi="DÜĞÜN?!" ust={480} renk="#E51C0F" boyut={130} surme={50} />
         </Sequence>
         <Sequence name="Punchline 1" from={1295} durationInFrames={197}>
-          <PunchlineYazisi satir="İKİSİ DE YANLIŞTI." ust={1090} />
+          <PunchlineYazisi satir="İKİSİ DE YANLIŞTI." ust={1054} />
         </Sequence>
         <Sequence name="Punchline 2" from={1352} durationInFrames={140}>
-          <PunchlineYazisi satir="ÜÇÜNCÜ YOL DÜĞÜNE ÇIKTI." ust={1260} />
+          <PunchlineYazisi satir="ÜÇÜNCÜ YOL DÜĞÜNE ÇIKTI." ust={1254} />
         </Sequence>
       </Track>
 
