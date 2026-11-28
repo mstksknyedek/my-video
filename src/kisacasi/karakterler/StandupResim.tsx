@@ -1,5 +1,5 @@
 import { Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { nefes } from "./animasyon";
+import { agizAcikligi, nefes } from "./animasyon";
 
 // Derya and Baris as the owner-approved illustrations (public/standup/*.webp, transparent cut-outs). They are
 // single poses, so the life comes from motion only: breathing, a sway from the feet, a nod while talking and
@@ -7,10 +7,32 @@ import { nefes } from "./animasyon";
 
 export type StandupKisi = "derya" | "baris";
 
-const RESIMLER: Record<StandupKisi, { readonly dosya: string; readonly en: number; readonly boy: number }> = {
-  derya: { dosya: "standup/derya.webp", en: 664, boy: 1521 },
-  baris: { dosya: "standup/baris.webp", en: 755, boy: 1519 },
+/**
+ * Poses a performer can strike. Only "varsayilan" exists today; every other pose falls back to it until its picture
+ * is added to POZLAR (same canvas size and feet position as the default, transparent background; see
+ * strategy/gorevler/standup-poz-listesi.md).
+ */
+export type Poz =
+  | "varsayilan"
+  | "agiz-kapali"
+  | "agiz-acik"
+  | "kahkaha"
+  | "saskin"
+  | "sinirli"
+  | "ciddi"
+  | "omuz-silk"
+  | "dusunen"
+  | "oturuyor"
+  | "oturuyor-gulen";
+
+type Resim = { readonly dosya: string; readonly en: number; readonly boy: number };
+
+const POZLAR: Record<StandupKisi, Partial<Record<Poz, Resim>> & { readonly varsayilan: Resim }> = {
+  derya: { varsayilan: { dosya: "standup/derya.webp", en: 664, boy: 1521 } },
+  baris: { varsayilan: { dosya: "standup/baris.webp", en: 755, boy: 1519 } },
 };
+
+const pozBul = (kim: StandupKisi, poz: Poz): Resim => POZLAR[kim][poz] ?? POZLAR[kim].varsayilan;
 
 type Props = {
   readonly kim: StandupKisi;
@@ -26,14 +48,20 @@ type Props = {
   readonly yon?: "sag" | "sol";
   /** Energy of the body language 0..1 (tone of the story): scales the nod, sway and walk bounce. Default 0.6. */
   readonly enerji?: number;
+  /** Facial expression / body pose to show (falls back to the default picture when the drawing is missing). */
+  readonly poz?: Poz;
 };
 
-export const standupResimEni = (kim: StandupKisi, boy: number): number => (boy * RESIMLER[kim].en) / RESIMLER[kim].boy;
+/** Width at a given height: all poses of a performer share one canvas, so the default picture decides. */
+export const standupResimEni = (kim: StandupKisi, boy: number): number => (boy * POZLAR[kim].varsayilan.en) / POZLAR[kim].varsayilan.boy;
 
-export const StandupResimKarakter: React.FC<Props> = ({ kim, boy, konusuyor, kahkaha = false, yuru = false, omuzSilk = 0, yon = "sag", enerji = 0.6 }) => {
+export const StandupResimKarakter: React.FC<Props> = ({ kim, boy, konusuyor, kahkaha = false, yuru = false, omuzSilk = 0, yon = "sag", enerji = 0.6, poz = "varsayilan" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const r = RESIMLER[kim];
+  // lip-sync: while talking, swap between the mouth-shut and mouth-open drawings when both exist
+  const agizAcik = konusuyor && agizAcikligi(frame, fps, true) > 0.4;
+  const secilen: Poz = poz === "varsayilan" && konusuyor && POZLAR[kim]["agiz-acik"] ? (agizAcik ? "agiz-acik" : "agiz-kapali") : poz;
+  const r = pozBul(kim, secilen);
   const sn = frame / fps;
   const kk = typeof kahkaha === "number" ? kahkaha : kahkaha ? 1 : 0;
   const b = nefes(frame, fps);
@@ -47,7 +75,7 @@ export const StandupResimKarakter: React.FC<Props> = ({ kim, boy, konusuyor, kah
   const zipla = (yuru ? Math.abs(Math.sin(frame * (0.22 + 0.12 * enerji))) * 14 * e : 0) + kk * Math.abs(sarsinti) * 10 + baslik;
   const aci = sallan + kk * (-2.5 + sarsinti * 1.4);
   const ezil = 1 - omuzSilk * 0.03;
-  const en = (boy * r.en) / r.boy;
+  const en = standupResimEni(kim, boy);
 
   return (
     <Img

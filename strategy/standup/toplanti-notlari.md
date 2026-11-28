@@ -102,3 +102,62 @@ SİYASET RİSKİ (düşük): "bir şey yok" + "Ben daha umutluydum."
 - Türk hukuku (hakaret TCK 125, dezenformasyon TCK 217/A): gerçek kişi, kurum ya da gerçek bilgi iddiası olmadığı için risk yok. "Yedi dakika", "14 ürün" gibi sayılar açıkça abartı/şaka; haber gibi sunulmuyor.
 - Başlık/kapak: Tık tuzağı yok; başlıklar videonun içeriğiyle birebir ("Poşetin Poşeti" vb.). Kapakta sahte "son dakika" bandı ya da fiyat etiketi olmasın.
 - Yayınlanmadı, commit/push yapılmadı. Bu denetim bağımsız kural-denetçisi okumasıdır; yayın öncesi son metinler (kurulum cümleleri dahil) değişirse yeniden taranmalı, çünkü yalnızca punchline ve tag'ler verildi.
+
+## Tam metin denetimi
+Tarih: 2026-11-28 · Denetlenen: `strategy/standup/metinler-01.md` içindeki 3 monologun TAM metni (kurulum cümleleri, punchline ve tag dahil) · Dayanak: CALISMA-DUZENI.md (SİYASET kesin kural + dil/din güncellemesi) ve `strategy/research/01-kurallar.md`. Hukuk görüşü değildir; kesin hüküm için avukata danışılmalı. Hukuki risk görülmedi, avukat gerektiren bir durum çıkmadı.
+
+### Kısa özet
+- Üç metin de GEÇTİ. Engellenen satır yok, zorunlu düzeltme yok. SİYASET RİSKİ: yok.
+- Ekonomi sorusu (kârdayım / kazandım / muhasebe): Alarm metninde bu dil ekonomi, fiyat ya da yönetim çağrışımı YAPMIYOR. Hepsi "uyku dakikası" metaforu; suçlanan ya da göndermesi yapılan kimse/hiçbir şey yok, gülünen yer kişinin kendi erteleme alışkanlığı. Karar: kalabilir. Tek not: 57 kelimede dört finans sözcüğü (kazandım, bedava, kâr, muhasebe) yoğun; punchline ve tag'e dokunmadan kurulumdaki ikisini ("kazandım", "bedava") yumuşatmak isteğe bağlı, sigorta amaçlı.
+- Dil: "lan", "ne halt", "ulan" seviye 1-2, serbest; üçü de kişiye değil kendine/duruma. Bip gerekmedi.
+- Din: yok. Hakaret: yok. Yapay içerik etiketi: gerekmiyor. Çocuk: değil.
+- Asıl risk metinlerde değil üretimde: üçü aynı stand-up şablonuyla çıkarsa "özgün olmayan/şablon" riski (aşağıda).
+
+### Karar tablosu
+| Metin | Siyaset/ima | Ekonomi | Dil | Din | Hakaret | Benzerlik | Karar |
+|---|---|---|---|---|---|---|---|
+| 1. Poşetin Poşeti | GEÇTİ | GEÇTİ | GEÇTİ ("Lan") | GEÇTİ | GEÇTİ | DİKKAT (düşük) | GEÇTİ |
+| 2. Buzdolabı Turu | GEÇTİ | GEÇTİ | GEÇTİ ("Ne halt") | GEÇTİ | GEÇTİ | DİKKAT (düşük) | GEÇTİ |
+| 3. Alarm Matematiği | GEÇTİ | GEÇTİ (notlu) | GEÇTİ ("Ulan") | GEÇTİ | GEÇTİ | DİKKAT (düşük-orta) | GEÇTİ |
+
+### 1. Poşetin Poşeti: GEÇTİ
+- Taranan tam metin: kurulum ("Poşetleri hep biriktiririm, bir gün lazım olur diye."), orta kısım ("Çekmeceyi açtım, balkona baktım, dolabın üstüne çıktım."), punchline, tag. Fiyat, ücret, kasa, market, çevre politikası, kurum yok.
+- Dil satırı (seviye 1, serbest): "Lan, ben bu evde ne kadar poşet biriktirmişim!" Anlatıcının kendine şaşkınlığı; kişiye yönelmiyor. Konumu açılıştan sonra (ilk üç cümle temiz), ilk 5 saniye kuralı sağlanıyor.
+- "Bir gün lazım olur diye" ve "düzenli insan olacağım" kişisel alışkanlık; toplumsal ya da kamusal gönderme yok.
+- Benzerlik (DİKKAT, düşük): "poşetin içinde poşet" Türk evlerinde çok bilinen bir gözlem. Cümleler özgün, imza cümle/mem yok; ama "poşet dolu poşet" fikri başkasınca işlenmiş olabilir. Yayın öncesi YouTube/TikTok'ta "poşetin içinde poşet" araması yapılsın [bu denetimde yapılmadı].
+- Güvenli alternatif gerekmiyor.
+
+### 2. Buzdolabı Turu: GEÇTİ
+- Taranan tam metin: tüm satırlar. Önceki turda işaretlenen "umut" yok, "ısrarcıydım" ile değişmiş. Dolap açıkça DOLU ("Yarım limon, turşu, ayran, yumurta... Dolu yani."), kıtlık/geçim okuması çıkmıyor.
+- Dil satırı (seviye 1-2, serbest): "Kapattım. Ne halt arıyorum, bilmiyorum." Kendine yönelik, hafif. İlk 5 saniye dışında; ancak ilk 7-8 saniyeye yakın düşebilir. Reklam uygunluğu açısından hafif argo genelde sorun değil ama YouTube'un "ilk 7 saniye küfür" ayrıntısı bu denetimde resmî sayfadan doğrulanmadı [DOĞRULANMADI]; garanti istenirse "Ne halt" yerine "Ne arıyorum" kullanılabilir (aşağıda).
+- "Belki yemek kendi kendine hazırlanmıştır." absürt, yönetim/ekonomi çağrışımı yok.
+- Benzerlik (DİKKAT, düşük): "buzdolabına tekrar bakıp bir şey değişmiş mi sanmak" dünya çapında çok işlenmiş bir gözlem. Cümleler özgün; "sanki bu arada içeride bir şey değişmiş gibi" kalıba yakın ama genel. Ayırt edici öğe "Belki yemek kendi kendine hazırlanmıştır" ve "DOLAP AYNIYDI / BEN DAHA ISRARCIYDIM" ikilisi; bunlar korunsun.
+- Satır (tam): `Kapattım. Ne halt arıyorum, bilmiyorum.` Güvenli alternatif (yalnızca gerekirse): `Kapattım. Ne arıyorum, bilmiyorum.`
+
+### 3. Alarm Matematiği: GEÇTİ (ekonomi dili için karar notu)
+- Taranan tam metin: tüm satırlar. Hesap mantığı tutuyor (7:30 - 15 dk = 7:15; 7:08'den 7:15'e 7 dk).
+- Dil satırı (seviye 1, serbest): `Bir ertele daha, hesap bozulmaz. Ulan, uyuyan insan hesap yapar mı? Ben yapıyorum.` "Ulan" kendine/retorik; kimseye hakaret değil.
+- EKONOMİ KARARI: Kuralın yasakladığı şey enflasyon/kira/zam gibi konularda suçlayıcı ya da yönetime dokunan cümle ve ekonomiyi çağrıştıran ima. Metindeki sözcükler ve işlevleri:
+  - "kahvaltıyı atlarsam zaten kazandım": kazanılan şey kahvaltı süresi (zaman).
+  - "yedi dakika var, bedava": bedava olan şey uyku dakikası.
+  - "UYANMADAN MUHASEBE YAPAN TEK İNSANIM": muhasebe = yatakta zaman hesabı; punchline'ın kendisi.
+  - "Hâlâ yedi dakika kârdayım": kâr = dakika.
+  Hiçbirinde para, fiyat, maaş, zam, vergi, kur, kurum yok; bunlar "vakit nakittir" türü gündelik Türkçe deyiş sınıfında, ekonominin yönetimine ya da bir kesime fatura kesmiyor. Kendi "Kullanılmayan" listesi (borsa, döviz, enflasyon, zam, faiz, maaş) metinde gerçekten yok. Karar: SİYASET RİSKİ DEĞİL, kalabilir.
+  Kalan tek zayıf nokta yorum: çok dar bir okumayla "bedava/kazandım/kâr" bir ekonomi-dili demeti sayılabilir. Bu, "tereddüt edersen çıkar" kuralının sınırında ama punchline'ın temeli olduğu için tereddüdü tetiklemiyor; yalnızca kurulumdaki iki sözcük sigorta olarak sadeleştirilebilir.
+- İsteğe bağlı sigorta (punchline ve tag aynen kalır):
+  - Risk satırı (tam): `Yedi buçukta çıkmam lazım. Duş on dakika, giyinmek beş, kahvaltıyı atlarsam zaten kazandım. Yani yedi on beşte kalkarsam yetişirim.`
+    Alternatif: `Yedi buçukta çıkmam lazım. Duş on dakika, giyinmek beş, kahvaltıyı atlarsam zaten sorun yok. Yani yedi on beşte kalkarsam yetişirim.`
+  - Risk satırı (tam): `Şimdi saat yedi sıfır sekiz. Yani önümde yedi dakika var, bedava.`
+    Alternatif: `Şimdi saat yedi sıfır sekiz. Yani önümde yedi dakika var, fazladan.`
+  Bu değişiklikten sonra finans sözcüğü yalnızca punchline ve tag'de ("muhasebe", "kâr") kalır; kurulum "hesap/dakika" dilinde olur ve şaka daha çok "ders/hesap" olarak okunur.
+- Yedek (yalnızca kanal sahibi sıfır ekonomi sözcüğü isterse; şaka biraz zayıflar): punchline `UYANMADAN HESAP YAPAN TEK İNSANIM.`, tag `Hâlâ yedi dakika fazlam var.` Önerilmez; mevcut hal geçer.
+- Benzerlik (DİKKAT, düşük-orta): "alarmı erteleyip kalan uykuyu hesaplamak" internetteki "uyku matematiği" şablonuna yakın bir gündelik gözlem. "Hayatta tek iyi olduğum ders" kalıbı çıkarıldığı için ana kalıp riski azaldı; "uyanmadan muhasebe yapan tek insanım" özgün görünüyor. Kesin eşsizlik iddiası yok; yayın öncesi arama önerilir [yapılmadı].
+- Görsel: kâğıt/çizgi hesap makinesi, kur/borsa ekranı yok. Alarm sesi `sounds/generated/` bip.
+
+### Ortak kontroller
+- Yapay içerik etiketi: gerekmez (çizgi karakter, TTS, gerçek kişi sesi/yüzü yok). Gerçekçi fotoğraf-gibi sahne eklenirse açılır.
+- Çocuklara özel: "Hayır". Üç monolog da yetişkin gündelik mizahı; argo seviyesi de yetişkin konumlanmasını destekler. Başlık/açıklama/etiketlerde "çocuk, çizgi film" geçmesin; argo başlıkta/kapakta/açıklamada ve ilk 5 saniyede olmasın (şu an olmuyor).
+- Para kazanma (tek gerçek risk): Aynı stand-up sahnesi + aynı poz + sadece metin değişen üç video "genel geçer/şablon" sınıfına girebilir. Sahne, kamera, prop ve animasyon her videoda farklı olsun; tek cümlelik fikir notu tutulsun (poşet biriktirme / dolaba tekrar bakma / alarm hesabı). Karakter uzman/tavsiye vermiyor; AI persona sınıfı geçerli değil.
+- Başlık/kapak: tık tuzağı yok; "son dakika" bandı, fiyat etiketi, borsa grafiği kapakta olmasın.
+- Hakaret/dezenformasyon: gerçek kişi, kurum, iddia yok; "yedi dakika" gibi sayılar açıkça şaka. Hukuki risk görülmedi.
+- Sınırlamalar: Bu, kural-denetçisi rolünde tek oturumda yapılan okumadır; web'de benzerlik taraması ve YouTube "ilk 7 saniye" ayrıntısı doğrulanmadı. Yayınlanmadı, commit/push yapılmadı.

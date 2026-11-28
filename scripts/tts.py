@@ -18,6 +18,7 @@ header to requests for texttospeech.googleapis.com.
 """
 import base64
 import json
+import re
 import subprocess
 import sys
 import urllib.request
@@ -29,7 +30,8 @@ URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 
 def synth(text, voice, rate):
     body = {
-        "input": {"text": text},
+        # [pause short] / [pause] / [pause long] tags need Chirp 3 HD's markup input; plain text is read as written
+        "input": {"markup": text} if "[pause" in text else {"text": text},
         "voice": {"languageCode": "tr-TR", "name": voice},
         "audioConfig": {"audioEncoding": "MP3", "speakingRate": rate},
     }
@@ -46,7 +48,7 @@ def duration(path):
 
 
 def word_times(text, dur):
-    words = text.split()
+    words = re.sub(r"\[pause[^\]]*\]", " ", text).split()
     weights = [len(w.strip(".,!?…:;\"'")) + 1 for w in words]
     total, t, out = sum(weights), 0.0, []
     for w, k in zip(words, weights):

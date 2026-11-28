@@ -18,5 +18,41 @@
   "baris": {
     "ses": "tr-TR-Chirp3-HD-Schedar",
     "_not": "Kanal sahibi 28.11.2026'da seçti."
+  },
+  "derya-anne": {
+    "ses": "tr-TR-Chirp3-HD-Laomedeia",
+    "perde": 0.84,
+    "tempo": 0.9,
+    "_not": "Derya anlatırken ANNE rolü yapıyor (kurgusal rol; gerçek kişi taklidi değil). Rol sesleri kendi karakterimizin sesi değiştirilerek üretilir; gerçek kişi sesi klonlanmaz."
+  },
+  "derya-erkek": {
+    "ses": "tr-TR-Chirp3-HD-Laomedeia",
+    "perde": 0.72,
+    "tempo": 0.95,
+    "_not": "Derya anlatırken kalın erkek sesi rolü. Rol sesleri kendi karakterimizin sesi değiştirilerek üretilir; gerçek kişi sesi klonlanmaz."
+  },
+  "derya-cocuk": {
+    "ses": "tr-TR-Chirp3-HD-Laomedeia",
+    "perde": 1.28,
+    "tempo": 1.08,
+    "_not": "Derya anlatırken çocuk sesi rolü. Rol sesleri kendi karakterimizin sesi değiştirilerek üretilir; gerçek kişi sesi klonlanmaz."
+  },
+  "baris-kadin": {
+    "ses": "tr-TR-Chirp3-HD-Schedar",
+    "perde": 1.3,
+    "tempo": 1.0,
+    "_not": "Barış anlatırken kadın sesi rolü. Rol sesleri kendi karakterimizin sesi değiştirilerek üretilir; gerçek kişi sesi klonlanmaz."
+  },
+  "baris-dolap": {
+    "ses": "tr-TR-Chirp3-HD-Schedar",
+    "perde": 0.8,
+    "tempo": 0.85,
+    "_not": "Barış anlatırken eşya/nesne sesi (buzdolabı vb.), yavaş ve boğuk. Rol sesleri kendi karakterimizin sesi değiştirilerek üretilir; gerçek kişi sesi klonlanmaz."
+  },
+  "baris-cocuk": {
+    "ses": "tr-TR-Chirp3-HD-Schedar",
+    "perde": 1.35,
+    "tempo": 1.08,
+    "_not": "Barış anlatırken çocuk sesi rolü. Rol sesleri kendi karakterimizin sesi değiştirilerek üretilir; gerçek kişi sesi klonlanmaz."
   }
 }
