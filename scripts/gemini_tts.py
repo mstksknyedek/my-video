@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Expressive voiceover with Gemini TTS (Google AI Studio key), Turkish, with an acting direction per line.
+
+Input: a JSON list of lines {"kim": "<character>", "metin": "<text>", "stil": "<how to perform it>"}; characters map to
+voices in voice/sesler.json (the "gemini" field, else the Chirp name's last word, e.g. Laomedeia; "perde"/"tempo" make role
+voices as in scripts/tts.py). Output in public/voice/<video>/: NN-<kim>.mp3 and zamanlama.json (same format as tts.py).
+
+The API key is never stored here: the environment's network secret adds the x-goog-api-key header for
+generativelanguage.googleapis.com (a new session picks it up).
+
+  python3 scripts/gemini_tts.py strategy/senaryolar/08-standup-poset-satirlar.json 08-standup-poset
+"""
+import base64
+import json
+import re
+import subprocess
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MODEL = "gemini-2.5-flash-preview-tts"  # try "gemini-2.5-pro-preview-tts" if the delivery is not convincing
+URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+
+
+def synth(text, stil, voice):
+    # Gemini TTS performs from natural language: the direction goes in front of the text.
+    text = re.sub(r"\[pause long\]", "...", text)
+    text = re.sub(r"\[pause[^\]]*\]", ",", text)
+    prompt = f"{stil}\n\n{text}" if stil else text
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    req = urllib.request.Request(URL, data=json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": "placeholder"})
+    try:
+        r = json.load(urllib.request.urlopen(req, timeout=120))
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Gemini TTS error {e.code}: {e.read()[:300].decode('utf8', 'ignore')}")
+    return base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])  # 24 kHz mono PCM s16le
+
+
+def duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True, check=True)
+    return float(out.stdout.strip())
+
+
+def word_times(text, dur):
+    words = re.sub(r"\[pause[^\]]*\]", " ", text).split()
+    weights = [len(w.strip(".,!?…:;\"'")) + 1 for w in words]
+    total, t, out = sum(weights), 0.0, []
+    for w, k in zip(words, weights):
+        d = dur * k / total
+        out.append({"kelime": w, "baslangic": round(t, 3), "bitis": round(t + d, 3)})
+        t += d
+    return out
+
+
+def main():
+    if len(sys.argv) != 3:
+        sys.exit(__doc__)
+    lines = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    voices = json.loads((ROOT / "voice" / "sesler.json").read_text(encoding="utf-8"))
+    out_dir = ROOT / "public" / "voice" / sys.argv[2]
+    out_dir.mkdir(parents=True, exist_ok=True)
+    result = []
+    for i, line in enumerate(lines, 1):
+        kim, metin = line["kim"], line["metin"]
+        cfg = voices[kim] if isinstance(voices[kim], dict) else {"ses": voices[kim]}
+        voice = cfg.get("gemini") or cfg["ses"].split("-")[-1]
+        pcm = out_dir / f"{i:02d}-{kim}.pcm"
+        f = out_dir / f"{i:02d}-{kim}.mp3"
+        pcm.write_bytes(synth(metin, line.get("stil", ""), voice))
+        af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
+        if "perde" in cfg or "tempo" in cfg:
+            af = f"rubberband=pitch={cfg.get('perde', 1.0)}:tempo={cfg.get('tempo', 1.0)}:formant=preserved,{af}"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(pcm),
+                        "-af", af, str(f)], check=True)
+        pcm.unlink()
+        d = duration(f)
+        result.append({"dosya": f"voice/{sys.argv[2]}/{f.name}", "kim": kim, "metin": metin, "sure": round(d, 3),
+                       "kelimeler": word_times(metin, d)})
+        print(f"{f.name}: {d:.2f}s  {metin}")
+    (out_dir / "zamanlama.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
