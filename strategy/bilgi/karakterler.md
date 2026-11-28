@@ -191,3 +191,18 @@ Değişen yalnızca `kadraj` (genis | orta | yakin, yavaş zoom), `spot` ışı�
 - **2026-11-28** — İlk çizim. StandupOnizleme kareleri 20, 70, 110, 135, 180, 225 incelendi. Bulunan ve düzeltilen: kadraj
   zoom'u çalışmıyordu (CSS `translate()` virgülsüz + `transform-origin` ortada); düzeltildi. Bilinen küçük kusur: Derya'nın
   kahkaha karesinde sol arka bukle baş eğilince hafif ayrık görünüyor.
+
+## Stand-up: onaylı görseller (28.11.2026, kanal sahibi)
+Kanal sahibi üç görseli seçti: sahne konsepti (`public/standup/sahne.webp`, "Kısacası Sahne" ışıklı tabela, kırmızı perde,
+kadife koltuklu seyirci, masalarda lamba/içecek, tabure), **Derya** (`derya.webp`: kıvırcık kahverengi saç, altın halka küpe,
+bordo ceket, krem tişört, koyu yeşil bol pantolon, hardal spor ayakkabı) ve **Barış** (`baris.webp`: kıvırcık kısa saç, sakal,
+petrol yeşili gömlek, krem tişört, koyu kahve pantolon, krem spor ayakkabı). Bunlar önceki SVG karakterlerin (Derya.tsx, Baris.tsx,
+eski sahne) YERİNE geçer; SVG dosyaları depoda arşiv olarak duruyor.
+- Bileşenler: `StandupSahnesi.tsx` (görsel sahne; tabela sürekli yanıp söner, seyirci bandı kahkahada zıplar, `kadraj`
+  genis/orta/yakin, `spot`), `karakterler/StandupResim.tsx` (`StandupResimKarakter`: nefes, sallanma, konuşurken baş zıplaması,
+  kahkahada sarsılma, yürüme, omuz silkme sıkışması).
+- SINIR: görseller TEK pozdur (gülümseyen, ağız açık, elle jest). Ağız senkronu, ifade değişimi (ciddi, şaşkın, sinirli) ve farklı
+  jestler için ek çizim gerekir: her karakter için aynı stilde ağız kapalı/açık ve 4-5 ifade (şeffaf arka planlı) üretilirse
+  bileşene eklenir.
+- Sahnede içki bardakları (şarap, viski, bira) görünüyor; YouTube'da sorun değil ama çocuklara yönelik algısını önlemek için
+  başlık/açıklamada çocuk ifadesi kullanma.
