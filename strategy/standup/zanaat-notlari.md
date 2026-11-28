@@ -27,3 +27,16 @@ insana benzetme. Ortak anatomi (bizim özgün metinlerimize uygulanacak, kimseni
 8. Son vuruş: kısa, şaşırtıcı bir KATEGORİ ETİKETİ cümlesi ("bunlar da şu grup gibi"), kelime seçimi sonda zirve yapar. Dikkat: etiket
    bir insan grubunu (cinsiyet, okul türü, bölge, inanç) aşağılamamalı; hedef anlatıcı, durum ya da hayvan olsun.
 Bizim eski tek-cümle fikirlerimiz (eşya gözlemi) bu seviyenin altında kaldı; yeni metinler bu anatomiyle yazılır.
+
+## 2026-11-28 - Tur 2: yedi sanatçı araştırması özeti (ayrıntı: zanaat-profilleri.md)
+Kaynak türü: yt-dlp arama künyesi + WebSearch ikincil kaynaklar. UYARI: video/altyazı indirme YouTube bot doğrulamasıyla reddedildi (aşılmadı), Instagram/TikTok erişilemedi; hiçbir video içeriği analiz EDİLMEDİ. Güven: düşük-orta; Türkiye izleyicisiyle sınanmamış.
+1. Künye: en çok izlenenler iki uçta (40-70 dk tam gösteri 1-7 milyon; 1-2,5 dk kesit 100-900 bin). Bizim 35-50 sn kesit ucuna yakın; kendi içinde tam olmalı.
+2. Kesit = tek durum, tek fikir; 2 dk'lık parçayı 35-50 sn'ye indirirken önce ikinci ayrıntı, ikinci kişi, ikinci tırmanış atılır.
+3. Stand-up anlatıcının kendi şahsından çıkar (röportajlarda ikincil); YAŞANMIŞLIK kuralıyla örtüşür.
+4. Yalnızca vuruş cümleleri kelimesi kelimesine kurulur; arası konuşma gibi akar; Kadıköy enerjisi için yarım cümle ve düzeltmeler bilinçli yazılır.
+5. Sahnede test etme, bizde karşılığı sesi dinleyip ritmi düzeltmek; salon kahkahası videoda yok, gülüş metne ve sese gömülür.
+6. Derya: kendi esprisine gülüş yapıya dönüşür (punchline öncesi gülüş sızması, yarım cümle, ani ses düşüşü, onomatope).
+7. Barış: sabit yüz, büyüyen saçmalık; 1-1,5 sn duraklama + en kısa kelimeyle bitiş; duygu söylenmez, izleyici çıkarır.
+8. Kısa videoda seyirci bağı = doğrudan hitap; ZORUNLU KAPANIŞ geri dönüşlü hitap olarak yazılır.
+9. Hedef daima anlatıcı/durum/kurgusal karşı kişi; başlıklarda görülen grup etiketleri, siyasi/gündem şakası, köken konuları bizde YOK (SİYASET RİSKİ işaretli).
+10. Sahne kimliği taklit edilmez; Derya ve Barış kimseye benzetilmez; yazılan metin bilinen sahne parçalarına benzerlik açısından denetçiyle kontrol edilir.
