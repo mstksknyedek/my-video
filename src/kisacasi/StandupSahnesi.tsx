@@ -1,4 +1,4 @@
-import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 
 // The one and only KISACASI SAHNE comedy club (owner-approved concept art, public/standup/sahne.webp). Every
 // stand-up video uses this same component. Variety comes only from `kadraj` (camera closeness), `spot`,
@@ -21,8 +21,13 @@ export const SAHNE_ORTA_X = 540;
 /** Where the audience starts in the picture (source y), the part that bobs when they laugh. */
 const SEYIRCI_Y = 782;
 
+/** Camera plan: from `kare` on, the framing eases (about 0.7 s) to `kadraj`. */
+export type KadrajDurak = { readonly kare: number; readonly kadraj: Kadraj };
+
 type Props = {
   readonly kadraj?: Kadraj;
+  /** Overrides `kadraj`: the camera moves between framings during the video. */
+  readonly kadrajPlan?: readonly KadrajDurak[];
   /** Audience laughter 0..1 (the audience band bobs). */
   readonly kahkaha?: number;
   /** Spotlight pool centre x (default centre stage). */
@@ -38,14 +43,23 @@ const KADRAJ: Record<Kadraj, { readonly olcek: number; readonly ox: number; read
   yakin: { olcek: 1.85, ox: 540, oy: 660 },
 };
 
-export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kahkaha = 0, spot = SAHNE_ORTA_X, odakX = SAHNE_ORTA_X, children }) => {
+export const StandupSahnesi: React.FC<Props> = ({ kadraj = "genis", kadrajPlan, kahkaha = 0, spot = SAHNE_ORTA_X, odakX = SAHNE_ORTA_X, children }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
-  const k = KADRAJ[kadraj];
+  // current framing: the last stop in the plan, eased from the one before it
+  let k: { olcek: number; ox: number; oy: number } = KADRAJ[kadraj];
+  if (kadrajPlan && kadrajPlan.length > 0) {
+    let i = 0;
+    while (i + 1 < kadrajPlan.length && frame >= kadrajPlan[i + 1].kare) i++;
+    const simdi = KADRAJ[kadrajPlan[i].kadraj];
+    const onceki = KADRAJ[kadrajPlan[Math.max(0, i - 1)].kadraj];
+    const t = i === 0 ? 1 : interpolate(frame, [kadrajPlan[i].kare, kadrajPlan[i].kare + 20], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.inOut(Easing.cubic) });
+    k = { olcek: onceki.olcek + (simdi.olcek - onceki.olcek) * t, ox: 540, oy: onceki.oy + (simdi.oy - onceki.oy) * t };
+  }
   const yavas = 1 + 0.04 * interpolate(frame, [0, durationInFrames], [0, 1], { extrapolateRight: "clamp" });
   const olcek = k.olcek * yavas;
   // the zoomed framings drift after the walker (the wide one stays put)
-  const takip = kadraj === "genis" ? 0 : Math.max(-260, Math.min(260, (odakX - 540) * 0.7));
+  const takip = k.olcek < 1.05 ? 0 : Math.max(-260, Math.min(260, (odakX - 540) * 0.7));
   const ox = k.ox + takip;
 
   // constant sign blinking: lit 14 frames, dark 8, lit 6, dark 6 (34-frame loop)

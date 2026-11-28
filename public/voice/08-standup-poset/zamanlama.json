@@ -1,0 +1,388 @@
+[
+  {
+    "dosya": "voice/08-standup-poset/01-derya.mp3",
+    "kim": "derya",
+    "metin": "Poşetleri hep biriktiririm, bir gün lazım olur diye.",
+    "sure": 3.168,
+    "kelimeler": [
+      {
+        "kelime": "Poşetleri",
+        "baslangic": 0.0,
+        "bitis": 0.621
+      },
+      {
+        "kelime": "hep",
+        "baslangic": 0.621,
+        "bitis": 0.87
+      },
+      {
+        "kelime": "biriktiririm,",
+        "baslangic": 0.87,
+        "bitis": 1.677
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.677,
+        "bitis": 1.926
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 1.926,
+        "bitis": 2.174
+      },
+      {
+        "kelime": "lazım",
+        "baslangic": 2.174,
+        "bitis": 2.547
+      },
+      {
+        "kelime": "olur",
+        "baslangic": 2.547,
+        "bitis": 2.857
+      },
+      {
+        "kelime": "diye.",
+        "baslangic": 2.857,
+        "bitis": 3.168
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-standup-poset/02-derya.mp3",
+    "kim": "derya",
+    "metin": "O gün bugün geldi.",
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.165
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 0.165,
+        "bitis": 0.496
+      },
+      {
+        "kelime": "bugün",
+        "baslangic": 0.496,
+        "bitis": 0.992
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 0.992,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-standup-poset/03-derya.mp3",
+    "kim": "derya",
+    "metin": "Bütün poşetleri toplayıp tek yere koyacağım, düzenli insan olacağım. [pause short] Tek eksik, onları koyacak poşet.",
+    "sure": 5.784,
+    "kelimeler": [
+      {
+        "kelime": "Bütün",
+        "baslangic": 0.0,
+        "bitis": 0.354
+      },
+      {
+        "kelime": "poşetleri",
+        "baslangic": 0.354,
+        "bitis": 0.944
+      },
+      {
+        "kelime": "toplayıp",
+        "baslangic": 0.944,
+        "bitis": 1.476
+      },
+      {
+        "kelime": "tek",
+        "baslangic": 1.476,
+        "bitis": 1.712
+      },
+      {
+        "kelime": "yere",
+        "baslangic": 1.712,
+        "bitis": 2.007
+      },
+      {
+        "kelime": "koyacağım,",
+        "baslangic": 2.007,
+        "bitis": 2.597
+      },
+      {
+        "kelime": "düzenli",
+        "baslangic": 2.597,
+        "bitis": 3.069
+      },
+      {
+        "kelime": "insan",
+        "baslangic": 3.069,
+        "bitis": 3.423
+      },
+      {
+        "kelime": "olacağım.",
+        "baslangic": 3.423,
+        "bitis": 3.954
+      },
+      {
+        "kelime": "Tek",
+        "baslangic": 3.954,
+        "bitis": 4.19
+      },
+      {
+        "kelime": "eksik,",
+        "baslangic": 4.19,
+        "bitis": 4.545
+      },
+      {
+        "kelime": "onları",
+        "baslangic": 4.545,
+        "bitis": 4.958
+      },
+      {
+        "kelime": "koyacak",
+        "baslangic": 4.958,
+        "bitis": 5.43
+      },
+      {
+        "kelime": "poşet.",
+        "baslangic": 5.43,
+        "bitis": 5.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-standup-poset/04-derya.mp3",
+    "kim": "derya",
+    "metin": "Lan, ben bu evde ne kadar poşet biriktirmişim! Çekmeceyi açtım, balkona baktım, dolabın üstüne çıktım. [pause short] Yarım saat aradım.",
+    "sure": 7.104,
+    "kelimeler": [
+      {
+        "kelime": "Lan,",
+        "baslangic": 0.0,
+        "bitis": 0.245
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.245,
+        "bitis": 0.49
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.49,
+        "bitis": 0.674
+      },
+      {
+        "kelime": "evde",
+        "baslangic": 0.674,
+        "bitis": 0.98
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.98,
+        "bitis": 1.164
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 1.164,
+        "bitis": 1.531
+      },
+      {
+        "kelime": "poşet",
+        "baslangic": 1.531,
+        "bitis": 1.898
+      },
+      {
+        "kelime": "biriktirmişim!",
+        "baslangic": 1.898,
+        "bitis": 2.756
+      },
+      {
+        "kelime": "Çekmeceyi",
+        "baslangic": 2.756,
+        "bitis": 3.368
+      },
+      {
+        "kelime": "açtım,",
+        "baslangic": 3.368,
+        "bitis": 3.736
+      },
+      {
+        "kelime": "balkona",
+        "baslangic": 3.736,
+        "bitis": 4.226
+      },
+      {
+        "kelime": "baktım,",
+        "baslangic": 4.226,
+        "bitis": 4.654
+      },
+      {
+        "kelime": "dolabın",
+        "baslangic": 4.654,
+        "bitis": 5.144
+      },
+      {
+        "kelime": "üstüne",
+        "baslangic": 5.144,
+        "bitis": 5.573
+      },
+      {
+        "kelime": "çıktım.",
+        "baslangic": 5.573,
+        "bitis": 6.002
+      },
+      {
+        "kelime": "Yarım",
+        "baslangic": 6.002,
+        "bitis": 6.369
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 6.369,
+        "bitis": 6.675
+      },
+      {
+        "kelime": "aradım.",
+        "baslangic": 6.675,
+        "bitis": 7.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-standup-poset/05-derya.mp3",
+    "kim": "derya",
+    "metin": "Poşet için poşet aradım. [pause] Hepsi poşetin içindeydi.",
+    "sure": 4.008,
+    "kelimeler": [
+      {
+        "kelime": "Poşet",
+        "baslangic": 0.0,
+        "bitis": 0.501
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.501,
+        "bitis": 0.918
+      },
+      {
+        "kelime": "poşet",
+        "baslangic": 0.918,
+        "bitis": 1.419
+      },
+      {
+        "kelime": "aradım.",
+        "baslangic": 1.419,
+        "bitis": 2.004
+      },
+      {
+        "kelime": "Hepsi",
+        "baslangic": 2.004,
+        "bitis": 2.505
+      },
+      {
+        "kelime": "poşetin",
+        "baslangic": 2.505,
+        "bitis": 3.173
+      },
+      {
+        "kelime": "içindeydi.",
+        "baslangic": 3.173,
+        "bitis": 4.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-standup-poset/06-derya.mp3",
+    "kim": "derya",
+    "metin": "Bir poşet açtım, içinden poşet çıktı.",
+    "sure": 2.76,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.307
+      },
+      {
+        "kelime": "poşet",
+        "baslangic": 0.307,
+        "bitis": 0.767
+      },
+      {
+        "kelime": "açtım,",
+        "baslangic": 0.767,
+        "bitis": 1.227
+      },
+      {
+        "kelime": "içinden",
+        "baslangic": 1.227,
+        "bitis": 1.84
+      },
+      {
+        "kelime": "poşet",
+        "baslangic": 1.84,
+        "bitis": 2.3
+      },
+      {
+        "kelime": "çıktı.",
+        "baslangic": 2.3,
+        "bitis": 2.76
+      }
+    ]
+  },
+  {
+    "dosya": "voice/08-standup-poset/07-derya.mp3",
+    "kim": "derya",
+    "metin": "Beğen, yorum yap, abone ol. [pause short] Bir gün lazım olur.",
+    "sure": 3.936,
+    "kelimeler": [
+      {
+        "kelime": "Beğen,",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 0.537,
+        "bitis": 1.073
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.073,
+        "bitis": 1.431
+      },
+      {
+        "kelime": "abone",
+        "baslangic": 1.431,
+        "bitis": 1.968
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 1.968,
+        "bitis": 2.236
+      },
+      {
+        "kelime": "Bir",
+        "baslangic": 2.236,
+        "bitis": 2.594
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 2.594,
+        "bitis": 2.952
+      },
+      {
+        "kelime": "lazım",
+        "baslangic": 2.952,
+        "bitis": 3.489
+      },
+      {
+        "kelime": "olur.",
+        "baslangic": 3.489,
+        "bitis": 3.936
+      }
+    ]
+  }
+]
