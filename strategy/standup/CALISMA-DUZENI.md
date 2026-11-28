@@ -17,3 +17,7 @@ Tartışma `strategy/standup/toplanti-notlari.md` dosyasında ilerler. Kanal sah
 
 ## Sınırlar
 Hiçbir şey yayınlanmaz. Gerçek kişi/komedyen taklidi, siyaset, din, etnik köken, felaket yok. Kanal sahibinin anlattığı kişisel anılar videoya girmez. Kullanım hakkı için aynı anda en fazla bir ağır iş.
+
+## SİYASET HASSASİYETİ (kanal sahibinin kesin kararı, 28.11.2026)
+Kanal sahibi hiçbir siyasi sorun yaşamak istemiyor. Bu yüzden: siyasetçi, parti, seçim, hükümet/belediye/devlet kurumu eleştirisi, kamu politikası, ideoloji, ordu/polis/yargı, mezhep ve toplumu kutuplaştıran her konu KESİN DIŞARIDA. Dolaylı göndermeler, ima, "herkes anlar" tarzı espriler, siyasi sloganlar ve bir kesime ya da yönetime fatura kesen cümleler de dışarıda. Enflasyon/kira/zam gibi ekonomi konularında suçlayıcı ya da yönetime dokunan hiçbir cümle kurma; yalnızca kişinin kendi davranışına gül. Tereddüt edersen çıkar. Şüpheli her satırı raporda "SİYASET RİSKİ" diye işaretle.
+- Her fikir ve metin yönetici sunumundan ÖNCE kanal-kural-denetcisi ile SİYASET açısından da denetlenir; 'riskli' çıkan hiçbir şey kanal sahibine ulaşmaz.

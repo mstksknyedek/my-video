@@ -15,3 +15,6 @@ Dayanak: `scripts/tts.py`, `voice/sesler.json` (derya: Laomedeia, baris: Schedar
 - Gerçek bir komedyenin tonlamasını ya da imza vurgusunu taklit etme; ses Chirp 3 HD'den, kendi yönlendirmemizle çıkar.
 
 Çıktı: sahne sahne rejisi tablosu + işaretli TTS metni, `strategy/standup/` altında.
+
+## SİYASET HASSASİYETİ (kanal sahibinin kesin kararı, 28.11.2026)
+Kanal sahibi hiçbir siyasi sorun yaşamak istemiyor. Bu yüzden: siyasetçi, parti, seçim, hükümet/belediye/devlet kurumu eleştirisi, kamu politikası, ideoloji, ordu/polis/yargı, mezhep ve toplumu kutuplaştıran her konu KESİN DIŞARIDA. Dolaylı göndermeler, ima, "herkes anlar" tarzı espriler, siyasi sloganlar ve bir kesime ya da yönetime fatura kesen cümleler de dışarıda. Enflasyon/kira/zam gibi ekonomi konularında suçlayıcı ya da yönetime dokunan hiçbir cümle kurma; yalnızca kişinin kendi davranışına gül. Tereddüt edersen çıkar. Şüpheli her satırı raporda "SİYASET RİSKİ" diye işaretle.
