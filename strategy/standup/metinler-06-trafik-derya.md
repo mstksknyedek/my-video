@@ -77,11 +77,11 @@ OLMAYAN PEDALA BASMAK.
 ### Metin
 
 Geçen hafta Kadıköy'de bir sokak. [pause short] Araba sığıyor, ama sadece iyi niyetle. [pause short]
-Karşıdan bir abi geldi. Siyah, kocaman. Burun buruna! Tıııt! [pause short]
+Karşıdan bir abi geldi. Arabası siyah, kocaman. Burun buruna! Tıııt! [pause short]
 Ben durdum. O durdu. Camı açmadım, o da açmadı. [pause short] Direksiyona yapışmışız, göz göze. [pause short]
 Ulan geri git! Geri git lan! [pause short] (fısıltı) Gitmeyecek. Biliyorum. [pause short]
 Altı dakika. Altı! Arkadaki motorcu ayağını yere koydu, çay söyledi. [pause short]
-Sonunda abi camı indirdi: `[derya-erkek]` "Hanımefendi, burası tek yön!" [pause short]
+Sonunda abi camı indirdi: `[derya-erkek]` "Kardeşim, burası tek yön!" [pause short]
 "Evet abi, ben de diyorum, SEN ters geliyorsun!" [pause short]
 Abi sakin sakin parmağını kaldırdı, arkamı gösterdi. Döndüm. Kırmızı tabela. Girilmez. [pause short] Tam üstümde. [pause long]
 Altı dakikadır haklıydım, ulan, tabelaya hiç bakmadan! [pause short]
@@ -97,7 +97,7 @@ SADECE BAKMAMIŞTIM.
 ### Gemini TTS `stil`
 1. "Geçen hafta Kadıköy'de bir sokak." : rahat, günlük, hafif keyifli başlangıç.
 2. "Araba sığıyor, ama sadece iyi niyetle." : kuru, kendi esprisine yarım gülüş, "iyi niyetle" vurgu.
-3. "Karşıdan bir abi geldi. Siyah, kocaman. Burun buruna! Tıııt!" : tırmanış, her kelime daha yüksek; "Tıııt" korna taklidi, ağızdan, uzatarak.
+3. "Karşıdan bir abi geldi. Arabası siyah, kocaman. Burun buruna! Tıııt!" : tırmanış, her kelime daha yüksek; "Tıııt" korna taklidi, ağızdan, uzatarak.
 4. "Ben durdum. O durdu. Camı açmadım, o da açmadı." : kısa kısa, ritim, gerilim, sesi indir.
 5. "Direksiyona yapışmışız, göz göze." : fısıltı, gergin, gözleri kısık.
 6. "Ulan geri git! Geri git lan!" : bağırış, öfke patlaması, iki tekrar farklı perde.

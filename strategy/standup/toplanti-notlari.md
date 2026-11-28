@@ -161,3 +161,52 @@ Tarih: 2026-11-28 · Denetlenen: `strategy/standup/metinler-01.md` içindeki 3 m
 - Başlık/kapak: tık tuzağı yok; "son dakika" bandı, fiyat etiketi, borsa grafiği kapakta olmasın.
 - Hakaret/dezenformasyon: gerçek kişi, kurum, iddia yok; "yedi dakika" gibi sayılar açıkça şaka. Hukuki risk görülmedi.
 - Sınırlamalar: Bu, kural-denetçisi rolünde tek oturumda yapılan okumadır; web'de benzerlik taraması ve YouTube "ilk 7 saniye" ayrıntısı doğrulanmadı. Yayınlanmadı, commit/push yapılmadı.
+
+## Tabelanın Arkası: yayın öncesi denetim
+Tarih: 2026-11-28 · Denetlenen: `strategy/standup/metinler-06-trafik-derya.md` "2. Tabelanın Arkası" (kurulum, replikler, punchline, tag, kapanış) + `strategy/senaryolar/09-standup-tabela-satirlar.json` (13 satır) · Dayanak: CALISMA-DUZENI.md (SİYASET kesin; dil ölçeği, din, Kadıköy/serbest dil, YAŞANMIŞLIK, ZORUNLU KAPANIŞ güncellemeleri) ve `strategy/research/01-kurallar.md`. Hukuk görüşü değildir; avukata danışmayı gerektiren bir durum çıkmadı. Bu, tek denetçinin okumasıdır; bağımsız ikinci göz değildir.
+
+### KARAR: DÜZELT (1 zorunlu, 1 önerilen küçük değişiklik), sonra GEÇER. ENGEL YOK.
+SİYASET RİSKİ: yok. DİN RİSKİ: yok.
+
+### Madde madde
+| Konu | Sonuç | Gerekçe |
+|---|---|---|
+| Gerçek kişi/siyaset/kurum/din/felaket | GEÇTİ | Kişiler kurgusal ve adsız. "Kadıköy" yalnızca mekân, kurum/belediye eleştirisi yok. Girilmez tabelası bilgi nesnesi; suçlu anlatıcı, tabelayı koyana fatura yok. |
+| Yanlış bilgi / TCK 217/A | GEÇTİ | Gerçek iddia yok. "6 dakika" açıkça abartı. Açıklamaya "Karakterler ve olaylar kurgusaldır." yazılacak. |
+| Hakaret / TCK 125 | GEÇTİ | "Ulan/lan" karşıdaki sürücüye değil, kapalı camın içinde kendi öfkesine; kişiye/aileye sövgü yok. |
+| Irk/etnik ima | KALDI (düzeltilecek) | "Karşıdan bir abi geldi. Siyah, kocaman." Sıfat cümlede doğrudan kişiyi tarıyor; "siyah abi" diye okunabilir. Etnik/ırk üzerinden espri kesin dışarıda, "tereddüt = çıkar". |
+| Cinsiyet genellemesi | DİKKAT | Anlatıcı kendine gülüyor ve karşıdaki sürücü de 6 dk inat etti; teknik olarak kural karşılanıyor. Ama "Hanımefendi" tek cinsiyet işareti ve yapı "kadın sürücü ters girdi, sakin erkek haklı" klişesine yaslanıyor. Küçük, gereksiz risk. |
+| Dil seviyesi | GEÇTİ | "Ulan" x2, "lan" x1: seviye 2, serbest. Bip yok, ağır sövgü yok. |
+| İlk 5 sn / başlık / kapak | GEÇTİ | İlk cümleler ("Geçen hafta Kadıköy'de bir sokak. Araba sığıyor, ama sadece iyi niyetle.") temiz; ilk argo yaklaşık 15. saniyede. Başlık "Tabelanın Arkası" ve kapak içerikle tutarlı. |
+| Para kazanma / reklam | GEÇTİ | Resmî sayfa (support.google.com/youtube/answer/6162278) bu denetimde yeniden arandı: orta düzey küfür başlık/kapakta sınırlı reklama götürüyor, videonun başında/yaygın kullanımda dikkat isteniyor. Kullandığımız "ulan/lan" hafif argo, başlık-kapak-açıklama temiz, kullanım seyrek. Not: sayfanın tam tablosuna erişilemedi, ilk 7 sn ayrıntısı hâlâ tam doğrulanmadı [DOĞRULANMADI]; yine de ilk 15 sn argosuz olduğu için pratik risk yok. |
+| Yapay içerik/değiştirilmiş içerik etiketi | GEÇTİ (etiket KAPALI) | Stilize çizgi karakter, Gemini TTS, gerçek kişi sesi/yüzü yok; `[derya-erkek]` aynı sentetik sesin farklı tonu, klon değil. Gerçekçi fotoğraf-gibi görsel eklenirse etiket açılır. |
+| Çocuklara özel | GEÇTİ ("Hayır") | Yetişkin gündelik mizahı, argo, trafik. Başlık/açıklama/etiketlerde "çocuk/çizgi film" yok. Kapanış çocuğa seslenmiyor. |
+| Trafik güvenliği | GEÇTİ | Ters yöne girmek özendirilmiyor; hata anlatıcının, ders "önce tabelaya bak". Geri vites çıkış ve "sağ ol" olumlu. Telefon, hız, alkol, tehlikeli manevra yok. Sahne planındaki "yumruk sallar" çizgi film jesti düzeyinde, şiddet/tehdit değil; abartılmasın. |
+| Telif/marka | GEÇTİ (notlu) | Araba, motor, tabela markasız ve kendi çizimimiz olsun. "TIIIT" korna efekti `sounds/generated/` ya da CC0 olsun. Kapanıştaki beğen/abone/zil düğmeleri YouTube logosu/arayüzünün birebir kopyası olmasın; kendi stilize çizimi. |
+| Benzerlik / yaygın espri | DİKKAT (düşük-orta) | "Dar sokakta kimse geri gitmez" ve "meğer yanlış yönde olan bendim" ters köşesi çok işlenmiş bir kalıp olabilir. Cümleler özgün, bilinen imza replik yok. Bu denetimde web taraması yapılmadı; yayından önce YouTube/TikTok'ta "dar sokak karşılıklı geri gitmeme" araması önerilir [yapılmadı]. |
+| Özgün olmayan içerik (şablon) | DİKKAT | Üç trafik videosunun üçünde "tabure = sürücü koltuğu" aynı sahne mantığı. Kamera, prop ve ekran öğeleri (Girilmez tabelası, motorcu, TIIIT, 6 DAKİKA!) bu videoya özgü kalsın; üç video peş peşe aynı çerçeveyle çıkmasın. |
+| YAŞANMIŞLIK | GEÇTİ | 1. tekil, geçmiş zaman, somut (altı dakika, motorcu, çay), anlatıcı kusurlu taraf. |
+| ZORUNLU KAPANIŞ | GEÇTİ | Punchline ve tag'den sonra, hikâyeye bağlı callback ("Önce tabelaya bak, sonra sinirlen."). Yalnızca beğen/yorum/abone ol; yalvarma, tehdit, ödül, çocuk hitabı, siyaset/din yok. Süre 2-4 sn içinde kalmalı. |
+| Metin ile JSON uyumu | GEÇTİ (düzeltme sonrası senkron tutulmalı) | JSON 13 satır metindeki akışı birebir izliyor. Aşağıdaki iki düzeltme hem metne hem JSON'a uygulanmalı. |
+
+### Düzeltme 1 (ZORUNLU): "Siyah, kocaman" kime ait?
+- Metindeki tam satır: `Karşıdan bir abi geldi. Siyah, kocaman. Burun buruna! Tıııt!`
+- JSON'daki aynı satır (2. giriş, "derya"): `Karşıdan bir abi geldi. Siyah, kocaman. Burun buruna! Tıııt!`
+- Güvenli alternatif (ikisinde de): `Karşıdan bir abi geldi. Arabası siyah, kocaman. Burun buruna! Tıııt!`
+- Görsel: karşıdaki sürücü ekranda çizilmeyecek ya da yalnızca siluet/ayna yansımasıyla görünecek; ten rengi, kıyafet ya da etnik çağrışımlı bir karikatür yok. Siyah olan yalnızca araba.
+
+### Düzeltme 2 (ÖNERİLEN, kanal sahibi karar verir): cinsiyet işareti
+- Metindeki tam satır: `Sonunda abi camı indirdi: `[derya-erkek]` "Hanımefendi, burası tek yön!"`
+- JSON 7. giriş (derya-erkek): `Hanımefendi, burası tek yön!`
+- Güvenli alternatif: `Kardeşim, burası tek yön!` (sonraki replik "Evet abi, ben de diyorum, SEN ters geliyorsun!" aynen çalışır; JSON `stil` metnindeki "erkek sürücü sesi" ifadesi "tok, sakin, resmî bir sürücü sesi" yapılabilir).
+- Kalırsa risk: düşük (hakaret değil, nezaket hitabı, anlatıcı kendine gülüyor); kalacaksa ters çevirme de mümkün: ilk 2-3 saniyede karşıdaki sürücünün de inatçı olduğu vurgulanmaya devam etsin ("Gitmeyecek. Biliyorum." ve 6 dakika bekleyişi bunu zaten yapıyor).
+
+### Ek zanaat notu (uyum değil, tutarlılık; isteğe bağlı)
+- Başlık "Tabelanın Arkası", ama metin "Kırmızı tabela. Girilmez." diyor. Anlatıcı tabelayı arkadan görseydi yüzey gri olurdu; ön yüzü kırmızı. Görselde önce gri arka yüz, sonra "tam üstümde" ile kırmızı yüze kesmek ya da satırı `Döndüm. Tabelanın arkası. Ön yüzü Girilmez, tahmin edersin. Tam üstümde.` yapmak başlıkla tutarlı olur. Zorunlu değil; izleyici yorumunda "mantık hatası" çıkarsa diye.
+- "Altı dakikadır haklıydım, ulan, tabelaya hiç bakmadan!" ile punchline ("Altı dakika haklıydım. Sadece bakmamıştım.") aynı bilgiyi iki kez veriyor; punchline'ın etkisi için ilk cümle kısaltılabilir. Kural konusu değil.
+
+### Kanal sahibine özet
+- Karar: metin yayına yakın; "Siyah, kocaman" satırı düzeltilmeden çıkmasın (ırk okuması riski). "Hanımefendi" için önerim "Kardeşim" ama bırakılması da kabul edilebilir risk.
+- Yapay ses/içerik etiketi kapalı kalır; çocuk hayır; trafik güvenliği, siyaset, din, hakaret, dezenformasyon sorunu yok.
+- Yayın öncesi: benzer-espri araması, açıklamaya "Karakterler ve olaylar kurgusaldır.", düğmeler/tabela/araç kendi çizimimiz, ses efektlerinin lisansı kayıtlı.
+- Yayınlanmadı, commit/push yapılmadı.

@@ -127,7 +127,8 @@ export const Video09StandupTabela: React.FC = () => {
           { text: " bir", startMs: 6478, endMs: 6809, timestampMs: null, confidence: null },
           { text: " abi", startMs: 6809, endMs: 7324, timestampMs: null, confidence: null },
           { text: " geldi.", startMs: 7324, endMs: 7820, timestampMs: null, confidence: null, pageBreakAfter: true },
-          { text: " Siyah,", startMs: 7820, endMs: 8317, timestampMs: null, confidence: null, pageBreakAfter: true },
+          { text: " Arabası", startMs: 7820, endMs: 8120, timestampMs: null, confidence: null },
+          { text: " siyah,", startMs: 8120, endMs: 8317, timestampMs: null, confidence: null, pageBreakAfter: true },
           { text: " kocaman.", startMs: 8317, endMs: 9177, timestampMs: null, confidence: null, pageBreakAfter: true },
           { text: " Burun", startMs: 9177, endMs: 9673, timestampMs: null, confidence: null },
           { text: " buruna!", startMs: 9673, endMs: 10709, timestampMs: null, confidence: null, pageBreakAfter: true },
@@ -167,7 +168,7 @@ export const Video09StandupTabela: React.FC = () => {
           { text: " abi", startMs: 28578, endMs: 28817, timestampMs: null, confidence: null },
           { text: " camı", startMs: 28817, endMs: 29352, timestampMs: null, confidence: null },
           { text: " indirdi.", startMs: 29352, endMs: 30044, timestampMs: null, confidence: null, pageBreakAfter: true },
-          { text: " Hanımefendi,", startMs: 30167, endMs: 31264, timestampMs: null, confidence: null, pageBreakAfter: true },
+          { text: " Kardeşim,", startMs: 30167, endMs: 31264, timestampMs: null, confidence: null, pageBreakAfter: true },
           { text: " burası", startMs: 31264, endMs: 31642, timestampMs: null, confidence: null },
           { text: " tek", startMs: 31642, endMs: 31858, timestampMs: null, confidence: null },
           { text: " yön!", startMs: 31858, endMs: 32351, timestampMs: null, confidence: null, pageBreakAfter: true },
@@ -238,7 +239,7 @@ export const Video09StandupTabela: React.FC = () => {
         <Audio name="4 Ulan geri git" src={staticFile("voice/09-standup-tabela/04-derya.mp3")} volume={0.9} from={S[3]} />
         <Audio name="5 Altı dakika" src={staticFile("voice/09-standup-tabela/05-derya.mp3")} volume={0.9} from={S[4]} />
         <Audio name="6 Sonunda abi camı indirdi" src={staticFile("voice/09-standup-tabela/06-derya.mp3")} volume={0.9} from={S[5]} />
-        <Audio name="7 Abi: Hanımefendi" src={staticFile("voice/09-standup-tabela/07-derya-erkek.mp3")} volume={0.9} from={S[6]} />
+        <Audio name="7 Abi: Kardeşim" src={staticFile("voice/09-standup-tabela/07-derya-erkek.mp3")} volume={0.9} from={S[6]} />
         <Audio name="8 Evet abi" src={staticFile("voice/09-standup-tabela/08-derya.mp3")} volume={0.9} from={S[7]} />
         <Audio name="9 Abi sakin sakin" src={staticFile("voice/09-standup-tabela/09-derya.mp3")} volume={0.9} from={S[8]} />
         <Audio name="10 Altı dakikadır haklıydım" src={staticFile("voice/09-standup-tabela/10-derya.mp3")} volume={0.9} from={S[9]} />

@@ -178,6 +178,20 @@
       "giris_token": 84,
       "ses_token": 353,
       "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 85,
+      "ses_token": 213,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 37,
+      "ses_token": 65,
+      "not": ""
     }
   ]
 }
