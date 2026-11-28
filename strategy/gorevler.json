@@ -118,7 +118,7 @@
       "baslik": "Stand-up karakterleri 'Derya' (kadın) ve 'Barış' (erkek) + sahne seti",
       "ajan": "kanal-karakter-animasyon",
       "brif": "strategy/gorevler/standup-karakter.md",
-      "durum": "calisiyor",
+      "durum": "devredildi",
       "baslangic": "2026-11-28T17:10:00Z",
       "son_isaret": "2026-11-28T17:10:00Z",
       "beklenen_ciktilar": [
@@ -128,7 +128,7 @@
         "src/kisacasi/StandupOnizleme.tsx"
       ],
       "sonra": "tsc + eslint, kareleri incele, Root.tsx'e kaydı kontrol et, commit + push, önizlemeyi kanal sahibine göster; sonra ses adayları (Chirp3 erkek sesleri) ve ilk stand-up senaryosu. Bu iş bitince nöbetçiyi KAPAT.",
-      "not": "Kanal sahibi böcek yerine iki insan karakter istedi (28.11.2026 ~20:45 TR); ilk çizim denemesi (Cırcır Cemil) durduruldu. Diskte kalan Cirir*.tsx dosyaları varsa sil."
+      "not": "28.11.2026: kanal sahibi stand-up işini AYRI bir oturuma ve 'standup' dalına taşıttı. Bu defterden yürütülmez; nöbetçi bu görevi DEVRALMAZ."
     }
   ],
   "tetikleyici_kayitlari": [],
