@@ -1,0 +1,110 @@
+{
+  "id": "14-standup-saksiya-gunaydin",
+  "kompozisyon": "Video14StandupSaksiyaGunaydin",
+  "ana": "derya",
+  "satirlar": [
+    {
+      "kim": "derya",
+      "metin": "Eski ev arkadaşım bitkilerle konuşuyordu. Sesli. Akşam akşam.",
+      "stil": "Hayretle, 'akşam akşam'da dalga geçer gibi uzatarak.",
+      "ton": "sakin",
+      "tempo": 1.25
+    },
+    {
+      "kim": "derya",
+      "metin": "Salonda dokuz saksı, dokuz isim.",
+      "stil": "Kısa ve kuru, inanamayarak.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "derya-erkek",
+      "metin": "Bitki duyar, Derya.",
+      "stil": "Yumuşak, sabırlı, kendinden emin bir erkek ev arkadaşı; öğretmen gibi.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "derya",
+      "metin": "Benim kaktüs bile öldü. Kaktüs! Su istemez ki.",
+      "stil": "Alıngan başla; 'Kaktüs!' yüksek ve suçlu; son cümle kendine gülerek.",
+      "ton": "heyecan",
+      "tempo": 1.28
+    },
+    {
+      "kim": "derya-erkek",
+      "metin": "Bitki duyar, Derya!",
+      "stil": "Aynı laf, daha ısrarcı ve yüksek.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "derya",
+      "metin": "Bir akşam karşıma oturdu. Belgesel izlemiş.",
+      "stil": "Hikâye kurar gibi alçak, merakla.",
+      "ton": "sakin",
+      "tempo": 1.22
+    },
+    {
+      "kim": "derya-erkek",
+      "metin": "Marul, koparılırken çığlık atıyormuş.",
+      "stil": "Trajik ve ağır, gözleri dolu gibi.",
+      "ton": "sakin",
+      "tempo": 1.12,
+      "kadraj": "yakin"
+    },
+    {
+      "kim": "derya",
+      "metin": "Marul, yav! O akşam salatayı ağlayarak yedim.",
+      "stil": "Şaşkın ve yüksek 'Marul, yav!'; sonra kendine acıyarak, gülmeyi tutarak.",
+      "ton": "heyecan",
+      "tempo": 1.25,
+      "kadraj": "orta"
+    },
+    {
+      "kim": "derya-erkek",
+      "metin": "Bitki duyar, Derya. Hadi şimdi şu saksıya günaydın de.",
+      "stil": "Üçüncü kez, zaferini ilan eder gibi; 'hadi şimdi' meydan okuyan, tatlı ama kararlı.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "derya",
+      "metin": "Ben sabah kahve makinesi ısınırken hadi güzelim, sen yaparsın diyorum. Dün bitince sağ ol dedim. Kırmızı ışık yandı, küstü sandım, bir de özür diledim.",
+      "stil": "İtiraf havasında alçak; 'hadi güzelim' tatlı; 'küstü sandım' panik, 'özür diledim' utanç.",
+      "ton": "sakin",
+      "tempo": 1.25
+    },
+    {
+      "kim": "derya",
+      "metin": "Makineden özür dileyen ben, [pause short] saksıya günaydın demeye mi utanacağım?",
+      "stil": "Kendinden emin, seyirciye dönük, zafer havasında; sonda kendi esprisine kahkaha atmaya yaklaşan.",
+      "ton": "punchline",
+      "tempo": 1.1
+    },
+    {
+      "kim": "derya",
+      "metin": "Saksıya günaydın dedim. Cevap vermedi. Kahve makinesi daha kibarmış.",
+      "stil": "Yarı küskün yarı hayran; son cümle omuz silkerek.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "derya",
+      "metin": "Beğen, yorum yap, abone ol. Kahve makinesi de duyuyor.",
+      "stil": "Göz kırparak, kameraya dönük, muzip.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 10,
+    "yazilar": [
+      "MAKİNEDEN ÖZÜR DİLEYEN BEN,",
+      "SAKSIYA GÜNAYDIN DEMEYE Mİ UTANACAĞIM?"
+    ],
+    "ikinci_kelime": "saksıya"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 12
+}

@@ -472,6 +472,104 @@
       "giris_token": 36,
       "ses_token": 114,
       "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 43,
+      "ses_token": 155,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 37,
+      "ses_token": 80,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 49,
+      "ses_token": 117,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 34,
+      "ses_token": 60,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 64,
+      "ses_token": 177,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 46,
+      "ses_token": 140,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 18,
+      "ses_token": 46,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 26,
+      "ses_token": 105,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 16,
+      "ses_token": 30,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 78,
+      "ses_token": 309,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 58,
+      "ses_token": 113,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 46,
+      "ses_token": 317,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 29,
+      "ses_token": 153,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 47,
+      "ses_token": 153,
+      "not": ""
     }
   ],
   "_not_limit": "Kanal sahibi 28.11.2026: 250 TL'ye kadar yetki; 240 TL güvenlik payıyla durulur."

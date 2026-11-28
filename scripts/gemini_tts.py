@@ -72,7 +72,13 @@ def synth(text, stil, voice, bos=0):
         try:
             r = json.load(urllib.request.urlopen(req, timeout=120))
             break
-        except urllib.error.HTTPError as e:
+        except (TimeoutError, urllib.error.URLError, ConnectionError, OSError) as e:
+            if not isinstance(e, urllib.error.HTTPError):
+                if deneme < 7:
+                    print(f"  network problem ({type(e).__name__}), retrying in 10 s (try {deneme + 1}/8)", flush=True)
+                    time.sleep(10)
+                    continue
+                sys.exit(f"Network error: {e}")
             govde = e.read().decode("utf8", "ignore")
             if e.code == 429 and "per day" in govde.lower() and MODELS.index(MODEL) + 1 < len(MODELS):
                 MODEL = MODELS[MODELS.index(MODEL) + 1]

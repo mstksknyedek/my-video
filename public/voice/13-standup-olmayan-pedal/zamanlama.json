@@ -1,0 +1,624 @@
+[
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/01-derya.mp3",
+    "kim": "derya",
+    "metin": "Babam bana direksiyon öğretti. Yan koltukta. Pazar sabahı, bomboş otopark.",
+    "sure": 6.072,
+    "kelimeler": [
+      {
+        "kelime": "Babam",
+        "baslangic": 0.0,
+        "bitis": 0.513
+      },
+      {
+        "kelime": "bana",
+        "baslangic": 0.513,
+        "bitis": 0.941
+      },
+      {
+        "kelime": "direksiyon",
+        "baslangic": 0.941,
+        "bitis": 1.881
+      },
+      {
+        "kelime": "öğretti.",
+        "baslangic": 1.881,
+        "bitis": 2.566
+      },
+      {
+        "kelime": "Yan",
+        "baslangic": 2.566,
+        "bitis": 2.908
+      },
+      {
+        "kelime": "koltukta.",
+        "baslangic": 2.908,
+        "bitis": 3.677
+      },
+      {
+        "kelime": "Pazar",
+        "baslangic": 3.677,
+        "bitis": 4.191
+      },
+      {
+        "kelime": "sabahı,",
+        "baslangic": 4.191,
+        "bitis": 4.789
+      },
+      {
+        "kelime": "bomboş",
+        "baslangic": 4.789,
+        "bitis": 5.388
+      },
+      {
+        "kelime": "otopark.",
+        "baslangic": 5.388,
+        "bitis": 6.072
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/02-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "Yavaş. Yavaş! YAVAŞ!",
+    "sure": 3.216,
+    "kelimeler": [
+      {
+        "kelime": "Yavaş.",
+        "baslangic": 0.0,
+        "bitis": 1.072
+      },
+      {
+        "kelime": "Yavaş!",
+        "baslangic": 1.072,
+        "bitis": 2.144
+      },
+      {
+        "kelime": "YAVAŞ!",
+        "baslangic": 2.144,
+        "bitis": 3.216
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/03-derya.mp3",
+    "kim": "derya",
+    "metin": "Lan baba, saatte on'dayım! Yürüyen teyze geçti beni!",
+    "sure": 4.584,
+    "kelimeler": [
+      {
+        "kelime": "Lan",
+        "baslangic": 0.0,
+        "bitis": 0.367
+      },
+      {
+        "kelime": "baba,",
+        "baslangic": 0.367,
+        "bitis": 0.825
+      },
+      {
+        "kelime": "saatte",
+        "baslangic": 0.825,
+        "bitis": 1.467
+      },
+      {
+        "kelime": "on'dayım!",
+        "baslangic": 1.467,
+        "bitis": 2.292
+      },
+      {
+        "kelime": "Yürüyen",
+        "baslangic": 2.292,
+        "bitis": 3.025
+      },
+      {
+        "kelime": "teyze",
+        "baslangic": 3.025,
+        "bitis": 3.576
+      },
+      {
+        "kelime": "geçti",
+        "baslangic": 3.576,
+        "bitis": 4.126
+      },
+      {
+        "kelime": "beni!",
+        "baslangic": 4.126,
+        "bitis": 4.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/04-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "FREN! Derya, FREN!",
+    "sure": 2.328,
+    "kelimeler": [
+      {
+        "kelime": "FREN!",
+        "baslangic": 0.0,
+        "bitis": 0.727
+      },
+      {
+        "kelime": "Derya,",
+        "baslangic": 0.727,
+        "bitis": 1.6
+      },
+      {
+        "kelime": "FREN!",
+        "baslangic": 1.6,
+        "bitis": 2.328
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/05-derya.mp3",
+    "kim": "derya",
+    "metin": "Bastım. Tıııııt, durdu. Kaldırım dört metre ötede, dört metre!",
+    "sure": 7.08,
+    "kelimeler": [
+      {
+        "kelime": "Bastım.",
+        "baslangic": 0.0,
+        "bitis": 0.854
+      },
+      {
+        "kelime": "Tıııııt,",
+        "baslangic": 0.854,
+        "bitis": 1.831
+      },
+      {
+        "kelime": "durdu.",
+        "baslangic": 1.831,
+        "bitis": 2.563
+      },
+      {
+        "kelime": "Kaldırım",
+        "baslangic": 2.563,
+        "bitis": 3.662
+      },
+      {
+        "kelime": "dört",
+        "baslangic": 3.662,
+        "bitis": 4.272
+      },
+      {
+        "kelime": "metre",
+        "baslangic": 4.272,
+        "bitis": 5.005
+      },
+      {
+        "kelime": "ötede,",
+        "baslangic": 5.005,
+        "bitis": 5.737
+      },
+      {
+        "kelime": "dört",
+        "baslangic": 5.737,
+        "bitis": 6.348
+      },
+      {
+        "kelime": "metre!",
+        "baslangic": 6.348,
+        "bitis": 7.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/06-derya.mp3",
+    "kim": "derya",
+    "metin": "Baktım babama: yüzü kireç, ayağı paspasa yapışmış.",
+    "sure": 5.424,
+    "kelimeler": [
+      {
+        "kelime": "Baktım",
+        "baslangic": 0.0,
+        "bitis": 0.791
+      },
+      {
+        "kelime": "babama:",
+        "baslangic": 0.791,
+        "bitis": 1.582
+      },
+      {
+        "kelime": "yüzü",
+        "baslangic": 1.582,
+        "bitis": 2.147
+      },
+      {
+        "kelime": "kireç,",
+        "baslangic": 2.147,
+        "bitis": 2.825
+      },
+      {
+        "kelime": "ayağı",
+        "baslangic": 2.825,
+        "bitis": 3.503
+      },
+      {
+        "kelime": "paspasa",
+        "baslangic": 3.503,
+        "bitis": 4.407
+      },
+      {
+        "kelime": "yapışmış.",
+        "baslangic": 4.407,
+        "bitis": 5.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/07-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "Ben bastım.",
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.646
+      },
+      {
+        "kelime": "bastım.",
+        "baslangic": 0.646,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/08-derya.mp3",
+    "kim": "derya",
+    "metin": "Ne bastın baba?! Senin tarafta pedal yok ki!",
+    "sure": 4.104,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.293
+      },
+      {
+        "kelime": "bastın",
+        "baslangic": 0.293,
+        "bitis": 0.977
+      },
+      {
+        "kelime": "baba?!",
+        "baslangic": 0.977,
+        "bitis": 1.466
+      },
+      {
+        "kelime": "Senin",
+        "baslangic": 1.466,
+        "bitis": 2.052
+      },
+      {
+        "kelime": "tarafta",
+        "baslangic": 2.052,
+        "bitis": 2.834
+      },
+      {
+        "kelime": "pedal",
+        "baslangic": 2.834,
+        "bitis": 3.42
+      },
+      {
+        "kelime": "yok",
+        "baslangic": 3.42,
+        "bitis": 3.811
+      },
+      {
+        "kelime": "ki!",
+        "baslangic": 3.811,
+        "bitis": 4.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/09-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "Hissettim.",
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Hissettim.",
+        "baslangic": 0.0,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/10-derya.mp3",
+    "kim": "derya",
+    "metin": "Aradan on yıl. Dün abimin arabasında ben yolcuyum. Kırmızıya yaklaşıyoruz, içimden bir ses: yavaş, yavaş, ayağım, TAK, paspasa!",
+    "sure": 12.408,
+    "kelimeler": [
+      {
+        "kelime": "Aradan",
+        "baslangic": 0.0,
+        "bitis": 0.73
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.73,
+        "bitis": 1.043
+      },
+      {
+        "kelime": "yıl.",
+        "baslangic": 1.043,
+        "bitis": 1.46
+      },
+      {
+        "kelime": "Dün",
+        "baslangic": 1.46,
+        "bitis": 1.877
+      },
+      {
+        "kelime": "abimin",
+        "baslangic": 1.877,
+        "bitis": 2.607
+      },
+      {
+        "kelime": "arabasında",
+        "baslangic": 2.607,
+        "bitis": 3.754
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 3.754,
+        "bitis": 4.171
+      },
+      {
+        "kelime": "yolcuyum.",
+        "baslangic": 4.171,
+        "bitis": 5.109
+      },
+      {
+        "kelime": "Kırmızıya",
+        "baslangic": 5.109,
+        "bitis": 6.152
+      },
+      {
+        "kelime": "yaklaşıyoruz,",
+        "baslangic": 6.152,
+        "bitis": 7.507
+      },
+      {
+        "kelime": "içimden",
+        "baslangic": 7.507,
+        "bitis": 8.342
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 8.342,
+        "bitis": 8.759
+      },
+      {
+        "kelime": "ses:",
+        "baslangic": 8.759,
+        "bitis": 9.176
+      },
+      {
+        "kelime": "yavaş,",
+        "baslangic": 9.176,
+        "bitis": 9.801
+      },
+      {
+        "kelime": "yavaş,",
+        "baslangic": 9.801,
+        "bitis": 10.427
+      },
+      {
+        "kelime": "ayağım,",
+        "baslangic": 10.427,
+        "bitis": 11.157
+      },
+      {
+        "kelime": "TAK,",
+        "baslangic": 11.157,
+        "bitis": 11.574
+      },
+      {
+        "kelime": "paspasa!",
+        "baslangic": 11.574,
+        "bitis": 12.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/11-derya.mp3",
+    "kim": "derya",
+    "metin": "Abim: Ne yapıyorsun? Ben: Hiç. Paspas çökmüş, lan.",
+    "sure": 4.392,
+    "kelimeler": [
+      {
+        "kelime": "Abim:",
+        "baslangic": 0.0,
+        "bitis": 0.488
+      },
+      {
+        "kelime": "Ne",
+        "baslangic": 0.488,
+        "bitis": 0.781
+      },
+      {
+        "kelime": "yapıyorsun?",
+        "baslangic": 0.781,
+        "bitis": 1.854
+      },
+      {
+        "kelime": "Ben:",
+        "baslangic": 1.854,
+        "bitis": 2.245
+      },
+      {
+        "kelime": "Hiç.",
+        "baslangic": 2.245,
+        "bitis": 2.635
+      },
+      {
+        "kelime": "Paspas",
+        "baslangic": 2.635,
+        "bitis": 3.318
+      },
+      {
+        "kelime": "çökmüş,",
+        "baslangic": 3.318,
+        "bitis": 4.002
+      },
+      {
+        "kelime": "lan.",
+        "baslangic": 4.002,
+        "bitis": 4.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/12-derya.mp3",
+    "kim": "derya",
+    "metin": "Babamdan bana miras. [pause long] Olmayan pedala basmak.",
+    "sure": 12.552,
+    "kelimeler": [
+      {
+        "kelime": "Babamdan",
+        "baslangic": 0.0,
+        "bitis": 2.69
+      },
+      {
+        "kelime": "bana",
+        "baslangic": 2.69,
+        "bitis": 4.184
+      },
+      {
+        "kelime": "miras.",
+        "baslangic": 4.184,
+        "bitis": 5.977
+      },
+      {
+        "kelime": "Olmayan",
+        "baslangic": 5.977,
+        "bitis": 8.368
+      },
+      {
+        "kelime": "pedala",
+        "baslangic": 8.368,
+        "bitis": 10.46
+      },
+      {
+        "kelime": "basmak.",
+        "baslangic": 10.46,
+        "bitis": 12.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/13-derya.mp3",
+    "kim": "derya",
+    "metin": "Ehliyet bende, fren yan koltukta. Üstelik ücretsiz.",
+    "sure": 6.12,
+    "kelimeler": [
+      {
+        "kelime": "Ehliyet",
+        "baslangic": 0.0,
+        "bitis": 0.999
+      },
+      {
+        "kelime": "bende,",
+        "baslangic": 0.999,
+        "bitis": 1.749
+      },
+      {
+        "kelime": "fren",
+        "baslangic": 1.749,
+        "bitis": 2.373
+      },
+      {
+        "kelime": "yan",
+        "baslangic": 2.373,
+        "bitis": 2.873
+      },
+      {
+        "kelime": "koltukta.",
+        "baslangic": 2.873,
+        "bitis": 3.997
+      },
+      {
+        "kelime": "Üstelik",
+        "baslangic": 3.997,
+        "bitis": 4.996
+      },
+      {
+        "kelime": "ücretsiz.",
+        "baslangic": 4.996,
+        "bitis": 6.12
+      }
+    ]
+  },
+  {
+    "dosya": "voice/13-standup-olmayan-pedal/14-derya.mp3",
+    "kim": "derya",
+    "metin": "Beğen, yorum yap, abone ol. Yan koltuktan ben de basıyorum, merak etme.",
+    "sure": 6.0,
+    "kelimeler": [
+      {
+        "kelime": "Beğen,",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 0.537,
+        "bitis": 1.075
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.075,
+        "bitis": 1.433
+      },
+      {
+        "kelime": "abone",
+        "baslangic": 1.433,
+        "bitis": 1.97
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 1.97,
+        "bitis": 2.239
+      },
+      {
+        "kelime": "Yan",
+        "baslangic": 2.239,
+        "bitis": 2.597
+      },
+      {
+        "kelime": "koltuktan",
+        "baslangic": 2.597,
+        "bitis": 3.493
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 3.493,
+        "bitis": 3.851
+      },
+      {
+        "kelime": "de",
+        "baslangic": 3.851,
+        "bitis": 4.119
+      },
+      {
+        "kelime": "basıyorum,",
+        "baslangic": 4.119,
+        "bitis": 5.015
+      },
+      {
+        "kelime": "merak",
+        "baslangic": 5.015,
+        "bitis": 5.552
+      },
+      {
+        "kelime": "etme.",
+        "baslangic": 5.552,
+        "bitis": 6.0
+      }
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "id": "16-standup-su-ic-gecer",
+  "kompozisyon": "Video16StandupSuIcGecer",
+  "ana": "derya",
+  "satirlar": [
+    {
+      "kim": "derya",
+      "metin": "Masa komşum olan abla her derde aynı ilacı veriyor: su.",
+      "stil": "Hayranlıkla başla, 'su' kelimesi kuru ve bıkkın.",
+      "ton": "sakin",
+      "tempo": 1.25
+    },
+    {
+      "kim": "derya",
+      "metin": "Başım ağrıyor.",
+      "stil": "Sızlanan, tatlı, hasta numarası yapan.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "derya-anne",
+      "metin": "Su iç, geçer.",
+      "stil": "Sakin, soğukkanlı, her derde aynı ilacı veren bir ofis ablası; mantra gibi, hiç sinirlenmeden.",
+      "ton": "sakin",
+      "tempo": 1.1
+    },
+    {
+      "kim": "derya",
+      "metin": "Moralim bozuk.",
+      "stil": "Daha ağlamaklı.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "derya-anne",
+      "metin": "Su iç, geçer.",
+      "stil": "Sakin, soğukkanlı, her derde aynı ilacı veren bir ofis ablası; mantra gibi, hiç sinirlenmeden.",
+      "ton": "sakin",
+      "tempo": 1.1
+    },
+    {
+      "kim": "derya",
+      "metin": "Ben günde altı kahve içerim; suyla yıllardır küsüz, kahveyle evliyiz.",
+      "stil": "Gururla, itiraf havasında; 'evliyiz' dalga geçerek.",
+      "ton": "heyecan",
+      "tempo": 1.25
+    },
+    {
+      "kim": "derya",
+      "metin": "Dün şişe getirdi, kahretsin, üstünde saat yazıyor: onda yarısı, ikide bitmiş.",
+      "stil": "Şaşkın ve yüksek; 'kahretsin' öfkeli, sayılar telaşlı ve hızlı.",
+      "ton": "heyecan",
+      "tempo": 1.28
+    },
+    {
+      "kim": "derya-anne",
+      "metin": "Uygulama diyor ki, susamışsın.",
+      "stil": "Makine gibi, ciddi, bilgi verir.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "derya",
+      "metin": "Ben susamamışım ama telefon susamış.",
+      "stil": "Haksızlığa uğramış, hızlı ve savunmacı.",
+      "ton": "heyecan",
+      "tempo": 1.28
+    },
+    {
+      "kim": "derya-anne",
+      "metin": "Su iç, geçer. Hadi şimdi bir şişe bitir de gör.",
+      "stil": "Üçüncü kez, hiç sinirlenmeden bir slogan gibi; 'hadi şimdi' tatlı ama kararlı.",
+      "ton": "sakin",
+      "tempo": 1.12
+    },
+    {
+      "kim": "derya",
+      "metin": "Abla, ben yanlış kişiye mail atınca suçu bir gezegene atarım. Bir gezegenin benim mailimle uğraştığına inanıyorum.",
+      "stil": "Dik durup savunmaya geçerek; 'gezegene' gururlu; sonda gülmeyi tutarak.",
+      "ton": "sakin",
+      "tempo": 1.25
+    },
+    {
+      "kim": "derya",
+      "metin": "Gezegene suç atan ben, [pause short] bir bardak suya mı küseceğim?",
+      "stil": "Yüksek, zafer havasında, seyirciye bakıp kendi esprisine kahkaha atarak.",
+      "ton": "punchline",
+      "tempo": 1.1
+    },
+    {
+      "kim": "derya",
+      "metin": "Üç bardak içtim. Su güzelmiş. Ablaya söylemedim, Merkür'e teşekkür ettim.",
+      "stil": "Huzurlu, sinsi; son kelime göz kırparak.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "derya",
+      "metin": "Beğen, yorum yap, abone ol. Sonra su iç, geçer.",
+      "stil": "Göz kırparak, kameraya dönük, muzip.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 11,
+    "yazilar": [
+      "GEZEGENE SUÇ ATAN BEN,",
+      "BİR BARDAK SUYA MI KÜSECEĞİM?"
+    ],
+    "ikinci_kelime": "bir"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 13
+}

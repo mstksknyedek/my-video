@@ -1,0 +1,103 @@
+{
+  "id": "15-standup-esya-degil-kutu",
+  "kompozisyon": "Video15StandupEsyaDegilKutu",
+  "ana": "baris",
+  "satirlar": [
+    {
+      "kim": "baris",
+      "metin": "Ev arkadaşım minimalist oldu ve evi denetlemeye başladı.",
+      "stil": "Düz, kuru, bir şikâyet bildirir gibi.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Bu kablo ne işe yarıyor?",
+      "stil": "Sakin, sert ama haklı bir kadın ev arkadaşı sesi; ciddiyetle sorgulayan.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Bilmiyorum.",
+      "stil": "Omuz silkerek, kayıtsız.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Peki bu on iki kablo?",
+      "stil": "Sakin, sert ama haklı bir kadın ev arkadaşı sesi; ciddiyetle sorgulayan. Sayıyı vurgula.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Bilmiyorum ama atarsam lazım olacak.",
+      "stil": "Savunmacı ama kendinden emin, kuru bir mantıkla.",
+      "ton": "sakin",
+      "tempo": 1.2
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Eşyalar seni yönetiyor!",
+      "stil": "Dramatik, tok, ilan eder gibi.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Haklıydı. Oturdum, nefes aldım, üç saatte bütün evi boşalttım. Her şeyi kutulara koyup etiketledim: Kablo, Kablo İki, Ne Halt Bu.",
+      "stil": "Teslim olmuş, sonra gururlu bir hızlanma; etiketleri ciddiyetle, her biri bir unvan gibi.",
+      "ton": "sakin",
+      "tempo": 1.25,
+      "kadraj": "yakin"
+    },
+    {
+      "kim": "baris-kadin",
+      "metin": "Bunlar on dört kutu!",
+      "stil": "Şaşkın ve yüksek, inanamayan.",
+      "ton": "sakin",
+      "tempo": 1.15,
+      "kadraj": "orta"
+    },
+    {
+      "kim": "baris",
+      "metin": "Eşya yok, kutu var.",
+      "stil": "Omuz silkerek, deadpan, sıfır duygu.",
+      "ton": "sakin",
+      "tempo": 1.15
+    },
+    {
+      "kim": "baris",
+      "metin": "Eşyayı azalttım, [pause short] kutuyu çoğalttım.",
+      "stil": "Tamamen ciddi, yüz düz, kahkaha yok; iki yarım cümle arasında kısa bir duraklama.",
+      "ton": "punchline",
+      "tempo": 1.1
+    },
+    {
+      "kim": "baris-dolap",
+      "metin": "Sıra bende mi?",
+      "stil": "Boğuk, yavaş bir kutu sesi, sanki karton kutunun içinden konuşuyor.",
+      "ton": "sakin",
+      "tempo": 1.05
+    },
+    {
+      "kim": "baris",
+      "metin": "Beğen, yorum yap, abone ol. Bu video da on beşinci kutu olsun.",
+      "stil": "Kameraya dönüp kuru ve ciddi; son cümleyi omuz silkerek.",
+      "ton": "sakin",
+      "tempo": 1.2
+    }
+  ],
+  "punchline": {
+    "satir": 9,
+    "yazilar": [
+      "EŞYAYI AZALTTIM,",
+      "KUTUYU ÇOĞALTTIM."
+    ],
+    "ikinci_kelime": "kutuyu"
+  },
+  "kahkaha_sonra": true,
+  "kapanis": 11
+}
