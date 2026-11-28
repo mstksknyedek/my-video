@@ -1,0 +1,72 @@
+[
+  {
+    "kim": "derya",
+    "metin": "Annemle yola çıktık. Yan koltukta komutan, ön ekranda komutan. İkisi de emin. İkisi de çok emin.",
+    "stil": "Kuru, tespit eder gibi, hafif yorgun; 'çok emin'i vurgulayarak."
+  },
+  {
+    "kim": "derya-navigasyon",
+    "metin": "Elli metre sonra sağa dönün.",
+    "stil": "Düz, duygusuz, robot gibi bir navigasyon sesi; hiç duygu katma."
+  },
+  {
+    "kim": "derya-anne",
+    "metin": "Sola gir, kızım. Hep oradan gittik.",
+    "stil": "Sevecen ama hiç pes etmeyen, kendinden çok emin bir anne sesi."
+  },
+  {
+    "kim": "derya-navigasyon",
+    "metin": "Yeniden hesaplanıyor.",
+    "stil": "Düz, duygusuz, robot gibi bir navigasyon sesi; hiç duygu katma."
+  },
+  {
+    "kim": "derya-anne",
+    "metin": "Aaa, hesaplasın hesaplasın. Ben dedim.",
+    "stil": "Alıngan ama zafer havasında, kaşları havada bir anne."
+  },
+  {
+    "kim": "derya",
+    "metin": "Ulan ne halt ediyorsunuz ikiniz de! Hadi lan! Ben düz gittim. Üçüncü yoldan.",
+    "stil": "Patlama: 'Ulan' bağır, nefes nefese, öfkeyle; 'Hadi lan' meydan okuyan; 'Üçüncü yoldan' gururlu ve kendinden emin."
+  },
+  {
+    "kim": "derya",
+    "metin": "Sessizlik. Navigasyon sustu. Annem sustu. Uzaktan davul sesi.",
+    "stil": "Fısıltıya yakın, gerilimli, her cümle bir adım; 'davul sesi' merakla ve alçak."
+  },
+  {
+    "kim": "derya-erkek",
+    "metin": "Hoş geldiniz, damat bey bekliyor!",
+    "stil": "Neşeli, tok bir erkek sesi, kapıda karşılayan bir amca gibi."
+  },
+  {
+    "kim": "derya",
+    "metin": "Annem bana baktı. Ben anneme.",
+    "stil": "Çok kısa, dondu kalmış, gözler fal taşı gibi."
+  },
+  {
+    "kim": "derya-anne",
+    "metin": "Hediye almadık.",
+    "stil": "Çok ciddi, telaşlı, hemen pratik düşünen bir anne."
+  },
+  {
+    "kim": "derya",
+    "metin": "İçeri girdik, yedik, içtik. Gelin ağlıyor, annem de ağlıyor, ben ağlıyorum, kimin düğünü bilmiyoruz.",
+    "stil": "Hızlanan bir sayış; 'kimin düğünü bilmiyoruz' çaresiz ve gülerek."
+  },
+  {
+    "kim": "derya",
+    "metin": "İkisi de yanlıştı. [pause long] Üçüncü yol düğüne çıktı.",
+    "stil": "İlk cümle ciddi ve tok; uzun bir sessizlik; 'Üçüncü yol düğüne çıktı' zafer ve çaresizlik karışık, kendi kendine gülmeye başlayarak."
+  },
+  {
+    "kim": "derya",
+    "metin": "Navigasyon dönüşte yeniden hesaplanıyor dedi. Sanırım benim hayatımı.",
+    "stil": "Omuz silkerek, kendi hâline gülerek, sevimli ve yenik."
+  },
+  {
+    "kim": "derya",
+    "metin": "Beğen, yorum yap, abone ol. İkisi de doğruysa üçüncü yol benim.",
+    "stil": "Kameraya dönüp samimi, neşeli, göz kırparak; 'üçüncü yol benim' muzip."
+  }
+]

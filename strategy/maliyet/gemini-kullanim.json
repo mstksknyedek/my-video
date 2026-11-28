@@ -269,6 +269,27 @@
       "giris_token": 44,
       "ses_token": 150,
       "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 57,
+      "ses_token": 199,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 29,
+      "ses_token": 88,
+      "not": ""
+    },
+    {
+      "tarih": "2026-11-28",
+      "model": "gemini-2.5-flash-preview-tts",
+      "giris_token": 31,
+      "ses_token": 88,
+      "not": ""
     }
   ],
   "_not_limit": "Kanal sahibi 28.11.2026: 250 TL'ye kadar yetki; 240 TL güvenlik payıyla durulur."
