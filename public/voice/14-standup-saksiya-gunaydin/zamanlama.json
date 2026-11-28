@@ -1,0 +1,626 @@
+[
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/01-derya.mp3",
+    "kim": "derya",
+    "metin": "Eski ev arkadaşım bitkilerle konuşuyordu. Sesli. Akşam akşam.",
+    "sure": 6.816,
+    "kelimeler": [
+      {
+        "kelime": "Eski",
+        "baslangic": 0.0,
+        "bitis": 0.578
+      },
+      {
+        "kelime": "ev",
+        "baslangic": 0.578,
+        "bitis": 0.924
+      },
+      {
+        "kelime": "arkadaşım",
+        "baslangic": 0.924,
+        "bitis": 2.079
+      },
+      {
+        "kelime": "bitkilerle",
+        "baslangic": 2.079,
+        "bitis": 3.35
+      },
+      {
+        "kelime": "konuşuyordu.",
+        "baslangic": 3.35,
+        "bitis": 4.737
+      },
+      {
+        "kelime": "Sesli.",
+        "baslangic": 4.737,
+        "bitis": 5.43
+      },
+      {
+        "kelime": "Akşam",
+        "baslangic": 5.43,
+        "bitis": 6.123
+      },
+      {
+        "kelime": "akşam.",
+        "baslangic": 6.123,
+        "bitis": 6.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/02-derya.mp3",
+    "kim": "derya",
+    "metin": "Salonda dokuz saksı, dokuz isim.",
+    "sure": 3.576,
+    "kelimeler": [
+      {
+        "kelime": "Salonda",
+        "baslangic": 0.0,
+        "bitis": 0.923
+      },
+      {
+        "kelime": "dokuz",
+        "baslangic": 0.923,
+        "bitis": 1.615
+      },
+      {
+        "kelime": "saksı,",
+        "baslangic": 1.615,
+        "bitis": 2.307
+      },
+      {
+        "kelime": "dokuz",
+        "baslangic": 2.307,
+        "bitis": 2.999
+      },
+      {
+        "kelime": "isim.",
+        "baslangic": 2.999,
+        "bitis": 3.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/03-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "Bitki duyar, Derya.",
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Bitki",
+        "baslangic": 0.0,
+        "bitis": 0.848
+      },
+      {
+        "kelime": "duyar,",
+        "baslangic": 0.848,
+        "bitis": 1.696
+      },
+      {
+        "kelime": "Derya.",
+        "baslangic": 1.696,
+        "bitis": 2.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/04-derya.mp3",
+    "kim": "derya",
+    "metin": "Benim kaktüs bile öldü. Kaktüs! Su istemez ki.",
+    "sure": 5.04,
+    "kelimeler": [
+      {
+        "kelime": "Benim",
+        "baslangic": 0.0,
+        "bitis": 0.687
+      },
+      {
+        "kelime": "kaktüs",
+        "baslangic": 0.687,
+        "bitis": 1.489
+      },
+      {
+        "kelime": "bile",
+        "baslangic": 1.489,
+        "bitis": 2.062
+      },
+      {
+        "kelime": "öldü.",
+        "baslangic": 2.062,
+        "bitis": 2.635
+      },
+      {
+        "kelime": "Kaktüs!",
+        "baslangic": 2.635,
+        "bitis": 3.436
+      },
+      {
+        "kelime": "Su",
+        "baslangic": 3.436,
+        "bitis": 3.78
+      },
+      {
+        "kelime": "istemez",
+        "baslangic": 3.78,
+        "bitis": 4.696
+      },
+      {
+        "kelime": "ki.",
+        "baslangic": 4.696,
+        "bitis": 5.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/05-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "Bitki duyar, Derya!",
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Bitki",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      },
+      {
+        "kelime": "duyar,",
+        "baslangic": 0.6,
+        "bitis": 1.2
+      },
+      {
+        "kelime": "Derya!",
+        "baslangic": 1.2,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/06-derya.mp3",
+    "kim": "derya",
+    "metin": "Bir akşam karşıma oturdu. Belgesel izlemiş.",
+    "sure": 4.224,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.402
+      },
+      {
+        "kelime": "akşam",
+        "baslangic": 0.402,
+        "bitis": 1.006
+      },
+      {
+        "kelime": "karşıma",
+        "baslangic": 1.006,
+        "bitis": 1.81
+      },
+      {
+        "kelime": "oturdu.",
+        "baslangic": 1.81,
+        "bitis": 2.514
+      },
+      {
+        "kelime": "Belgesel",
+        "baslangic": 2.514,
+        "bitis": 3.419
+      },
+      {
+        "kelime": "izlemiş.",
+        "baslangic": 3.419,
+        "bitis": 4.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/07-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "Marul, koparılırken çığlık atıyormuş.",
+    "sure": 4.56,
+    "kelimeler": [
+      {
+        "kelime": "Marul,",
+        "baslangic": 0.0,
+        "bitis": 0.76
+      },
+      {
+        "kelime": "koparılırken",
+        "baslangic": 0.76,
+        "bitis": 2.407
+      },
+      {
+        "kelime": "çığlık",
+        "baslangic": 2.407,
+        "bitis": 3.293
+      },
+      {
+        "kelime": "atıyormuş.",
+        "baslangic": 3.293,
+        "bitis": 4.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/08-derya.mp3",
+    "kim": "derya",
+    "metin": "Marul, yav! O akşam salatayı ağlayarak yedim.",
+    "sure": 4.608,
+    "kelimeler": [
+      {
+        "kelime": "Marul,",
+        "baslangic": 0.0,
+        "bitis": 0.643
+      },
+      {
+        "kelime": "yav!",
+        "baslangic": 0.643,
+        "bitis": 1.072
+      },
+      {
+        "kelime": "O",
+        "baslangic": 1.072,
+        "bitis": 1.286
+      },
+      {
+        "kelime": "akşam",
+        "baslangic": 1.286,
+        "bitis": 1.929
+      },
+      {
+        "kelime": "salatayı",
+        "baslangic": 1.929,
+        "bitis": 2.893
+      },
+      {
+        "kelime": "ağlayarak",
+        "baslangic": 2.893,
+        "bitis": 3.965
+      },
+      {
+        "kelime": "yedim.",
+        "baslangic": 3.965,
+        "bitis": 4.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/09-derya-erkek.mp3",
+    "kim": "derya-erkek",
+    "metin": "Bitki duyar, Derya. Hadi şimdi şu saksıya günaydın de.",
+    "sure": 5.064,
+    "kelimeler": [
+      {
+        "kelime": "Bitki",
+        "baslangic": 0.0,
+        "bitis": 0.584
+      },
+      {
+        "kelime": "duyar,",
+        "baslangic": 0.584,
+        "bitis": 1.169
+      },
+      {
+        "kelime": "Derya.",
+        "baslangic": 1.169,
+        "bitis": 1.753
+      },
+      {
+        "kelime": "Hadi",
+        "baslangic": 1.753,
+        "bitis": 2.24
+      },
+      {
+        "kelime": "şimdi",
+        "baslangic": 2.24,
+        "bitis": 2.824
+      },
+      {
+        "kelime": "şu",
+        "baslangic": 2.824,
+        "bitis": 3.116
+      },
+      {
+        "kelime": "saksıya",
+        "baslangic": 3.116,
+        "bitis": 3.895
+      },
+      {
+        "kelime": "günaydın",
+        "baslangic": 3.895,
+        "bitis": 4.772
+      },
+      {
+        "kelime": "de.",
+        "baslangic": 4.772,
+        "bitis": 5.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/10-derya.mp3",
+    "kim": "derya",
+    "metin": "Ben sabah kahve makinesi ısınırken hadi güzelim, sen yaparsın diyorum. Dün bitince sağ ol dedim. Kırmızı ışık yandı, küstü sandım, bir de özür diledim.",
+    "sure": 14.064,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.385
+      },
+      {
+        "kelime": "sabah",
+        "baslangic": 0.385,
+        "bitis": 0.963
+      },
+      {
+        "kelime": "kahve",
+        "baslangic": 0.963,
+        "bitis": 1.541
+      },
+      {
+        "kelime": "makinesi",
+        "baslangic": 1.541,
+        "bitis": 2.408
+      },
+      {
+        "kelime": "ısınırken",
+        "baslangic": 2.408,
+        "bitis": 3.372
+      },
+      {
+        "kelime": "hadi",
+        "baslangic": 3.372,
+        "bitis": 3.853
+      },
+      {
+        "kelime": "güzelim,",
+        "baslangic": 3.853,
+        "bitis": 4.624
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 4.624,
+        "bitis": 5.009
+      },
+      {
+        "kelime": "yaparsın",
+        "baslangic": 5.009,
+        "bitis": 5.876
+      },
+      {
+        "kelime": "diyorum.",
+        "baslangic": 5.876,
+        "bitis": 6.647
+      },
+      {
+        "kelime": "Dün",
+        "baslangic": 6.647,
+        "bitis": 7.032
+      },
+      {
+        "kelime": "bitince",
+        "baslangic": 7.032,
+        "bitis": 7.803
+      },
+      {
+        "kelime": "sağ",
+        "baslangic": 7.803,
+        "bitis": 8.188
+      },
+      {
+        "kelime": "ol",
+        "baslangic": 8.188,
+        "bitis": 8.477
+      },
+      {
+        "kelime": "dedim.",
+        "baslangic": 8.477,
+        "bitis": 9.055
+      },
+      {
+        "kelime": "Kırmızı",
+        "baslangic": 9.055,
+        "bitis": 9.826
+      },
+      {
+        "kelime": "ışık",
+        "baslangic": 9.826,
+        "bitis": 10.307
+      },
+      {
+        "kelime": "yandı,",
+        "baslangic": 10.307,
+        "bitis": 10.885
+      },
+      {
+        "kelime": "küstü",
+        "baslangic": 10.885,
+        "bitis": 11.463
+      },
+      {
+        "kelime": "sandım,",
+        "baslangic": 11.463,
+        "bitis": 12.137
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 12.137,
+        "bitis": 12.523
+      },
+      {
+        "kelime": "de",
+        "baslangic": 12.523,
+        "bitis": 12.812
+      },
+      {
+        "kelime": "özür",
+        "baslangic": 12.812,
+        "bitis": 13.293
+      },
+      {
+        "kelime": "diledim.",
+        "baslangic": 13.293,
+        "bitis": 14.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/11-derya.mp3",
+    "kim": "derya",
+    "metin": "Makineden özür dileyen ben, [pause short] saksıya günaydın demeye mi utanacağım?",
+    "sure": 4.872,
+    "kelimeler": [
+      {
+        "kelime": "Makineden",
+        "baslangic": 0.0,
+        "bitis": 0.75
+      },
+      {
+        "kelime": "özür",
+        "baslangic": 0.75,
+        "bitis": 1.124
+      },
+      {
+        "kelime": "dileyen",
+        "baslangic": 1.124,
+        "bitis": 1.724
+      },
+      {
+        "kelime": "ben,",
+        "baslangic": 1.724,
+        "bitis": 2.024
+      },
+      {
+        "kelime": "saksıya",
+        "baslangic": 2.024,
+        "bitis": 2.623
+      },
+      {
+        "kelime": "günaydın",
+        "baslangic": 2.623,
+        "bitis": 3.298
+      },
+      {
+        "kelime": "demeye",
+        "baslangic": 3.298,
+        "bitis": 3.823
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 3.823,
+        "bitis": 4.048
+      },
+      {
+        "kelime": "utanacağım?",
+        "baslangic": 4.048,
+        "bitis": 4.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/12-derya.mp3",
+    "kim": "derya",
+    "metin": "Saksıya günaydın dedim. Cevap vermedi. Kahve makinesi daha kibarmış.",
+    "sure": 5.664,
+    "kelimeler": [
+      {
+        "kelime": "Saksıya",
+        "baslangic": 0.0,
+        "bitis": 0.687
+      },
+      {
+        "kelime": "günaydın",
+        "baslangic": 0.687,
+        "bitis": 1.459
+      },
+      {
+        "kelime": "dedim.",
+        "baslangic": 1.459,
+        "bitis": 1.974
+      },
+      {
+        "kelime": "Cevap",
+        "baslangic": 1.974,
+        "bitis": 2.489
+      },
+      {
+        "kelime": "vermedi.",
+        "baslangic": 2.489,
+        "bitis": 3.175
+      },
+      {
+        "kelime": "Kahve",
+        "baslangic": 3.175,
+        "bitis": 3.69
+      },
+      {
+        "kelime": "makinesi",
+        "baslangic": 3.69,
+        "bitis": 4.463
+      },
+      {
+        "kelime": "daha",
+        "baslangic": 4.463,
+        "bitis": 4.892
+      },
+      {
+        "kelime": "kibarmış.",
+        "baslangic": 4.892,
+        "bitis": 5.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/14-standup-saksiya-gunaydin/13-derya.mp3",
+    "kim": "derya",
+    "metin": "Beğen, yorum yap, abone ol. Kahve makinesi de duyuyor.",
+    "sure": 4.824,
+    "kelimeler": [
+      {
+        "kelime": "Beğen,",
+        "baslangic": 0.0,
+        "bitis": 0.568
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 0.568,
+        "bitis": 1.135
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.135,
+        "bitis": 1.513
+      },
+      {
+        "kelime": "abone",
+        "baslangic": 1.513,
+        "bitis": 2.081
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 2.081,
+        "bitis": 2.365
+      },
+      {
+        "kelime": "Kahve",
+        "baslangic": 2.365,
+        "bitis": 2.932
+      },
+      {
+        "kelime": "makinesi",
+        "baslangic": 2.932,
+        "bitis": 3.784
+      },
+      {
+        "kelime": "de",
+        "baslangic": 3.784,
+        "bitis": 4.067
+      },
+      {
+        "kelime": "duyuyor.",
+        "baslangic": 4.067,
+        "bitis": 4.824
+      }
+    ]
+  }
+]

@@ -64,7 +64,7 @@ export const Video13StandupOlmayanPedal: React.FC = () => {
           <PunchlineYazisi satir="BABAMDAN BANA MİRAS:" ust={1090} />
         </Sequence>
         <Sequence name="Punchline 2" from={1492} durationInFrames={195}>
-          <PunchlineYazisi satir="OLMAYAN PEDALA BASMAK." ust={1260} />
+          <PunchlineYazisi satir="OLMAYAN PEDALA BASMAK." ust={1208} />
         </Sequence>
       </Track>
 

@@ -13,6 +13,9 @@ import { Video10StandupKidemliUzman } from "./kisacasi/videolar/Video10StandupKi
 import { Video11StandupUcuncuYol } from "./kisacasi/videolar/Video11StandupUcuncuYol";
 import { Video12StandupBirLokma } from "./kisacasi/videolar/Video12StandupBirLokma";
 import { Video13StandupOlmayanPedal } from "./kisacasi/videolar/Video13StandupOlmayanPedal";
+import { Video14StandupSaksiyaGunaydin } from "./kisacasi/videolar/Video14StandupSaksiyaGunaydin";
+import { Video15StandupEsyaDegilKutu } from "./kisacasi/videolar/Video15StandupEsyaDegilKutu";
+import { Video16StandupSuIcGecer } from "./kisacasi/videolar/Video16StandupSuIcGecer";
 import { Video09StandupTabela } from "./kisacasi/videolar/Video09StandupTabela";
 import { Video08StandupPoset } from "./kisacasi/videolar/Video08StandupPoset";
 import { Video07DugunTakiDefteri } from "./kisacasi/videolar/Video07DugunTakiDefteri";
@@ -109,6 +112,30 @@ export const RemotionRoot: React.FC = () => {
           id="Video13StandupOlmayanPedal"
           component={Video13StandupOlmayanPedal}
           durationInFrames={2045}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Video14StandupSaksiyaGunaydin"
+          component={Video14StandupSaksiyaGunaydin}
+          durationInFrames={1877}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Video15StandupEsyaDegilKutu"
+          component={Video15StandupEsyaDegilKutu}
+          durationInFrames={1701}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Video16StandupSuIcGecer"
+          component={Video16StandupSuIcGecer}
+          durationInFrames={2532}
           fps={30}
           width={1080}
           height={1920}

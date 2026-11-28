@@ -1,0 +1,62 @@
+[
+  {
+    "kim": "baris",
+    "metin": "Ev arkadaşım minimalist oldu ve evi denetlemeye başladı.",
+    "stil": "Düz, kuru, bir şikâyet bildirir gibi."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Bu kablo ne işe yarıyor?",
+    "stil": "Sakin, sert ama haklı bir kadın ev arkadaşı sesi; ciddiyetle sorgulayan."
+  },
+  {
+    "kim": "baris",
+    "metin": "Bilmiyorum.",
+    "stil": "Omuz silkerek, kayıtsız."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Peki bu on iki kablo?",
+    "stil": "Sakin, sert ama haklı bir kadın ev arkadaşı sesi; ciddiyetle sorgulayan. Sayıyı vurgula."
+  },
+  {
+    "kim": "baris",
+    "metin": "Bilmiyorum ama atarsam lazım olacak.",
+    "stil": "Savunmacı ama kendinden emin, kuru bir mantıkla."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Eşyalar seni yönetiyor!",
+    "stil": "Dramatik, tok, ilan eder gibi."
+  },
+  {
+    "kim": "baris",
+    "metin": "Haklıydı. Oturdum, nefes aldım, üç saatte bütün evi boşalttım. Her şeyi kutulara koyup etiketledim: Kablo, Kablo İki, Ne Halt Bu.",
+    "stil": "Teslim olmuş, sonra gururlu bir hızlanma; etiketleri ciddiyetle, her biri bir unvan gibi."
+  },
+  {
+    "kim": "baris-kadin",
+    "metin": "Bunlar on dört kutu!",
+    "stil": "Şaşkın ve yüksek, inanamayan."
+  },
+  {
+    "kim": "baris",
+    "metin": "Eşya yok, kutu var.",
+    "stil": "Omuz silkerek, deadpan, sıfır duygu."
+  },
+  {
+    "kim": "baris",
+    "metin": "Eşyayı azalttım, [pause short] kutuyu çoğalttım.",
+    "stil": "Tamamen ciddi, yüz düz, kahkaha yok; iki yarım cümle arasında kısa bir duraklama."
+  },
+  {
+    "kim": "baris-dolap",
+    "metin": "Sıra bende mi?",
+    "stil": "Boğuk, yavaş bir kutu sesi, sanki karton kutunun içinden konuşuyor."
+  },
+  {
+    "kim": "baris",
+    "metin": "Beğen, yorum yap, abone ol. Bu video da on beşinci kutu olsun.",
+    "stil": "Kameraya dönüp kuru ve ciddi; son cümleyi omuz silkerek."
+  }
+]

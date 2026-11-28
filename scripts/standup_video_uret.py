@@ -182,9 +182,14 @@ def main():
             if y.get("ses"):
                 sesler.append('        <Audio name="%s" src={staticFile("sfx/%s")} from={%d} volume={%s} />' % (y["metin"], y["ses"], fr - 2, y.get("ses_ses", 0.5)))
     ph = pl["yazilar"]
-    punch = ['        <Sequence name="Punchline 1" from={%d} durationInFrames={%d}>\n          <PunchlineYazisi satir="%s" ust={1090} />\n        </Sequence>' % (S[pi], S[pi + 1] - S[pi] - 20 if pi + 1 < n else 90, ph[0])]
+    # the big text wraps at about 16 characters per line: lay both blocks out around y 1230 so they never overlap
+    sat1 = max(1, math.ceil(len(ph[0]) / 16))
+    sat2 = max(1, math.ceil(len(ph[1]) / 16)) if len(ph) > 1 else 0
+    ust1 = 1230 - 44 * (sat1 + sat2)
+    ust2 = ust1 + 88 * sat1 + 24
+    punch = ['        <Sequence name="Punchline 1" from={%d} durationInFrames={%d}>\n          <PunchlineYazisi satir="%s" ust={%d} />\n        </Sequence>' % (S[pi], S[pi + 1] - S[pi] - 20 if pi + 1 < n else 90, ph[0], ust1)]
     if len(ph) > 1:
-        punch.append('        <Sequence name="Punchline 2" from={%d} durationInFrames={%d}>\n          <PunchlineYazisi satir="%s" ust={1260} />\n        </Sequence>' % (ikinci, S[pi + 1] - ikinci - 20 if pi + 1 < n else 90, ph[1]))
+        punch.append('        <Sequence name="Punchline 2" from={%d} durationInFrames={%d}>\n          <PunchlineYazisi satir="%s" ust={%d} />\n        </Sequence>' % (ikinci, S[pi + 1] - ikinci - 20 if pi + 1 < n else 90, ph[1], ust2))
     sesler_dosya = []
     for i, s in enumerate(sat):
         v = 0.95 if i in (pi, n - 1) else 0.9
