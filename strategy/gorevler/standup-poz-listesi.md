@@ -36,3 +36,22 @@ aynı ayak konumu. Tek değişiklik: yüz ifadesi <ŞAŞKIN: gözler iri, kaşla
 Anlatı içinde rol/taklit yapmak için `voice/sesler.json` içinde rol sesleri var: `derya-anne`, `derya-erkek`, `derya-cocuk`,
 `baris-kadin`, `baris-dolap` (nesne), `baris-cocuk`. Senaryo satırında `"kim": "derya-anne"` yazmak yeterli. Bunlar karakterin
 kendi sesinin perde/tempo değiştirilmiş hâlidir; gerçek kişi sesi taklit edilmez/klonlanmaz.
+
+## Hazır istekler (kopyala, ekteki onaylı çizimle birlikte ver; her biri AYRI görsel)
+Ortak ön metin: "Ekteki karakterle birebir aynı kişi: aynı yüz, saç, kıyafet, çizim üslubu ve renkler. Şeffaf arka plan,
+tam boy, 2:3 dikey tuval (1024x1536), karakter aynı büyüklükte ve ayaklar aynı yerde (resmin en altı). Mikrofon aynı elde.
+Yalnızca şu değişsin:"
+1. **agiz-kapali:** "ağzı kapalı, hafif gülümsüyor, dinliyormuş gibi; vücut ve el aynı."
+2. **agiz-acik:** "ağzı konuşurken açık (orta açıklık, dişler hafif görünür); yüz ve vücut aynı."
+3. **kahkaha:** "gözleri kapalı gülüyor, ağzı kocaman açık, hafif geriye yaslanmış, serbest eliyle karnına/dizine dokunuyor."
+4. **saskin:** "gözler iri, kaşlar yukarıda, ağzı yuvarlak 'O'."
+5. **sinirli:** "kaşlar çatık, ağzı aşağı kıvrık, gözleri kısık (komik sinir, tehditkâr değil)."
+6. **ciddi:** "deadpan: gözler yarı kapalı, ağız düz, kaşlar düz, seyirciye bakıyor, serbest el yanda sarkık."
+7. **omuz-silk:** "omuzlar yukarıda, serbest elin avucu açık, dudaklar bükük ('ne bileyim')."
+8. **dusunen:** "serbest eli çenesinde, gözler yukarı bakıyor, ağız hafif yana."
+9. **oturuyor:** "yüksek bir bar taburesinde oturuyor (TABURE ÇİZME, görünmez; bacaklar sarkıyor/ayaklar tabure çubuğunda gibi), mikrofon elde,
+   konuşuyor, hafif öne eğik." 10. **oturuyor-gulen:** "aynısı, gözler kapalı kahkaha atıyor."
+Barış için aynı istekler; ciddi (6) ve omuz-silk (7) en önemlileri.
+
+## Ürettiğin görseli sisteme ekleme
+`python3 scripts/poz_ekle.py <derya|baris> <poz> <dosya>`: kırpıp hizalar, kaydeder, kayda ekler. Ya da dosyaları bana gönder, ben eklerim.

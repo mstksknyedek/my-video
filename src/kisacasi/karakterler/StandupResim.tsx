@@ -1,5 +1,6 @@
 import { Img, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { agizAcikligi, nefes } from "./animasyon";
+import ekPozlar from "./pozlar.json";
 
 // Derya and Baris as the owner-approved illustrations (public/standup/*.webp, transparent cut-outs). They are
 // single poses, so the life comes from motion only: breathing, a sway from the feet, a nod while talking and
@@ -27,12 +28,21 @@ export type Poz =
 
 type Resim = { readonly dosya: string; readonly en: number; readonly boy: number };
 
-const POZLAR: Record<StandupKisi, Partial<Record<Poz, Resim>> & { readonly varsayilan: Resim }> = {
-  derya: { varsayilan: { dosya: "standup/derya.webp", en: 664, boy: 1521 } },
-  baris: { varsayilan: { dosya: "standup/baris.webp", en: 755, boy: 1519 } },
+const VARSAYILAN: Record<StandupKisi, Resim> = {
+  derya: { dosya: "standup/derya.webp", en: 664, boy: 1521 },
+  baris: { dosya: "standup/baris.webp", en: 755, boy: 1519 },
 };
 
-const pozBul = (kim: StandupKisi, poz: Poz): Resim => POZLAR[kim][poz] ?? POZLAR[kim].varsayilan;
+// Extra poses are listed in pozlar.json by scripts/poz_ekle.py; they are cropped to the default picture's canvas, so
+// they share its size and feet position.
+const POZLAR = (kim: StandupKisi): Partial<Record<Poz, Resim>> & { readonly varsayilan: Resim } => {
+  const ek = ekPozlar[kim] as Partial<Record<Poz, string>>;
+  const out: Partial<Record<Poz, Resim>> = { varsayilan: VARSAYILAN[kim] };
+  for (const [poz, dosya] of Object.entries(ek)) out[poz as Poz] = { ...VARSAYILAN[kim], dosya };
+  return { ...out, varsayilan: VARSAYILAN[kim] };
+};
+
+const pozBul = (kim: StandupKisi, poz: Poz): Resim => POZLAR(kim)[poz] ?? VARSAYILAN[kim];
 
 type Props = {
   readonly kim: StandupKisi;
@@ -53,14 +63,14 @@ type Props = {
 };
 
 /** Width at a given height: all poses of a performer share one canvas, so the default picture decides. */
-export const standupResimEni = (kim: StandupKisi, boy: number): number => (boy * POZLAR[kim].varsayilan.en) / POZLAR[kim].varsayilan.boy;
+export const standupResimEni = (kim: StandupKisi, boy: number): number => (boy * VARSAYILAN[kim].en) / VARSAYILAN[kim].boy;
 
 export const StandupResimKarakter: React.FC<Props> = ({ kim, boy, konusuyor, kahkaha = false, yuru = false, omuzSilk = 0, yon = "sag", enerji = 0.6, poz = "varsayilan" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   // lip-sync: while talking, swap between the mouth-shut and mouth-open drawings when both exist
   const agizAcik = konusuyor && agizAcikligi(frame, fps, true) > 0.4;
-  const secilen: Poz = poz === "varsayilan" && konusuyor && POZLAR[kim]["agiz-acik"] ? (agizAcik ? "agiz-acik" : "agiz-kapali") : poz;
+  const secilen: Poz = poz === "varsayilan" && konusuyor && POZLAR(kim)["agiz-acik"] ? (agizAcik ? "agiz-acik" : "agiz-kapali") : poz;
   const r = pozBul(kim, secilen);
   const sn = frame / fps;
   const kk = typeof kahkaha === "number" ? kahkaha : kahkaha ? 1 : 0;
