@@ -10,6 +10,7 @@ import { Video01AileGrubu } from "./kisacasi/videolar/Video01AileGrubu";
 import { Video01SesliMesaj } from "./kisacasi/videolar/Video01SesliMesaj";
 import { Video02Sinek } from "./kisacasi/videolar/Video02Sinek";
 import { Video10StandupKidemliUzman } from "./kisacasi/videolar/Video10StandupKidemliUzman";
+import { Video11StandupUcuncuYol } from "./kisacasi/videolar/Video11StandupUcuncuYol";
 import { Video09StandupTabela } from "./kisacasi/videolar/Video09StandupTabela";
 import { Video08StandupPoset } from "./kisacasi/videolar/Video08StandupPoset";
 import { Video07DugunTakiDefteri } from "./kisacasi/videolar/Video07DugunTakiDefteri";
@@ -82,6 +83,14 @@ export const RemotionRoot: React.FC = () => {
           id="Video10StandupKidemliUzman"
           component={Video10StandupKidemliUzman}
           durationInFrames={1855}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Video11StandupUcuncuYol"
+          component={Video11StandupUcuncuYol}
+          durationInFrames={1846}
           fps={30}
           width={1080}
           height={1920}
