@@ -87,6 +87,9 @@ export const Video09StandupTabela: React.FC = () => {
       </StandupSahnesi>
 
       <Track name="Ekran yazıları">
+        <Sequence name="Kanca yazısı" from={6} durationInFrames={108}>
+          <PunchlineYazisi satir="6 DAKİKA" ust={1150} />
+        </Sequence>
         <Sequence name="TIIIT!" from={TIIT} durationInFrames={40}>
           <SesYazisi yazi="TIIIT!" ust={480} surme={40} />
         </Sequence>

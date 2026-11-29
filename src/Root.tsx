@@ -89,14 +89,6 @@ export const RemotionRoot: React.FC = () => {
           height={1920}
         />
         <Composition
-          id="Video10StandupKidemliUzman"
-          component={Video10StandupKidemliUzman}
-          durationInFrames={1855}
-          fps={30}
-          width={1080}
-          height={1920}
-        />
-        <Composition
           id="Video11StandupUcuncuYol"
           component={Video11StandupUcuncuYol}
           durationInFrames={1846}
@@ -172,6 +164,14 @@ export const RemotionRoot: React.FC = () => {
           id="Video20StandupSesliMesaj"
           component={Video20StandupSesliMesaj}
           durationInFrames={1859}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Video10StandupKidemliUzman"
+          component={Video10StandupKidemliUzman}
+          durationInFrames={1855}
           fps={30}
           width={1080}
           height={1920}

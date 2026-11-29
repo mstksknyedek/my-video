@@ -69,6 +69,9 @@ export const Video11StandupUcuncuYol: React.FC = () => {
         <Sequence name="DÜĞÜN?!" from={979} durationInFrames={50}>
           <SesYazisi yazi="DÜĞÜN?!" ust={480} renk="#E51C0F" boyut={130} surme={50} />
         </Sequence>
+        <Sequence name="Kanca yazısı" from={6} durationInFrames={108}>
+          <PunchlineYazisi satir="SAĞ MI, SOL MU?" ust={1150} />
+        </Sequence>
         <Sequence name="Punchline 1" from={1295} durationInFrames={197}>
           <PunchlineYazisi satir="İKİSİ DE YANLIŞTI." ust={1054} />
         </Sequence>

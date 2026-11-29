@@ -58,6 +58,9 @@ export const Video16StandupSuIcGecer: React.FC = () => {
       </StandupSahnesi>
 
       <Track name="Ekran yazıları">
+        <Sequence name="Kanca yazısı" from={6} durationInFrames={108}>
+          <PunchlineYazisi satir="SU İÇ, GEÇER" ust={1150} />
+        </Sequence>
         <Sequence name="Punchline 1" from={1846} durationInFrames={247}>
           <PunchlineYazisi satir="GEZEGENE SUÇ ATAN BEN," ust={1054} />
         </Sequence>

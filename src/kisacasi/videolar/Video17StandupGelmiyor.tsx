@@ -54,6 +54,9 @@ export const Video17StandupGelmiyor: React.FC = () => {
       </StandupSahnesi>
 
       <Track name="Ekran yazıları">
+        <Sequence name="Kanca yazısı" from={6} durationInFrames={108}>
+          <PunchlineYazisi satir="TEK HARF" ust={1150} />
+        </Sequence>
         <Sequence name="Punchline 1" from={1475} durationInFrames={244}>
           <PunchlineYazisi satir="TEK BİR HARF," ust={1142} />
         </Sequence>

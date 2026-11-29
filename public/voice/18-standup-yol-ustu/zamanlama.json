@@ -3,92 +3,92 @@
     "dosya": "voice/18-standup-yol-ustu/01-derya.mp3",
     "kim": "derya",
     "metin": "Pazartesi spora başlıyorum dedim. Geçen pazartesi de demiştim. Neyse, bu sefer arabayla çıktım, kararlıyım, ulan sporcuyum ben.",
-    "sure": 9.504,
+    "sure": 7.152,
     "kelimeler": [
       {
         "kelime": "Pazartesi",
         "baslangic": 0.0,
-        "bitis": 0.779
+        "bitis": 0.586
       },
       {
         "kelime": "spora",
-        "baslangic": 0.779,
-        "bitis": 1.246
+        "baslangic": 0.586,
+        "bitis": 0.938
       },
       {
         "kelime": "başlıyorum",
-        "baslangic": 1.246,
-        "bitis": 2.103
+        "baslangic": 0.938,
+        "bitis": 1.583
       },
       {
         "kelime": "dedim.",
-        "baslangic": 2.103,
-        "bitis": 2.571
+        "baslangic": 1.583,
+        "bitis": 1.935
       },
       {
         "kelime": "Geçen",
-        "baslangic": 2.571,
-        "bitis": 3.038
+        "baslangic": 1.935,
+        "bitis": 2.286
       },
       {
         "kelime": "pazartesi",
-        "baslangic": 3.038,
-        "bitis": 3.817
+        "baslangic": 2.286,
+        "bitis": 2.873
       },
       {
         "kelime": "de",
-        "baslangic": 3.817,
-        "bitis": 4.051
+        "baslangic": 2.873,
+        "bitis": 3.048
       },
       {
         "kelime": "demiştim.",
-        "baslangic": 4.051,
-        "bitis": 4.752
+        "baslangic": 3.048,
+        "bitis": 3.576
       },
       {
         "kelime": "Neyse,",
-        "baslangic": 4.752,
-        "bitis": 5.219
+        "baslangic": 3.576,
+        "bitis": 3.928
       },
       {
         "kelime": "bu",
-        "baslangic": 5.219,
-        "bitis": 5.453
+        "baslangic": 3.928,
+        "bitis": 4.104
       },
       {
         "kelime": "sefer",
-        "baslangic": 5.453,
-        "bitis": 5.921
+        "baslangic": 4.104,
+        "bitis": 4.455
       },
       {
         "kelime": "arabayla",
-        "baslangic": 5.921,
-        "bitis": 6.622
+        "baslangic": 4.455,
+        "bitis": 4.983
       },
       {
         "kelime": "çıktım,",
-        "baslangic": 6.622,
-        "bitis": 7.167
+        "baslangic": 4.983,
+        "bitis": 5.393
       },
       {
         "kelime": "kararlıyım,",
-        "baslangic": 7.167,
-        "bitis": 8.024
+        "baslangic": 5.393,
+        "bitis": 6.038
       },
       {
         "kelime": "ulan",
-        "baslangic": 8.024,
-        "bitis": 8.413
+        "baslangic": 6.038,
+        "bitis": 6.331
       },
       {
         "kelime": "sporcuyum",
-        "baslangic": 8.413,
-        "bitis": 9.192
+        "baslangic": 6.331,
+        "bitis": 6.918
       },
       {
         "kelime": "ben.",
-        "baslangic": 9.192,
-        "bitis": 9.504
+        "baslangic": 6.918,
+        "bitis": 7.152
       }
     ]
   },
@@ -96,42 +96,42 @@
     "dosya": "voice/18-standup-yol-ustu/02-derya-navigasyon.mp3",
     "kim": "derya-navigasyon",
     "metin": "Hedefe iki yüz metre. Sağdan devam edin.",
-    "sure": 3.912,
+    "sure": 3.744,
     "kelimeler": [
       {
         "kelime": "Hedefe",
         "baslangic": 0.0,
-        "bitis": 0.702
+        "bitis": 0.672
       },
       {
         "kelime": "iki",
-        "baslangic": 0.702,
-        "bitis": 1.103
+        "baslangic": 0.672,
+        "bitis": 1.056
       },
       {
         "kelime": "yüz",
-        "baslangic": 1.103,
-        "bitis": 1.505
+        "baslangic": 1.056,
+        "bitis": 1.44
       },
       {
         "kelime": "metre.",
-        "baslangic": 1.505,
-        "bitis": 2.106
+        "baslangic": 1.44,
+        "bitis": 2.016
       },
       {
         "kelime": "Sağdan",
-        "baslangic": 2.106,
-        "bitis": 2.809
+        "baslangic": 2.016,
+        "bitis": 2.688
       },
       {
         "kelime": "devam",
-        "baslangic": 2.809,
-        "bitis": 3.41
+        "baslangic": 2.688,
+        "bitis": 3.264
       },
       {
         "kelime": "edin.",
-        "baslangic": 3.41,
-        "bitis": 3.912
+        "baslangic": 3.264,
+        "bitis": 3.744
       }
     ]
   },
@@ -139,72 +139,72 @@
     "dosya": "voice/18-standup-yol-ustu/03-derya.mp3",
     "kim": "derya",
     "metin": "Tamam, sağdan. Ama sağda pastane var. Girmem. Sadece bakarım. Bakmak serbest, değil mi?",
-    "sure": 11.52,
+    "sure": 8.76,
     "kelimeler": [
       {
         "kelime": "Tamam,",
         "baslangic": 0.0,
-        "bitis": 0.853
+        "bitis": 0.649
       },
       {
         "kelime": "sağdan.",
-        "baslangic": 0.853,
-        "bitis": 1.849
+        "baslangic": 0.649,
+        "bitis": 1.406
       },
       {
         "kelime": "Ama",
-        "baslangic": 1.849,
-        "bitis": 2.418
+        "baslangic": 1.406,
+        "bitis": 1.839
       },
       {
         "kelime": "sağda",
-        "baslangic": 2.418,
-        "bitis": 3.271
+        "baslangic": 1.839,
+        "bitis": 2.487
       },
       {
         "kelime": "pastane",
-        "baslangic": 3.271,
-        "bitis": 4.409
+        "baslangic": 2.487,
+        "bitis": 3.353
       },
       {
         "kelime": "var.",
-        "baslangic": 4.409,
-        "bitis": 4.978
+        "baslangic": 3.353,
+        "bitis": 3.785
       },
       {
         "kelime": "Girmem.",
-        "baslangic": 4.978,
-        "bitis": 5.973
+        "baslangic": 3.785,
+        "bitis": 4.542
       },
       {
         "kelime": "Sadece",
-        "baslangic": 5.973,
-        "bitis": 6.969
+        "baslangic": 4.542,
+        "bitis": 5.299
       },
       {
         "kelime": "bakarım.",
-        "baslangic": 6.969,
-        "bitis": 8.107
+        "baslangic": 5.299,
+        "bitis": 6.164
       },
       {
         "kelime": "Bakmak",
-        "baslangic": 8.107,
-        "bitis": 9.102
+        "baslangic": 6.164,
+        "bitis": 6.921
       },
       {
         "kelime": "serbest,",
-        "baslangic": 9.102,
-        "bitis": 10.24
+        "baslangic": 6.921,
+        "bitis": 7.787
       },
       {
         "kelime": "değil",
-        "baslangic": 10.24,
-        "bitis": 11.093
+        "baslangic": 7.787,
+        "bitis": 8.436
       },
       {
         "kelime": "mi?",
-        "baslangic": 11.093,
-        "bitis": 11.52
+        "baslangic": 8.436,
+        "bitis": 8.76
       }
     ]
   },
@@ -212,67 +212,67 @@
     "dosya": "voice/18-standup-yol-ustu/04-derya.mp3",
     "kim": "derya",
     "metin": "Aç karnına spor olmazmış. Bir yerde duymuştum. Kimden? Önemli değil, duymuştum işte.",
-    "sure": 17.016,
+    "sure": 12.696,
     "kelimeler": [
       {
         "kelime": "Aç",
         "baslangic": 0.0,
-        "bitis": 0.638
+        "bitis": 0.476
       },
       {
         "kelime": "karnına",
-        "baslangic": 0.638,
-        "bitis": 2.34
+        "baslangic": 0.476,
+        "bitis": 1.746
       },
       {
         "kelime": "spor",
-        "baslangic": 2.34,
-        "bitis": 3.403
+        "baslangic": 1.746,
+        "bitis": 2.539
       },
       {
         "kelime": "olmazmış.",
-        "baslangic": 3.403,
-        "bitis": 5.317
+        "baslangic": 2.539,
+        "bitis": 3.968
       },
       {
         "kelime": "Bir",
-        "baslangic": 5.317,
-        "bitis": 6.168
+        "baslangic": 3.968,
+        "bitis": 4.602
       },
       {
         "kelime": "yerde",
-        "baslangic": 6.168,
-        "bitis": 7.444
+        "baslangic": 4.602,
+        "bitis": 5.555
       },
       {
         "kelime": "duymuştum.",
-        "baslangic": 7.444,
-        "bitis": 9.571
+        "baslangic": 5.555,
+        "bitis": 7.142
       },
       {
         "kelime": "Kimden?",
-        "baslangic": 9.571,
-        "bitis": 11.06
+        "baslangic": 7.142,
+        "bitis": 8.252
       },
       {
         "kelime": "Önemli",
-        "baslangic": 11.06,
-        "bitis": 12.549
+        "baslangic": 8.252,
+        "bitis": 9.363
       },
       {
         "kelime": "değil,",
-        "baslangic": 12.549,
-        "bitis": 13.825
+        "baslangic": 9.363,
+        "bitis": 10.316
       },
       {
         "kelime": "duymuştum",
-        "baslangic": 13.825,
-        "bitis": 15.952
+        "baslangic": 10.316,
+        "bitis": 11.903
       },
       {
         "kelime": "işte.",
-        "baslangic": 15.952,
-        "bitis": 17.016
+        "baslangic": 11.903,
+        "bitis": 12.696
       }
     ]
   },
@@ -280,17 +280,17 @@
     "dosya": "voice/18-standup-yol-ustu/05-derya-navigasyon.mp3",
     "kim": "derya-navigasyon",
     "metin": "Yeniden hesaplanıyor.",
-    "sure": 2.28,
+    "sure": 2.184,
     "kelimeler": [
       {
         "kelime": "Yeniden",
         "baslangic": 0.0,
-        "bitis": 0.869
+        "bitis": 0.832
       },
       {
         "kelime": "hesaplanıyor.",
-        "baslangic": 0.869,
-        "bitis": 2.28
+        "baslangic": 0.832,
+        "bitis": 2.184
       }
     ]
   },
@@ -298,87 +298,87 @@
     "dosya": "voice/18-standup-yol-ustu/06-derya.mp3",
     "kim": "derya",
     "metin": "Poğaçayı aldım, peynirli, sıcacık. Salonun önünde park ettim. Güzel gün, kuş sesleri, tek bir poğaça. Hımm.",
-    "sure": 9.456,
+    "sure": 7.896,
     "kelimeler": [
       {
         "kelime": "Poğaçayı",
         "baslangic": 0.0,
-        "bitis": 0.851
+        "bitis": 0.711
       },
       {
         "kelime": "aldım,",
-        "baslangic": 0.851,
-        "bitis": 1.418
+        "baslangic": 0.711,
+        "bitis": 1.184
       },
       {
         "kelime": "peynirli,",
-        "baslangic": 1.418,
-        "bitis": 2.269
+        "baslangic": 1.184,
+        "bitis": 1.895
       },
       {
         "kelime": "sıcacık.",
-        "baslangic": 2.269,
-        "bitis": 3.026
+        "baslangic": 1.895,
+        "bitis": 2.527
       },
       {
         "kelime": "Salonun",
-        "baslangic": 3.026,
-        "bitis": 3.782
+        "baslangic": 2.527,
+        "bitis": 3.158
       },
       {
         "kelime": "önünde",
-        "baslangic": 3.782,
-        "bitis": 4.444
+        "baslangic": 3.158,
+        "bitis": 3.711
       },
       {
         "kelime": "park",
-        "baslangic": 4.444,
-        "bitis": 4.917
+        "baslangic": 3.711,
+        "bitis": 4.106
       },
       {
         "kelime": "ettim.",
-        "baslangic": 4.917,
-        "bitis": 5.484
+        "baslangic": 4.106,
+        "bitis": 4.58
       },
       {
         "kelime": "Güzel",
-        "baslangic": 5.484,
-        "bitis": 6.052
+        "baslangic": 4.58,
+        "bitis": 5.053
       },
       {
         "kelime": "gün,",
-        "baslangic": 6.052,
-        "bitis": 6.43
+        "baslangic": 5.053,
+        "bitis": 5.369
       },
       {
         "kelime": "kuş",
-        "baslangic": 6.43,
-        "bitis": 6.808
+        "baslangic": 5.369,
+        "bitis": 5.685
       },
       {
         "kelime": "sesleri,",
-        "baslangic": 6.808,
-        "bitis": 7.565
+        "baslangic": 5.685,
+        "bitis": 6.317
       },
       {
         "kelime": "tek",
-        "baslangic": 7.565,
-        "bitis": 7.943
+        "baslangic": 6.317,
+        "bitis": 6.633
       },
       {
         "kelime": "bir",
-        "baslangic": 7.943,
-        "bitis": 8.321
+        "baslangic": 6.633,
+        "bitis": 6.948
       },
       {
         "kelime": "poğaça.",
-        "baslangic": 8.321,
-        "bitis": 8.983
+        "baslangic": 6.948,
+        "bitis": 7.501
       },
       {
         "kelime": "Hımm.",
-        "baslangic": 8.983,
-        "bitis": 9.456
+        "baslangic": 7.501,
+        "bitis": 7.896
       }
     ]
   },
@@ -386,57 +386,57 @@
     "dosya": "voice/18-standup-yol-ustu/07-derya.mp3",
     "kim": "derya",
     "metin": "Üçüncü poğaçada haritayı açtım, hesap yaptım. Sakin kafayla, çok bilimsel.",
-    "sure": 9.96,
+    "sure": 7.968,
     "kelimeler": [
       {
         "kelime": "Üçüncü",
         "baslangic": 0.0,
-        "bitis": 0.982
+        "bitis": 0.786
       },
       {
         "kelime": "poğaçada",
-        "baslangic": 0.982,
-        "bitis": 2.245
+        "baslangic": 0.786,
+        "bitis": 1.796
       },
       {
         "kelime": "haritayı",
-        "baslangic": 2.245,
-        "bitis": 3.507
+        "baslangic": 1.796,
+        "bitis": 2.806
       },
       {
         "kelime": "açtım,",
-        "baslangic": 3.507,
-        "bitis": 4.349
+        "baslangic": 2.806,
+        "bitis": 3.479
       },
       {
         "kelime": "hesap",
-        "baslangic": 4.349,
-        "bitis": 5.19
+        "baslangic": 3.479,
+        "bitis": 4.152
       },
       {
         "kelime": "yaptım.",
-        "baslangic": 5.19,
-        "bitis": 6.172
+        "baslangic": 4.152,
+        "bitis": 4.938
       },
       {
         "kelime": "Sakin",
-        "baslangic": 6.172,
-        "bitis": 7.014
+        "baslangic": 4.938,
+        "bitis": 5.611
       },
       {
         "kelime": "kafayla,",
-        "baslangic": 7.014,
-        "bitis": 8.136
+        "baslangic": 5.611,
+        "bitis": 6.509
       },
       {
         "kelime": "çok",
-        "baslangic": 8.136,
-        "bitis": 8.697
+        "baslangic": 6.509,
+        "bitis": 6.958
       },
       {
         "kelime": "bilimsel.",
-        "baslangic": 8.697,
-        "bitis": 9.96
+        "baslangic": 6.958,
+        "bitis": 7.968
       }
     ]
   },
@@ -444,17 +444,17 @@
     "dosya": "voice/18-standup-yol-ustu/08-derya-navigasyon.mp3",
     "kim": "derya-navigasyon",
     "metin": "Hedefe vardınız.",
-    "sure": 2.064,
+    "sure": 1.968,
     "kelimeler": [
       {
         "kelime": "Hedefe",
         "baslangic": 0.0,
-        "bitis": 0.903
+        "bitis": 0.861
       },
       {
         "kelime": "vardınız.",
-        "baslangic": 0.903,
-        "bitis": 2.064
+        "baslangic": 0.861,
+        "bitis": 1.968
       }
     ]
   },
@@ -462,32 +462,32 @@
     "dosya": "voice/18-standup-yol-ustu/09-derya.mp3",
     "kim": "derya",
     "metin": "Spor salonu, [pause short] pastanenin yol üstüymüş.",
-    "sure": 7.728,
+    "sure": 6.336,
     "kelimeler": [
       {
         "kelime": "Spor",
         "baslangic": 0.0,
-        "bitis": 1.073
+        "bitis": 0.88
       },
       {
         "kelime": "salonu,",
-        "baslangic": 1.073,
-        "bitis": 2.576
+        "baslangic": 0.88,
+        "bitis": 2.112
       },
       {
         "kelime": "pastanenin",
-        "baslangic": 2.576,
-        "bitis": 4.937
+        "baslangic": 2.112,
+        "bitis": 4.048
       },
       {
         "kelime": "yol",
-        "baslangic": 4.937,
-        "bitis": 5.796
+        "baslangic": 4.048,
+        "bitis": 4.752
       },
       {
         "kelime": "üstüymüş.",
-        "baslangic": 5.796,
-        "bitis": 7.728
+        "baslangic": 4.752,
+        "bitis": 6.336
       }
     ]
   },
@@ -495,32 +495,32 @@
     "dosya": "voice/18-standup-yol-ustu/10-derya.mp3",
     "kim": "derya",
     "metin": "Poğaça güzeldi. Yarın pazartesi. Yine.",
-    "sure": 2.16,
+    "sure": 1.824,
     "kelimeler": [
       {
         "kelime": "Poğaça",
         "baslangic": 0.0,
-        "bitis": 0.42
+        "bitis": 0.355
       },
       {
         "kelime": "güzeldi.",
-        "baslangic": 0.42,
-        "bitis": 0.9
+        "baslangic": 0.355,
+        "bitis": 0.76
       },
       {
         "kelime": "Yarın",
-        "baslangic": 0.9,
-        "bitis": 1.26
+        "baslangic": 0.76,
+        "bitis": 1.064
       },
       {
         "kelime": "pazartesi.",
-        "baslangic": 1.26,
-        "bitis": 1.86
+        "baslangic": 1.064,
+        "bitis": 1.571
       },
       {
         "kelime": "Yine.",
-        "baslangic": 1.86,
-        "bitis": 2.16
+        "baslangic": 1.571,
+        "bitis": 1.824
       }
     ]
   },
@@ -528,52 +528,52 @@
     "dosya": "voice/18-standup-yol-ustu/11-derya.mp3",
     "kim": "derya",
     "metin": "Beğen, yorum yap, abone ol. Siz hemen, ben pazartesi.",
-    "sure": 6.552,
+    "sure": 5.472,
     "kelimeler": [
       {
         "kelime": "Beğen,",
         "baslangic": 0.0,
-        "bitis": 0.802
+        "bitis": 0.67
       },
       {
         "kelime": "yorum",
-        "baslangic": 0.802,
-        "bitis": 1.605
+        "baslangic": 0.67,
+        "bitis": 1.34
       },
       {
         "kelime": "yap,",
-        "baslangic": 1.605,
-        "bitis": 2.139
+        "baslangic": 1.34,
+        "bitis": 1.787
       },
       {
         "kelime": "abone",
-        "baslangic": 2.139,
-        "bitis": 2.942
+        "baslangic": 1.787,
+        "bitis": 2.457
       },
       {
         "kelime": "ol.",
-        "baslangic": 2.942,
-        "bitis": 3.343
+        "baslangic": 2.457,
+        "bitis": 2.792
       },
       {
         "kelime": "Siz",
-        "baslangic": 3.343,
-        "bitis": 3.878
+        "baslangic": 2.792,
+        "bitis": 3.239
       },
       {
         "kelime": "hemen,",
-        "baslangic": 3.878,
-        "bitis": 4.68
+        "baslangic": 3.239,
+        "bitis": 3.909
       },
       {
         "kelime": "ben",
-        "baslangic": 4.68,
-        "bitis": 5.215
+        "baslangic": 3.909,
+        "bitis": 4.355
       },
       {
         "kelime": "pazartesi.",
-        "baslangic": 5.215,
-        "bitis": 6.552
+        "baslangic": 4.355,
+        "bitis": 5.472
       }
     ]
   }

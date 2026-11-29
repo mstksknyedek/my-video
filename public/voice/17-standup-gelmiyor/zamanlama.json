@@ -3,82 +3,82 @@
     "dosya": "voice/17-standup-gelmiyor/01-derya.mp3",
     "kim": "derya",
     "metin": "Geçen hafta annem aradı. Bizim apartmanın asansöründe telefon çekmiyor ya, ses kesik kesik. Tıııt, cızzz.",
-    "sure": 7.416,
+    "sure": 5.952,
     "kelimeler": [
       {
         "kelime": "Geçen",
         "baslangic": 0.0,
-        "bitis": 0.441
+        "bitis": 0.354
       },
       {
         "kelime": "hafta",
-        "baslangic": 0.441,
-        "bitis": 0.881
+        "baslangic": 0.354,
+        "bitis": 0.707
       },
       {
         "kelime": "annem",
-        "baslangic": 0.881,
-        "bitis": 1.322
+        "baslangic": 0.707,
+        "bitis": 1.061
       },
       {
         "kelime": "aradı.",
-        "baslangic": 1.322,
-        "bitis": 1.762
+        "baslangic": 1.061,
+        "bitis": 1.414
       },
       {
         "kelime": "Bizim",
-        "baslangic": 1.762,
-        "bitis": 2.203
+        "baslangic": 1.414,
+        "bitis": 1.768
       },
       {
         "kelime": "apartmanın",
-        "baslangic": 2.203,
-        "bitis": 3.01
+        "baslangic": 1.768,
+        "bitis": 2.416
       },
       {
         "kelime": "asansöründe",
-        "baslangic": 3.01,
-        "bitis": 3.892
+        "baslangic": 2.416,
+        "bitis": 3.123
       },
       {
         "kelime": "telefon",
-        "baslangic": 3.892,
-        "bitis": 4.479
+        "baslangic": 3.123,
+        "bitis": 3.595
       },
       {
         "kelime": "çekmiyor",
-        "baslangic": 4.479,
-        "bitis": 5.14
+        "baslangic": 3.595,
+        "bitis": 4.125
       },
       {
         "kelime": "ya,",
-        "baslangic": 5.14,
-        "bitis": 5.36
+        "baslangic": 4.125,
+        "bitis": 4.302
       },
       {
         "kelime": "ses",
-        "baslangic": 5.36,
-        "bitis": 5.654
+        "baslangic": 4.302,
+        "bitis": 4.538
       },
       {
         "kelime": "kesik",
-        "baslangic": 5.654,
-        "bitis": 6.094
+        "baslangic": 4.538,
+        "bitis": 4.891
       },
       {
         "kelime": "kesik.",
-        "baslangic": 6.094,
-        "bitis": 6.535
+        "baslangic": 4.891,
+        "bitis": 5.245
       },
       {
         "kelime": "Tıııt,",
-        "baslangic": 6.535,
-        "bitis": 6.975
+        "baslangic": 5.245,
+        "bitis": 5.598
       },
       {
         "kelime": "cızzz.",
-        "baslangic": 6.975,
-        "bitis": 7.416
+        "baslangic": 5.598,
+        "bitis": 5.952
       }
     ]
   },
@@ -86,52 +86,52 @@
     "dosya": "voice/17-standup-gelmiyor/02-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Kızım, yarın Ayşe teyze gel... cızzz... yor, haberin olsun!",
-    "sure": 5.448,
+    "sure": 4.752,
     "kelimeler": [
       {
         "kelime": "Kızım,",
         "baslangic": 0.0,
-        "bitis": 0.641
+        "bitis": 0.559
       },
       {
         "kelime": "yarın",
-        "baslangic": 0.641,
-        "bitis": 1.282
+        "baslangic": 0.559,
+        "bitis": 1.118
       },
       {
         "kelime": "Ayşe",
-        "baslangic": 1.282,
-        "bitis": 1.816
+        "baslangic": 1.118,
+        "bitis": 1.584
       },
       {
         "kelime": "teyze",
-        "baslangic": 1.816,
-        "bitis": 2.457
+        "baslangic": 1.584,
+        "bitis": 2.143
       },
       {
         "kelime": "gel...",
-        "baslangic": 2.457,
-        "bitis": 2.884
+        "baslangic": 2.143,
+        "bitis": 2.516
       },
       {
         "kelime": "cızzz...",
-        "baslangic": 2.884,
-        "bitis": 3.525
+        "baslangic": 2.516,
+        "bitis": 3.075
       },
       {
         "kelime": "yor,",
-        "baslangic": 3.525,
-        "bitis": 3.952
+        "baslangic": 3.075,
+        "bitis": 3.448
       },
       {
         "kelime": "haberin",
-        "baslangic": 3.952,
-        "bitis": 4.807
+        "baslangic": 3.448,
+        "bitis": 4.193
       },
       {
         "kelime": "olsun!",
-        "baslangic": 4.807,
-        "bitis": 5.448
+        "baslangic": 4.193,
+        "bitis": 4.752
       }
     ]
   },
@@ -139,92 +139,92 @@
     "dosya": "voice/17-standup-gelmiyor/03-derya.mp3",
     "kim": "derya",
     "metin": "Geliyor! Ulan Ayşe teyze gelince halıya bakar, perdeye bakar, bana bakar. Gece on bir, ben halı yıkıyorum.",
-    "sure": 8.616,
+    "sure": 6.648,
     "kelimeler": [
       {
         "kelime": "Geliyor!",
         "baslangic": 0.0,
-        "bitis": 0.682
+        "bitis": 0.527
       },
       {
         "kelime": "Ulan",
-        "baslangic": 0.682,
-        "bitis": 1.109
+        "baslangic": 0.527,
+        "bitis": 0.856
       },
       {
         "kelime": "Ayşe",
-        "baslangic": 1.109,
-        "bitis": 1.536
+        "baslangic": 0.856,
+        "bitis": 1.185
       },
       {
         "kelime": "teyze",
-        "baslangic": 1.536,
-        "bitis": 2.047
+        "baslangic": 1.185,
+        "bitis": 1.58
       },
       {
         "kelime": "gelince",
-        "baslangic": 2.047,
-        "bitis": 2.73
+        "baslangic": 1.58,
+        "bitis": 2.106
       },
       {
         "kelime": "halıya",
-        "baslangic": 2.73,
-        "bitis": 3.327
+        "baslangic": 2.106,
+        "bitis": 2.567
       },
       {
         "kelime": "bakar,",
-        "baslangic": 3.327,
-        "bitis": 3.839
+        "baslangic": 2.567,
+        "bitis": 2.962
       },
       {
         "kelime": "perdeye",
-        "baslangic": 3.839,
-        "bitis": 4.521
+        "baslangic": 2.962,
+        "bitis": 3.489
       },
       {
         "kelime": "bakar,",
-        "baslangic": 4.521,
-        "bitis": 5.033
+        "baslangic": 3.489,
+        "bitis": 3.883
       },
       {
         "kelime": "bana",
-        "baslangic": 5.033,
-        "bitis": 5.46
+        "baslangic": 3.883,
+        "bitis": 4.213
       },
       {
         "kelime": "bakar.",
-        "baslangic": 5.46,
-        "bitis": 5.971
+        "baslangic": 4.213,
+        "bitis": 4.608
       },
       {
         "kelime": "Gece",
-        "baslangic": 5.971,
-        "bitis": 6.398
+        "baslangic": 4.608,
+        "bitis": 4.937
       },
       {
         "kelime": "on",
-        "baslangic": 6.398,
-        "bitis": 6.654
+        "baslangic": 4.937,
+        "bitis": 5.134
       },
       {
         "kelime": "bir,",
-        "baslangic": 6.654,
-        "bitis": 6.995
+        "baslangic": 5.134,
+        "bitis": 5.397
       },
       {
         "kelime": "ben",
-        "baslangic": 6.995,
-        "bitis": 7.336
+        "baslangic": 5.397,
+        "bitis": 5.661
       },
       {
         "kelime": "halı",
-        "baslangic": 7.336,
-        "bitis": 7.763
+        "baslangic": 5.661,
+        "bitis": 5.99
       },
       {
         "kelime": "yıkıyorum.",
-        "baslangic": 7.763,
-        "bitis": 8.616
+        "baslangic": 5.99,
+        "bitis": 6.648
       }
     ]
   },
@@ -232,77 +232,77 @@
     "dosya": "voice/17-standup-gelmiyor/04-derya.mp3",
     "kim": "derya",
     "metin": "Kanepeyi kaydırdım, buzdolabının arkasını sildim, kek yaptım, ağlayarak. Kabarmadı, lan! Yine de tabağa dizdim.",
-    "sure": 13.104,
+    "sure": 10.08,
     "kelimeler": [
       {
         "kelime": "Kanepeyi",
         "baslangic": 0.0,
-        "bitis": 1.123
+        "bitis": 0.864
       },
       {
         "kelime": "kaydırdım,",
-        "baslangic": 1.123,
-        "bitis": 2.371
+        "baslangic": 0.864,
+        "bitis": 1.824
       },
       {
         "kelime": "buzdolabının",
-        "baslangic": 2.371,
-        "bitis": 3.994
+        "baslangic": 1.824,
+        "bitis": 3.072
       },
       {
         "kelime": "arkasını",
-        "baslangic": 3.994,
-        "bitis": 5.117
+        "baslangic": 3.072,
+        "bitis": 3.936
       },
       {
         "kelime": "sildim,",
-        "baslangic": 5.117,
-        "bitis": 5.99
+        "baslangic": 3.936,
+        "bitis": 4.608
       },
       {
         "kelime": "kek",
-        "baslangic": 5.99,
-        "bitis": 6.49
+        "baslangic": 4.608,
+        "bitis": 4.992
       },
       {
         "kelime": "yaptım,",
-        "baslangic": 6.49,
-        "bitis": 7.363
+        "baslangic": 4.992,
+        "bitis": 5.664
       },
       {
         "kelime": "ağlayarak.",
-        "baslangic": 7.363,
-        "bitis": 8.611
+        "baslangic": 5.664,
+        "bitis": 6.624
       },
       {
         "kelime": "Kabarmadı,",
-        "baslangic": 8.611,
-        "bitis": 9.859
+        "baslangic": 6.624,
+        "bitis": 7.584
       },
       {
         "kelime": "lan!",
-        "baslangic": 9.859,
-        "bitis": 10.358
+        "baslangic": 7.584,
+        "bitis": 7.968
       },
       {
         "kelime": "Yine",
-        "baslangic": 10.358,
-        "bitis": 10.982
+        "baslangic": 7.968,
+        "bitis": 8.448
       },
       {
         "kelime": "de",
-        "baslangic": 10.982,
-        "bitis": 11.357
+        "baslangic": 8.448,
+        "bitis": 8.736
       },
       {
         "kelime": "tabağa",
-        "baslangic": 11.357,
-        "bitis": 12.23
+        "baslangic": 8.736,
+        "bitis": 9.408
       },
       {
         "kelime": "dizdim.",
-        "baslangic": 12.23,
-        "bitis": 13.104
+        "baslangic": 9.408,
+        "bitis": 10.08
       }
     ]
   },
@@ -310,72 +310,72 @@
     "dosya": "voice/17-standup-gelmiyor/05-derya.mp3",
     "kim": "derya",
     "metin": "Sabah sekizde kapıya baktım. Dokuzda baktım. Öğlen oldu, ev ışıl ışıl, ben bitik.",
-    "sure": 10.896,
+    "sure": 9.024,
     "kelimeler": [
       {
         "kelime": "Sabah",
         "baslangic": 0.0,
-        "bitis": 0.849
+        "bitis": 0.703
       },
       {
         "kelime": "sekizde",
-        "baslangic": 0.849,
-        "bitis": 1.981
+        "baslangic": 0.703,
+        "bitis": 1.641
       },
       {
         "kelime": "kapıya",
-        "baslangic": 1.981,
-        "bitis": 2.972
+        "baslangic": 1.641,
+        "bitis": 2.461
       },
       {
         "kelime": "baktım.",
-        "baslangic": 2.972,
-        "bitis": 3.962
+        "baslangic": 2.461,
+        "bitis": 3.281
       },
       {
         "kelime": "Dokuzda",
-        "baslangic": 3.962,
-        "bitis": 5.094
+        "baslangic": 3.281,
+        "bitis": 4.219
       },
       {
         "kelime": "baktım.",
-        "baslangic": 5.094,
-        "bitis": 6.085
+        "baslangic": 4.219,
+        "bitis": 5.039
       },
       {
         "kelime": "Öğlen",
-        "baslangic": 6.085,
-        "bitis": 6.934
+        "baslangic": 5.039,
+        "bitis": 5.743
       },
       {
         "kelime": "oldu,",
-        "baslangic": 6.934,
-        "bitis": 7.641
+        "baslangic": 5.743,
+        "bitis": 6.329
       },
       {
         "kelime": "ev",
-        "baslangic": 7.641,
-        "bitis": 8.066
+        "baslangic": 6.329,
+        "bitis": 6.68
       },
       {
         "kelime": "ışıl",
-        "baslangic": 8.066,
-        "bitis": 8.773
+        "baslangic": 6.68,
+        "bitis": 7.266
       },
       {
         "kelime": "ışıl,",
-        "baslangic": 8.773,
-        "bitis": 9.481
+        "baslangic": 7.266,
+        "bitis": 7.852
       },
       {
         "kelime": "ben",
-        "baslangic": 9.481,
-        "bitis": 10.047
+        "baslangic": 7.852,
+        "bitis": 8.321
       },
       {
         "kelime": "bitik.",
-        "baslangic": 10.047,
-        "bitis": 10.896
+        "baslangic": 8.321,
+        "bitis": 9.024
       }
     ]
   },
@@ -383,37 +383,37 @@
     "dosya": "voice/17-standup-gelmiyor/06-derya.mp3",
     "kim": "derya",
     "metin": "Annemi aradım, sinirli: Teyze niye gelmedi?",
-    "sure": 4.656,
+    "sure": 3.72,
     "kelimeler": [
       {
         "kelime": "Annemi",
         "baslangic": 0.0,
-        "bitis": 0.795
+        "bitis": 0.635
       },
       {
         "kelime": "aradım,",
-        "baslangic": 0.795,
-        "bitis": 1.59
+        "baslangic": 0.635,
+        "bitis": 1.27
       },
       {
         "kelime": "sinirli:",
-        "baslangic": 1.59,
-        "bitis": 2.498
+        "baslangic": 1.27,
+        "bitis": 1.996
       },
       {
         "kelime": "Teyze",
-        "baslangic": 2.498,
-        "bitis": 3.18
+        "baslangic": 1.996,
+        "bitis": 2.54
       },
       {
         "kelime": "niye",
-        "baslangic": 3.18,
-        "bitis": 3.748
+        "baslangic": 2.54,
+        "bitis": 2.994
       },
       {
         "kelime": "gelmedi?",
-        "baslangic": 3.748,
-        "bitis": 4.656
+        "baslangic": 2.994,
+        "bitis": 3.72
       }
     ]
   },
@@ -421,37 +421,37 @@
     "dosya": "voice/17-standup-gelmiyor/07-derya-anne.mp3",
     "kim": "derya-anne",
     "metin": "Kızım, ben sana dedim, gelmiyor! Gel-mi-yor!",
-    "sure": 8.256,
+    "sure": 6.888,
     "kelimeler": [
       {
         "kelime": "Kızım,",
         "baslangic": 0.0,
-        "bitis": 1.208
+        "bitis": 1.008
       },
       {
         "kelime": "ben",
-        "baslangic": 1.208,
-        "bitis": 2.014
+        "baslangic": 1.008,
+        "bitis": 1.68
       },
       {
         "kelime": "sana",
-        "baslangic": 2.014,
-        "bitis": 3.02
+        "baslangic": 1.68,
+        "bitis": 2.52
       },
       {
         "kelime": "dedim,",
-        "baslangic": 3.02,
-        "bitis": 4.229
+        "baslangic": 2.52,
+        "bitis": 3.528
       },
       {
         "kelime": "gelmiyor!",
-        "baslangic": 4.229,
-        "bitis": 6.041
+        "baslangic": 3.528,
+        "bitis": 5.04
       },
       {
         "kelime": "Gel-mi-yor!",
-        "baslangic": 6.041,
-        "bitis": 8.256
+        "baslangic": 5.04,
+        "bitis": 6.888
       }
     ]
   },
@@ -459,37 +459,37 @@
     "dosya": "voice/17-standup-gelmiyor/08-derya.mp3",
     "kim": "derya",
     "metin": "Tek bir harf, [pause short] evi yıkattı bana.",
-    "sure": 7.704,
+    "sure": 6.456,
     "kelimeler": [
       {
         "kelime": "Tek",
         "baslangic": 0.0,
-        "bitis": 1.027
+        "bitis": 0.861
       },
       {
         "kelime": "bir",
-        "baslangic": 1.027,
-        "bitis": 2.054
+        "baslangic": 0.861,
+        "bitis": 1.722
       },
       {
         "kelime": "harf,",
-        "baslangic": 2.054,
-        "bitis": 3.338
+        "baslangic": 1.722,
+        "bitis": 2.798
       },
       {
         "kelime": "evi",
-        "baslangic": 3.338,
-        "bitis": 4.366
+        "baslangic": 2.798,
+        "bitis": 3.658
       },
       {
         "kelime": "yıkattı",
-        "baslangic": 4.366,
-        "bitis": 6.42
+        "baslangic": 3.658,
+        "bitis": 5.38
       },
       {
         "kelime": "bana.",
-        "baslangic": 6.42,
-        "bitis": 7.704
+        "baslangic": 5.38,
+        "bitis": 6.456
       }
     ]
   },
@@ -497,57 +497,57 @@
     "dosya": "voice/17-standup-gelmiyor/09-derya.mp3",
     "kim": "derya",
     "metin": "Halı bembeyaz, kek taş. Teyze hâlâ gelmiyor, ben hâlâ hazırım.",
-    "sure": 7.296,
+    "sure": 6.096,
     "kelimeler": [
       {
         "kelime": "Halı",
         "baslangic": 0.0,
-        "bitis": 0.618
+        "bitis": 0.517
       },
       {
         "kelime": "bembeyaz,",
-        "baslangic": 0.618,
-        "bitis": 1.731
+        "baslangic": 0.517,
+        "bitis": 1.447
       },
       {
         "kelime": "kek",
-        "baslangic": 1.731,
-        "bitis": 2.226
+        "baslangic": 1.447,
+        "bitis": 1.86
       },
       {
         "kelime": "taş.",
-        "baslangic": 2.226,
-        "bitis": 2.721
+        "baslangic": 1.86,
+        "bitis": 2.273
       },
       {
         "kelime": "Teyze",
-        "baslangic": 2.721,
-        "bitis": 3.463
+        "baslangic": 2.273,
+        "bitis": 2.893
       },
       {
         "kelime": "hâlâ",
-        "baslangic": 3.463,
-        "bitis": 4.081
+        "baslangic": 2.893,
+        "bitis": 3.41
       },
       {
         "kelime": "gelmiyor,",
-        "baslangic": 4.081,
-        "bitis": 5.194
+        "baslangic": 3.41,
+        "bitis": 4.34
       },
       {
         "kelime": "ben",
-        "baslangic": 5.194,
-        "bitis": 5.688
+        "baslangic": 4.34,
+        "bitis": 4.753
       },
       {
         "kelime": "hâlâ",
-        "baslangic": 5.688,
-        "bitis": 6.307
+        "baslangic": 4.753,
+        "bitis": 5.269
       },
       {
         "kelime": "hazırım.",
-        "baslangic": 6.307,
-        "bitis": 7.296
+        "baslangic": 5.269,
+        "bitis": 6.096
       }
     ]
   },
@@ -555,57 +555,57 @@
     "dosya": "voice/17-standup-gelmiyor/10-derya.mp3",
     "kim": "derya",
     "metin": "Beğen, yorum yap, abone ol. Yanlış duymayın: gel, 'miyor' yok.",
-    "sure": 12.312,
+    "sure": 10.272,
     "kelimeler": [
       {
         "kelime": "Beğen,",
         "baslangic": 0.0,
-        "bitis": 1.343
+        "bitis": 1.121
       },
       {
         "kelime": "yorum",
-        "baslangic": 1.343,
-        "bitis": 2.686
+        "baslangic": 1.121,
+        "bitis": 2.241
       },
       {
         "kelime": "yap,",
-        "baslangic": 2.686,
-        "bitis": 3.582
+        "baslangic": 2.241,
+        "bitis": 2.988
       },
       {
         "kelime": "abone",
-        "baslangic": 3.582,
-        "bitis": 4.925
+        "baslangic": 2.988,
+        "bitis": 4.109
       },
       {
         "kelime": "ol.",
-        "baslangic": 4.925,
-        "bitis": 5.596
+        "baslangic": 4.109,
+        "bitis": 4.669
       },
       {
         "kelime": "Yanlış",
-        "baslangic": 5.596,
-        "bitis": 7.163
+        "baslangic": 4.669,
+        "bitis": 5.976
       },
       {
         "kelime": "duymayın:",
-        "baslangic": 7.163,
-        "bitis": 9.178
+        "baslangic": 5.976,
+        "bitis": 7.657
       },
       {
         "kelime": "gel,",
-        "baslangic": 9.178,
-        "bitis": 10.073
+        "baslangic": 7.657,
+        "bitis": 8.404
       },
       {
         "kelime": "'miyor'",
-        "baslangic": 10.073,
-        "bitis": 11.417
+        "baslangic": 8.404,
+        "bitis": 9.525
       },
       {
         "kelime": "yok.",
-        "baslangic": 11.417,
-        "bitis": 12.312
+        "baslangic": 9.525,
+        "bitis": 10.272
       }
     ]
   }

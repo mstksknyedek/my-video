@@ -3,87 +3,87 @@
     "dosya": "voice/19-standup-isim-yazan/01-baris.mp3",
     "kim": "baris",
     "metin": "Ev arkadaşım yemeğimi yiyip duruyordu. Kural koydum: üstünde isim yazan şeye kimse dokunmaz. Kâğıdı dolaba yapıştırdım.",
-    "sure": 9.888,
+    "sure": 8.232,
     "kelimeler": [
       {
         "kelime": "Ev",
         "baslangic": 0.0,
-        "bitis": 0.256
+        "bitis": 0.213
       },
       {
         "kelime": "arkadaşım",
-        "baslangic": 0.256,
-        "bitis": 1.108
+        "baslangic": 0.213,
+        "bitis": 0.923
       },
       {
         "kelime": "yemeğimi",
-        "baslangic": 1.108,
-        "bitis": 1.875
+        "baslangic": 0.923,
+        "bitis": 1.561
       },
       {
         "kelime": "yiyip",
-        "baslangic": 1.875,
-        "bitis": 2.387
+        "baslangic": 1.561,
+        "bitis": 1.987
       },
       {
         "kelime": "duruyordu.",
-        "baslangic": 2.387,
-        "bitis": 3.239
+        "baslangic": 1.987,
+        "bitis": 2.697
       },
       {
         "kelime": "Kural",
-        "baslangic": 3.239,
-        "bitis": 3.751
+        "baslangic": 2.697,
+        "bitis": 3.122
       },
       {
         "kelime": "koydum:",
-        "baslangic": 3.751,
-        "bitis": 4.347
+        "baslangic": 3.122,
+        "bitis": 3.619
       },
       {
         "kelime": "üstünde",
-        "baslangic": 4.347,
-        "bitis": 5.029
+        "baslangic": 3.619,
+        "bitis": 4.187
       },
       {
         "kelime": "isim",
-        "baslangic": 5.029,
-        "bitis": 5.455
+        "baslangic": 4.187,
+        "bitis": 4.542
       },
       {
         "kelime": "yazan",
-        "baslangic": 5.455,
-        "bitis": 5.967
+        "baslangic": 4.542,
+        "bitis": 4.968
       },
       {
         "kelime": "şeye",
-        "baslangic": 5.967,
-        "bitis": 6.393
+        "baslangic": 4.968,
+        "bitis": 5.322
       },
       {
         "kelime": "kimse",
-        "baslangic": 6.393,
-        "bitis": 6.905
+        "baslangic": 5.322,
+        "bitis": 5.748
       },
       {
         "kelime": "dokunmaz.",
-        "baslangic": 6.905,
-        "bitis": 7.672
+        "baslangic": 5.748,
+        "bitis": 6.387
       },
       {
         "kelime": "Kâğıdı",
-        "baslangic": 7.672,
-        "bitis": 8.268
+        "baslangic": 6.387,
+        "bitis": 6.884
       },
       {
         "kelime": "dolaba",
-        "baslangic": 8.268,
-        "bitis": 8.865
+        "baslangic": 6.884,
+        "bitis": 7.38
       },
       {
         "kelime": "yapıştırdım.",
-        "baslangic": 8.865,
-        "bitis": 9.888
+        "baslangic": 7.38,
+        "bitis": 8.232
       }
     ]
   },
@@ -91,27 +91,27 @@
     "dosya": "voice/19-standup-isim-yazan/02-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Güzel kural. Çok mantıklı.",
-    "sure": 3.624,
+    "sure": 3.288,
     "kelimeler": [
       {
         "kelime": "Güzel",
         "baslangic": 0.0,
-        "bitis": 0.87
+        "bitis": 0.789
       },
       {
         "kelime": "kural.",
-        "baslangic": 0.87,
-        "bitis": 1.74
+        "baslangic": 0.789,
+        "bitis": 1.578
       },
       {
         "kelime": "Çok",
-        "baslangic": 1.74,
-        "bitis": 2.319
+        "baslangic": 1.578,
+        "bitis": 2.104
       },
       {
         "kelime": "mantıklı.",
-        "baslangic": 2.319,
-        "bitis": 3.624
+        "baslangic": 2.104,
+        "bitis": 3.288
       }
     ]
   },
@@ -119,82 +119,82 @@
     "dosya": "voice/19-standup-isim-yazan/03-baris.mp3",
     "kim": "baris",
     "metin": "Ertesi gün dolabı açtım. Her şeyin üstünde bir isim. Onun adı. Yoğurt, domates, benim süt.",
-    "sure": 11.544,
+    "sure": 9.936,
     "kelimeler": [
       {
         "kelime": "Ertesi",
         "baslangic": 0.0,
-        "bitis": 0.951
+        "bitis": 0.818
       },
       {
         "kelime": "gün",
-        "baslangic": 0.951,
-        "bitis": 1.494
+        "baslangic": 0.818,
+        "bitis": 1.286
       },
       {
         "kelime": "dolabı",
-        "baslangic": 1.494,
-        "bitis": 2.445
+        "baslangic": 1.286,
+        "bitis": 2.104
       },
       {
         "kelime": "açtım.",
-        "baslangic": 2.445,
-        "bitis": 3.259
+        "baslangic": 2.104,
+        "bitis": 2.805
       },
       {
         "kelime": "Her",
-        "baslangic": 3.259,
-        "bitis": 3.803
+        "baslangic": 2.805,
+        "bitis": 3.273
       },
       {
         "kelime": "şeyin",
-        "baslangic": 3.803,
-        "bitis": 4.618
+        "baslangic": 3.273,
+        "bitis": 3.974
       },
       {
         "kelime": "üstünde",
-        "baslangic": 4.618,
-        "bitis": 5.704
+        "baslangic": 3.974,
+        "bitis": 4.91
       },
       {
         "kelime": "bir",
-        "baslangic": 5.704,
-        "bitis": 6.247
+        "baslangic": 4.91,
+        "bitis": 5.377
       },
       {
         "kelime": "isim.",
-        "baslangic": 6.247,
-        "bitis": 6.926
+        "baslangic": 5.377,
+        "bitis": 5.962
       },
       {
         "kelime": "Onun",
-        "baslangic": 6.926,
-        "bitis": 7.605
+        "baslangic": 5.962,
+        "bitis": 6.546
       },
       {
         "kelime": "adı.",
-        "baslangic": 7.605,
-        "bitis": 8.149
+        "baslangic": 6.546,
+        "bitis": 7.014
       },
       {
         "kelime": "Yoğurt,",
-        "baslangic": 8.149,
-        "bitis": 9.099
+        "baslangic": 7.014,
+        "bitis": 7.832
       },
       {
         "kelime": "domates,",
-        "baslangic": 9.099,
-        "bitis": 10.186
+        "baslangic": 7.832,
+        "bitis": 8.767
       },
       {
         "kelime": "benim",
-        "baslangic": 10.186,
-        "bitis": 11.001
+        "baslangic": 8.767,
+        "bitis": 9.468
       },
       {
         "kelime": "süt.",
-        "baslangic": 11.001,
-        "bitis": 11.544
+        "baslangic": 9.468,
+        "bitis": 9.936
       }
     ]
   },
@@ -202,57 +202,57 @@
     "dosya": "voice/19-standup-isim-yazan/04-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Kural ne diyor? İsim yazan şeye dokunulmaz. Bu süt benim.",
-    "sure": 6.144,
+    "sure": 4.944,
     "kelimeler": [
       {
         "kelime": "Kural",
         "baslangic": 0.0,
-        "bitis": 0.67
+        "bitis": 0.539
       },
       {
         "kelime": "ne",
-        "baslangic": 0.67,
-        "bitis": 1.005
+        "baslangic": 0.539,
+        "bitis": 0.809
       },
       {
         "kelime": "diyor?",
-        "baslangic": 1.005,
-        "bitis": 1.676
+        "baslangic": 0.809,
+        "bitis": 1.348
       },
       {
         "kelime": "İsim",
-        "baslangic": 1.676,
-        "bitis": 2.234
+        "baslangic": 1.348,
+        "bitis": 1.798
       },
       {
         "kelime": "yazan",
-        "baslangic": 2.234,
-        "bitis": 2.904
+        "baslangic": 1.798,
+        "bitis": 2.337
       },
       {
         "kelime": "şeye",
-        "baslangic": 2.904,
-        "bitis": 3.463
+        "baslangic": 2.337,
+        "bitis": 2.787
       },
       {
         "kelime": "dokunulmaz.",
-        "baslangic": 3.463,
-        "bitis": 4.692
+        "baslangic": 2.787,
+        "bitis": 3.775
       },
       {
         "kelime": "Bu",
-        "baslangic": 4.692,
-        "bitis": 5.027
+        "baslangic": 3.775,
+        "bitis": 4.045
       },
       {
         "kelime": "süt",
-        "baslangic": 5.027,
-        "bitis": 5.474
+        "baslangic": 4.045,
+        "bitis": 4.405
       },
       {
         "kelime": "benim.",
-        "baslangic": 5.474,
-        "bitis": 6.144
+        "baslangic": 4.405,
+        "bitis": 4.944
       }
     ]
   },
@@ -260,77 +260,77 @@
     "dosya": "voice/19-standup-isim-yazan/05-baris.mp3",
     "kim": "baris",
     "metin": "Benim sütüm. Ben aldım. Fişi duruyor. Üstünde senin ismin yazıyor ya, onu nasıl açıklarsın?",
-    "sure": 11.064,
+    "sure": 8.736,
     "kelimeler": [
       {
         "kelime": "Benim",
         "baslangic": 0.0,
-        "bitis": 0.763
+        "bitis": 0.602
       },
       {
         "kelime": "sütüm.",
-        "baslangic": 0.763,
-        "bitis": 1.526
+        "baslangic": 0.602,
+        "bitis": 1.205
       },
       {
         "kelime": "Ben",
-        "baslangic": 1.526,
-        "bitis": 2.035
+        "baslangic": 1.205,
+        "bitis": 1.607
       },
       {
         "kelime": "aldım.",
-        "baslangic": 2.035,
-        "bitis": 2.798
+        "baslangic": 1.607,
+        "bitis": 2.209
       },
       {
         "kelime": "Fişi",
-        "baslangic": 2.798,
-        "bitis": 3.434
+        "baslangic": 2.209,
+        "bitis": 2.711
       },
       {
         "kelime": "duruyor.",
-        "baslangic": 3.434,
-        "bitis": 4.451
+        "baslangic": 2.711,
+        "bitis": 3.514
       },
       {
         "kelime": "Üstünde",
-        "baslangic": 4.451,
-        "bitis": 5.468
+        "baslangic": 3.514,
+        "bitis": 4.318
       },
       {
         "kelime": "senin",
-        "baslangic": 5.468,
-        "bitis": 6.231
+        "baslangic": 4.318,
+        "bitis": 4.92
       },
       {
         "kelime": "ismin",
-        "baslangic": 6.231,
-        "bitis": 6.994
+        "baslangic": 4.92,
+        "bitis": 5.523
       },
       {
         "kelime": "yazıyor",
-        "baslangic": 6.994,
-        "bitis": 8.012
+        "baslangic": 5.523,
+        "bitis": 6.326
       },
       {
         "kelime": "ya,",
-        "baslangic": 8.012,
-        "bitis": 8.393
+        "baslangic": 6.326,
+        "bitis": 6.627
       },
       {
         "kelime": "onu",
-        "baslangic": 8.393,
-        "bitis": 8.902
+        "baslangic": 6.627,
+        "bitis": 7.029
       },
       {
         "kelime": "nasıl",
-        "baslangic": 8.902,
-        "bitis": 9.665
+        "baslangic": 7.029,
+        "bitis": 7.631
       },
       {
         "kelime": "açıklarsın?",
-        "baslangic": 9.665,
-        "bitis": 11.064
+        "baslangic": 7.631,
+        "bitis": 8.736
       }
     ]
   },
@@ -338,22 +338,22 @@
     "dosya": "voice/19-standup-isim-yazan/06-baris-kadin.mp3",
     "kim": "baris-kadin",
     "metin": "Kuralı sen koydun.",
-    "sure": 4.656,
+    "sure": 4.224,
     "kelimeler": [
       {
         "kelime": "Kuralı",
         "baslangic": 0.0,
-        "bitis": 1.811
+        "bitis": 1.643
       },
       {
         "kelime": "sen",
-        "baslangic": 1.811,
-        "bitis": 2.845
+        "baslangic": 1.643,
+        "bitis": 2.581
       },
       {
         "kelime": "koydun.",
-        "baslangic": 2.845,
-        "bitis": 4.656
+        "baslangic": 2.581,
+        "bitis": 4.224
       }
     ]
   },
@@ -361,52 +361,52 @@
     "dosya": "voice/19-standup-isim-yazan/07-baris-dolap.mp3",
     "kim": "baris-dolap",
     "metin": "Süt kimin? Ben de bilmiyorum, ben sadece soğuk tutuyorum.",
-    "sure": 8.664,
+    "sure": 8.088,
     "kelimeler": [
       {
         "kelime": "Süt",
         "baslangic": 0.0,
-        "bitis": 0.63
+        "bitis": 0.588
       },
       {
         "kelime": "kimin?",
-        "baslangic": 0.63,
-        "bitis": 1.575
+        "baslangic": 0.588,
+        "bitis": 1.471
       },
       {
         "kelime": "Ben",
-        "baslangic": 1.575,
-        "bitis": 2.205
+        "baslangic": 1.471,
+        "bitis": 2.059
       },
       {
         "kelime": "de",
-        "baslangic": 2.205,
-        "bitis": 2.678
+        "baslangic": 2.059,
+        "bitis": 2.5
       },
       {
         "kelime": "bilmiyorum,",
-        "baslangic": 2.678,
-        "bitis": 4.411
+        "baslangic": 2.5,
+        "bitis": 4.118
       },
       {
         "kelime": "ben",
-        "baslangic": 4.411,
-        "bitis": 5.041
+        "baslangic": 4.118,
+        "bitis": 4.706
       },
       {
         "kelime": "sadece",
-        "baslangic": 5.041,
-        "bitis": 6.144
+        "baslangic": 4.706,
+        "bitis": 5.735
       },
       {
         "kelime": "soğuk",
-        "baslangic": 6.144,
-        "bitis": 7.089
+        "baslangic": 5.735,
+        "bitis": 6.617
       },
       {
         "kelime": "tutuyorum.",
-        "baslangic": 7.089,
-        "bitis": 8.664
+        "baslangic": 6.617,
+        "bitis": 8.088
       }
     ]
   },
@@ -414,27 +414,27 @@
     "dosya": "voice/19-standup-isim-yazan/08-baris.mp3",
     "kim": "baris",
     "metin": "Kural benim, [pause short] süt onun.",
-    "sure": 3.624,
+    "sure": 3.288,
     "kelimeler": [
       {
         "kelime": "Kural",
         "baslangic": 0.0,
-        "bitis": 1.035
+        "bitis": 0.939
       },
       {
         "kelime": "benim,",
-        "baslangic": 1.035,
-        "bitis": 2.071
+        "baslangic": 0.939,
+        "bitis": 1.879
       },
       {
         "kelime": "süt",
-        "baslangic": 2.071,
-        "bitis": 2.761
+        "baslangic": 1.879,
+        "bitis": 2.505
       },
       {
         "kelime": "onun.",
-        "baslangic": 2.761,
-        "bitis": 3.624
+        "baslangic": 2.505,
+        "bitis": 3.288
       }
     ]
   },
@@ -442,57 +442,57 @@
     "dosya": "voice/19-standup-isim-yazan/09-baris.mp3",
     "kim": "baris",
     "metin": "Şimdi kahveyi sade içiyorum. Kahvenin üstünde de onun ismi var.",
-    "sure": 8.256,
+    "sure": 6.696,
     "kelimeler": [
       {
         "kelime": "Şimdi",
         "baslangic": 0.0,
-        "bitis": 0.799
+        "bitis": 0.648
       },
       {
         "kelime": "kahveyi",
-        "baslangic": 0.799,
-        "bitis": 1.864
+        "baslangic": 0.648,
+        "bitis": 1.512
       },
       {
         "kelime": "sade",
-        "baslangic": 1.864,
-        "bitis": 2.53
+        "baslangic": 1.512,
+        "bitis": 2.052
       },
       {
         "kelime": "içiyorum.",
-        "baslangic": 2.53,
-        "bitis": 3.729
+        "baslangic": 2.052,
+        "bitis": 3.024
       },
       {
         "kelime": "Kahvenin",
-        "baslangic": 3.729,
-        "bitis": 4.927
+        "baslangic": 3.024,
+        "bitis": 3.996
       },
       {
         "kelime": "üstünde",
-        "baslangic": 4.927,
-        "bitis": 5.992
+        "baslangic": 3.996,
+        "bitis": 4.86
       },
       {
         "kelime": "de",
-        "baslangic": 5.992,
-        "bitis": 6.392
+        "baslangic": 4.86,
+        "bitis": 5.184
       },
       {
         "kelime": "onun",
-        "baslangic": 6.392,
-        "bitis": 7.058
+        "baslangic": 5.184,
+        "bitis": 5.724
       },
       {
         "kelime": "ismi",
-        "baslangic": 7.058,
-        "bitis": 7.723
+        "baslangic": 5.724,
+        "bitis": 6.264
       },
       {
         "kelime": "var.",
-        "baslangic": 7.723,
-        "bitis": 8.256
+        "baslangic": 6.264,
+        "bitis": 6.696
       }
     ]
   },
@@ -500,57 +500,57 @@
     "dosya": "voice/19-standup-isim-yazan/10-baris.mp3",
     "kim": "baris",
     "metin": "Beğen, yorum yap, abone ol. Adımı yazdım, süt yine onun.",
-    "sure": 8.52,
+    "sure": 6.288,
     "kelimeler": [
       {
         "kelime": "Beğen,",
         "baslangic": 0.0,
-        "bitis": 0.983
+        "bitis": 0.726
       },
       {
         "kelime": "yorum",
-        "baslangic": 0.983,
-        "bitis": 1.966
+        "baslangic": 0.726,
+        "bitis": 1.451
       },
       {
         "kelime": "yap,",
-        "baslangic": 1.966,
-        "bitis": 2.622
+        "baslangic": 1.451,
+        "bitis": 1.935
       },
       {
         "kelime": "abone",
-        "baslangic": 2.622,
-        "bitis": 3.605
+        "baslangic": 1.935,
+        "bitis": 2.66
       },
       {
         "kelime": "ol.",
-        "baslangic": 3.605,
-        "bitis": 4.096
+        "baslangic": 2.66,
+        "bitis": 3.023
       },
       {
         "kelime": "Adımı",
-        "baslangic": 4.096,
-        "bitis": 5.079
+        "baslangic": 3.023,
+        "bitis": 3.749
       },
       {
         "kelime": "yazdım,",
-        "baslangic": 5.079,
-        "bitis": 6.226
+        "baslangic": 3.749,
+        "bitis": 4.595
       },
       {
         "kelime": "süt",
-        "baslangic": 6.226,
-        "bitis": 6.882
+        "baslangic": 4.595,
+        "bitis": 5.079
       },
       {
         "kelime": "yine",
-        "baslangic": 6.882,
-        "bitis": 7.701
+        "baslangic": 5.079,
+        "bitis": 5.683
       },
       {
         "kelime": "onun.",
-        "baslangic": 7.701,
-        "bitis": 8.52
+        "baslangic": 5.683,
+        "bitis": 6.288
       }
     ]
   }

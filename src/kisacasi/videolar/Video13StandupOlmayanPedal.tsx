@@ -60,6 +60,9 @@ export const Video13StandupOlmayanPedal: React.FC = () => {
       </StandupSahnesi>
 
       <Track name="Ekran yazıları">
+        <Sequence name="Kanca yazısı" from={6} durationInFrames={108}>
+          <PunchlineYazisi satir="YAN KOLTUKTA FREN" ust={1106} />
+        </Sequence>
         <Sequence name="Punchline 1" from={1391} durationInFrames={296}>
           <PunchlineYazisi satir="BABAMDAN BANA MİRAS:" ust={1054} />
         </Sequence>

@@ -55,6 +55,9 @@ export const Video18StandupYolUstu: React.FC = () => {
       </StandupSahnesi>
 
       <Track name="Ekran yazıları">
+        <Sequence name="Kanca yazısı" from={6} durationInFrames={108}>
+          <PunchlineYazisi satir="SPORA GİDİYORUM" ust={1150} />
+        </Sequence>
         <Sequence name="Punchline 1" from={1643} durationInFrames={241}>
           <PunchlineYazisi satir="SPOR SALONU," ust={1142} />
         </Sequence>
