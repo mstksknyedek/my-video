@@ -28,6 +28,17 @@ export type SohbetSatiri = {
   readonly metin: string;
   /** Extra pause before this message, in seconds (for comic timing). */
   readonly bekle?: number;
+  /** Sound reaction that fits the moment (gasp, hit, cash register...), file in public/sfx/. */
+  readonly efekt?: Efekt;
+  /** Shake the bubble when it lands (shock, anger). */
+  readonly sars?: boolean;
+};
+
+export type Efekt = {
+  readonly dosya: string;
+  readonly ses?: number;
+  /** Seconds after the bubble lands; negative = before it (a riser building up). */
+  readonly gecikme?: number;
 };
 
 export type Hikaye = {
@@ -42,6 +53,8 @@ export type Hikaye = {
   /** Clock time of the first message, "14:38". */
   readonly saat: string;
   readonly satirlar: readonly SohbetSatiri[];
+  /** Background sound of the place (market, kitchen...), looped quietly under the whole video. */
+  readonly ortam?: Efekt;
 };
 
 export type SohbetProps = {
@@ -152,11 +165,12 @@ const Tikler: React.FC = () => (
   </svg>
 );
 
-const Balon: React.FC<{ metin: string; ben: boolean; saat: string; giris: number }> = ({
+const Balon: React.FC<{ metin: string; ben: boolean; saat: string; giris: number; sarsinti: number }> = ({
   metin,
   ben,
   saat,
   giris,
+  sarsinti,
 }) => (
   <div
     style={{
@@ -168,7 +182,7 @@ const Balon: React.FC<{ metin: string; ben: boolean; saat: string; giris: number
       borderTopLeftRadius: ben ? 30 : 8,
       padding: `${DOLGU_Y}px ${DOLGU_X}px`,
       boxShadow: "0 4px 10px rgba(80,60,40,0.16)",
-      transform: `scale(${interpolate(giris, [0, 1], [0.6, 1])})`,
+      transform: `translateX(${sarsinti}px) scale(${interpolate(giris, [0, 1], [0.6, 1])})`,
       transformOrigin: ben ? "bottom right" : "bottom left",
       opacity: Math.min(1, giris * 1.5),
     }}
@@ -308,6 +322,12 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
                 ben={s.kim === hikaye.ben}
                 saat={saatEkle(hikaye.saat, Math.floor(z[i].gelir / 12))}
                 giris={spring({ frame: frame - z[i].gelir * fps, fps, config: { damping: 14, stiffness: 180 } })}
+                sarsinti={
+                  s.sars
+                    ? Math.sin((frame - z[i].gelir * fps) * 2.2) *
+                      interpolate(frame - z[i].gelir * fps, [0, 14], [18, 0], { extrapolateRight: "clamp" })
+                    : 0
+                }
               />
             ) : null,
           )}
@@ -339,6 +359,9 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
       ) : null}
 
       {/* Sound */}
+      {hikaye.ortam ? (
+        <Audio name="Ortam" src={staticFile(`sfx/${hikaye.ortam.dosya}`)} volume={hikaye.ortam.ses ?? 0.12} loop />
+      ) : null}
       {hikaye.satirlar.map((s, i) => {
         const ses = sesler?.[i];
         const ben = s.kim === hikaye.ben;
@@ -351,6 +374,15 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
                 volume={ben ? 0.25 : 0.18}
               />
             </Sequence>
+            {s.efekt ? (
+              <Sequence from={Math.max(0, Math.round((z[i].gelir + (s.efekt.gecikme ?? 0)) * fps))}>
+                <Audio
+                  name={`${i + 1} tepki: ${s.efekt.dosya}`}
+                  src={staticFile(`sfx/${s.efekt.dosya}`)}
+                  volume={s.efekt.ses ?? 0.5}
+                />
+              </Sequence>
+            ) : null}
             {ses ? (
               <Sequence from={Math.round(z[i].gelir * fps)}>
                 <Audio name={`${i + 1} ${s.kim}: ${s.metin.slice(0, 20)}`} src={staticFile(ses.dosya)} volume={0.95} />
