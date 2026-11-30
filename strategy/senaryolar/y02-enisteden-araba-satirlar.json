@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-genc",
+    "metin": "Enişteciğim, nasılsın? Çok özledim seni."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Ne istiyorsun?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Hiçbir şey ya, öyle hal hatır soruyorum."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Üç yıldır hal hatır sormadın. Ne istiyorsun?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Cumartesi arabanı alabilir miyim?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Olur. Bir şartla."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tabii, ne şartı?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Ben de geliyorum."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Enişte, kız arkadaşımla buluşacağım."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Tamam, ben arkada otururum. Sesim çıkmaz."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Olmaz enişte!"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "O zaman araba da olmaz."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Peki... Ama sadece arka koltuk."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Teyzen de geliyor. Börek yaptı."
+  }
+]

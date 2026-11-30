@@ -26,3 +26,27 @@ export const Y01BirTaneEkmek: Hikaye = {
     { kim: "sohbet-erkek", metin: "Bir dakika, geri dönüyorum.", bekle: 1, efekt: { dosya: "whoosh.mp3", gecikme: 1.6, ses: 0.5 } },
   ],
 };
+
+// Theme only: "asking the brother-in-law for his car". Plot, jokes and ending are ours.
+export const Y02EnistedenAraba: Hikaye = {
+  kisiAdi: "Enişte",
+  ben: "sohbet-genc",
+  sesKlasoru: "y02-enisteden-araba",
+  saat: "21:12",
+  satirlar: [
+    { kim: "sohbet-genc", metin: "Enişteciğim, nasılsın? Çok özledim seni." },
+    { kim: "sohbet-eniste", metin: "Ne istiyorsun?" },
+    { kim: "sohbet-genc", metin: "Hiçbir şey ya, öyle hal hatır soruyorum." },
+    { kim: "sohbet-eniste", metin: "Üç yıldır hal hatır sormadın. Ne istiyorsun?", sars: true, efekt: { dosya: "logo-hit.wav", ses: 0.45 } },
+    { kim: "sohbet-genc", metin: "Cumartesi arabanı alabilir miyim?" },
+    { kim: "sohbet-eniste", metin: "Olur. Bir şartla." },
+    { kim: "sohbet-genc", metin: "Tabii, ne şartı?", efekt: { dosya: "riser.mp3", gecikme: 0.6, ses: 0.3 } },
+    { kim: "sohbet-eniste", metin: "Ben de geliyorum.", bekle: 0.8, efekt: { dosya: "hit.mp3", ses: 0.55 } },
+    { kim: "sohbet-genc", metin: "Enişte, kız arkadaşımla buluşacağım." },
+    { kim: "sohbet-eniste", metin: "Tamam, ben arkada otururum. Sesim çıkmaz." },
+    { kim: "sohbet-genc", metin: "Olmaz enişte!", sars: true },
+    { kim: "sohbet-eniste", metin: "O zaman araba da olmaz." },
+    { kim: "sohbet-genc", metin: "Peki... Ama sadece arka koltuk.", bekle: 1 },
+    { kim: "sohbet-eniste", metin: "Teyzen de geliyor. Börek yaptı.", sars: true, efekt: { dosya: "success.wav", gecikme: 1.4, ses: 0.4 } },
+  ],
+};

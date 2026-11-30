@@ -60,7 +60,7 @@ export type Hikaye = {
 export type SohbetProps = {
   readonly hikaye: Hikaye;
   /** Filled by calculateMetadata: each line's voice file and duration in seconds. */
-  readonly sesler?: readonly ({ dosya: string; sure: number } | null)[];
+  readonly sesler?: readonly ({ dosya: string; sure: number; kelimeler?: readonly { baslangic: number }[] } | null)[];
 };
 
 /* ------------------------------------------------------------------------------------------ */
@@ -71,7 +71,8 @@ const FPS = 30;
 const ARA = 0.3; // gap after a voice line ends
 const SON_BEKLEME = 2; // hold on the last message
 
-const yazmaSuresi = (metin: string) => Math.min(1.3, Math.max(0.6, 0.35 + metin.length * 0.018));
+// Short "yazıyor..." beat before each bubble; the text itself then fills in word by word with the voice.
+const yazmaSuresi = (_metin: string) => 0.5;
 const tahminiSure = (metin: string) => Math.max(1.1, metin.length / 13);
 
 type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
@@ -93,10 +94,12 @@ export const sohbetMetadata: CalculateMetadataFunction<SohbetProps> = async ({ p
   try {
     const r = await fetch(staticFile(`voice/${props.hikaye.sesKlasoru}/zamanlama.json`));
     if (r.ok) {
-      const json = (await r.json()) as { dosya: string; sure: number; metin: string }[];
+      const json = (await r.json()) as { dosya: string; sure: number; metin: string; kelimeler?: { baslangic: number }[] }[];
       // Only use a voice file if it still says the same text, so an edited script never plays stale audio.
       sesler = props.hikaye.satirlar.map((s, i) =>
-        json[i] && json[i].metin === s.metin ? { dosya: json[i].dosya, sure: json[i].sure } : null,
+        json[i] && json[i].metin === s.metin
+          ? { dosya: json[i].dosya, sure: json[i].sure, kelimeler: json[i].kelimeler }
+          : null,
       );
     }
   } catch {
@@ -165,12 +168,21 @@ const Tikler: React.FC = () => (
   </svg>
 );
 
-const Balon: React.FC<{ metin: string; ben: boolean; saat: string; giris: number; sarsinti: number }> = ({
+const Balon: React.FC<{
+  metin: string;
+  ben: boolean;
+  saat: string;
+  giris: number;
+  sarsinti: number;
+  /** How many words are spoken so far; the rest keep their space but stay invisible. */
+  kelime: number;
+}> = ({
   metin,
   ben,
   saat,
   giris,
   sarsinti,
+  kelime,
 }) => (
   <div
     style={{
@@ -187,7 +199,14 @@ const Balon: React.FC<{ metin: string; ben: boolean; saat: string; giris: number
       opacity: Math.min(1, giris * 1.5),
     }}
   >
-    <div style={{ font: FONT, lineHeight: `${SATIR}px`, color: "#1F1F1F" }}>{metin}</div>
+    <div style={{ font: FONT, lineHeight: `${SATIR}px`, color: "#1F1F1F" }}>
+      {metin.split(" ").map((k, i) => (
+        <span key={i} style={{ opacity: i < kelime ? 1 : 0 }}>
+          {i > 0 ? " " : ""}
+          {k}
+        </span>
+      ))}
+    </div>
     <div
       style={{
         height: SAAT_SATIRI,
@@ -259,10 +278,26 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
     kayma = interpolate(p, [0, 1], [once, kaydirma(gorunen)]);
   }
 
+  // Words spoken so far in line i: from the voice's word timings, else spread over the estimated duration.
+  const soylenen = (i: number) => {
+    const kelimeler = hikaye.satirlar[i].metin.split(" ");
+    const gecen = t - z[i].gelir;
+    const zaman = sesler?.[i]?.kelimeler;
+    if (zaman && zaman.length === kelimeler.length) return zaman.filter((k) => k.baslangic <= gecen).length;
+    const agirlik = kelimeler.map((k) => k.length + 1);
+    const toplam = agirlik.reduce((a, b) => a + b, 0);
+    let birikim = 0;
+    return agirlik.filter((a) => {
+      const bas = (birikim / toplam) * z[i].sure;
+      birikim += a;
+      return bas <= gecen;
+    }).length;
+  };
+
   // Who is typing right now?
   const yazan = z.findIndex((zi) => t >= zi.yazmaBaslar && t < zi.gelir);
   const karsiYaziyor = yazan >= 0 && hikaye.satirlar[yazan].kim !== hikaye.ben;
-  const benYaziyor = yazan >= 0 && hikaye.satirlar[yazan].kim === hikaye.ben;
+  const benYaziyor = false;
   let yazilan = "";
   if (benYaziyor) {
     const m = hikaye.satirlar[yazan].metin;
@@ -322,6 +357,7 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
                 ben={s.kim === hikaye.ben}
                 saat={saatEkle(hikaye.saat, Math.floor(z[i].gelir / 12))}
                 giris={spring({ frame: frame - z[i].gelir * fps, fps, config: { damping: 14, stiffness: 180 } })}
+                kelime={soylenen(i)}
                 sarsinti={
                   s.sars
                     ? Math.sin((frame - z[i].gelir * fps) * 2.2) *
