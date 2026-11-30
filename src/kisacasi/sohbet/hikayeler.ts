@@ -30,6 +30,7 @@ export const Y01BirTaneEkmek: Hikaye = {
 // Theme only: "asking the brother-in-law for his car". Plot, jokes and ending are ours.
 export const Y02EnistedenAraba: Hikaye = {
   kisiAdi: "Enişte",
+  kisiFoto: "brand/avatar/eniste.png",
   ben: "sohbet-genc",
   sesKlasoru: "y02-enisteden-araba",
   saat: "21:12",
