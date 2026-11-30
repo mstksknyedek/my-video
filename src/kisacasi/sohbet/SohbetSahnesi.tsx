@@ -1,0 +1,364 @@
+import { Audio } from "@remotion/media";
+import React from "react";
+import {
+  AbsoluteFill,
+  CalculateMetadataFunction,
+  Img,
+  Sequence,
+  interpolate,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import { BODY_FONT } from "../fonts";
+
+// "Yazıyor..." series: a story told as a chat on the drawn phone in public/brand/sohbet-sahne.webp.
+// A story is only data (who wrote what); timing, typing, scrolling, voices and sounds all follow from it.
+// Voice files come from scripts/tts.py (public/voice/<klasor>/zamanlama.json); without them the video
+// still renders silently with durations estimated from text length, so a script can be previewed first.
+
+/* ------------------------------------------------------------------------------------------ */
+/* Data                                                                                       */
+/* ------------------------------------------------------------------------------------------ */
+
+export type SohbetSatiri = {
+  /** Character key, as in voice/sesler.json. */
+  readonly kim: string;
+  readonly metin: string;
+  /** Extra pause before this message, in seconds (for comic timing). */
+  readonly bekle?: number;
+};
+
+export type Hikaye = {
+  /** Name in the chat header ("Canımın İçi"). */
+  readonly kisiAdi: string;
+  /** Optional profile picture in public/ (e.g. "brand/avatar-k.png"); otherwise the initial is drawn. */
+  readonly kisiFoto?: string;
+  /** Which character owns the phone: their messages are on the right. */
+  readonly ben: string;
+  /** Folder under public/voice/ written by scripts/tts.py. */
+  readonly sesKlasoru: string;
+  /** Clock time of the first message, "14:38". */
+  readonly saat: string;
+  readonly satirlar: readonly SohbetSatiri[];
+};
+
+export type SohbetProps = {
+  readonly hikaye: Hikaye;
+  /** Filled by calculateMetadata: each line's voice file and duration in seconds. */
+  readonly sesler?: readonly ({ dosya: string; sure: number } | null)[];
+};
+
+/* ------------------------------------------------------------------------------------------ */
+/* Timing                                                                                     */
+/* ------------------------------------------------------------------------------------------ */
+
+const FPS = 30;
+const ARA = 0.3; // gap after a voice line ends
+const SON_BEKLEME = 2; // hold on the last message
+
+const yazmaSuresi = (metin: string) => Math.min(1.3, Math.max(0.6, 0.35 + metin.length * 0.018));
+const tahminiSure = (metin: string) => Math.max(1.1, metin.length / 13);
+
+type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
+
+const zamanla = (h: Hikaye, sesler: SohbetProps["sesler"]): Zaman[] => {
+  let t = 0.5;
+  return h.satirlar.map((s, i) => {
+    t += s.bekle ?? 0;
+    const yazmaBaslar = t;
+    const gelir = t + yazmaSuresi(s.metin);
+    const sure = sesler?.[i]?.sure ?? tahminiSure(s.metin);
+    t = gelir + sure + ARA;
+    return { yazmaBaslar, gelir, sure };
+  });
+};
+
+export const sohbetMetadata: CalculateMetadataFunction<SohbetProps> = async ({ props }) => {
+  let sesler: SohbetProps["sesler"] = undefined;
+  try {
+    const r = await fetch(staticFile(`voice/${props.hikaye.sesKlasoru}/zamanlama.json`));
+    if (r.ok) {
+      const json = (await r.json()) as { dosya: string; sure: number; metin: string }[];
+      // Only use a voice file if it still says the same text, so an edited script never plays stale audio.
+      sesler = props.hikaye.satirlar.map((s, i) =>
+        json[i] && json[i].metin === s.metin ? { dosya: json[i].dosya, sure: json[i].sure } : null,
+      );
+    }
+  } catch {
+    // No voice yet: silent preview.
+  }
+  const z = zamanla(props.hikaye, sesler);
+  const son = z[z.length - 1];
+  return {
+    durationInFrames: Math.ceil((son.gelir + son.sure + SON_BEKLEME) * FPS),
+    props: { ...props, sesler },
+  };
+};
+
+/* ------------------------------------------------------------------------------------------ */
+/* Layout (1080x1920 coordinates measured on the scene image)                                 */
+/* ------------------------------------------------------------------------------------------ */
+
+const SOHBET = { x: 118, y: 462, w: 844, h: 1205 };
+const BALON_MAX = 640;
+const YAZI = 44;
+const SATIR = 56;
+const DOLGU_X = 30;
+const DOLGU_Y = 22;
+const SAAT_SATIRI = 34;
+const BOSLUK = 22;
+const FONT = `700 ${YAZI}px "${BODY_FONT}"`;
+
+let tuval: CanvasRenderingContext2D | null = null;
+const genislik = (s: string) => {
+  if (!tuval) tuval = document.createElement("canvas").getContext("2d");
+  if (!tuval) return s.length * YAZI * 0.55;
+  tuval.font = FONT;
+  return tuval.measureText(s).width;
+};
+
+/** Word-wraps like the browser will, so bubble heights are known before they are drawn. */
+const satirSayisi = (metin: string) => {
+  const max = BALON_MAX - DOLGU_X * 2;
+  let n = 1;
+  let satir = "";
+  for (const k of metin.split(" ")) {
+    const aday = satir ? `${satir} ${k}` : k;
+    if (genislik(aday) > max && satir) {
+      n++;
+      satir = k;
+    } else satir = aday;
+  }
+  return n;
+};
+const balonYuksekligi = (metin: string) => satirSayisi(metin) * SATIR + DOLGU_Y * 2 + SAAT_SATIRI;
+
+const saatEkle = (saat: string, dk: number) => {
+  const [h, m] = saat.split(":").map(Number);
+  const top = h * 60 + m + dk;
+  return `${String(Math.floor(top / 60) % 24).padStart(2, "0")}:${String(top % 60).padStart(2, "0")}`;
+};
+
+/* ------------------------------------------------------------------------------------------ */
+/* Pieces                                                                                     */
+/* ------------------------------------------------------------------------------------------ */
+
+const Tikler: React.FC = () => (
+  <svg width={34} height={22} viewBox="0 0 34 22" style={{ marginLeft: 8 }}>
+    <path d="M2 12 L8 18 L20 4" stroke="#3B9BE8" strokeWidth={3} fill="none" strokeLinecap="round" />
+    <path d="M13 17 L14 18 L30 4" stroke="#3B9BE8" strokeWidth={3} fill="none" strokeLinecap="round" />
+  </svg>
+);
+
+const Balon: React.FC<{ metin: string; ben: boolean; saat: string; giris: number }> = ({
+  metin,
+  ben,
+  saat,
+  giris,
+}) => (
+  <div
+    style={{
+      alignSelf: ben ? "flex-end" : "flex-start",
+      maxWidth: BALON_MAX,
+      background: ben ? "#DFF6C9" : "#FFFFFF",
+      borderRadius: 30,
+      borderTopRightRadius: ben ? 8 : 30,
+      borderTopLeftRadius: ben ? 30 : 8,
+      padding: `${DOLGU_Y}px ${DOLGU_X}px`,
+      boxShadow: "0 4px 10px rgba(80,60,40,0.16)",
+      transform: `scale(${interpolate(giris, [0, 1], [0.6, 1])})`,
+      transformOrigin: ben ? "bottom right" : "bottom left",
+      opacity: Math.min(1, giris * 1.5),
+    }}
+  >
+    <div style={{ font: FONT, lineHeight: `${SATIR}px`, color: "#1F1F1F" }}>{metin}</div>
+    <div
+      style={{
+        height: SAAT_SATIRI,
+        display: "flex",
+        justifyContent: "flex-end",
+        alignItems: "center",
+        font: `700 26px "${BODY_FONT}"`,
+        color: "#8A8F87",
+      }}
+    >
+      {saat}
+      {ben ? <Tikler /> : null}
+    </div>
+  </div>
+);
+
+const Profil: React.FC<{ ad: string; foto?: string }> = ({ ad, foto }) => (
+  <div
+    style={{
+      position: "absolute",
+      left: 228,
+      top: 334,
+      width: 120,
+      height: 120,
+      borderRadius: 60,
+      overflow: "hidden",
+      background: "#E51C0F",
+      border: "4px solid #fff",
+      boxShadow: "0 2px 6px rgba(0,0,0,0.2)",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      color: "#fff",
+      font: `700 60px "${BODY_FONT}"`,
+    }}
+  >
+    {foto ? (
+      <Img src={staticFile(foto)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    ) : (
+      ad.charAt(0).toLocaleUpperCase("tr")
+    )}
+  </div>
+);
+
+/* ------------------------------------------------------------------------------------------ */
+/* Composition                                                                                */
+/* ------------------------------------------------------------------------------------------ */
+
+export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const z = zamanla(hikaye, sesler);
+
+  // Bubble positions and the scroll needed to keep the newest one in view.
+  const yukseklik = hikaye.satirlar.map((s) => balonYuksekligi(s.metin));
+  const altlar: number[] = [];
+  yukseklik.reduce((y, h, i) => ((altlar[i] = y + BOSLUK + h), altlar[i]), 0);
+  const kaydirma = (i: number) => Math.max(0, altlar[i] + BOSLUK - SOHBET.h);
+
+  let gorunen = -1;
+  z.forEach((zi, i) => {
+    if (t >= zi.gelir) gorunen = i;
+  });
+  let kayma = 0;
+  if (gorunen >= 0) {
+    const once = gorunen > 0 ? kaydirma(gorunen - 1) : 0;
+    const p = spring({ frame: frame - z[gorunen].gelir * fps, fps, config: { damping: 200 }, durationInFrames: 12 });
+    kayma = interpolate(p, [0, 1], [once, kaydirma(gorunen)]);
+  }
+
+  // Who is typing right now?
+  const yazan = z.findIndex((zi) => t >= zi.yazmaBaslar && t < zi.gelir);
+  const karsiYaziyor = yazan >= 0 && hikaye.satirlar[yazan].kim !== hikaye.ben;
+  const benYaziyor = yazan >= 0 && hikaye.satirlar[yazan].kim === hikaye.ben;
+  let yazilan = "";
+  if (benYaziyor) {
+    const m = hikaye.satirlar[yazan].metin;
+    const oran = (t - z[yazan].yazmaBaslar) / (z[yazan].gelir - z[yazan].yazmaBaslar);
+    yazilan = m.slice(0, Math.ceil(m.length * Math.min(1, oran * 1.15)));
+  }
+  const nokta = ".".repeat(1 + (Math.floor(frame / 8) % 3));
+
+  return (
+    <AbsoluteFill style={{ background: "#F2B48A" }}>
+      <Img src={staticFile("brand/sohbet-sahne.webp")} style={{ width: 1080, height: 1920 }} />
+
+      {/* Header: picture, name, status */}
+      <Profil ad={hikaye.kisiAdi} foto={hikaye.kisiFoto} />
+      <div style={{ position: "absolute", left: 370, top: 340, width: 380 }}>
+        <div
+          style={{
+            font: `700 46px "${BODY_FONT}"`,
+            color: "#1F1F1F",
+            whiteSpace: "nowrap",
+            overflow: "hidden",
+            textOverflow: "ellipsis",
+          }}
+        >
+          {hikaye.kisiAdi}
+        </div>
+        <div style={{ font: `700 28px "${BODY_FONT}"`, color: karsiYaziyor ? "#1FA855" : "#8A8F87", marginTop: 2 }}>
+          {karsiYaziyor ? `yazıyor${nokta}` : "çevrimiçi"}
+        </div>
+      </div>
+
+      {/* Chat */}
+      <div
+        style={{
+          position: "absolute",
+          left: SOHBET.x,
+          top: SOHBET.y,
+          width: SOHBET.w,
+          height: SOHBET.h,
+          overflow: "hidden",
+        }}
+      >
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            gap: BOSLUK,
+            padding: `${BOSLUK}px 26px 0`,
+            transform: `translateY(${-kayma}px)`,
+          }}
+        >
+          {hikaye.satirlar.map((s, i) =>
+            i <= gorunen ? (
+              <Balon
+                key={i}
+                metin={s.metin}
+                ben={s.kim === hikaye.ben}
+                saat={saatEkle(hikaye.saat, Math.floor(z[i].gelir / 12))}
+                giris={spring({ frame: frame - z[i].gelir * fps, fps, config: { damping: 14, stiffness: 180 } })}
+              />
+            ) : null,
+          )}
+        </div>
+      </div>
+
+      {/* Input box: covers the drawn "Mesaj" placeholder while the owner types */}
+      {benYaziyor ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 262,
+            top: 1712,
+            width: 352,
+            height: 68,
+            background: "#FFFFFF",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "flex-end",
+            overflow: "hidden",
+            whiteSpace: "nowrap",
+            font: `700 40px "${BODY_FONT}"`,
+            color: "#1F1F1F",
+          }}
+        >
+          {yazilan}
+          <span style={{ opacity: frame % 16 < 8 ? 1 : 0, color: "#1FA855" }}>|</span>
+        </div>
+      ) : null}
+
+      {/* Sound */}
+      {hikaye.satirlar.map((s, i) => {
+        const ses = sesler?.[i];
+        const ben = s.kim === hikaye.ben;
+        return (
+          <React.Fragment key={i}>
+            <Sequence from={Math.round(z[i].gelir * fps)} durationInFrames={fps}>
+              <Audio
+                name={`${i + 1} ${ben ? "gönder" : "bildirim"}`}
+                src={staticFile(ben ? "sfx/pop.mp3" : "sfx/bildirim.wav")}
+                volume={ben ? 0.25 : 0.18}
+              />
+            </Sequence>
+            {ses ? (
+              <Sequence from={Math.round(z[i].gelir * fps)}>
+                <Audio name={`${i + 1} ${s.kim}: ${s.metin.slice(0, 20)}`} src={staticFile(ses.dosya)} volume={0.95} />
+              </Sequence>
+            ) : null}
+          </React.Fragment>
+        );
+      })}
+    </AbsoluteFill>
+  );
+};

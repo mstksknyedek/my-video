@@ -11,6 +11,8 @@ import { Video02Sinek } from "./kisacasi/videolar/Video02Sinek";
 import { Video07DugunTakiDefteri } from "./kisacasi/videolar/Video07DugunTakiDefteri";
 import { Video05AnneninKaplari } from "./kisacasi/videolar/Video05AnneninKaplari";
 import { Video06KarincaDogdun } from "./kisacasi/videolar/Video06KarincaDogdun";
+import { SohbetSahnesi, sohbetMetadata } from "./kisacasi/sohbet/SohbetSahnesi";
+import { Y01BirTaneEkmek } from "./kisacasi/sohbet/hikayeler";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -89,6 +91,18 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1080}
           height={1920}
+        />
+      </Folder>
+      <Folder name="Yaziyor">
+        <Composition
+          id="Y01BirTaneEkmek"
+          component={SohbetSahnesi}
+          calculateMetadata={sohbetMetadata}
+          durationInFrames={900}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ hikaye: Y01BirTaneEkmek }}
         />
       </Folder>
       <Folder name="Elements">

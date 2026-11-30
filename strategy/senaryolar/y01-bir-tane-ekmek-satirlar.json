@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Marketten bir şey ister misin?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sadece ekmek al aşkım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Tamam, aldım. Kasadayım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sepetin fotoğrafını at bakalım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Niye ki?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "At at."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ekmek, cips, kola, bir de mangal."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Mangal mı?!"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Üç al iki öde vardı, kaçırmak olmazdı."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Üç mangal mı aldın?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Biri sana aşkım. Hediye."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ekmek nerede?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Bir dakika, geri dönüyorum."
+  }
+]
