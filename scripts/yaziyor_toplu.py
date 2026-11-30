@@ -5,7 +5,8 @@
   python3 scripts/yaziyor_toplu.py ses [ID ...]      # + voice each story with scripts/tts.py (skips ones already voiced)
   python3 scripts/yaziyor_toplu.py render [ID ...]   # + render out/<sesKlasoru>.mp4
 
-No IDs = every story. Voicing needs the Google TTS key (cloud environment "my-video").
+No IDs = every story. Voicing uses scripts/tts_gemini.py (acting directions) when the story lines have a "ton",
+otherwise scripts/tts.py. Needs the Google keys of the cloud environment "my-video".
 """
 import json, re, subprocess, sys
 from pathlib import Path
@@ -19,7 +20,8 @@ def stories():
     for m in re.finditer(r"export const (Y\w+): Hikaye = \{(.*?)\n\};", SRC, re.S):
         body = m.group(2)
         klasor = re.search(r'sesKlasoru: "([^"]+)"', body).group(1)
-        lines = [{"kim": k, "metin": t} for k, t in re.findall(r'kim: "([^"]+)", metin: "([^"]+)"', body)]
+        lines = [{"kim": k, "metin": t, **({"ton": o} if o else {})}
+                 for k, t, o in re.findall(r'kim: "([^"]+)", metin: "([^"]+)"(?:, ton: "([^"]+)")?', body)]
         out[m.group(1)] = (klasor, lines)
     return out
 
@@ -36,9 +38,12 @@ def main():
         f.write_text(json.dumps(lines, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if step in ("ses", "render"):
             z = ROOT / f"public/voice/{klasor}/zamanlama.json"
-            done = z.exists() and [r["metin"] for r in json.loads(z.read_text())] == [l["metin"] for l in lines]
+            done = z.exists() and [(r["metin"], r.get("ton")) for r in json.loads(z.read_text())] == [
+                (l["metin"], l.get("ton")) for l in lines
+            ]
             if not done:
-                subprocess.run([sys.executable, str(ROOT / "scripts/tts.py"), str(f), klasor], check=True)
+                motor = "tts_gemini.py" if any("ton" in l for l in lines) else "tts.py"
+                subprocess.run([sys.executable, str(ROOT / "scripts" / motor), str(f), klasor], check=True)
         if step == "render":
             subprocess.run(["npx", "remotion", "render", sid, f"out/{klasor}.mp4", "--log=error"], cwd=ROOT, check=True)
         print(f"{sid}: {len(lines)} satır ({step})")

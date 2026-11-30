@@ -26,6 +26,8 @@ export type SohbetSatiri = {
   /** Character key, as in voice/sesler.json. */
   readonly kim: string;
   readonly metin: string;
+  /** Acting direction for the voice ("alaycı ve hızlı"); used by scripts/tts_gemini.py. */
+  readonly ton?: string;
   /** Extra pause before this message, in seconds (for comic timing). */
   readonly bekle?: number;
   /** Sound reaction that fits the moment (gasp, hit, cash register...), file in public/sfx/. */
@@ -68,23 +70,23 @@ export type SohbetProps = {
 /* ------------------------------------------------------------------------------------------ */
 
 const FPS = 30;
-const ARA = 0.3; // gap after a voice line ends
-const SON_BEKLEME = 2; // hold on the last message
+const ARA = -0.12; // negative = the next message starts a little before the previous voice ends
+const SON_BEKLEME = 1; // hold on the last message
 
 // Short "yazıyor..." beat before each bubble; the text itself then fills in word by word with the voice.
-const yazmaSuresi = (_metin: string) => 0.5;
+const yazmaSuresi = (_metin: string) => 0.3;
 const tahminiSure = (metin: string) => Math.max(1.1, metin.length / 13);
 
 type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
 
 const zamanla = (h: Hikaye, sesler: SohbetProps["sesler"]): Zaman[] => {
-  let t = 0.5;
+  let t = 0.15;
   return h.satirlar.map((s, i) => {
     t += s.bekle ?? 0;
     const yazmaBaslar = t;
     const gelir = t + yazmaSuresi(s.metin);
     const sure = sesler?.[i]?.sure ?? tahminiSure(s.metin);
-    t = gelir + sure + ARA;
+    t = gelir + Math.max(0.5, sure + ARA);
     return { yazmaBaslar, gelir, sure };
   });
 };

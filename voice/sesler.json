@@ -11,11 +11,32 @@
   "hamdi-bey": "tr-TR-Chirp3-HD-Charon",
   "anlatici": "tr-TR-Chirp3-HD-Orus",
   "anne": "tr-TR-Chirp3-HD-Leda",
-  "sohbet-kadin": "tr-TR-Chirp3-HD-Kore",
-  "sohbet-erkek": "tr-TR-Chirp3-HD-Algenib",
-  "sohbet-genc": "tr-TR-Chirp3-HD-Achird",
-  "sohbet-eniste": "tr-TR-Chirp3-HD-Rasalgethi",
-  "sohbet-genc-kiz": "tr-TR-Chirp3-HD-Aoede",
-  "sohbet-baba": "tr-TR-Chirp3-HD-Schedar",
-  "sohbet-hoca": "tr-TR-Chirp3-HD-Achernar"
+  "sohbet-kadin": {
+    "ses": "tr-TR-Chirp3-HD-Kore",
+    "hiz": 1.18
+  },
+  "sohbet-erkek": {
+    "ses": "tr-TR-Chirp3-HD-Algenib",
+    "hiz": 1.18
+  },
+  "sohbet-genc": {
+    "ses": "tr-TR-Chirp3-HD-Achird",
+    "hiz": 1.18
+  },
+  "sohbet-eniste": {
+    "ses": "tr-TR-Chirp3-HD-Rasalgethi",
+    "hiz": 1.18
+  },
+  "sohbet-genc-kiz": {
+    "ses": "tr-TR-Chirp3-HD-Aoede",
+    "hiz": 1.18
+  },
+  "sohbet-baba": {
+    "ses": "tr-TR-Chirp3-HD-Schedar",
+    "hiz": 1.18
+  },
+  "sohbet-hoca": {
+    "ses": "tr-TR-Chirp3-HD-Achernar",
+    "hiz": 1.18
+  }
 }

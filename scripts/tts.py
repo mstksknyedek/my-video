@@ -71,10 +71,11 @@ def main():
         cfg = voices[kim] if isinstance(voices[kim], dict) else {"ses": voices[kim]}
         f = out_dir / f"{i:02d}-{kim}.mp3"
         raw = out_dir / f"{i:02d}-{kim}.raw.mp3"
-        raw.write_bytes(synth(metin, cfg["ses"], line.get("hiz", 1.0)))
+        raw.write_bytes(synth(metin, cfg["ses"], line.get("hiz", cfg.get("hiz", 1.0))))
         # Chirp 3 HD files start with 0.1-0.7 s of silence; cut it (keep 50 ms) so word times line up.
         # A character may also set "perde" (pitch factor) and "tempo" to age or deepen the voice.
-        af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
+        af = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
+              "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse")
         if "perde" in cfg or "tempo" in cfg:
             af = (f"rubberband=pitch={cfg.get('perde', 1.0)}:tempo={cfg.get('tempo', 1.0)}"
                   f":formant=preserved,{af}")
