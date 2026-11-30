@@ -1,0 +1,419 @@
+[
+  {
+    "dosya": "voice/y02-enisteden-araba/01-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Enişteciğim, nasılsın? Çok özledim seni.",
+    "sure": 2.808,
+    "kelimeler": [
+      {
+        "kelime": "Enişteciğim,",
+        "baslangic": 0.0,
+        "bitis": 0.887
+      },
+      {
+        "kelime": "nasılsın?",
+        "baslangic": 0.887,
+        "bitis": 1.552
+      },
+      {
+        "kelime": "Çok",
+        "baslangic": 1.552,
+        "bitis": 1.847
+      },
+      {
+        "kelime": "özledim",
+        "baslangic": 1.847,
+        "bitis": 2.439
+      },
+      {
+        "kelime": "seni.",
+        "baslangic": 2.439,
+        "bitis": 2.808
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/02-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Ne istiyorsun?",
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.242
+      },
+      {
+        "kelime": "istiyorsun?",
+        "baslangic": 0.242,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/03-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Hiçbir şey ya, öyle hal hatır soruyorum.",
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Hiçbir",
+        "baslangic": 0.0,
+        "bitis": 0.401
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.401,
+        "bitis": 0.63
+      },
+      {
+        "kelime": "ya,",
+        "baslangic": 0.63,
+        "bitis": 0.801
+      },
+      {
+        "kelime": "öyle",
+        "baslangic": 0.801,
+        "bitis": 1.087
+      },
+      {
+        "kelime": "hal",
+        "baslangic": 1.087,
+        "bitis": 1.316
+      },
+      {
+        "kelime": "hatır",
+        "baslangic": 1.316,
+        "bitis": 1.66
+      },
+      {
+        "kelime": "soruyorum.",
+        "baslangic": 1.66,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/04-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Üç yıldır hal hatır sormadın. Ne istiyorsun?",
+    "sure": 3.096,
+    "kelimeler": [
+      {
+        "kelime": "Üç",
+        "baslangic": 0.0,
+        "bitis": 0.216
+      },
+      {
+        "kelime": "yıldır",
+        "baslangic": 0.216,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "hal",
+        "baslangic": 0.72,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "hatır",
+        "baslangic": 1.008,
+        "bitis": 1.44
+      },
+      {
+        "kelime": "sormadın.",
+        "baslangic": 1.44,
+        "bitis": 2.088
+      },
+      {
+        "kelime": "Ne",
+        "baslangic": 2.088,
+        "bitis": 2.304
+      },
+      {
+        "kelime": "istiyorsun?",
+        "baslangic": 2.304,
+        "bitis": 3.096
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/05-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Cumartesi arabanı alabilir miyim?",
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Cumartesi",
+        "baslangic": 0.0,
+        "bitis": 0.589
+      },
+      {
+        "kelime": "arabanı",
+        "baslangic": 0.589,
+        "bitis": 1.06
+      },
+      {
+        "kelime": "alabilir",
+        "baslangic": 1.06,
+        "bitis": 1.591
+      },
+      {
+        "kelime": "miyim?",
+        "baslangic": 1.591,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/06-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Olur. Bir şartla.",
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Olur.",
+        "baslangic": 0.0,
+        "bitis": 0.503
+      },
+      {
+        "kelime": "Bir",
+        "baslangic": 0.503,
+        "bitis": 0.905
+      },
+      {
+        "kelime": "şartla.",
+        "baslangic": 0.905,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/07-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tabii, ne şartı?",
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Tabii,",
+        "baslangic": 0.0,
+        "bitis": 0.643
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.643,
+        "bitis": 0.965
+      },
+      {
+        "kelime": "şartı?",
+        "baslangic": 0.965,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/08-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Ben de geliyorum.",
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.265
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.265,
+        "bitis": 0.464
+      },
+      {
+        "kelime": "geliyorum.",
+        "baslangic": 0.464,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/09-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Enişte, kız arkadaşımla buluşacağım.",
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Enişte,",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      },
+      {
+        "kelime": "kız",
+        "baslangic": 0.456,
+        "bitis": 0.717
+      },
+      {
+        "kelime": "arkadaşımla",
+        "baslangic": 0.717,
+        "bitis": 1.498
+      },
+      {
+        "kelime": "buluşacağım.",
+        "baslangic": 1.498,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/10-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Tamam, ben arkada otururum. Sesim çıkmaz.",
+    "sure": 3.216,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.495
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.495,
+        "bitis": 0.825
+      },
+      {
+        "kelime": "arkada",
+        "baslangic": 0.825,
+        "bitis": 1.402
+      },
+      {
+        "kelime": "otururum.",
+        "baslangic": 1.402,
+        "bitis": 2.144
+      },
+      {
+        "kelime": "Sesim",
+        "baslangic": 2.144,
+        "bitis": 2.639
+      },
+      {
+        "kelime": "çıkmaz.",
+        "baslangic": 2.639,
+        "bitis": 3.216
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/11-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Olmaz enişte!",
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Olmaz",
+        "baslangic": 0.0,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "enişte!",
+        "baslangic": 0.521,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/12-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "O zaman araba da olmaz.",
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.138
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.138,
+        "bitis": 0.551
+      },
+      {
+        "kelime": "araba",
+        "baslangic": 0.551,
+        "bitis": 0.964
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.964,
+        "bitis": 1.171
+      },
+      {
+        "kelime": "olmaz.",
+        "baslangic": 1.171,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/13-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Peki... Ama sadece arka koltuk.",
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Peki...",
+        "baslangic": 0.0,
+        "bitis": 0.476
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 0.476,
+        "bitis": 0.856
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 0.856,
+        "bitis": 1.522
+      },
+      {
+        "kelime": "arka",
+        "baslangic": 1.522,
+        "bitis": 1.998
+      },
+      {
+        "kelime": "koltuk.",
+        "baslangic": 1.998,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y02-enisteden-araba/14-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Teyzen de geliyor. Börek yaptı.",
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Teyzen",
+        "baslangic": 0.0,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.521,
+        "bitis": 0.744
+      },
+      {
+        "kelime": "geliyor.",
+        "baslangic": 0.744,
+        "bitis": 1.339
+      },
+      {
+        "kelime": "Börek",
+        "baslangic": 1.339,
+        "bitis": 1.786
+      },
+      {
+        "kelime": "yaptı.",
+        "baslangic": 1.786,
+        "bitis": 2.232
+      }
+    ]
+  }
+]
