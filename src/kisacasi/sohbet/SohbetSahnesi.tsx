@@ -105,11 +105,17 @@ export const sohbetMetadata: CalculateMetadataFunction<SohbetProps> = async ({ p
   } catch {
     // No voice yet: silent preview.
   }
-  const z = zamanla(props.hikaye, sesler);
+  // An avatar not drawn yet falls back to the initial instead of breaking the render.
+  let hikaye = props.hikaye;
+  if (hikaye.kisiFoto) {
+    const ok = await fetch(staticFile(hikaye.kisiFoto)).then((r) => r.ok).catch(() => false);
+    if (!ok) hikaye = { ...hikaye, kisiFoto: undefined };
+  }
+  const z = zamanla(hikaye, sesler);
   const son = z[z.length - 1];
   return {
     durationInFrames: Math.ceil((son.gelir + son.sure + SON_BEKLEME) * FPS),
-    props: { ...props, sesler },
+    props: { ...props, hikaye, sesler },
   };
 };
 

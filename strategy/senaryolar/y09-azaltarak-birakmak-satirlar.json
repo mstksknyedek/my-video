@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sigarayı bıraktın mı?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Azaltarak bırakıyorum."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Dün kaç tane içtin?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "On."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Bugün?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Dokuz buçuk."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Buçuk ne demek?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Yarısını balkonda rüzgâr içti."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Bu hızla ne zaman bitiyor?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hesapladım. İki bin otuz bir, mart."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Doktor, hemen bırakmazsa merdiven çıkamaz dedi."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Asansörlü eve taşınırız."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Balkonu olmayan bir eve taşınıyoruz. Kaporayı bile verdim."
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, arkadaşlarım geldi. Odama girme lütfen."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Tamam kızım, girmiyorum."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kapının önünde de durma."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Durmuyorum."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kapının altından gölgeni görüyoruz baba."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "O gölge annenin."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Annem çarşıda."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "O zaman hırsızdır. Ben bir bakayım."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba!"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Tamam, gidiyorum. Meyve keseyim mi?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Gerek yok."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Kestim bile. Kapının önüne bıraktım."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Tabağı almak için kapıyı açman lazım. Ben de tabağın yanında bekliyorum."
+  }
+]

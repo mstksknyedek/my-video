@@ -1,0 +1,62 @@
+[
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Perde için iki renk attım. Hangisi?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "İkisi de güzel."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Birini seçmen lazım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Soldaki."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Neden soldaki?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Daha perde gibi."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "İkisi de perde."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "O zaman sağdaki."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Fikrini neden değiştirdin?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Sen neden deyince yanlış seçtiğimi anladım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Bu renklerin adı ne, biliyor musun?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Bej ve bej."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Kum beji ve fildişi!"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Fildişi olsun. Fil sevimli."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ben kum bejini çoktan aldım zaten. Sadece sormak istedim."
+  }
+]

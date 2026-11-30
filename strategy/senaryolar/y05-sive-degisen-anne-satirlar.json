@@ -1,0 +1,50 @@
+[
+  {
+    "kim": "anne",
+    "metin": "Oğlum, neredesin?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Kütüphanedeyim anne, ders çalışıyorum."
+  },
+  {
+    "kim": "anne",
+    "metin": "Aferin benim aslan oğluma."
+  },
+  {
+    "kim": "anne",
+    "metin": "Kütüphanede maç mı var?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ne maçı anne?"
+  },
+  {
+    "kim": "anne",
+    "metin": "Komşunun oğlu stadyumdan fotoğraf attı. Yanında sen varsın."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Bana benzetmiştir."
+  },
+  {
+    "kim": "anne",
+    "metin": "Formanın arkasında adın yazıyor."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Anne, sakin ol."
+  },
+  {
+    "kim": "anne",
+    "metin": "Ula ben sakinum! Sen eve bi gel hele!"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Anne, şiven değişti."
+  },
+  {
+    "kim": "anne",
+    "metin": "Daha değişecek. Akşam ezanından önce evde ol."
+  }
+]

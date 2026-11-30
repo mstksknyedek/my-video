@@ -12,7 +12,7 @@ import { Video07DugunTakiDefteri } from "./kisacasi/videolar/Video07DugunTakiDef
 import { Video05AnneninKaplari } from "./kisacasi/videolar/Video05AnneninKaplari";
 import { Video06KarincaDogdun } from "./kisacasi/videolar/Video06KarincaDogdun";
 import { SohbetSahnesi, sohbetMetadata } from "./kisacasi/sohbet/SohbetSahnesi";
-import { Y01BirTaneEkmek, Y02EnistedenAraba } from "./kisacasi/sohbet/hikayeler";
+import { HIKAYELER } from "./kisacasi/sohbet/hikayeler";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -94,26 +94,19 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="Yaziyor">
-        <Composition
-          id="Y01BirTaneEkmek"
-          component={SohbetSahnesi}
-          calculateMetadata={sohbetMetadata}
-          durationInFrames={900}
-          fps={30}
-          width={1080}
-          height={1920}
-          defaultProps={{ hikaye: Y01BirTaneEkmek }}
-        />
-        <Composition
-          id="Y02EnistedenAraba"
-          component={SohbetSahnesi}
-          calculateMetadata={sohbetMetadata}
-          durationInFrames={900}
-          fps={30}
-          width={1080}
-          height={1920}
-          defaultProps={{ hikaye: Y02EnistedenAraba }}
-        />
+        {HIKAYELER.map(({ id, hikaye }) => (
+          <Composition
+            key={id}
+            id={id}
+            component={SohbetSahnesi}
+            calculateMetadata={sohbetMetadata}
+            durationInFrames={900}
+            fps={30}
+            width={1080}
+            height={1920}
+            defaultProps={{ hikaye }}
+          />
+        ))}
       </Folder>
       <Folder name="Elements">
         <Composition
