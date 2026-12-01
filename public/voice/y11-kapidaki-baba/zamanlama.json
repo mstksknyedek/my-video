@@ -1,0 +1,389 @@
+[
+  {
+    "dosya": "voice/y11-kapidaki-baba/01-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, arkadaşlarım geldi. Odama girme lütfen.",
+    "ton": null,
+    "sure": 3.048,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.354
+      },
+      {
+        "kelime": "arkadaşlarım",
+        "baslangic": 0.354,
+        "bitis": 1.276
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 1.276,
+        "bitis": 1.701
+      },
+      {
+        "kelime": "Odama",
+        "baslangic": 1.701,
+        "bitis": 2.127
+      },
+      {
+        "kelime": "girme",
+        "baslangic": 2.127,
+        "bitis": 2.552
+      },
+      {
+        "kelime": "lütfen.",
+        "baslangic": 2.552,
+        "bitis": 3.048
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/02-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Tamam kızım, girmiyorum.",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Tamam",
+        "baslangic": 0.0,
+        "bitis": 0.369
+      },
+      {
+        "kelime": "kızım,",
+        "baslangic": 0.369,
+        "bitis": 0.739
+      },
+      {
+        "kelime": "girmiyorum.",
+        "baslangic": 0.739,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/03-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kapının önünde de durma.",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "Kapının",
+        "baslangic": 0.0,
+        "bitis": 0.496
+      },
+      {
+        "kelime": "önünde",
+        "baslangic": 0.496,
+        "bitis": 0.93
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.93,
+        "bitis": 1.116
+      },
+      {
+        "kelime": "durma.",
+        "baslangic": 1.116,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/04-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Durmuyorum.",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Durmuyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/05-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kapının altından gölgeni görüyoruz baba.",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Kapının",
+        "baslangic": 0.0,
+        "bitis": 0.48
+      },
+      {
+        "kelime": "altından",
+        "baslangic": 0.48,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "gölgeni",
+        "baslangic": 1.02,
+        "bitis": 1.5
+      },
+      {
+        "kelime": "görüyoruz",
+        "baslangic": 1.5,
+        "bitis": 2.1
+      },
+      {
+        "kelime": "baba.",
+        "baslangic": 2.1,
+        "bitis": 2.4
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/06-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "O gölge annenin.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.159
+      },
+      {
+        "kelime": "gölge",
+        "baslangic": 0.159,
+        "bitis": 0.636
+      },
+      {
+        "kelime": "annenin.",
+        "baslangic": 0.636,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/07-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Annem çarşıda.",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Annem",
+        "baslangic": 0.0,
+        "bitis": 0.473
+      },
+      {
+        "kelime": "çarşıda.",
+        "baslangic": 0.473,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/08-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "O zaman hırsızdır. Ben bir bakayım.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.114
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.114,
+        "bitis": 0.457
+      },
+      {
+        "kelime": "hırsızdır.",
+        "baslangic": 0.457,
+        "bitis": 1.029
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 1.029,
+        "bitis": 1.258
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.258,
+        "bitis": 1.487
+      },
+      {
+        "kelime": "bakayım.",
+        "baslangic": 1.487,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/09-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba!",
+    "ton": null,
+    "sure": 0.744,
+    "kelimeler": [
+      {
+        "kelime": "Baba!",
+        "baslangic": 0.0,
+        "bitis": 0.744
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/10-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Tamam, gidiyorum. Meyve keseyim mi?",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.362
+      },
+      {
+        "kelime": "gidiyorum.",
+        "baslangic": 0.362,
+        "bitis": 0.966
+      },
+      {
+        "kelime": "Meyve",
+        "baslangic": 0.966,
+        "bitis": 1.328
+      },
+      {
+        "kelime": "keseyim",
+        "baslangic": 1.328,
+        "bitis": 1.811
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.811,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/11-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Gerek yok.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Gerek",
+        "baslangic": 0.0,
+        "bitis": 0.533
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 0.533,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/12-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Kestim bile. Kapının önüne bıraktım.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Kestim",
+        "baslangic": 0.0,
+        "bitis": 0.374
+      },
+      {
+        "kelime": "bile.",
+        "baslangic": 0.374,
+        "bitis": 0.642
+      },
+      {
+        "kelime": "Kapının",
+        "baslangic": 0.642,
+        "bitis": 1.07
+      },
+      {
+        "kelime": "önüne",
+        "baslangic": 1.07,
+        "bitis": 1.391
+      },
+      {
+        "kelime": "bıraktım.",
+        "baslangic": 1.391,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y11-kapidaki-baba/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Tabağı almak için kapıyı açman lazım. Ben de tabağın yanında bekliyorum.",
+    "ton": null,
+    "sure": 3.6,
+    "kelimeler": [
+      {
+        "kelime": "Tabağı",
+        "baslangic": 0.0,
+        "bitis": 0.355
+      },
+      {
+        "kelime": "almak",
+        "baslangic": 0.355,
+        "bitis": 0.659
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.659,
+        "bitis": 0.913
+      },
+      {
+        "kelime": "kapıyı",
+        "baslangic": 0.913,
+        "bitis": 1.268
+      },
+      {
+        "kelime": "açman",
+        "baslangic": 1.268,
+        "bitis": 1.572
+      },
+      {
+        "kelime": "lazım.",
+        "baslangic": 1.572,
+        "bitis": 1.876
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 1.876,
+        "bitis": 2.079
+      },
+      {
+        "kelime": "de",
+        "baslangic": 2.079,
+        "bitis": 2.231
+      },
+      {
+        "kelime": "tabağın",
+        "baslangic": 2.231,
+        "bitis": 2.637
+      },
+      {
+        "kelime": "yanında",
+        "baslangic": 2.637,
+        "bitis": 3.042
+      },
+      {
+        "kelime": "bekliyorum.",
+        "baslangic": 3.042,
+        "bitis": 3.6
+      }
+    ]
+  }
+]

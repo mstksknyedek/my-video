@@ -10,3 +10,8 @@ out
 !.agents/skills/real-sfx/vendor/node_modules/
 # Real SFX's sound index holds this computer's paths; rebuilt by scripts/setup_sounds.py.
 .agents/skills/real-sfx/library_index.json
+
+# Temporary files scripts/tts.py writes while voicing a story
+public/voice/*/diyalog.wav
+public/voice/*/*.raw.*
+public/voice/*/*.t.*

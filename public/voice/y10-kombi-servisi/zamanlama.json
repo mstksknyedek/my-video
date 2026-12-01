@@ -1,0 +1,420 @@
+[
+  {
+    "dosya": "voice/y10-kombi-servisi/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Telefonunda Kombi Servisi diye biri var.",
+    "ton": null,
+    "sure": 2.832,
+    "kelimeler": [
+      {
+        "kelime": "Telefonunda",
+        "baslangic": 0.0,
+        "bitis": 0.85
+      },
+      {
+        "kelime": "Kombi",
+        "baslangic": 0.85,
+        "bitis": 1.274
+      },
+      {
+        "kelime": "Servisi",
+        "baslangic": 1.274,
+        "bitis": 1.841
+      },
+      {
+        "kelime": "diye",
+        "baslangic": 1.841,
+        "bitis": 2.195
+      },
+      {
+        "kelime": "biri",
+        "baslangic": 2.195,
+        "bitis": 2.549
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 2.549,
+        "bitis": 2.832
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Evet, kombici.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "kombici.",
+        "baslangic": 0.489,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kombici sana gece on birde uyudun mu diye yazıyor.",
+    "ton": null,
+    "sure": 3.6,
+    "kelimeler": [
+      {
+        "kelime": "Kombici",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 0.576,
+        "bitis": 0.936
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 0.936,
+        "bitis": 1.296
+      },
+      {
+        "kelime": "on",
+        "baslangic": 1.296,
+        "bitis": 1.512
+      },
+      {
+        "kelime": "birde",
+        "baslangic": 1.512,
+        "bitis": 1.944
+      },
+      {
+        "kelime": "uyudun",
+        "baslangic": 1.944,
+        "bitis": 2.448
+      },
+      {
+        "kelime": "mu",
+        "baslangic": 2.448,
+        "bitis": 2.664
+      },
+      {
+        "kelime": "diye",
+        "baslangic": 2.664,
+        "bitis": 3.024
+      },
+      {
+        "kelime": "yazıyor.",
+        "baslangic": 3.024,
+        "bitis": 3.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Çok ilgili bir firma.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.251
+      },
+      {
+        "kelime": "ilgili",
+        "baslangic": 0.251,
+        "bitis": 0.691
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.691,
+        "bitis": 0.943
+      },
+      {
+        "kelime": "firma.",
+        "baslangic": 0.943,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bizim evde kombi yok Hakan!",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Bizim",
+        "baslangic": 0.0,
+        "bitis": 0.491
+      },
+      {
+        "kelime": "evde",
+        "baslangic": 0.491,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "kombi",
+        "baslangic": 0.9,
+        "bitis": 1.39
+      },
+      {
+        "kelime": "yok",
+        "baslangic": 1.39,
+        "bitis": 1.717
+      },
+      {
+        "kelime": "Hakan!",
+        "baslangic": 1.717,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Tamam, eski sevgilim. Ama sadece doğum günümü kutladı.",
+    "ton": null,
+    "sure": 3.768,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.435
+      },
+      {
+        "kelime": "eski",
+        "baslangic": 0.435,
+        "bitis": 0.797
+      },
+      {
+        "kelime": "sevgilim.",
+        "baslangic": 0.797,
+        "bitis": 1.449
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 1.449,
+        "bitis": 1.739
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 1.739,
+        "bitis": 2.246
+      },
+      {
+        "kelime": "doğum",
+        "baslangic": 2.246,
+        "bitis": 2.681
+      },
+      {
+        "kelime": "günümü",
+        "baslangic": 2.681,
+        "bitis": 3.188
+      },
+      {
+        "kelime": "kutladı.",
+        "baslangic": 3.188,
+        "bitis": 3.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Senin doğum günün martta.",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.49
+      },
+      {
+        "kelime": "doğum",
+        "baslangic": 0.49,
+        "bitis": 0.979
+      },
+      {
+        "kelime": "günün",
+        "baslangic": 0.979,
+        "bitis": 1.469
+      },
+      {
+        "kelime": "martta.",
+        "baslangic": 1.469,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Geç kaldığını söyledi.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Geç",
+        "baslangic": 0.0,
+        "bitis": 0.231
+      },
+      {
+        "kelime": "kaldığını",
+        "baslangic": 0.231,
+        "bitis": 0.809
+      },
+      {
+        "kelime": "söyledi.",
+        "baslangic": 0.809,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sekiz ay mı?",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Sekiz",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "ay",
+        "baslangic": 0.576,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.864,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kargoyla göndermiş olabilir.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Kargoyla",
+        "baslangic": 0.0,
+        "bitis": 0.687
+      },
+      {
+        "kelime": "göndermiş",
+        "baslangic": 0.687,
+        "bitis": 1.449
+      },
+      {
+        "kelime": "olabilir.",
+        "baslangic": 1.449,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Numarasını sildim. Yerine annemin numarasını Kombi Servisi diye kaydettim.",
+    "ton": null,
+    "sure": 4.704,
+    "kelimeler": [
+      {
+        "kelime": "Numarasını",
+        "baslangic": 0.0,
+        "bitis": 0.709
+      },
+      {
+        "kelime": "sildim.",
+        "baslangic": 0.709,
+        "bitis": 1.16
+      },
+      {
+        "kelime": "Yerine",
+        "baslangic": 1.16,
+        "bitis": 1.611
+      },
+      {
+        "kelime": "annemin",
+        "baslangic": 1.611,
+        "bitis": 2.126
+      },
+      {
+        "kelime": "numarasını",
+        "baslangic": 2.126,
+        "bitis": 2.835
+      },
+      {
+        "kelime": "Kombi",
+        "baslangic": 2.835,
+        "bitis": 3.222
+      },
+      {
+        "kelime": "Servisi",
+        "baslangic": 3.222,
+        "bitis": 3.737
+      },
+      {
+        "kelime": "diye",
+        "baslangic": 3.737,
+        "bitis": 4.06
+      },
+      {
+        "kelime": "kaydettim.",
+        "baslangic": 4.06,
+        "bitis": 4.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y10-kombi-servisi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Artık gece on birde o yazacak.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Artık",
+        "baslangic": 0.0,
+        "bitis": 0.422
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 0.422,
+        "bitis": 0.774
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.774,
+        "bitis": 0.986
+      },
+      {
+        "kelime": "birde",
+        "baslangic": 0.986,
+        "bitis": 1.408
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.408,
+        "bitis": 1.549
+      },
+      {
+        "kelime": "yazacak.",
+        "baslangic": 1.549,
+        "bitis": 2.112
+      }
+    ]
+  }
+]

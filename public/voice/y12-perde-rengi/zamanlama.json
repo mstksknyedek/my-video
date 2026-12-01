@@ -1,0 +1,432 @@
+[
+  {
+    "dosya": "voice/y12-perde-rengi/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Perde için iki renk attım. Hangisi?",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Perde",
+        "baslangic": 0.0,
+        "bitis": 0.39
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.39,
+        "bitis": 0.714
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.714,
+        "bitis": 0.974
+      },
+      {
+        "kelime": "renk",
+        "baslangic": 0.974,
+        "bitis": 1.299
+      },
+      {
+        "kelime": "attım.",
+        "baslangic": 1.299,
+        "bitis": 1.688
+      },
+      {
+        "kelime": "Hangisi?",
+        "baslangic": 1.688,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "İkisi de güzel.",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "İkisi",
+        "baslangic": 0.0,
+        "bitis": 0.346
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.346,
+        "bitis": 0.518
+      },
+      {
+        "kelime": "güzel.",
+        "baslangic": 0.518,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Birini seçmen lazım.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Birini",
+        "baslangic": 0.0,
+        "bitis": 0.47
+      },
+      {
+        "kelime": "seçmen",
+        "baslangic": 0.47,
+        "bitis": 0.941
+      },
+      {
+        "kelime": "lazım.",
+        "baslangic": 0.941,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Soldaki.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Soldaki.",
+        "baslangic": 0.0,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Neden soldaki?",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.37
+      },
+      {
+        "kelime": "soldaki?",
+        "baslangic": 0.37,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Daha perde gibi.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Daha",
+        "baslangic": 0.0,
+        "bitis": 0.48
+      },
+      {
+        "kelime": "perde",
+        "baslangic": 0.48,
+        "bitis": 1.056
+      },
+      {
+        "kelime": "gibi.",
+        "baslangic": 1.056,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "İkisi de perde.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "İkisi",
+        "baslangic": 0.0,
+        "bitis": 0.413
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.413,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "perde.",
+        "baslangic": 0.619,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "O zaman sağdaki.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.111
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.111,
+        "bitis": 0.444
+      },
+      {
+        "kelime": "sağdaki.",
+        "baslangic": 0.444,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Fikrini neden değiştirdin?",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Fikrini",
+        "baslangic": 0.0,
+        "bitis": 0.436
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.436,
+        "bitis": 0.762
+      },
+      {
+        "kelime": "değiştirdin?",
+        "baslangic": 0.762,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Sen neden deyince yanlış seçtiğimi anladım.",
+    "ton": null,
+    "sure": 3.096,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.288,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "deyince",
+        "baslangic": 0.72,
+        "bitis": 1.296
+      },
+      {
+        "kelime": "yanlış",
+        "baslangic": 1.296,
+        "bitis": 1.8
+      },
+      {
+        "kelime": "seçtiğimi",
+        "baslangic": 1.8,
+        "bitis": 2.52
+      },
+      {
+        "kelime": "anladım.",
+        "baslangic": 2.52,
+        "bitis": 3.096
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bu renklerin adı ne, biliyor musun?",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.227
+      },
+      {
+        "kelime": "renklerin",
+        "baslangic": 0.227,
+        "bitis": 0.982
+      },
+      {
+        "kelime": "adı",
+        "baslangic": 0.982,
+        "bitis": 1.284
+      },
+      {
+        "kelime": "ne,",
+        "baslangic": 1.284,
+        "bitis": 1.511
+      },
+      {
+        "kelime": "biliyor",
+        "baslangic": 1.511,
+        "bitis": 2.115
+      },
+      {
+        "kelime": "musun?",
+        "baslangic": 2.115,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Bej ve bej.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Bej",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 0.288,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "bej.",
+        "baslangic": 0.504,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/13-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kum beji ve fildişi!",
+    "ton": null,
+    "sure": 0.744,
+    "kelimeler": [
+      {
+        "kelime": "Kum",
+        "baslangic": 0.0,
+        "bitis": 0.149
+      },
+      {
+        "kelime": "beji",
+        "baslangic": 0.149,
+        "bitis": 0.335
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 0.335,
+        "bitis": 0.446
+      },
+      {
+        "kelime": "fildişi!",
+        "baslangic": 0.446,
+        "bitis": 0.744
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/14-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Fildişi olsun. Fil sevimli.",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Fildişi",
+        "baslangic": 0.0,
+        "bitis": 0.502
+      },
+      {
+        "kelime": "olsun.",
+        "baslangic": 0.502,
+        "bitis": 0.879
+      },
+      {
+        "kelime": "Fil",
+        "baslangic": 0.879,
+        "bitis": 1.13
+      },
+      {
+        "kelime": "sevimli.",
+        "baslangic": 1.13,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y12-perde-rengi/15-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ben kum bejini çoktan aldım zaten. Sadece sormak istedim.",
+    "ton": null,
+    "sure": 3.312,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.237
+      },
+      {
+        "kelime": "kum",
+        "baslangic": 0.237,
+        "bitis": 0.473
+      },
+      {
+        "kelime": "bejini",
+        "baslangic": 0.473,
+        "bitis": 0.887
+      },
+      {
+        "kelime": "çoktan",
+        "baslangic": 0.887,
+        "bitis": 1.301
+      },
+      {
+        "kelime": "aldım",
+        "baslangic": 1.301,
+        "bitis": 1.656
+      },
+      {
+        "kelime": "zaten.",
+        "baslangic": 1.656,
+        "bitis": 2.011
+      },
+      {
+        "kelime": "Sadece",
+        "baslangic": 2.011,
+        "bitis": 2.425
+      },
+      {
+        "kelime": "sormak",
+        "baslangic": 2.425,
+        "bitis": 2.839
+      },
+      {
+        "kelime": "istedim.",
+        "baslangic": 2.839,
+        "bitis": 3.312
+      }
+    ]
+  }
+]
