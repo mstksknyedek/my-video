@@ -40,3 +40,10 @@ social-content-engine, data-visualization, canvas-design, algorithmic-art, theme
 - `social-content-engine` hands finished campaigns to a `canva-creator` skill that is not installed.
 - The owner's voice lives in two files: `.agents/shared/voice-profile.md` (marketing skills) and
   `youtube/voice.md` (yt- skills). Keep them consistent when either changes.
+
+## Son Bir El (series)
+
+Vertical okey-table sketches in Şenler Kıraathanesi. The `son-bir-el` skill (`.agents/skills/son-bir-el/SKILL.md`)
+holds the series bible: characters and voices, the master table layout, okey tile continuity, camera rules and the
+production steps. The owner's reference pack is in `seriler/son-bir-el/referans/` (do not edit); stills are made with
+`scripts/gorsel.py` (Gemini image model, reference images for consistency). Pilot: `src/sonbirel/SonBirElPilot.tsx`.

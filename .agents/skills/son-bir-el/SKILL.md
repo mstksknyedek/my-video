@@ -1,0 +1,117 @@
+---
+name: son-bir-el
+description: "Son Bir El" dizisinin (Şenler Kıraathanesi'nde geçen, okey masası etrafında dikey 9:16 animasyon skeçleri) yapım rehberi - karakterler, mekân ve masa düzeni, okey taş sayıları, kamera kuralları, sesler, görsel üretimi (scripts/gorsel.py) ve Remotion kurgusu. Yeni bölüm yazarken, plan/görsel üretirken, devamlılık denetlerken ya da pilotu (SonBirElPilot) değiştirirken kullan; kullanıcı "Son Bir El", "kıraathane", "okey masası", "Serkan/Derya/Fikret..." dediğinde de.
+---
+
+# Son Bir El
+
+Dört arkadaş, bir okey masası, araya giren telefonlar ve her şeyi gören seyirciler. Her bölüm 20-30 sn,
+dikey 1080x1920, 30 fps. Kaynaklar:
+
+- Kullanıcının referans paketi (DEĞİŞTİRME, sabit kaynak): `seriler/son-bir-el/referans/`
+  (karakter ön/yan çizimleri, mekânın 4 fotoğrafı, pilot çekim notu, telefon VS örneği).
+- Üretilen planların ana PNG'leri: `seriler/son-bir-el/uretim/`; her planın istemi: `seriler/son-bir-el/istemler/`
+  (`ortak-stil.txt` her istemin başına eklenir).
+- Videoda kullanılan JPG'ler: `public/son-bir-el/<bölüm>/`. Sesler: `public/voice/son-bir-el-<bölüm>/`.
+- Pilot kurgusu: `src/sonbirel/SonBirElPilot.tsx` (yeni bölümler onun `Plan`, `Altyazi`, telefon VS kalıbını kopyalar).
+
+## Karakterler ve sesler
+
+| Karakter | Görünüş (çizimdeki gibi, değiştirme) | Rol | Ses (`voice/sesler.json`) |
+|---|---|---|---|
+| Serkan | kıvırcık, açılmış alın, sakal; hardal-kahve mont, kahve kazak | ana oyuncu, hep dalgın; Derya'nın eşi | `serkan`: Chirp3-HD-Sadachbia |
+| Derya | dalgalı kızıl-kahve saç, altın halka küpe, mürdüm hırka, krem bluz | telefonda, evde; her şeyi bilir | `derya`: Chirp3-HD-Despina (telefonda bant filtresi, aşağıda) |
+| Cengiz | uzun ince, haki gömlek, kolları kıvrık | sessiz, fırsatçı; Serkan'ın sağında | henüz ses yok |
+| Nihat | iri, kalın bıyık, gözlük alnında, lacivert örgü yelek, ekose gömlek | masanın karşısı; tepkisi yüzünde | henüz ses yok |
+| Volkan | genç, kıvırcık, kot ceket, beyaz tişört | Serkan'ın solunda | henüz ses yok |
+| Fikret | zayıf, kır dalgalı saç, ekose gömlek, kalın kaşlar | seyirci, alçak taburede; laf taşır | `fikret`: Chirp3-HD-Algenib, perde 0.9, tempo 0.95 |
+| İlyas | kır saç, sakal, bej gömlek, bordo önlük, gümüş tepsi | ocakçı; çayı tepsiden yanlığa indirir | henüz ses yok |
+| Bülent | dalgalı siyah saç, keçi sakal, hardal şişme mont, araba anahtarı | henüz kullanılmadı (anahtar bir şakaya bağlanabilir) | henüz ses yok |
+| Tayfun | ince uzun, yeşil kasket, kiremit kazak | henüz kullanılmadı | henüz ses yok |
+
+Yeni karaktere ses verirken kanalda kullanılan sesleri (Iapetus, Puck, Charon, Orus, Leda, Vindemiatrix) ve
+bu dizinin seslerini tekrar kullanma; `voice/sesler.json`'a `_not` ile ekle.
+
+## Mekân ve masa (ana düzen = tepeden plan)
+
+`referans/Şenler Kıraathanesi/04 - Tepeden masa.png` ANA DÜZENDİR. Pencere/soba/ocak açıları odanın
+görünüşü için referanstır ama masa düzenleri tepeden planla uyuşmaz (sandalyeler köşede, ıstakalar V
+şeklinde, önde tabure); masa düzenini onlardan alma.
+
+- Kare masa, yeşil çuha. Dört sandalye kenarların ORTASINDA. Dört yanlık KÖŞELERDE, üst yüzeyleri masa
+  hizasında, her birinde çay. Tepeden bakışta: Serkan altta, Cengiz sağda, Nihat üstte, Volkan solda.
+- Yanlıklar: Serkan'ın telefonu sol-alt köşede, cüzdan sağ-alt köşede, tespih sağ-üst köşede.
+- Fikret alçak taburede, Volkan ile Nihat arasında (sol-üst köşenin arkası); oradan Nihat'a sokulur.
+- Oda: alt duvar petrol yeşili, üst duvar krem; solda döküm soba ve çaydanlık; arkada büyük pencere
+  (sarı-mor İETT otobüsü, minare, sonbahar ağaçları, kırmızı tenteli büfe); sağda kırmızı tenteli çay ocağı
+  ve semaver. Işık sıcak, akşamüstü.
+
+## Okey devamlılığı (kaynak: pagat.com/rummy/okey.html)
+
+- 106 taş. El başında: dağıtan 15, diğerleri 14 taş (57) + ortada 48 kapalı + 1 gösterge.
+- Pilot eli: gösterge kırmızı 6, OKEY = kırmızı 7. Ortada bir 3'lü ve dokuz 5'li istif; kırmızı 6 son beşlinin
+  üstünde açık. Oyun saat yönünün tersine: Serkan → Cengiz → Nihat → Volkan. Herkes SAĞINA atar.
+- Serkan kırmızı 7'yi atınca 14; Cengiz alınca 15, atınca 14. Ortadan biri çekerse kapalı sayısı 1 azalır.
+  Aynı anın açıları arasında taş ekleme/çıkarma yok.
+- Gerçek okeyde ıstakadaki taşların yüzü oyuncuya dönüktür; kamera bir oyuncunun arkasında değilse yüzleri
+  gösterme. Yüzü okunan her taşta tek, net bir sayı (1-13; kırmızı, siyah, mavi, sarı) olmalı. Yapay zekâ
+  çoğu zaman bozuk rakam çizer: yakın planda okunması gereken taşı üretimden sonra kontrol et, bozuksa
+  yeniden üret ya da Remotion'da çiz.
+
+## Kamera ve kurgu kuralları
+
+- Kamera sahne içinde yer değiştirir. Masanın karşı tarafına geçilecekse hareketi görüntüde tamamla ya da
+  önce tepeden planla izleyiciye yön ver (180 derece kuralı).
+- Her telefon konuşması: ekran yatay çizgiyle ikiye bölünür, üstte masadaki kişi, altta arayan; ortada küçük
+  bordo "VS" rozeti. Konuşan yarı hafifçe nefes alır, dinleyen yarı %20 kararır. Telefonun öbür ucundaki
+  ses bant filtresinden geçer:
+  `ffmpeg -i X.mp3 -af "highpass=f=320,lowpass=f=3400,acompressor=threshold=-20dB:ratio=3,volume=1.4" X-tel.mp3`
+- Telefon kapanınca VS ile ayırıcı AYNI ANDA kaybolur ve kahvehanenin geniş açısına dönülür.
+- Telefon hep aynı yanlığa geri konur. Masadaki kişinin arka planı kahvehanenin kendi penceresidir
+  (otobüs, minare); Galata, deniz ya da başka bir mekân değil.
+- Kadraj dışından gelen replik altyazıda "(kadraj dışı)" etiketi ve italikle yazılır.
+- Altyazı: konuşanın adı renkli bir hap içinde (Serkan sarı, Derya pembe, Fikret yeşil; yeni karakterlere
+  yeni renk), altında kelime kelime vurgulanan metin; y 1440 civarı (Shorts arayüzünün üstünde).
+  Telefon bölmesinde altyazı konuşanın yarısında durur.
+- İlk 3 sn'de dizi başlığı ("SON BİR EL" / "Şenler Kıraathanesi") görünür, sonra kaybolur.
+
+## Yapım akışı (bir bölüm)
+
+1. **Senaryo ve plan listesi**: her plan için süre, kamera, kim ne diyor, taş durumu. Taş sayılarını
+   yukarıdaki kurala göre yaz.
+2. **Görseller**: her plan için istem yaz (`istemler/<no>-<ad>.txt`, başına `ortak-stil.txt`), sonra:
+   ```bash
+   python3 scripts/gorsel.py -o seriler/son-bir-el/uretim/<no>.png --oran 9:16 \
+     -r "<tepeden plan>" -r "<karakter Ön ve yan>" ... --prompt-dosya seriler/son-bir-el/istemler/<no>.txt
+   ```
+   - Referanslar istemde sırayla adlandırılır ("image 1 is ..."). Masa sahnelerinde 1. referans tepeden
+     plan, ardından seçilmiş geniş plan (`uretim/01-genis-secilen.png`) olsun; ışık ve masa ona uysun.
+   - İstemde "HEADCOUNT CHECK" ile kadrajdaki kişileri tek tek say; model bazen bir oyuncuyu siler.
+   - Aynı plandan iki varyantı paralel üret (`&` ... `wait`), iyisini seç. Kontrol et: herkes var mı,
+     kıyafetler çizimdeki gibi mi, telefon/cüzdan/tespih doğru yanlıkta mı, taş rakamları okunuyor mu,
+     tarz fotogerçekçiye kaymış mı (pilotta bir Cengiz yakın planı bu yüzden atıldı).
+   - Telefon bölmesi için 1:1 üret (`--oran 1:1`).
+   - Seçilenleri JPG'ye çevir: dikey 1440 genişlik, kare 1200, kalite 88 → `public/son-bir-el/<bölüm>/`.
+3. **Sesler**: satırları `seriler/son-bir-el/<bölüm>-satirlar.json`'a yaz, sonra
+   `python3 scripts/tts.py seriler/son-bir-el/<bölüm>-satirlar.json son-bir-el-<bölüm>`.
+   Kelime zamanları `zamanlama.json`'da; altyazıya kopyala.
+4. **Ses efektleri**: `public/sfx/` içinde `kahvehane-ambiyans.wav` (telefon bölmesinde kısılır),
+   `okey-tas.wav` (taş masaya), `telefon-titresim.wav`, `soft-whoosh.wav` (bölme, kamera yayı), `pop.mp3`.
+   Yenisi gerekiyorsa CLAUDE.md'deki kurallarla ekle.
+5. **Kurgu**: `src/sonbirel/` altında yeni bileşen; `Root.tsx`'te `SonBirEl` klasörüne ekle.
+   Kamera her planda `Plan` bileşeniyle: (fx, fy) noktası ekran ortasına, s ölçeğinde; ilerleyişi
+   `anahtar()` ile ver. Yapay zekâ çıktısı soğuk kalırsa `ISIT` filtresiyle ısıt.
+6. **Kontrol ve çıktı**: `npx eslint src/sonbirel && npx tsc --noEmit`; birkaç kareyi
+   `npx remotion still ... --browser-executable=/opt/pw-browsers/chromium-1243/real/chrome-linux64/chrome`
+   ile dene (bulut oturumunda Remotion kendi tarayıcısını indiremez); sonra
+   `npx remotion render <Id> out/<ad>-ham.mp4 ...` ve `scripts/master_audio.sh out/<ad>-ham.mp4 out/<ad>.mp4`.
+   Sonra `kanal-kalite-kontrol` ajanına ver.
+
+## Pilotta bilinen eksikler
+
+- Görseller hareketsiz; kamera hareketi ve ufak "konuşma nefesi" ile canlandırıldı, ağız hareketi yok.
+  Hareketli plan gerekirse bir görüntüden video modeli (bu ortamda Veo yok) ya da katmanlı (karakter/arka
+  plan ayrı) üretim gerekir.
+- Cengiz'in taşı ıstakasına alışı ayrı planda yok; 04 planında kamera kırmızı 7'den Cengiz'in uzanan
+  eline çıkarak anlatıyor, alış sesi kadraj dışında.
+- Ses efektleri earshot ile sentezlendi; daha gerçekçi taş/kahvehane kaydı için `real-sound` skill'i.

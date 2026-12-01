@@ -1,0 +1,120 @@
+[
+  {
+    "dosya": "voice/son-bir-el-pilot/01-derya.mp3",
+    "kim": "derya",
+    "metin": "Çıktın mı?",
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Çıktın",
+        "baslangic": 0.0,
+        "bitis": 0.638
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.638,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/02-serkan.mp3",
+    "kim": "serkan",
+    "metin": "Montum üstümde.",
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Montum",
+        "baslangic": 0.0,
+        "bitis": 0.627
+      },
+      {
+        "kelime": "üstümde.",
+        "baslangic": 0.627,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/03-derya.mp3",
+    "kim": "derya",
+    "metin": "Onu sormadım.",
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Onu",
+        "baslangic": 0.0,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "sormadım.",
+        "baslangic": 0.443,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/04-fikret.mp3",
+    "kim": "fikret",
+    "metin": "Salak, okeyi attı.",
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Salak,",
+        "baslangic": 0.0,
+        "bitis": 0.601
+      },
+      {
+        "kelime": "okeyi",
+        "baslangic": 0.601,
+        "bitis": 1.203
+      },
+      {
+        "kelime": "attı.",
+        "baslangic": 1.203,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/05-serkan.mp3",
+    "kim": "serkan",
+    "metin": "Kim attı?",
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Kim",
+        "baslangic": 0.0,
+        "bitis": 0.363
+      },
+      {
+        "kelime": "attı?",
+        "baslangic": 0.363,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/06-fikret.mp3",
+    "kim": "fikret",
+    "metin": "Sen attın oğlum.",
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.3
+      },
+      {
+        "kelime": "attın",
+        "baslangic": 0.3,
+        "bitis": 0.75
+      },
+      {
+        "kelime": "oğlum.",
+        "baslangic": 0.75,
+        "bitis": 1.2
+      }
+    ]
+  }
+]

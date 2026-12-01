@@ -11,6 +11,7 @@ import { Video02Sinek } from "./kisacasi/videolar/Video02Sinek";
 import { Video07DugunTakiDefteri } from "./kisacasi/videolar/Video07DugunTakiDefteri";
 import { Video05AnneninKaplari } from "./kisacasi/videolar/Video05AnneninKaplari";
 import { Video06KarincaDogdun } from "./kisacasi/videolar/Video06KarincaDogdun";
+import { SON_BIR_EL_PILOT_SURE, SonBirElPilot } from "./sonbirel/SonBirElPilot";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -86,6 +87,16 @@ export const RemotionRoot: React.FC = () => {
           id="Video06KarincaDogdun"
           component={Video06KarincaDogdun}
           durationInFrames={690}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+      <Folder name="SonBirEl">
+        <Composition
+          id="SonBirElPilot"
+          component={SonBirElPilot}
+          durationInFrames={SON_BIR_EL_PILOT_SURE}
           fps={30}
           width={1080}
           height={1920}

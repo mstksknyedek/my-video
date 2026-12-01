@@ -10,5 +10,19 @@
   "kazim": "tr-TR-Chirp3-HD-Puck",
   "hamdi-bey": "tr-TR-Chirp3-HD-Charon",
   "anlatici": "tr-TR-Chirp3-HD-Orus",
-  "anne": "tr-TR-Chirp3-HD-Leda"
+  "anne": "tr-TR-Chirp3-HD-Leda",
+  "serkan": {
+    "ses": "tr-TR-Chirp3-HD-Sadachbia",
+    "_not": "Son Bir El - Serkan (pilot, 01.12.2026)."
+  },
+  "derya": {
+    "ses": "tr-TR-Chirp3-HD-Despina",
+    "_not": "Son Bir El - Derya, Serkan'ın eşi."
+  },
+  "fikret": {
+    "ses": "tr-TR-Chirp3-HD-Algenib",
+    "perde": 0.9,
+    "tempo": 0.95,
+    "_not": "Son Bir El - Fikret, yaşlı seyirci; biraz kalın ve yavaş."
+  }
 }
