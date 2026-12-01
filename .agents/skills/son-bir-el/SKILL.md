@@ -76,6 +76,10 @@ görünüşü için referanstır ama masa düzenleri tepeden planla uyuşmaz (sa
 - Altyazı: konuşanın adı renkli bir hap içinde (Serkan sarı, Derya pembe, Fikret yeşil; yeni karakterlere
   yeni renk), altında kelime kelime vurgulanan metin; y 1440 civarı (Shorts arayüzünün üstünde).
   Telefon bölmesinde altyazı konuşanın yarısında durur.
+- Her bölüm bir karakterin kameraya dönüp seyirciye soru sormasıyla biter (yorum/etiket getirsin diye),
+  ör. "Sizin masanızda da bir Fikret var mı? Yorumlara yazın." Ekranda kısa bir soru yazısı ve 👇.
+- Hareket hissi için her plan 2-3 poz görseliyle anlatılır (her 1-2 sn'de yeni duruş), aralarında kısa
+  çapraz geçiş ya da kesme ve kamera kayması. Bir bölüm ~20 poz görseli ister.
 - İlk 3 sn'de dizi başlığı ("SON BİR EL" / "Şenler Kıraathanesi") görünür, sonra kaybolur.
 
 ## Yapım akışı (bir bölüm)
@@ -121,6 +125,20 @@ kullanılabilir. Kullanıcı şu an ücretli hesap açamıyor. Ücretsiz yol: he
 `seriler/son-bir-el/video-istemleri.md` içinde; kullanıcı ücretsiz kredili bir araçta (Kling web vb.)
 klipleri üretip sohbete yükler, klipler `public/son-bir-el/pilot/klipler/` içine konur ve `Plan` yerine
 `<OffthreadVideo>` ile kurguya girer.
+
+## Görselleri kullanıcı üretirse (ChatGPT, Seedream/Dreamina, Kling)
+
+Görsel üretim kredisi yokken kullanıcı pozları kendi ücretsiz hesabında üretir: bölüm dosyasındaki
+(ör. `bolum-01-gozcu-fikret.md`) poz istemlerini yapıştırır, referans olarak karakter çizimlerini ve
+`uretim/01-genis-secilen.png`'yi yükler, çıkan görselleri `b1-01.png` gibi adlarla sohbete yükler.
+Gelen her görseli kontrol et (karakter, kıyafet, masa düzeni, taş rakamları), sonra `public/son-bir-el/<bölüm>/`.
+
+## Seslendirme: Gemini-TTS
+
+Chirp 3 HD tek tek replikte yapay duyuluyor (kullanıcı beğenmedi). Tercih: Cloud Text-to-Speech üzerinden
+Gemini-TTS (`modelName: gemini-2.5-pro-tts`), bütün sahne tek istekte `multiSpeakerMarkup` ile ve Türkçe
+üslup tarifiyle (`input.prompt`). Google Cloud projesinde Vertex AI API açık olmalı; kapalıyken
+`aiplatform.endpoints.predict denied` (403) döner.
 
 ## Pilotta bilinen eksikler
 
