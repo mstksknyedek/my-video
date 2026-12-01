@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Karakter sesleri: Google Cloud Text-to-Speech, Chirp 3 HD (tr-TR). Kanal sahibi seçti, 26.11.2026. Anlatıcı Genel Müdür seçimi, değiştirilebilir. 01.12.2026: sohbet-* karakterleri Gemini TTS'e geçti; konuşma hızı ve hitap şekli kanal sahibinin referans videosuna göre, ses tonu her karakterin yaşına ve rolüne göre (baba ile oğul farklı). y01 sesleri eski Chirp kaydıyla duruyor. Yönergede şive/aksan yok: kanal sahibi 'İstanbul Türkçesi' ve 'hızlı' yönergesiyle bazı kelimeleri anlayamadı; net standart telaffuz istendi.",
+  "_aciklama": "Karakter sesleri: Google Cloud Text-to-Speech, Chirp 3 HD (tr-TR). Kanal sahibi seçti, 26.11.2026. Anlatıcı Genel Müdür seçimi, değiştirilebilir. 01.12.2026: sohbet-* karakterleri Gemini TTS ile, iki kişilik sohbet tek istekte diyalog olarak seslendirilir. Kanal sahibi: hız ve hitap referans videodaki gibi; ses tonu karakterin yaşına göre; şive yok, net telaffuz; laubali/abartılı oyunculuk yok, içten ve sıcak.",
   "nermin-teyze": {
     "ses": "tr-TR-Chirp3-HD-Vindemiatrix",
     "perde": 0.817,
@@ -14,49 +14,41 @@
   "sohbet-kadin": {
     "motor": "gemini",
     "ses": "Kore",
-    "tarif": "as a native Turkish voice actor with clear, standard Turkish pronunciation and no accent, every word easy to understand, at a brisk natural pace and casual tone, like a teasing 28-year-old Turkish woman",
-    "tempo": 1.12
+    "kisi": "a 28-year-old woman"
   },
   "sohbet-erkek": {
     "motor": "gemini",
     "ses": "Achird",
-    "tarif": "as a native Turkish voice actor with clear, standard Turkish pronunciation and no accent, every word easy to understand, at a brisk natural pace and casual tone, like a slightly tired but witty 30-year-old Turkish man",
-    "tempo": 1.12
+    "kisi": "a 30-year-old man"
   },
   "sohbet-genc": {
     "motor": "gemini",
     "ses": "Puck",
-    "tarif": "as a native Turkish voice actor with clear, standard Turkish pronunciation and no accent, every word easy to understand, at a brisk natural pace and casual tone, like a cheeky 20-year-old Turkish guy",
-    "tempo": 1.12
+    "kisi": "a polite 20-year-old young man"
   },
   "sohbet-eniste": {
     "motor": "gemini",
     "ses": "Algenib",
-    "tarif": "as a native Turkish voice actor with clear, standard Turkish pronunciation and no accent, every word easy to understand, at a brisk natural pace and casual tone, like a sly, dry-humoured 48-year-old Turkish uncle with a deeper voice",
-    "tempo": 1.12
+    "kisi": "a calm 48-year-old uncle with a deeper, warm voice"
   },
   "sohbet-genc-kiz": {
     "motor": "gemini",
     "ses": "Aoede",
-    "tarif": "as a native Turkish voice actor with clear, standard Turkish pronunciation and no accent, every word easy to understand, at a brisk natural pace and casual tone, like a quick-witted 18-year-old Turkish girl",
-    "tempo": 1.12
+    "kisi": "an 18-year-old girl"
   },
   "sohbet-baba": {
     "motor": "gemini",
     "ses": "Charon",
-    "tarif": "as a native Turkish voice actor with clear, standard Turkish pronunciation and no accent, every word easy to understand, at a brisk natural pace and casual tone, like a gruff but loving 55-year-old Turkish father with a deep voice",
-    "tempo": 1.12
+    "kisi": "a 55-year-old father with a deep, warm voice"
   },
   "sohbet-hoca": {
     "motor": "gemini",
     "ses": "Achernar",
-    "tarif": "as a native Turkish voice actor with clear, standard Turkish pronunciation and no accent, every word easy to understand, at a brisk natural pace and casual tone, like a patient but sharp 40-year-old Turkish female teacher",
-    "tempo": 1.12
+    "kisi": "a 40-year-old female teacher"
   },
   "sohbet-anne": {
     "motor": "gemini",
     "ses": "Gacrux",
-    "tarif": "as a native Turkish voice actor with clear, standard Turkish pronunciation and no accent, every word easy to understand, at a brisk natural pace and casual tone, like a bossy, warm 50-year-old Turkish mother",
-    "tempo": 1.12
+    "kisi": "a 50-year-old mother with a warm voice"
   }
 }

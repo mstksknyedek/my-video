@@ -4,32 +4,32 @@
     "kim": "sohbet-genc",
     "metin": "Enişteciğim, nasılsın? Çok özledim seni.",
     "ton": "fazla tatlı, yalandan sevimli",
-    "sure": 3.84,
+    "sure": 2.448,
     "kelimeler": [
       {
         "kelime": "Enişteciğim,",
         "baslangic": 0.0,
-        "bitis": 1.213
+        "bitis": 0.773
       },
       {
         "kelime": "nasılsın?",
-        "baslangic": 1.213,
-        "bitis": 2.122
+        "baslangic": 0.773,
+        "bitis": 1.353
       },
       {
         "kelime": "Çok",
-        "baslangic": 2.122,
-        "bitis": 2.526
+        "baslangic": 1.353,
+        "bitis": 1.611
       },
       {
         "kelime": "özledim",
-        "baslangic": 2.526,
-        "bitis": 3.335
+        "baslangic": 1.611,
+        "bitis": 2.126
       },
       {
         "kelime": "seni.",
-        "baslangic": 3.335,
-        "bitis": 3.84
+        "baslangic": 2.126,
+        "bitis": 2.448
       }
     ]
   },
@@ -57,42 +57,42 @@
     "kim": "sohbet-genc",
     "metin": "Hiçbir şey ya, öyle hal hatır soruyorum.",
     "ton": "masum numarası yapan, hafif telaşlı",
-    "sure": 2.04,
+    "sure": 2.208,
     "kelimeler": [
       {
         "kelime": "Hiçbir",
         "baslangic": 0.0,
-        "bitis": 0.366
+        "bitis": 0.396
       },
       {
         "kelime": "şey",
-        "baslangic": 0.366,
-        "bitis": 0.575
+        "baslangic": 0.396,
+        "bitis": 0.623
       },
       {
         "kelime": "ya,",
-        "baslangic": 0.575,
-        "bitis": 0.732
+        "baslangic": 0.623,
+        "bitis": 0.793
       },
       {
         "kelime": "öyle",
-        "baslangic": 0.732,
-        "bitis": 0.994
+        "baslangic": 0.793,
+        "bitis": 1.076
       },
       {
         "kelime": "hal",
-        "baslangic": 0.994,
-        "bitis": 1.203
+        "baslangic": 1.076,
+        "bitis": 1.302
       },
       {
         "kelime": "hatır",
-        "baslangic": 1.203,
-        "bitis": 1.517
+        "baslangic": 1.302,
+        "bitis": 1.642
       },
       {
         "kelime": "soruyorum.",
-        "baslangic": 1.517,
-        "bitis": 2.04
+        "baslangic": 1.642,
+        "bitis": 2.208
       }
     ]
   },
@@ -101,42 +101,42 @@
     "kim": "sohbet-eniste",
     "metin": "Üç yıldır hal hatır sormadın. Ne istiyorsun?",
     "ton": "alaycı, kaşını kaldırarak",
-    "sure": 3.816,
+    "sure": 2.544,
     "kelimeler": [
       {
         "kelime": "Üç",
         "baslangic": 0.0,
-        "bitis": 0.266
+        "bitis": 0.177
       },
       {
         "kelime": "yıldır",
-        "baslangic": 0.266,
-        "bitis": 0.887
+        "baslangic": 0.177,
+        "bitis": 0.592
       },
       {
         "kelime": "hal",
-        "baslangic": 0.887,
-        "bitis": 1.242
+        "baslangic": 0.592,
+        "bitis": 0.828
       },
       {
         "kelime": "hatır",
-        "baslangic": 1.242,
-        "bitis": 1.775
+        "baslangic": 0.828,
+        "bitis": 1.183
       },
       {
         "kelime": "sormadın.",
-        "baslangic": 1.775,
-        "bitis": 2.574
+        "baslangic": 1.183,
+        "bitis": 1.716
       },
       {
         "kelime": "Ne",
-        "baslangic": 2.574,
-        "bitis": 2.84
+        "baslangic": 1.716,
+        "bitis": 1.893
       },
       {
         "kelime": "istiyorsun?",
-        "baslangic": 2.84,
-        "bitis": 3.816
+        "baslangic": 1.893,
+        "bitis": 2.544
       }
     ]
   },
@@ -145,27 +145,27 @@
     "kim": "sohbet-genc",
     "metin": "Cumartesi arabanı alabilir miyim?",
     "ton": "çekingen, çabuk çabuk söyleyen",
-    "sure": 1.56,
+    "sure": 2.112,
     "kelimeler": [
       {
         "kelime": "Cumartesi",
         "baslangic": 0.0,
-        "bitis": 0.473
+        "bitis": 0.64
       },
       {
         "kelime": "arabanı",
-        "baslangic": 0.473,
-        "bitis": 0.851
+        "baslangic": 0.64,
+        "bitis": 1.152
       },
       {
         "kelime": "alabilir",
-        "baslangic": 0.851,
-        "bitis": 1.276
+        "baslangic": 1.152,
+        "bitis": 1.728
       },
       {
         "kelime": "miyim?",
-        "baslangic": 1.276,
-        "bitis": 1.56
+        "baslangic": 1.728,
+        "bitis": 2.112
       }
     ]
   },
@@ -174,22 +174,22 @@
     "kim": "sohbet-eniste",
     "metin": "Olur. Bir şartla.",
     "ton": "sakin ve kurnaz, bir şey saklıyormuş gibi",
-    "sure": 1.512,
+    "sure": 1.344,
     "kelimeler": [
       {
         "kelime": "Olur.",
         "baslangic": 0.0,
-        "bitis": 0.473
+        "bitis": 0.42
       },
       {
         "kelime": "Bir",
-        "baslangic": 0.473,
-        "bitis": 0.851
+        "baslangic": 0.42,
+        "bitis": 0.756
       },
       {
         "kelime": "şartla.",
-        "baslangic": 0.851,
-        "bitis": 1.512
+        "baslangic": 0.756,
+        "bitis": 1.344
       }
     ]
   },
@@ -198,22 +198,22 @@
     "kim": "sohbet-genc",
     "metin": "Tabii, ne şartı?",
     "ton": "merak ve tedirginlik karışık",
-    "sure": 1.968,
+    "sure": 1.344,
     "kelimeler": [
       {
         "kelime": "Tabii,",
         "baslangic": 0.0,
-        "bitis": 0.787
+        "bitis": 0.538
       },
       {
         "kelime": "ne",
-        "baslangic": 0.787,
-        "bitis": 1.181
+        "baslangic": 0.538,
+        "bitis": 0.806
       },
       {
         "kelime": "şartı?",
-        "baslangic": 1.181,
-        "bitis": 1.968
+        "baslangic": 0.806,
+        "bitis": 1.344
       }
     ]
   },
@@ -222,22 +222,22 @@
     "kim": "sohbet-eniste",
     "metin": "Ben de geliyorum.",
     "ton": "gayet doğal, hiçbir şey olmamış gibi",
-    "sure": 0.624,
+    "sure": 0.816,
     "kelimeler": [
       {
         "kelime": "Ben",
         "baslangic": 0.0,
-        "bitis": 0.147
+        "bitis": 0.192
       },
       {
         "kelime": "de",
-        "baslangic": 0.147,
-        "bitis": 0.257
+        "baslangic": 0.192,
+        "bitis": 0.336
       },
       {
         "kelime": "geliyorum.",
-        "baslangic": 0.257,
-        "bitis": 0.624
+        "baslangic": 0.336,
+        "bitis": 0.816
       }
     ]
   },
@@ -246,27 +246,27 @@
     "kim": "sohbet-genc",
     "metin": "Enişte, kız arkadaşımla buluşacağım.",
     "ton": "yalvaran, sesi inceleşen",
-    "sure": 2.64,
+    "sure": 2.304,
     "kelimeler": [
       {
         "kelime": "Enişte,",
         "baslangic": 0.0,
-        "bitis": 0.528
+        "bitis": 0.461
       },
       {
         "kelime": "kız",
-        "baslangic": 0.528,
-        "bitis": 0.83
+        "baslangic": 0.461,
+        "bitis": 0.724
       },
       {
         "kelime": "arkadaşımla",
-        "baslangic": 0.83,
-        "bitis": 1.735
+        "baslangic": 0.724,
+        "bitis": 1.514
       },
       {
         "kelime": "buluşacağım.",
-        "baslangic": 1.735,
-        "bitis": 2.64
+        "baslangic": 1.514,
+        "bitis": 2.304
       }
     ]
   },
@@ -275,37 +275,37 @@
     "kim": "sohbet-eniste",
     "metin": "Tamam, ben arkada otururum. Sesim çıkmaz.",
     "ton": "fazla anlayışlı numarası, alaycı",
-    "sure": 4.752,
+    "sure": 2.592,
     "kelimeler": [
       {
         "kelime": "Tamam,",
         "baslangic": 0.0,
-        "bitis": 0.731
+        "bitis": 0.399
       },
       {
         "kelime": "ben",
-        "baslangic": 0.731,
-        "bitis": 1.218
+        "baslangic": 0.399,
+        "bitis": 0.665
       },
       {
         "kelime": "arkada",
-        "baslangic": 1.218,
-        "bitis": 2.071
+        "baslangic": 0.665,
+        "bitis": 1.13
       },
       {
         "kelime": "otururum.",
-        "baslangic": 2.071,
-        "bitis": 3.168
+        "baslangic": 1.13,
+        "bitis": 1.728
       },
       {
         "kelime": "Sesim",
-        "baslangic": 3.168,
-        "bitis": 3.899
+        "baslangic": 1.728,
+        "bitis": 2.127
       },
       {
         "kelime": "çıkmaz.",
-        "baslangic": 3.899,
-        "bitis": 4.752
+        "baslangic": 2.127,
+        "bitis": 2.592
       }
     ]
   },
@@ -314,17 +314,17 @@
     "kim": "sohbet-genc",
     "metin": "Olmaz enişte!",
     "ton": "panik içinde, yüksek sesle",
-    "sure": 0.984,
+    "sure": 1.392,
     "kelimeler": [
       {
         "kelime": "Olmaz",
         "baslangic": 0.0,
-        "bitis": 0.454
+        "bitis": 0.642
       },
       {
         "kelime": "enişte!",
-        "baslangic": 0.454,
-        "bitis": 0.984
+        "baslangic": 0.642,
+        "bitis": 1.392
       }
     ]
   },
@@ -333,32 +333,32 @@
     "kim": "sohbet-eniste",
     "metin": "O zaman araba da olmaz.",
     "ton": "umursamaz, omuz silkerek",
-    "sure": 1.992,
+    "sure": 1.488,
     "kelimeler": [
       {
         "kelime": "O",
         "baslangic": 0.0,
-        "bitis": 0.173
+        "bitis": 0.129
       },
       {
         "kelime": "zaman",
-        "baslangic": 0.173,
-        "bitis": 0.693
+        "baslangic": 0.129,
+        "bitis": 0.518
       },
       {
         "kelime": "araba",
-        "baslangic": 0.693,
-        "bitis": 1.213
+        "baslangic": 0.518,
+        "bitis": 0.906
       },
       {
         "kelime": "da",
-        "baslangic": 1.213,
-        "bitis": 1.472
+        "baslangic": 0.906,
+        "bitis": 1.1
       },
       {
         "kelime": "olmaz.",
-        "baslangic": 1.472,
-        "bitis": 1.992
+        "baslangic": 1.1,
+        "bitis": 1.488
       }
     ]
   },
@@ -367,32 +367,32 @@
     "kim": "sohbet-genc",
     "metin": "Peki... Ama sadece arka koltuk.",
     "ton": "pes etmiş, iç çekerek",
-    "sure": 2.808,
+    "sure": 2.616,
     "kelimeler": [
       {
         "kelime": "Peki...",
         "baslangic": 0.0,
-        "bitis": 0.501
+        "bitis": 0.467
       },
       {
         "kelime": "Ama",
-        "baslangic": 0.501,
-        "bitis": 0.903
+        "baslangic": 0.467,
+        "bitis": 0.841
       },
       {
         "kelime": "sadece",
-        "baslangic": 0.903,
-        "bitis": 1.605
+        "baslangic": 0.841,
+        "bitis": 1.495
       },
       {
         "kelime": "arka",
-        "baslangic": 1.605,
-        "bitis": 2.106
+        "baslangic": 1.495,
+        "bitis": 1.962
       },
       {
         "kelime": "koltuk.",
-        "baslangic": 2.106,
-        "bitis": 2.808
+        "baslangic": 1.962,
+        "bitis": 2.616
       }
     ]
   },
@@ -401,32 +401,32 @@
     "kim": "sohbet-eniste",
     "metin": "Teyzen de geliyor. Börek yaptı.",
     "ton": "son darbeyi vuran, zevkle ve neşeli",
-    "sure": 3.192,
+    "sure": 1.968,
     "kelimeler": [
       {
         "kelime": "Teyzen",
         "baslangic": 0.0,
-        "bitis": 0.745
+        "bitis": 0.459
       },
       {
         "kelime": "de",
-        "baslangic": 0.745,
-        "bitis": 1.064
+        "baslangic": 0.459,
+        "bitis": 0.656
       },
       {
         "kelime": "geliyor.",
-        "baslangic": 1.064,
-        "bitis": 1.915
+        "baslangic": 0.656,
+        "bitis": 1.181
       },
       {
         "kelime": "Börek",
-        "baslangic": 1.915,
-        "bitis": 2.554
+        "baslangic": 1.181,
+        "bitis": 1.574
       },
       {
         "kelime": "yaptı.",
-        "baslangic": 2.554,
-        "bitis": 3.192
+        "baslangic": 1.574,
+        "bitis": 1.968
       }
     ]
   }

@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Generate a video's voiceover with Google Cloud Text-to-Speech (Chirp 3 HD, Turkish).
 
-A character with "motor": "gemini" in voice/sesler.json is voiced by Gemini TTS instead,
-directed by its "tarif" (short English style note, e.g. "quickly and casually, like a sly
-45-year-old Turkish uncle") plus an optional per-line "ton" (English); key on generativelanguage.googleapis.com.
+A character with "motor": "gemini" in voice/sesler.json is voiced by Gemini TTS instead, described by
+its "kisi" ("a polite 20-year-old young man"); key on generativelanguage.googleapis.com. A chat between
+two Gemini characters is voiced in ONE multi-speaker request (they react to each other) and cut into
+lines at the pauses; other stories go line by line. Per-line "ton" notes are not used (too theatrical).
 
 Input: a JSON list of lines, each {"kim": "<character>", "metin": "<text>"}; characters are
 mapped to voices in voice/sesler.json (a voice name, or {ses, perde, tempo}). Output, in public/voice/<video>/:
@@ -22,6 +23,7 @@ header to requests for texttospeech.googleapis.com.
 """
 import base64
 import json
+import re
 import subprocess
 import os
 import sys
@@ -39,49 +41,109 @@ GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generat
 GEMINI_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.1-flash-tts-preview")
 
 
-def synth_gemini(text, voice, tarif, ton, out_wav):
-    """Gemini TTS: a character directed by a style note. Retries when the model reads the note aloud
-    (the output is then far longer than the line needs)."""
+# How every Gemini voice is directed. The owner found "cheeky", "sly" and per-line acting notes too
+# flippant (laubali) and an "Istanbul Turkish" note gave an accent: keep it plain, sincere, clear.
+TARZ = ("Sound sincere, warm and natural, like real people talking on the phone: understated, not exaggerated, "
+        "not over-acted, not cheeky or theatrical. The humour comes from the words, so deliver them plainly. "
+        "Clear standard Turkish pronunciation as native Turkish speakers, no accent, normal brisk pace")
+
+
+def gemini_audio(body, out_wav):
+    """POST a Gemini TTS request and write the answer as a WAV. Waits on the per-minute quota."""
+    req = urllib.request.Request(GEMINI_URL.format(GEMINI_MODEL), data=json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json"})
+    for wait in (0, 20, 40, 60, 90):  # per-minute quota or an empty answer: wait and retry
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                data = json.load(r)["candidates"][0]["content"]["parts"][0]["inlineData"]
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                raise
+            if "per_day" in e.read().decode(errors="replace"):
+                sys.exit(f"{GEMINI_MODEL}: daily quota used up. Try again tomorrow or run with another model, "
+                         "e.g. GEMINI_TTS_MODEL=gemini-2.5-flash-preview-tts")
+            print("  quota hit, waiting...")
+        except KeyError:  # an empty answer now and then (no audio part); just ask again
+            print("  empty answer, retrying...")
+    else:
+        sys.exit("Gemini TTS quota kept refusing")
+    raw = base64.b64decode(data["data"])
+    args = [] if raw.startswith(b"RIFF") else ["-f", "s16le", "-ar", "24000", "-ac", "1"]  # raw PCM, 24 kHz mono
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *args, "-i", "pipe:", str(out_wav)], input=raw, check=True)
+
+
+def konusmaci(kim):
+    """Speaker label for a multi-speaker prompt: sohbet-genc-kiz -> GencKiz."""
+    return "".join(w.capitalize() for w in kim.removeprefix("sohbet-").split("-"))
+
+
+def synth_dialog(lines, voices, out_wav):
+    """The whole two-person chat in ONE request, so the voices answer each other instead of each line
+    being read in a vacuum (and a video costs one request of the daily quota, not one per line)."""
+    kimler = list(dict.fromkeys(l["kim"] for l in lines))
+    kisiler = " ".join(f"{konusmaci(k)} is {voices[k]['kisi']}." for k in kimler)
+    prompt = (f"Read this everyday Turkish conversation aloud as two ordinary native Turkish speakers. {kisiler} "
+              f"{TARZ}, short gaps between turns.\n\n" +
+              "\n".join(f"{konusmaci(l['kim'])}: {l['metin']}" for l in lines))
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"multiSpeakerVoiceConfig": {
+                "speakerVoiceConfigs": [{"speaker": konusmaci(k), "voiceConfig": {
+                    "prebuiltVoiceConfig": {"voiceName": voices[k]["ses"]}}} for k in kimler]}}}}
+    gemini_audio(body, out_wav)
+
+
+def split_dialog(wav, texts):
+    """Cut a dialogue recording into one piece per line: of all the pauses, pick len(texts)-1 so that
+    every piece is as long as its text predicts, preferring longer pauses. Returns (start, end) pairs."""
+    total = duration(wav)
+    err = subprocess.run(["ffmpeg", "-i", str(wav), "-af", "silencedetect=n=-40dB:d=0.1", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    g = [(a, b) for a, b in zip(map(float, re.findall(r"silence_start: ([0-9.]+)", err)),
+                                map(float, re.findall(r"silence_end: ([0-9.]+)", err))) if a > 0.05 and b < total - 0.05]
+    n, m = len(texts), len(g)
+    if m < n - 1:
+        sys.exit(f"dialogue has {m} pauses for {n} lines; cannot split it")
+    w = [len(t) + 4 for t in texts]
+    speech = total - sum(b - a for a, b in g)
+    exp = [speech * x / sum(w) for x in w]
+    mid = [(a + b) / 2 for a, b in g]
+    seg = lambda p0, p1, i: (p1 - p0 - exp[i]) ** 2 / max(exp[i], 0.5)
+    inf = float("inf")
+    dp = [[inf] * m for _ in range(n)]
+    back = [[0] * m for _ in range(n)]
+    for j in range(m):
+        dp[1][j] = seg(0, mid[j], 0) - 0.5 * (g[j][1] - g[j][0])
+    for k in range(2, n):
+        for j in range(m):
+            for q in range(j):
+                c = dp[k - 1][q] + seg(mid[q], mid[j], k - 1) - 0.5 * (g[j][1] - g[j][0])
+                if c < dp[k][j]:
+                    dp[k][j], back[k][j] = c, q
+    j = min(range(m), key=lambda j: dp[n - 1][j] + seg(mid[j], total, n - 1)) if n > 1 else None
+    chosen = []
+    for k in range(n - 1, 0, -1):
+        chosen.append(g[j])
+        j = back[k][j]
+    chosen.reverse()
+    starts = [0.0] + [b for a, b in chosen]
+    ends = [a for a, b in chosen] + [total]
+    return list(zip(starts, ends))
+
+
+def synth_gemini(text, voice, kisi, out_wav):
+    """One line on its own (stories with more than two speakers). Retries when the model reads the
+    direction aloud (the output is then far longer than the line needs)."""
     # Keep the direction short and in English: long or Turkish directions get read aloud.
-    prompt = f"Say {tarif}" + (f", {ton}" if ton else "") + f": {text}"
+    prompt = f"Say this as {kisi}. {TARZ}: {text}"
     body = {"contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
-    limit = len(text) / 8 + 1.5
     for _ in range(4):
-        req = urllib.request.Request(GEMINI_URL.format(GEMINI_MODEL), data=json.dumps(body).encode(),
-                                     headers={"Content-Type": "application/json"})
-        for wait in (0, 20, 40, 60, 90):  # per-minute quota or an empty answer: wait and retry
-            time.sleep(wait)
-            try:
-                with urllib.request.urlopen(req, timeout=120) as r:
-                    data = json.load(r)["candidates"][0]["content"]["parts"][0]["inlineData"]
-                break
-            except urllib.error.HTTPError as e:
-                if e.code != 429:
-                    raise
-                if "per_day" in e.read().decode(errors="replace"):
-                    sys.exit(f"{GEMINI_MODEL}: daily quota used up. Try again tomorrow or run with another model, "
-                             "e.g. GEMINI_TTS_MODEL=gemini-2.5-flash-preview-tts")
-                print("  quota hit, waiting...")
-            except KeyError:  # an empty answer now and then (no audio part); just ask again
-                print("  empty answer, retrying...")
-        else:
-            sys.exit("Gemini TTS quota kept refusing")
-        raw = base64.b64decode(data["data"])
-        if not raw.startswith(b"RIFF"):  # raw 16-bit PCM, 24 kHz mono
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1",
-                            "-i", "pipe:", str(out_wav)], input=raw, check=True)
-        else:
-            out_wav.write_bytes(raw)
-        trimmed = out_wav.with_suffix(".t.wav")
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out_wav), "-af",
-                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse", str(trimmed)], check=True)
-        if duration(trimmed) <= limit:
-            trimmed.replace(out_wav)
+        gemini_audio(body, out_wav)
+        if duration(out_wav) <= len(text) / 8 + 2.5:
             return
-        trimmed.unlink()
         print(f"  too long ({duration(out_wav):.1f}s), retrying: {text}")
     sys.exit(f"Gemini kept reading the direction aloud for: {text}")
 
@@ -123,16 +185,28 @@ def main():
     out_dir = ROOT / "public" / "voice" / sys.argv[2]
     out_dir.mkdir(parents=True, exist_ok=True)
     result, chars = [], 0
+    for line in lines:
+        if line["kim"] not in voices:
+            sys.exit(f"no voice for '{line['kim']}' in voice/sesler.json")
+    cfgs = [voices[l["kim"]] if isinstance(voices[l["kim"]], dict) else {"ses": voices[l["kim"]]} for l in lines]
+    parcalar = None
+    if all(c.get("motor") == "gemini" for c in cfgs) and len({l["kim"] for l in lines}) == 2:
+        dialog = out_dir / "diyalog.wav"
+        synth_dialog(lines, voices, dialog)
+        parcalar = split_dialog(dialog, [l["metin"] for l in lines])
     for i, line in enumerate(lines, 1):
         kim, metin = line["kim"], line["metin"]
-        if kim not in voices:
-            sys.exit(f"no voice for '{kim}' in voice/sesler.json")
-        cfg = voices[kim] if isinstance(voices[kim], dict) else {"ses": voices[kim]}
+        cfg = cfgs[i - 1]
         f = out_dir / f"{i:02d}-{kim}.mp3"
         raw = out_dir / f"{i:02d}-{kim}.raw.mp3"
-        if cfg.get("motor") == "gemini":
+        if parcalar:
             raw = raw.with_suffix(".wav")
-            synth_gemini(metin, cfg["ses"], cfg.get("tarif", ""), line.get("ton"), raw)
+            a, b = parcalar[i - 1]
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(dialog), "-ss", f"{max(0, a - 0.03):.3f}",
+                            "-to", f"{b + 0.05:.3f}", str(raw)], check=True)
+        elif cfg.get("motor") == "gemini":
+            raw = raw.with_suffix(".wav")
+            synth_gemini(metin, cfg["ses"], cfg["kisi"], raw)
         else:
             raw.write_bytes(synth(metin, cfg["ses"], line.get("hiz", cfg.get("hiz", 1.0))))
         # Chirp 3 HD files start with 0.1-0.7 s of silence; cut it (keep 50 ms) so word times line up.
@@ -152,6 +226,8 @@ def main():
         result.append({"dosya": f"voice/{sys.argv[2]}/{f.name}", "kim": kim, "metin": metin, "ton": line.get("ton"),
                        "sure": round(d, 3), "kelimeler": word_times(metin, d)})
         print(f"{f.name}: {d:.2f}s  {metin}")
+    if parcalar:
+        dialog.unlink()
     (out_dir / "zamanlama.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"{len(result)} lines, {chars} characters, total speech {sum(r['sure'] for r in result):.1f}s")
 
