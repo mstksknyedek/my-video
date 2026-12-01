@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Anneciğim, oğlunuzun sevdiği kurabiyenin tarifini verir misiniz?"
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Tabii kızım. Un, şeker, tereyağı."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ölçüleri?"
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "İki su bardağı un, bir bardak şeker."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Tereyağı ne kadar?"
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Bir paket."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Teşekkürler, hemen yapıyorum."
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Ama aynı olmaz."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Neden?"
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Bir sır malzeme var."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Nedir?"
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Söylersem sır olmaz."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "O zaman kurabiyeyi siz yapın, ben sırrı yerim."
+  }
+]
