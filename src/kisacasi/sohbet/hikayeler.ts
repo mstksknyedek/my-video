@@ -9,6 +9,7 @@ export const Y01BirTaneEkmek: Hikaye = {
   kisiFoto: "brand/avatar-evli-cift.png",
   ben: "sohbet-erkek",
   sesKlasoru: "y01-bir-tane-ekmek",
+  soru: "Siz de markete bir şey için gidip sepeti doldurur musunuz?",
   saat: "14:38",
   satirlar: [
     { kim: "sohbet-erkek", metin: "Marketten bir şey ister misin?" },
@@ -33,6 +34,7 @@ export const Y02EnistedenAraba: Hikaye = {
   kisiFoto: "brand/avatar/eniste.png",
   ben: "sohbet-genc",
   sesKlasoru: "y02-enisteden-araba",
+  soru: "Sizin de böyle bir enişteniz var mı?",
   saat: "21:12",
   satirlar: [
     { kim: "sohbet-genc", metin: "Enişteciğim, nasılsın? Çok özledim seni.", ton: "fazla tatlı, yalandan sevimli" },
@@ -66,6 +68,7 @@ export const Y03YuzukNerede: Hikaye = {
   kisiFoto: "brand/avatar-evli-cift.png",
   ben: "sohbet-erkek",
   sesKlasoru: "y03-yuzuk-nerede",
+  soru: "Yüzüğünüzü en son nerede kaybettiniz?",
   saat: "19:04",
   satirlar: [
     { kim: "sohbet-kadin", metin: "Fotoğrafta yüzüğün yok. Neden?" },
@@ -88,6 +91,7 @@ export const Y04EDevletSoyAgaci: Hikaye = {
   kisiFoto: "brand/avatar/anne.png",
   ben: "sohbet-genc-kiz",
   sesKlasoru: "y04-edevlet-soy-agaci",
+  soru: "Sizin anneniz de e-Devlet dedektifi mi?",
   saat: "16:20",
   satirlar: [
     { kim: "sohbet-anne", metin: "Kızım, o çocuğun soyadı neydi?" },
@@ -112,6 +116,7 @@ export const Y05SiveDegisen: Hikaye = {
   kisiFoto: "brand/avatar/anne.png",
   ben: "sohbet-genc",
   sesKlasoru: "y05-sive-degisen-anne",
+  soru: "Annenizin şivesi en çok ne zaman değişiyor?",
   saat: "20:47",
   satirlar: [
     { kim: "sohbet-anne", metin: "Oğlum, neredesin?" },
@@ -134,6 +139,7 @@ export const Y06BattaniyeSavasi: Hikaye = {
   kisiFoto: "brand/avatar-evli-cift.png",
   ben: "sohbet-erkek",
   sesKlasoru: "y06-battaniye-savasi",
+  soru: "Evinizde battaniye kimde kalıyor?",
   saat: "03:12",
   satirlar: [
     { kim: "sohbet-erkek", metin: "Aşkım, uyandın mı?" },
@@ -157,6 +163,7 @@ export const Y07YapayZekaOdev: Hikaye = {
   kisiFoto: "brand/avatar/ogretmen.png",
   ben: "sohbet-genc",
   sesKlasoru: "y07-yapay-zeka-odev",
+  soru: "Ödevinizi en son kim yaptı? Dürüst olun!",
   saat: "17:35",
   satirlar: [
     { kim: "sohbet-hoca", metin: "Ödevini okudum Emre." },
@@ -180,6 +187,7 @@ export const Y08BankaSifresi: Hikaye = {
   kisiFoto: "brand/avatar/baba.png",
   ben: "sohbet-genc",
   sesKlasoru: "y08-banka-sifresi",
+  soru: "Babanızın şifresini siz de biliyor musunuz?",
   saat: "11:02",
   satirlar: [
     { kim: "sohbet-baba", metin: "Oğlum, bankanın şifresi ne olsun?" },
@@ -203,6 +211,7 @@ export const Y09AzaltarakBirakmak: Hikaye = {
   kisiFoto: "brand/avatar-evli-cift.png",
   ben: "sohbet-erkek",
   sesKlasoru: "y09-azaltarak-birakmak",
+  soru: "Azaltarak bırakmak gerçekten işe yarar mı?",
   saat: "22:15",
   satirlar: [
     { kim: "sohbet-kadin", metin: "Sigarayı bıraktın mı?" },
@@ -226,6 +235,7 @@ export const Y10KombiServisi: Hikaye = {
   kisiFoto: "brand/avatar-evli-cift.png",
   ben: "sohbet-kadin",
   sesKlasoru: "y10-kombi-servisi",
+  soru: "Sizce Kombi Servisi kimdi?",
   saat: "23:08",
   satirlar: [
     { kim: "sohbet-kadin", metin: "Telefonunda Kombi Servisi diye biri var." },
@@ -248,6 +258,7 @@ export const Y11KapidakiBaba: Hikaye = {
   kisiFoto: "brand/avatar/baba.png",
   ben: "sohbet-genc-kiz",
   sesKlasoru: "y11-kapidaki-baba",
+  soru: "Sizin babanız da kapının önünde bekler mi?",
   saat: "15:40",
   satirlar: [
     { kim: "sohbet-genc-kiz", metin: "Baba, arkadaşlarım geldi. Odama girme lütfen." },
@@ -271,6 +282,7 @@ export const Y12PerdeRengi: Hikaye = {
   kisiFoto: "brand/avatar-evli-cift.png",
   ben: "sohbet-erkek",
   sesKlasoru: "y12-perde-rengi",
+  soru: "Siz olsanız hangi rengi seçerdiniz?",
   saat: "13:26",
   satirlar: [
     { kim: "sohbet-kadin", metin: "Perde için iki renk attım. Hangisi?" },

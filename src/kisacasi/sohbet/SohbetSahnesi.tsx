@@ -57,6 +57,8 @@ export type Hikaye = {
   readonly satirlar: readonly SohbetSatiri[];
   /** Background sound of the place (market, kitchen...), looped quietly under the whole video. */
   readonly ortam?: Efekt;
+  /** Question to the viewer shown at the end, to get comments ("Sizin de böyle bir enişteniz var mı?"). */
+  readonly soru?: string;
   /** Soft background melody under every video; defaults to VARSAYILAN_MUZIK, `null` turns it off. */
   readonly muzik?: Efekt | null;
 };
@@ -83,6 +85,9 @@ const SON_BEKLEME = 1.2; // hold on the last message
 
 // Short "yazıyor..." beat before each bubble; the text itself then fills in word by word with the voice.
 const yazmaSuresi = (_metin: string) => 0.2;
+// End question card: appears after the last message, held long enough to read and think.
+const SORU_GECIKME = 0.5;
+const SORU_SURESI = 3.5;
 const tahminiSure = (metin: string) => Math.max(1.1, metin.length / 13);
 
 type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
@@ -124,7 +129,9 @@ export const sohbetMetadata: CalculateMetadataFunction<SohbetProps> = async ({ p
   const z = zamanla(hikaye, sesler);
   const son = z[z.length - 1];
   return {
-    durationInFrames: Math.ceil((son.gelir + son.sure + SON_BEKLEME) * FPS),
+    durationInFrames: Math.ceil(
+      (son.gelir + son.sure + (hikaye.soru ? SORU_GECIKME + SORU_SURESI : SON_BEKLEME)) * FPS,
+    ),
     props: { ...props, hikaye, sesler },
   };
 };
@@ -411,6 +418,14 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
         </div>
       ) : null}
 
+      {/* End question to the viewer, then the always-moving like / comment / subscribe row */}
+      {hikaye.soru ? (
+        <SoruKarti soru={hikaye.soru} baslar={z[z.length - 1].gelir + z[z.length - 1].sure + SORU_GECIKME} />
+      ) : null}
+      <EtkilesimCubugu
+        soruBaslar={hikaye.soru ? z[z.length - 1].gelir + z[z.length - 1].sure + SORU_GECIKME : null}
+      />
+
       {/* Sound */}
       {hikaye.ortam ? (
         <Audio name="Ortam" src={staticFile(`sfx/${hikaye.ortam.dosya}`)} volume={hikaye.ortam.ses ?? 0.12} loop />
@@ -428,6 +443,11 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
             })
           }
         />
+      ) : null}
+      {hikaye.soru ? (
+        <Sequence from={Math.round((z[z.length - 1].gelir + z[z.length - 1].sure + SORU_GECIKME) * fps)}>
+          <Audio name="Soru" src={staticFile("sfx/pop.mp3")} volume={0.35} />
+        </Sequence>
       ) : null}
       {hikaye.satirlar.map((s, i) => {
         const ses = sesler?.[i];
@@ -459,5 +479,147 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
         );
       })}
     </AbsoluteFill>
+  );
+};
+
+/* ------------------------------------------------------------------------------------------ */
+/* Engagement: end question and the like / comment / subscribe row                            */
+/* ------------------------------------------------------------------------------------------ */
+
+const KIRMIZI = "#E51C0F";
+
+const SoruKarti: React.FC<{ soru: string; baslar: number }> = ({ soru, baslar }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const f = frame - baslar * fps;
+  if (f < 0) return null;
+  const giris = spring({ frame: f, fps, config: { damping: 12, stiffness: 160 } });
+  const ok = Math.sin(f * 0.25) * 8; // the arrow keeps pointing down at the comments
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ background: "rgba(0,0,0,0.45)", opacity: interpolate(f, [0, 8], [0, 1], { extrapolateRight: "clamp" }) }} />
+      <div
+        style={{
+          position: "absolute",
+          left: 100,
+          width: 880,
+          top: 700,
+          padding: "44px 48px 40px",
+          borderRadius: 40,
+          background: "#FFFFFF",
+          boxShadow: "0 18px 50px rgba(0,0,0,0.35)",
+          textAlign: "center",
+          transform: `scale(${interpolate(giris, [0, 1], [0.5, 1])})`,
+          opacity: interpolate(f, [0, 5], [0, 1], { extrapolateRight: "clamp" }),
+        }}
+      >
+        <div
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 14,
+            padding: "10px 26px",
+            borderRadius: 999,
+            background: KIRMIZI,
+            color: "#FFFFFF",
+            font: `800 34px "${BODY_FONT}"`,
+            letterSpacing: 1,
+          }}
+        >
+          <YorumIkonu boy={38} renk="#FFFFFF" /> SİZE SORUYORUZ
+        </div>
+        <div style={{ marginTop: 28, font: `800 58px/1.2 "${BODY_FONT}"`, color: "#1F1F1F" }}>{soru}</div>
+        <div style={{ marginTop: 26, font: `700 38px "${BODY_FONT}"`, color: "#5B5F58" }}>
+          Yorumlara yazın{" "}
+          <span style={{ display: "inline-block", transform: `translateY(${ok}px)`, color: KIRMIZI }}>↓</span>
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const BegenIkonu: React.FC<{ boy: number; renk: string }> = ({ boy, renk }) => (
+  <svg width={boy} height={boy} viewBox="0 0 24 24" fill={renk}>
+    <path d="M2 21h4V9H2v12zm20-11a2 2 0 0 0-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6c-.4.4-.6.9-.6 1.4V19a2 2 0 0 0 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.2-.5.2-.7v-2z" />
+  </svg>
+);
+
+const YorumIkonu: React.FC<{ boy: number; renk: string }> = ({ boy, renk }) => (
+  <svg width={boy} height={boy} viewBox="0 0 24 24" fill={renk}>
+    <path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 1-2zm3 6v2h10V9H7zm0 4v2h7v-2H7z" />
+  </svg>
+);
+
+const ZilIkonu: React.FC<{ boy: number; renk: string }> = ({ boy, renk }) => (
+  <svg width={boy} height={boy} viewBox="0 0 24 24" fill={renk}>
+    <path d="M12 22a2.5 2.5 0 0 0 2.5-2.5h-5A2.5 2.5 0 0 0 12 22zm7-6V11c0-3.3-2.2-6-5.3-6.7V3.5a1.7 1.7 0 0 0-3.4 0v.8C7.2 5 5 7.7 5 11v5l-2 2v1h18v-1l-2-2z" />
+  </svg>
+);
+
+/** Small row at the very bottom that never stops moving: each button bobs in turn and the
+ *  subscribe pill gives a "press" every 2.5 s. During the end question the comment button grows. */
+const EtkilesimCubugu: React.FC<{ soruBaslar: number | null }> = ({ soruBaslar }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const giris = spring({ frame: frame - 6, fps, config: { damping: 14 } });
+  const zipla = (faz: number) => Math.sin(frame * 0.14 - faz) * 7;
+  const bas = frame % Math.round(fps * 2.5);
+  const basma = interpolate(bas, [0, 5, 10, 16], [1, 0.88, 1.08, 1], { extrapolateRight: "clamp" });
+  const soruF = soruBaslar === null ? -1 : frame - soruBaslar * fps;
+  const yorumBuyu =
+    soruF < 0 ? 1 : 1 + 0.35 * spring({ frame: soruF, fps, config: { damping: 10 } }) + 0.06 * Math.sin(soruF * 0.3);
+  const yuvarlak = (icerik: React.ReactNode, faz: number, olcek = 1, vurgu = false) => (
+    <div
+      style={{
+        width: 84,
+        height: 84,
+        borderRadius: 42,
+        background: vurgu ? KIRMIZI : "rgba(255,255,255,0.95)",
+        boxShadow: "0 6px 16px rgba(0,0,0,0.35)",
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        transform: `translateY(${zipla(faz)}px) scale(${olcek})`,
+      }}
+    >
+      {icerik}
+    </div>
+  );
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 0,
+        right: 0,
+        top: 1808,
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        gap: 26,
+        opacity: giris,
+        transform: `translateY(${interpolate(giris, [0, 1], [60, 0])}px)`,
+      }}
+    >
+      {yuvarlak(<BegenIkonu boy={46} renk="#1F1F1F" />, 0)}
+      {yuvarlak(<YorumIkonu boy={46} renk={soruF >= 0 ? "#FFFFFF" : "#1F1F1F"} />, 0.9, yorumBuyu, soruF >= 0)}
+      <div
+        style={{
+          height: 84,
+          padding: "0 30px",
+          borderRadius: 42,
+          background: KIRMIZI,
+          boxShadow: "0 6px 16px rgba(0,0,0,0.35)",
+          display: "flex",
+          alignItems: "center",
+          gap: 12,
+          color: "#FFFFFF",
+          font: `800 36px "${BODY_FONT}"`,
+          transform: `translateY(${zipla(1.8)}px) scale(${basma})`,
+        }}
+      >
+        <ZilIkonu boy={38} renk="#FFFFFF" />
+        ABONE OL
+      </div>
+    </div>
   );
 };
