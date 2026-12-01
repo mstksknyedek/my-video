@@ -130,5 +130,17 @@
     "landing_url": "https://freesound.org/people/greenvwbeetle/sounds/244654",
     "source": "freesound",
     "query": "pop"
+  },
+  {
+    "file": "short-ukulele-loop-01.mp3",
+    "id": "377d3fcc-a1d7-45e9-905f-69eb461efa63",
+    "title": "short ukulele loop by rea.mp3",
+    "creator": "reasanka",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "landing_url": "https://freesound.org/people/reasanka/sounds/383023",
+    "source": "freesound",
+    "query": "short ukulele loop"
   }
 ]

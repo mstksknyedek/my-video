@@ -1,5 +1,5 @@
 {
-  "_aciklama": "Karakter sesleri: Google Cloud Text-to-Speech, Chirp 3 HD (tr-TR). Kanal sahibi seçti, 26.11.2026. Anlatıcı Genel Müdür seçimi, değiştirilebilir.",
+  "_aciklama": "Karakter sesleri: Google Cloud Text-to-Speech, Chirp 3 HD (tr-TR). Kanal sahibi seçti, 26.11.2026. Anlatıcı Genel Müdür seçimi, değiştirilebilir. 01.12.2026: sohbet-* karakterleri, kanal sahibinin referans videosundaki konuşma hızı ve hitap şekline (sesler karakterin yaşına göre) göre Gemini TTS'e geçti (y01 sesleri eski Chirp kaydıyla duruyor).",
   "nermin-teyze": {
     "ses": "tr-TR-Chirp3-HD-Vindemiatrix",
     "perde": 0.817,
@@ -11,8 +11,24 @@
   "hamdi-bey": "tr-TR-Chirp3-HD-Charon",
   "anlatici": "tr-TR-Chirp3-HD-Orus",
   "anne": "tr-TR-Chirp3-HD-Leda",
-  "sohbet-kadin": "tr-TR-Chirp3-HD-Kore",
-  "sohbet-erkek": "tr-TR-Chirp3-HD-Algenib",
-  "sohbet-genc": "tr-TR-Chirp3-HD-Achird",
-  "sohbet-eniste": "tr-TR-Chirp3-HD-Rasalgethi"
+  "sohbet-kadin": {
+    "motor": "gemini",
+    "ses": "Kore",
+    "tarif": "quickly and casually, in natural spoken Istanbul Turkish, like a voice message, like a teasing 25-year-old Turkish woman"
+  },
+  "sohbet-erkek": {
+    "motor": "gemini",
+    "ses": "Achird",
+    "tarif": "quickly and casually, in natural spoken Istanbul Turkish, like a voice message, like a slightly tired but witty 27-year-old Turkish man"
+  },
+  "sohbet-genc": {
+    "motor": "gemini",
+    "ses": "Puck",
+    "tarif": "quickly and casually, in natural spoken Istanbul Turkish, like a voice message, like a cheeky 20-year-old Turkish guy"
+  },
+  "sohbet-eniste": {
+    "motor": "gemini",
+    "ses": "Algenib",
+    "tarif": "quickly and casually, in natural spoken Istanbul Turkish, like a voice message, like a sly, dry-humoured 48-year-old Turkish uncle with a deeper voice"
+  }
 }

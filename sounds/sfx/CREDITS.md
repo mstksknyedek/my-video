@@ -16,3 +16,4 @@ CC BY / CC BY-SA must be credited wherever the video is published.
 - `whoosh-01.mp3`: "Swosh swoosh whoosh air sound, free, high quality" by qubodup - https://freesound.org/people/qubodup/sounds/60026
 - `pop-01.mp3`: "Pop (made by DuffyBro)" by DuffyBro - https://freesound.org/people/DuffyBro/sounds/319107
 - `pop-02.mp3`: "Pop 2" by greenvwbeetle - https://freesound.org/people/greenvwbeetle/sounds/244654
+- `short-ukulele-loop-01.mp3`: "short ukulele loop by rea.mp3" by reasanka - https://freesound.org/people/reasanka/sounds/383023

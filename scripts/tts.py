@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Generate a video's voiceover with Google Cloud Text-to-Speech (Chirp 3 HD, Turkish).
 
+A character with "motor": "gemini" in voice/sesler.json is voiced by Gemini TTS instead,
+directed by its "tarif" (short English style note, e.g. "quickly and casually, like a sly
+45-year-old Turkish uncle") plus an optional per-line "ton" (English); key on generativelanguage.googleapis.com.
+
 Input: a JSON list of lines, each {"kim": "<character>", "metin": "<text>"}; characters are
 mapped to voices in voice/sesler.json (a voice name, or {ses, perde, tempo}). Output, in public/voice/<video>/:
   - NN-<character>.mp3 for every line
@@ -20,11 +24,57 @@ import base64
 import json
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
+GEMINI_MODEL = "gemini-2.5-pro-preview-tts"  # 3.8-flash-tts read the direction aloud; this one does not
+
+
+def synth_gemini(text, voice, tarif, ton, out_wav):
+    """Gemini TTS: a character directed by a style note. Retries when the model reads the note aloud
+    (the output is then far longer than the line needs)."""
+    # Keep the direction short and in English: long or Turkish directions get read aloud.
+    prompt = f"Say {tarif}" + (f", {ton}" if ton else "") + f": {text}"
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    limit = len(text) / 8 + 1.5
+    for _ in range(4):
+        req = urllib.request.Request(GEMINI_URL.format(GEMINI_MODEL), data=json.dumps(body).encode(),
+                                     headers={"Content-Type": "application/json"})
+        for wait in (0, 20, 40, 60, 90):  # per-minute quota: wait and retry on 429
+            time.sleep(wait)
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    data = json.load(r)["candidates"][0]["content"]["parts"][0]["inlineData"]
+                break
+            except urllib.error.HTTPError as e:
+                if e.code != 429:
+                    raise
+                print("  quota hit, waiting...")
+        else:
+            sys.exit("Gemini TTS quota kept refusing")
+        raw = base64.b64decode(data["data"])
+        if not raw.startswith(b"RIFF"):  # raw 16-bit PCM, 24 kHz mono
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1",
+                            "-i", "pipe:", str(out_wav)], input=raw, check=True)
+        else:
+            out_wav.write_bytes(raw)
+        trimmed = out_wav.with_suffix(".t.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out_wav), "-af",
+                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                        "silenceremove=start_periods=1:start_threshold=-45dB,areverse", str(trimmed)], check=True)
+        if duration(trimmed) <= limit:
+            trimmed.replace(out_wav)
+            return
+        trimmed.unlink()
+        print(f"  too long ({duration(out_wav):.1f}s), retrying: {text}")
+    sys.exit(f"Gemini kept reading the direction aloud for: {text}")
 
 
 def synth(text, voice, rate):
@@ -71,7 +121,11 @@ def main():
         cfg = voices[kim] if isinstance(voices[kim], dict) else {"ses": voices[kim]}
         f = out_dir / f"{i:02d}-{kim}.mp3"
         raw = out_dir / f"{i:02d}-{kim}.raw.mp3"
-        raw.write_bytes(synth(metin, cfg["ses"], line.get("hiz", 1.0)))
+        if cfg.get("motor") == "gemini":
+            raw = raw.with_suffix(".wav")
+            synth_gemini(metin, cfg["ses"], cfg.get("tarif", ""), line.get("ton"), raw)
+        else:
+            raw.write_bytes(synth(metin, cfg["ses"], line.get("hiz", 1.0)))
         # Chirp 3 HD files start with 0.1-0.7 s of silence; cut it (keep 50 ms) so word times line up.
         # A character may also set "perde" (pitch factor) and "tempo" to age or deepen the voice.
         af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"

@@ -1,11 +1,13 @@
 [
   {
     "kim": "sohbet-genc",
-    "metin": "Enişteciğim, nasılsın? Çok özledim seni."
+    "metin": "Enişteciğim, nasılsın? Çok özledim seni.",
+    "ton": "overly sweet and flattering"
   },
   {
     "kim": "sohbet-eniste",
-    "metin": "Ne istiyorsun?"
+    "metin": "Ne istiyorsun?",
+    "ton": "dry and suspicious"
   },
   {
     "kim": "sohbet-genc",
@@ -13,15 +15,18 @@
   },
   {
     "kim": "sohbet-eniste",
-    "metin": "Üç yıldır hal hatır sormadın. Ne istiyorsun?"
+    "metin": "Üç yıldır hal hatır sormadın. Ne istiyorsun?",
+    "ton": "sarcastic, making a dig"
   },
   {
     "kim": "sohbet-genc",
-    "metin": "Cumartesi arabanı alabilir miyim?"
+    "metin": "Cumartesi arabanı alabilir miyim?",
+    "ton": "hopeful, a little hesitant"
   },
   {
     "kim": "sohbet-eniste",
-    "metin": "Olur. Bir şartla."
+    "metin": "Olur. Bir şartla.",
+    "ton": "calm and sly"
   },
   {
     "kim": "sohbet-genc",
@@ -29,30 +34,37 @@
   },
   {
     "kim": "sohbet-eniste",
-    "metin": "Ben de geliyorum."
+    "metin": "Ben de geliyorum.",
+    "ton": "pleased, grinning"
   },
   {
     "kim": "sohbet-genc",
-    "metin": "Enişte, kız arkadaşımla buluşacağım."
+    "metin": "Enişte, kız arkadaşımla buluşacağım.",
+    "ton": "panicking, protesting"
   },
   {
     "kim": "sohbet-eniste",
-    "metin": "Tamam, ben arkada otururum. Sesim çıkmaz."
+    "metin": "Tamam, ben arkada otururum. Sesim çıkmaz.",
+    "ton": "playing innocent"
   },
   {
     "kim": "sohbet-genc",
-    "metin": "Olmaz enişte!"
+    "metin": "Olmaz enişte!",
+    "ton": "desperate, voice rising"
   },
   {
     "kim": "sohbet-eniste",
-    "metin": "O zaman araba da olmaz."
+    "metin": "O zaman araba da olmaz.",
+    "ton": "unbothered"
   },
   {
     "kim": "sohbet-genc",
-    "metin": "Peki... Ama sadece arka koltuk."
+    "metin": "Peki... Ama sadece arka koltuk.",
+    "ton": "giving up with a sigh"
   },
   {
     "kim": "sohbet-eniste",
-    "metin": "Teyzen de geliyor. Börek yaptı."
+    "metin": "Teyzen de geliyor. Börek yaptı.",
+    "ton": "cheerfully delivering the final blow"
   }
 ]

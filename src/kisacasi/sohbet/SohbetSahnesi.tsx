@@ -55,7 +55,12 @@ export type Hikaye = {
   readonly satirlar: readonly SohbetSatiri[];
   /** Background sound of the place (market, kitchen...), looped quietly under the whole video. */
   readonly ortam?: Efekt;
+  /** Soft background melody under every video; defaults to VARSAYILAN_MUZIK, `null` turns it off. */
+  readonly muzik?: Efekt | null;
 };
+
+// CC0 (reasanka, Freesound 383023), no credit needed. Kept very quiet under the voices.
+const VARSAYILAN_MUZIK: Efekt = { dosya: "short-ukulele-loop-01.mp3", ses: 0.07 };
 
 export type SohbetProps = {
   readonly hikaye: Hikaye;
@@ -68,11 +73,13 @@ export type SohbetProps = {
 /* ------------------------------------------------------------------------------------------ */
 
 const FPS = 30;
-const ARA = 0.3; // gap after a voice line ends
-const SON_BEKLEME = 2; // hold on the last message
+// Pace follows the owner's reference video (22 lines in 51 s): lines follow each other almost
+// without a gap, so viewers never wait.
+const ARA = 0.08; // gap after a voice line ends
+const SON_BEKLEME = 1.3; // hold on the last message
 
 // Short "yazıyor..." beat before each bubble; the text itself then fills in word by word with the voice.
-const yazmaSuresi = (_metin: string) => 0.5;
+const yazmaSuresi = (_metin: string) => 0.2;
 const tahminiSure = (metin: string) => Math.max(1.1, metin.length / 13);
 
 type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
@@ -257,9 +264,10 @@ const Profil: React.FC<{ ad: string; foto?: string }> = ({ ad, foto }) => (
 
 export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
   const t = frame / fps;
   const z = zamanla(hikaye, sesler);
+  const muzik = hikaye.muzik === undefined ? VARSAYILAN_MUZIK : hikaye.muzik;
 
   // Bubble positions and the scroll needed to keep the newest one in view.
   const yukseklik = hikaye.satirlar.map((s) => balonYuksekligi(s.metin));
@@ -397,6 +405,20 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
       {/* Sound */}
       {hikaye.ortam ? (
         <Audio name="Ortam" src={staticFile(`sfx/${hikaye.ortam.dosya}`)} volume={hikaye.ortam.ses ?? 0.12} loop />
+      ) : null}
+      {muzik ? (
+        <Audio
+          name="Müzik"
+          src={staticFile(`sfx/${muzik.dosya}`)}
+          loop
+          volume={(f) =>
+            (muzik.ses ?? 0.07) *
+            interpolate(f, [0, 10, durationInFrames - 25, durationInFrames], [0, 1, 1, 0], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            })
+          }
+        />
       ) : null}
       {hikaye.satirlar.map((s, i) => {
         const ses = sesler?.[i];
