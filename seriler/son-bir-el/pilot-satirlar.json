@@ -1,8 +1,19 @@
 [
+  {"kim": "derya", "metin": "Serkan, neredesin?"},
+  {"kim": "serkan", "metin": "Kahvedeyim canım, çıkıyorum."},
   {"kim": "derya", "metin": "Çıktın mı?"},
   {"kim": "serkan", "metin": "Montum üstümde."},
   {"kim": "derya", "metin": "Onu sormadım."},
+  {"kim": "serkan", "metin": "Bir el daha. Son el, valla son."},
+  {"kim": "derya", "metin": "Annemler yedide geliyor. Dönerken iki ekmek al."},
+  {"kim": "serkan", "metin": "Tamam, iki ekmek."},
+  {"kim": "derya", "metin": "Ne dedim?"},
+  {"kim": "serkan", "metin": "Ekmek. İki. Yedi."},
+  {"kim": "derya", "metin": "Yedi, Serkan. Yedi!"},
+  {"kim": "nihat", "metin": "Son el mi?"},
+  {"kim": "serkan", "metin": "Son el."},
   {"kim": "fikret", "metin": "Salak, okeyi attı."},
   {"kim": "serkan", "metin": "Kim attı?"},
-  {"kim": "fikret", "metin": "Sen attın oğlum."}
+  {"kim": "fikret", "metin": "Sen attın oğlum."},
+  {"kim": "serkan", "metin": "Yedi..."}
 ]

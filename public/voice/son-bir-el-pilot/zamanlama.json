@@ -2,82 +2,337 @@
   {
     "dosya": "voice/son-bir-el-pilot/01-derya.mp3",
     "kim": "derya",
-    "metin": "Çıktın mı?",
-    "sure": 0.912,
+    "metin": "Serkan, neredesin?",
+    "sure": 1.728,
     "kelimeler": [
       {
-        "kelime": "Çıktın",
+        "kelime": "Serkan,",
         "baslangic": 0.0,
-        "bitis": 0.638
+        "bitis": 0.712
       },
       {
-        "kelime": "mı?",
-        "baslangic": 0.638,
-        "bitis": 0.912
+        "kelime": "neredesin?",
+        "baslangic": 0.712,
+        "bitis": 1.728
       }
     ]
   },
   {
     "dosya": "voice/son-bir-el-pilot/02-serkan.mp3",
     "kim": "serkan",
-    "metin": "Montum üstümde.",
-    "sure": 1.344,
+    "metin": "Kahvedeyim canım, çıkıyorum.",
+    "sure": 1.752,
     "kelimeler": [
       {
-        "kelime": "Montum",
+        "kelime": "Kahvedeyim",
         "baslangic": 0.0,
-        "bitis": 0.627
+        "bitis": 0.714
       },
       {
-        "kelime": "üstümde.",
-        "baslangic": 0.627,
-        "bitis": 1.344
+        "kelime": "canım,",
+        "baslangic": 0.714,
+        "bitis": 1.103
+      },
+      {
+        "kelime": "çıkıyorum.",
+        "baslangic": 1.103,
+        "bitis": 1.752
       }
     ]
   },
   {
     "dosya": "voice/son-bir-el-pilot/03-derya.mp3",
     "kim": "derya",
+    "metin": "Çıktın mı?",
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Çıktın",
+        "baslangic": 0.0,
+        "bitis": 1.058
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 1.058,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/04-serkan.mp3",
+    "kim": "serkan",
+    "metin": "Montum üstümde.",
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Montum",
+        "baslangic": 0.0,
+        "bitis": 0.605
+      },
+      {
+        "kelime": "üstümde.",
+        "baslangic": 0.605,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/05-derya.mp3",
+    "kim": "derya",
     "metin": "Onu sormadım.",
-    "sure": 1.44,
+    "sure": 1.152,
     "kelimeler": [
       {
         "kelime": "Onu",
         "baslangic": 0.0,
-        "bitis": 0.443
+        "bitis": 0.354
       },
       {
         "kelime": "sormadım.",
-        "baslangic": 0.443,
-        "bitis": 1.44
+        "baslangic": 0.354,
+        "bitis": 1.152
       }
     ]
   },
   {
-    "dosya": "voice/son-bir-el-pilot/04-fikret.mp3",
+    "dosya": "voice/son-bir-el-pilot/06-serkan.mp3",
+    "kim": "serkan",
+    "metin": "Bir el daha. Son el, valla son.",
+    "sure": 2.976,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.41
+      },
+      {
+        "kelime": "el",
+        "baslangic": 0.41,
+        "bitis": 0.718
+      },
+      {
+        "kelime": "daha.",
+        "baslangic": 0.718,
+        "bitis": 1.231
+      },
+      {
+        "kelime": "Son",
+        "baslangic": 1.231,
+        "bitis": 1.642
+      },
+      {
+        "kelime": "el,",
+        "baslangic": 1.642,
+        "bitis": 1.95
+      },
+      {
+        "kelime": "valla",
+        "baslangic": 1.95,
+        "bitis": 2.566
+      },
+      {
+        "kelime": "son.",
+        "baslangic": 2.566,
+        "bitis": 2.976
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/07-derya.mp3",
+    "kim": "derya",
+    "metin": "Annemler yedide geliyor. Dönerken iki ekmek al.",
+    "sure": 3.336,
+    "kelimeler": [
+      {
+        "kelime": "Annemler",
+        "baslangic": 0.0,
+        "bitis": 0.653
+      },
+      {
+        "kelime": "yedide",
+        "baslangic": 0.653,
+        "bitis": 1.16
+      },
+      {
+        "kelime": "geliyor.",
+        "baslangic": 1.16,
+        "bitis": 1.741
+      },
+      {
+        "kelime": "Dönerken",
+        "baslangic": 1.741,
+        "bitis": 2.393
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 2.393,
+        "bitis": 2.683
+      },
+      {
+        "kelime": "ekmek",
+        "baslangic": 2.683,
+        "bitis": 3.118
+      },
+      {
+        "kelime": "al.",
+        "baslangic": 3.118,
+        "bitis": 3.336
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/08-serkan.mp3",
+    "kim": "serkan",
+    "metin": "Tamam, iki ekmek.",
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.531
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.531,
+        "bitis": 0.885
+      },
+      {
+        "kelime": "ekmek.",
+        "baslangic": 0.885,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/09-derya.mp3",
+    "kim": "derya",
+    "metin": "Ne dedim?",
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.496
+      },
+      {
+        "kelime": "dedim?",
+        "baslangic": 0.496,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/10-serkan.mp3",
+    "kim": "serkan",
+    "metin": "Ekmek. İki. Yedi.",
+    "sure": 2.736,
+    "kelimeler": [
+      {
+        "kelime": "Ekmek.",
+        "baslangic": 0.0,
+        "bitis": 1.094
+      },
+      {
+        "kelime": "İki.",
+        "baslangic": 1.094,
+        "bitis": 1.824
+      },
+      {
+        "kelime": "Yedi.",
+        "baslangic": 1.824,
+        "bitis": 2.736
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/11-derya.mp3",
+    "kim": "derya",
+    "metin": "Yedi, Serkan. Yedi!",
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Yedi,",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      },
+      {
+        "kelime": "Serkan.",
+        "baslangic": 0.6,
+        "bitis": 1.44
+      },
+      {
+        "kelime": "Yedi!",
+        "baslangic": 1.44,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/12-nihat.mp3",
+    "kim": "nihat",
+    "metin": "Son el mi?",
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Son",
+        "baslangic": 0.0,
+        "bitis": 0.413
+      },
+      {
+        "kelime": "el",
+        "baslangic": 0.413,
+        "bitis": 0.722
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.722,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/13-serkan.mp3",
+    "kim": "serkan",
+    "metin": "Son el.",
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Son",
+        "baslangic": 0.0,
+        "bitis": 0.59
+      },
+      {
+        "kelime": "el.",
+        "baslangic": 0.59,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/14-fikret.mp3",
     "kim": "fikret",
     "metin": "Salak, okeyi attı.",
-    "sure": 1.704,
+    "sure": 1.632,
     "kelimeler": [
       {
         "kelime": "Salak,",
         "baslangic": 0.0,
-        "bitis": 0.601
+        "bitis": 0.576
       },
       {
         "kelime": "okeyi",
-        "baslangic": 0.601,
-        "bitis": 1.203
+        "baslangic": 0.576,
+        "bitis": 1.152
       },
       {
         "kelime": "attı.",
-        "baslangic": 1.203,
-        "bitis": 1.704
+        "baslangic": 1.152,
+        "bitis": 1.632
       }
     ]
   },
   {
-    "dosya": "voice/son-bir-el-pilot/05-serkan.mp3",
+    "dosya": "voice/son-bir-el-pilot/15-serkan.mp3",
     "kim": "serkan",
     "metin": "Kim attı?",
     "sure": 0.816,
@@ -95,25 +350,38 @@
     ]
   },
   {
-    "dosya": "voice/son-bir-el-pilot/06-fikret.mp3",
+    "dosya": "voice/son-bir-el-pilot/16-fikret.mp3",
     "kim": "fikret",
     "metin": "Sen attın oğlum.",
-    "sure": 1.2,
+    "sure": 1.92,
     "kelimeler": [
       {
         "kelime": "Sen",
         "baslangic": 0.0,
-        "bitis": 0.3
+        "bitis": 0.48
       },
       {
         "kelime": "attın",
-        "baslangic": 0.3,
-        "bitis": 0.75
+        "baslangic": 0.48,
+        "bitis": 1.2
       },
       {
         "kelime": "oğlum.",
-        "baslangic": 0.75,
-        "bitis": 1.2
+        "baslangic": 1.2,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/son-bir-el-pilot/17-serkan.mp3",
+    "kim": "serkan",
+    "metin": "Yedi...",
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Yedi...",
+        "baslangic": 0.0,
+        "bitis": 0.84
       }
     ]
   }

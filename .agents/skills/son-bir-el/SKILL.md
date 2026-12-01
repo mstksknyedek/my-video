@@ -66,6 +66,9 @@ görünüşü için referanstır ama masa düzenleri tepeden planla uyuşmaz (sa
   bordo "VS" rozeti. Konuşan yarı hafifçe nefes alır, dinleyen yarı %20 kararır. Telefonun öbür ucundaki
   ses bant filtresinden geçer:
   `ffmpeg -i X.mp3 -af "highpass=f=320,lowpass=f=3400,acompressor=threshold=-20dB:ratio=3,volume=1.4" X-tel.mp3`
+- Telefon konuşması anlaşılır olmalı: en az 5-6 karşılıklı replik, bir bilgi (saat, iş, istek) ve bir kapanış.
+  Kapanış sahnesi zorunlu: kapatan tarafın yarısı griye döner ve kararır, "Arama sonlandı" yazar, meşgul tonu
+  çalar, öbür taraf telefonu indirir. Her replikte konuşanın yarısı yeni bir kadraja kesilir (orta, yakın, daha yakın).
 - Telefon kapanınca VS ile ayırıcı AYNI ANDA kaybolur ve kahvehanenin geniş açısına dönülür.
 - Telefon hep aynı yanlığa geri konur. Masadaki kişinin arka planı kahvehanenin kendi penceresidir
   (otobüs, minare); Galata, deniz ya da başka bir mekân değil.
@@ -95,9 +98,11 @@ görünüşü için referanstır ama masa düzenleri tepeden planla uyuşmaz (sa
 3. **Sesler**: satırları `seriler/son-bir-el/<bölüm>-satirlar.json`'a yaz, sonra
    `python3 scripts/tts.py seriler/son-bir-el/<bölüm>-satirlar.json son-bir-el-<bölüm>`.
    Kelime zamanları `zamanlama.json`'da; altyazıya kopyala.
-4. **Ses efektleri**: `public/sfx/` içinde `kahvehane-ambiyans.wav` (telefon bölmesinde kısılır),
-   `okey-tas.wav` (taş masaya), `telefon-titresim.wav`, `soft-whoosh.wav` (bölme, kamera yayı), `pop.mp3`.
-   Yenisi gerekiyorsa CLAUDE.md'deki kurallarla ekle.
+4. **Ses efektleri**: kahvehane HİÇBİR ZAMAN sessiz olmaz (kullanıcı sessiz ortamı beğenmedi).
+   `public/sfx/kahvehane-canli.wav` tam ses çalar, biri konuşurken %62'ye iner. Yeni bölüm için yenisini kur:
+   `python3 scripts/kahvehane_ambiyans.py public/sfx/kahvehane-<bölüm>.wav --sure <sn> --tohum <n>`
+   (Türkçe arka plan konuşmaları + taş şakırtısı, kaşık, çay bardağı, gülüşme). Diğerleri: `okey-tas.wav`,
+   `telefon-titresim.wav`, `telefon-kapandi.wav` (meşgul tonu), `soft-whoosh.wav`, `pop.mp3`.
 5. **Kurgu**: `src/sonbirel/` altında yeni bileşen; `Root.tsx`'te `SonBirEl` klasörüne ekle.
    Kamera her planda `Plan` bileşeniyle: (fx, fy) noktası ekran ortasına, s ölçeğinde; ilerleyişi
    `anahtar()` ile ver. Yapay zekâ çıktısı soğuk kalırsa `ISIT` filtresiyle ısıt.
@@ -107,11 +112,20 @@ görünüşü için referanstır ama masa düzenleri tepeden planla uyuşmaz (sa
    `npx remotion render <Id> out/<ad>-ham.mp4 ...` ve `scripts/master_audio.sh out/<ad>-ham.mp4 out/<ad>.mp4`.
    Sonra `kanal-kalite-kontrol` ajanına ver.
 
+## Karakterleri hareketlendirme (görselden video)
+
+Kullanıcı film gibi hareket eden karakterler istiyor. Bu ortamda video modeli yok: Gemini'de Veo yok,
+ayrıca 01.12.2026'da Gemini kredisi bitti (402). Ortamın ağına fal.ai eklendi (`queue.fal.run`,
+`fal.run`, `fal.media`); fal anahtarı girilirse Kling / Seedance (video) ve Seedream (görsel) API ile
+kullanılabilir. Kullanıcı şu an ücretli hesap açamıyor. Ücretsiz yol: her planın istemleri
+`seriler/son-bir-el/video-istemleri.md` içinde; kullanıcı ücretsiz kredili bir araçta (Kling web vb.)
+klipleri üretip sohbete yükler, klipler `public/son-bir-el/pilot/klipler/` içine konur ve `Plan` yerine
+`<OffthreadVideo>` ile kurguya girer.
+
 ## Pilotta bilinen eksikler
 
-- Görseller hareketsiz; kamera hareketi ve ufak "konuşma nefesi" ile canlandırıldı, ağız hareketi yok.
-  Hareketli plan gerekirse bir görüntüden video modeli (bu ortamda Veo yok) ya da katmanlı (karakter/arka
-  plan ayrı) üretim gerekir.
-- Cengiz'in taşı ıstakasına alışı ayrı planda yok; 04 planında kamera kırmızı 7'den Cengiz'in uzanan
-  eline çıkarak anlatıyor, alış sesi kadraj dışında.
-- Ses efektleri earshot ile sentezlendi; daha gerçekçi taş/kahvehane kaydı için `real-sound` skill'i.
+- Görseller hareketsiz; kamera hareketi, replik başına kadraj kesmesi ve ufak "konuşma nefesi" ile
+  canlandırıldı, ağız hareketi yok. Klipler gelince değiştirilecek (yukarıdaki bölüm).
+- 04 görselinde masadaki yüz Cengiz'e benzemiyor; plan yalnızca elleri ve taşları gösterecek kadar sıkı
+  kadrajlandı. Yeni görsel üretilince düzelt.
+- Openverse'in anonim günlük limiti (1000 istek) dolabiliyor; gerçek kayıt aramak gerekirse ertesi gün dene.

@@ -11,4 +11,5 @@ Videolarda kullanılan ses efektleri ve asıl kaynakları. Hepsi kaynak gösterm
 | soft-whoosh.wav, logo-hit.wav, success.wav, bildirim.wav, circir.wav, tik.wav, hizli-sar.wav, okul-zili.wav, tebesir.wav, slurp.wav, cirlayan-saat.wav, koza-catlama.wav, salon-ugultu.wav, kalem-ciziltisi.wav, defter-dalgasi.wav, zil.wav, kapi-acilis.wav, buzdolabi.wav | sounds/generated/ (earshot ile üretildi) | Bizim, kaynak gerekmez |
 
 Ayrıntılı kayıt (yazar, bağlantı): sounds/sfx/LICENSES.json ve sounds/sfx/CREDITS.md.
-| okey-tas.wav, telefon-titresim.wav, kahvehane-ambiyans.wav | sounds/generated/ (earshot ile üretildi, Son Bir El pilotu) | Bizim, kaynak gerekmez |
+| okey-tas.wav, telefon-titresim.wav, telefon-kapandi.wav | sounds/generated/ (earshot / ffmpeg ile üretildi, Son Bir El pilotu) | Bizim, kaynak gerekmez |
+| kahvehane-canli.wav | scripts/kahvehane_ambiyans.py: Google TTS ile arka plan konuşmaları + sounds/generated/kahvehane/ (earshot) | Bizim, kaynak gerekmez |

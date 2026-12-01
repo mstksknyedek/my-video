@@ -24,5 +24,14 @@
     "perde": 0.9,
     "tempo": 0.95,
     "_not": "Son Bir El - Fikret, yaşlı seyirci; biraz kalın ve yavaş."
+  },
+  "nihat": {
+    "ses": "tr-TR-Chirp3-HD-Schedar",
+    "perde": 0.92,
+    "_not": "Son Bir El - Nihat, iri ve ağır."
+  },
+  "ilyas": {
+    "ses": "tr-TR-Chirp3-HD-Enceladus",
+    "_not": "Son Bir El - İlyas, ocakçı."
   }
 }

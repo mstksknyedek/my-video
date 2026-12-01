@@ -12,18 +12,33 @@ import {
 } from "remotion";
 import "../kisacasi/fonts";
 import { BODY_FONT, HEADLINE_FONT } from "../kisacasi/fonts";
+import { PILOT_SESLER } from "./pilotSesler";
 
-// "Son Bir El" pilot, Şenler Kıraathanesi. 1080x1920, 30 fps, 25.4 s.
-// Shot plan: seriler/son-bir-el/referans/Çekim planı/Pilot - Kamera ve devamlılık.txt.
-// Series rules (layout, tile counts, voices, camera): .claude/skills/son-bir-el/SKILL.md.
-// Stills: public/son-bir-el/pilot/ (made with scripts/gorsel.py, prompts in seriler/son-bir-el/istemler/).
+// "Son Bir El" pilot, Şenler Kıraathanesi. 1080x1920, 30 fps, 47.5 s.
+// Shot plan: seriler/son-bir-el/referans/Çekim planı/Pilot - Kamera ve devamlılık.txt, with a longer phone call
+// (Derya: "Annemler yedide geliyor ... iki ekmek al", "Yedi, Serkan. Yedi!") that plants the 7 the punchline pays off.
+// Series rules (layout, tile counts, voices, camera): .agents/skills/son-bir-el/SKILL.md.
+// Stills: public/son-bir-el/pilot/ (scripts/gorsel.py, prompts in seriler/son-bir-el/istemler/).
+// Voices: public/voice/son-bir-el-pilot/ (timings in ./pilotSesler.ts); Derya's lines use the phone-filtered -tel files.
 //
-// Shots (frame / s): 1 wide, tea glass -> table, phone buzzes 0 / 0.0 · 2 phone split, Serkan above, Derya
-// below, VS in the middle 90 / 3.0 · 3 back to the wide, phone goes down 270 / 9.0 · 4 over Serkan's right
-// shoulder, the red 7 goes right and Cengiz takes it 360 / 12.0 · 5 arc round the table, Fikret whispers to
-// Nihat 480 / 16.0 · 6 push in on Serkan, "Kim attı?" / "Sen attın oğlum." 630 / 21.0 · cut 762 / 25.4.
+// Shots (frame / s): 1 wide, tea glass -> table, phone buzzes 0 / 0 · 2 phone split, Serkan above, Derya below, the
+// speaker's half cuts to a new framing on every line 96 / 3.2 · hang-up: busy tone, Derya's half goes dark 852 / 28.4 ·
+// 3 back to the wide, phone down, "Son el mi?" / "Son el." 884 / 29.5 · 4 hands only: the red 7 goes right, Cengiz takes
+// it 990 / 33 · 5 arc, Fikret whispers to Nihat 1100 / 36.7 · 6 push in on Serkan, "Kim attı?" / "Sen attın oğlum." /
+// "Yedi..." 1240 / 41.3 · end 1425 / 47.5.
 
-export const SON_BIR_EL_PILOT_SURE = 762;
+const BASLAR = [108, 168, 229, 283, 330, 375, 475, 584, 637, 692, 785, 912, 950, 1140, 1268, 1305, 1378];
+const KAPANIS = 852; // Derya hangs up
+const VS_BAS = 96;
+const VS_SON = 884;
+const SATIR = PILOT_SESLER.map((s, i) => ({
+  ...s,
+  bas: BASLAR[i],
+  son: BASLAR[i] + Math.ceil(s.sure * 30),
+  dosya: s.kim === "derya" ? s.dosya.replace(".mp3", "-tel.mp3") : s.dosya,
+}));
+
+export const SON_BIR_EL_PILOT_SURE = 1425;
 
 const KL = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const YUMUSAK = Easing.bezier(0.45, 0, 0.25, 1);
@@ -60,15 +75,7 @@ const Plan: React.FC<{
     <AbsoluteFill style={{ overflow: "hidden", width: w, height: h }}>
       <Img
         src={src}
-        style={{
-          position: "absolute",
-          left,
-          top,
-          width: iw,
-          height: ih,
-          rotate: `${kamera.r ?? 0}deg`,
-          filter: filtre,
-        }}
+        style={{ position: "absolute", left, top, width: iw, height: ih, rotate: `${kamera.r ?? 0}deg`, filter: filtre }}
       />
     </AbsoluteFill>
   );
@@ -83,39 +90,37 @@ const ISIT = "sepia(0.14) saturate(1.12) brightness(1.02)";
 const Plan1Genis: React.FC = () => {
   const f = useCurrentFrame();
   // glide from the tea glass and phone in the foreground up to the whole table
-  const s = anahtar(f, [[0, 1.75], [70, 1.08], [90, 1.06]]);
-  const fx = anahtar(f, [[0, 0.16], [70, 0.47], [90, 0.48]]);
-  const fy = anahtar(f, [[0, 0.83], [70, 0.52], [90, 0.5]]);
+  const s = anahtar(f, [[0, 1.75], [76, 1.08], [96, 1.06]]);
+  const fx = anahtar(f, [[0, 0.16], [76, 0.47], [96, 0.48]]);
+  const fy = anahtar(f, [[0, 0.83], [76, 0.52], [96, 0.5]]);
   return <Plan src={P("01-genis.jpg")} oran={DIKEY} kamera={{ s, fx, fy }} filtre={ISIT} />;
 };
 
 const Plan3GenisDonus: React.FC = () => {
   const f = useCurrentFrame();
-  // a second, slightly lower framing of the room: Serkan puts the phone back on the same side table
-  const s = anahtar(f, [[0, 1.22], [90, 1.14]]);
-  const fx = anahtar(f, [[0, 0.3], [90, 0.42]]);
-  const fy = anahtar(f, [[0, 0.68], [90, 0.6]]);
+  // Serkan puts the phone back on the same side table, then the camera leans towards Nihat for "Son el mi?"
+  const s = anahtar(f, [[0, 1.22], [24, 1.16], [44, 1.5], [70, 1.5], [80, 1.28], [106, 1.24]]);
+  const fx = anahtar(f, [[0, 0.3], [24, 0.38], [44, 0.56], [70, 0.56], [80, 0.42], [106, 0.42]]);
+  const fy = anahtar(f, [[0, 0.68], [24, 0.6], [44, 0.36], [70, 0.36], [80, 0.6], [106, 0.62]]);
   return <Plan src={P("01-genis.jpg")} oran={DIKEY} kamera={{ s, fx, fy }} filtre={ISIT} />;
 };
 
 const Plan4TasAtis: React.FC = () => {
   const f = useCurrentFrame();
-  // one move: from Serkan's hand and the red 7 up to Cengiz's reaching hand
-  const s = anahtar(f, [[0, 1.75], [24, 1.65], [90, 1.42], [120, 1.4]]);
-  const fx = anahtar(f, [[0, 0.82], [90, 0.8], [120, 0.78]]);
-  const fy = anahtar(f, [[0, 0.8], [24, 0.74], [90, 0.55], [120, 0.52]]);
-  return <Plan src={P("04-tas-atis.jpg")} oran={DIKEY} kamera={{ s, fx, fy }} />;
+  // hands and tiles only (no faces): from Serkan's hand and the red 7 up to Cengiz's reaching hand, one move
+  const fy = anahtar(f, [[0, 0.8], [20, 0.78], [80, 0.655], [110, 0.65]]);
+  const s = anahtar(f, [[0, 2.35], [80, 2.2], [110, 2.18]]);
+  return <Plan src={P("04-tas-atis.jpg")} oran={DIKEY} kamera={{ s, fx: 0.72, fy }} />;
 };
 
 const Plan5FikretNihat: React.FC = () => {
   const f = useCurrentFrame();
   // a short arc round the table: the camera slides and turns, a chair back whips past in the foreground
-  const s = anahtar(f, [[0, 1.36], [34, 1.2], [150, 1.24]]);
-  const fx = anahtar(f, [[0, 0.36], [34, 0.55], [150, 0.57]]);
-  const fy = anahtar(f, [[0, 0.4], [34, 0.37], [150, 0.37]]);
-  const r = anahtar(f, [[0, -2.5], [34, 0], [150, 0.4]]);
-  // the reaction: hold, then a small push on the two faces after the line
-  const tepki = anahtar(f, [[95, 0], [110, 0.06]]);
+  const s = anahtar(f, [[0, 1.36], [34, 1.2], [140, 1.24]]);
+  const fx = anahtar(f, [[0, 0.36], [34, 0.55], [140, 0.57]]);
+  const fy = anahtar(f, [[0, 0.4], [34, 0.37], [140, 0.37]]);
+  const r = anahtar(f, [[0, -2.5], [34, 0], [140, 0.4]]);
+  const tepki = anahtar(f, [[92, 0], [104, 0.06]]);
   const sandalyeX = anahtar(f, [[0, 1250], [26, -700]], Easing.in(Easing.quad));
   return (
     <AbsoluteFill>
@@ -139,43 +144,81 @@ const Plan5FikretNihat: React.FC = () => {
 
 const Plan6SerkanYakin: React.FC = () => {
   const f = useCurrentFrame();
-  const s = anahtar(f, [[0, 1.12], [100, 1.32]]);
-  // after "Sen attın oğlum." the camera snaps onto his face as the penny drops
-  const vur = anahtar(f, [[107, 0], [113, 0.38]], Easing.out(Easing.cubic));
-  const fy = anahtar(f, [[0, 0.42], [100, 0.38], [113, 0.33]]);
+  // local frames: "Kim attı?" 28, "Sen attın oğlum." 65, snap 128, "Yedi..." 138
+  const s = anahtar(f, [[0, 1.12], [120, 1.34]]);
+  const vur = anahtar(f, [[126, 0], [132, 0.4]], Easing.out(Easing.cubic));
+  const fy = anahtar(f, [[0, 0.42], [120, 0.38], [132, 0.33]]);
   return <Plan src={P("06-serkan-yakin.jpg")} oran={DIKEY} kamera={{ s: s + vur, fx: 0.63, fy }} />;
 };
 
 /* ---------- shot 2: the phone split ---------- */
 
-const KONUSMA: { kim: "derya" | "serkan"; bas: number; son: number }[] = [
-  { kim: "derya", bas: 15, son: 43 },
-  { kim: "serkan", bas: 60, son: 101 },
-  { kim: "derya", bas: 120, son: 164 },
-];
+// framings the speaker's half cuts between, one per line (medium, close, closer)
+const KADRAJ = {
+  serkan: [
+    { s: 1.08, fx: 0.42, fy: 0.42 },
+    { s: 1.4, fx: 0.47, fy: 0.36 },
+    { s: 1.22, fx: 0.4, fy: 0.4 },
+  ],
+  derya: [
+    { s: 1.08, fx: 0.55, fy: 0.4 },
+    { s: 1.42, fx: 0.55, fy: 0.33 },
+    { s: 1.22, fx: 0.6, fy: 0.38 },
+  ],
+} as const;
 
 const Plan2Telefon: React.FC = () => {
-  const f = useCurrentFrame();
+  const yerel = useCurrentFrame();
+  const f = yerel + VS_BAS; // absolute frame
   const { fps } = useVideoConfig();
-  const gir = spring({ frame: f, fps, config: { damping: 18, stiffness: 160 } });
-  const konusan = KONUSMA.find((k) => f >= k.bas - 4 && f < k.son + 6)?.kim;
-  const yari = (kim: "derya" | "serkan") => {
+  const gir = spring({ frame: yerel, fps, config: { damping: 18, stiffness: 160 } });
+  const telSatirlari = SATIR.filter((s) => s.bas < KAPANIS);
+  const konusan = telSatirlari.find((k) => f >= k.bas - 4 && f < k.son + 6)?.kim;
+  // each half holds the framing of its owner's latest line, so every line is a cut
+  const kadraj = (kim: "serkan" | "derya") => {
+    const onceki = telSatirlari.filter((s) => s.kim === kim && s.bas - 4 <= f);
+    const k = KADRAJ[kim][onceki.length % 3];
+    const son = onceki[onceki.length - 1];
+    const drift = son ? interpolate(f - son.bas, [0, 90], [0, 0.04], KL) : interpolate(yerel, [0, 90], [0, 0.04], KL);
+    return { s: k.s + drift, fx: k.fx, fy: k.fy };
+  };
+  const yari = (kim: "serkan" | "derya") => {
     const aktif = konusan === kim;
     const sessiz = konusan !== undefined && !aktif;
     return {
-      filter: `brightness(${sessiz ? 0.8 : 1})`,
+      filter: `brightness(${sessiz ? 0.82 : 1})`,
       scale: aktif ? `${1 + 0.006 * Math.sin(f * 1.3)}` : "1",
     };
   };
-  const s = anahtar(f, [[0, 1.08], [180, 1.18]], Easing.linear);
-  const vsOlcek = spring({ frame: f - 6, fps, config: { damping: 9, stiffness: 220 } });
+  // hang-up: Derya's half goes dark, Serkan lowers the phone a little
+  const kapan = interpolate(f, [KAPANIS, KAPANIS + 10], [0, 1], KL);
+  const indir = interpolate(f, [KAPANIS + 4, VS_SON], [0, 60], { ...KL, easing: Easing.in(Easing.quad) });
+  const vsOlcek = spring({ frame: yerel - 6, fps, config: { damping: 9, stiffness: 220 } });
   return (
     <AbsoluteFill style={{ backgroundColor: "#2b0f17" }}>
       <div style={{ position: "absolute", top: -960 * (1 - gir), left: 0, width: 1080, height: 954, overflow: "hidden", ...yari("serkan") }}>
-        <Plan src={P("02a-serkan-telefon.jpg")} oran={1} w={1080} h={954} kamera={{ s, fx: 0.42, fy: 0.42 }} />
+        <div style={{ position: "absolute", inset: 0, translate: `0px ${indir}px` }}>
+          <Plan src={P("02a-serkan-telefon.jpg")} oran={1} w={1080} h={1014} kamera={kadraj("serkan")} />
+        </div>
       </div>
       <div style={{ position: "absolute", top: 966 + 960 * (1 - gir), left: 0, width: 1080, height: 954, overflow: "hidden", ...yari("derya") }}>
-        <Plan src={P("02b-derya-telefon.jpg")} oran={1} w={1080} h={954} kamera={{ s, fx: 0.55, fy: 0.4 }} />
+        <div style={{ position: "absolute", inset: 0, filter: `grayscale(${kapan}) brightness(${1 - 0.7 * kapan})` }}>
+          <Plan src={P("02b-derya-telefon.jpg")} oran={1} w={1080} h={954} kamera={kadraj("derya")} />
+        </div>
+        <div
+          style={{
+            position: "absolute",
+            top: 420,
+            width: 1080,
+            textAlign: "center",
+            opacity: kapan,
+            fontFamily: BODY_FONT,
+            fontSize: 46,
+            color: "#f3e6d0",
+          }}
+        >
+          <span style={{ background: "rgba(0,0,0,0.55)", padding: "10px 30px", borderRadius: 999 }}>Arama sonlandı</span>
+        </div>
       </div>
       {/* divider and VS badge appear and leave together */}
       <div style={{ position: "absolute", top: 954, left: 540 - 540 * gir, width: 1080 * gir, height: 12, background: "#5a1a2a" }} />
@@ -208,41 +251,29 @@ const Plan2Telefon: React.FC = () => {
 
 /* ---------- dialogue captions ---------- */
 
-type Satir = {
-  kim: string;
-  renk: string;
-  bas: number; // frame the audio starts
-  kelimeler: [string, number, number][]; // word, start s, end s
-  ekranDisi?: boolean;
-  y: number;
-};
-
-const SATIRLAR: Satir[] = [
-  { kim: "Derya", renk: "#E7A6C4", bas: 105, kelimeler: [["Çıktın", 0, 0.638], ["mı?", 0.638, 0.912]], y: 1500 },
-  { kim: "Serkan", renk: "#F2C14E", bas: 150, kelimeler: [["Montum", 0, 0.627], ["üstümde.", 0.627, 1.344]], y: 640 },
-  { kim: "Derya", renk: "#E7A6C4", bas: 210, kelimeler: [["Onu", 0, 0.443], ["sormadım.", 0.443, 1.44]], y: 1500 },
-  { kim: "Fikret", renk: "#B9D98C", bas: 525, kelimeler: [["Salak,", 0, 0.601], ["okeyi", 0.601, 1.203], ["attı.", 1.203, 1.704]], y: 1440 },
-  { kim: "Serkan", renk: "#F2C14E", bas: 662, kelimeler: [["Kim", 0, 0.363], ["attı?", 0.363, 0.816]], y: 1440 },
-  { kim: "Fikret", renk: "#B9D98C", bas: 700, kelimeler: [["Sen", 0, 0.3], ["attın", 0.3, 0.75], ["oğlum.", 0.75, 1.2]], ekranDisi: true, y: 1440 },
-];
+const RENK: Record<string, string> = { serkan: "#F2C14E", derya: "#E7A6C4", fikret: "#B9D98C", nihat: "#9CC3F0" };
+const AD: Record<string, string> = { serkan: "Serkan", derya: "Derya", fikret: "Fikret", nihat: "Nihat" };
+const EKRAN_DISI = new Set([15]); // "Sen attın oğlum." comes from off screen
 
 const Altyazi: React.FC = () => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const satir = SATIRLAR.find((s) => {
-    const son = s.bas + Math.ceil(s.kelimeler[s.kelimeler.length - 1][2] * fps);
-    return f >= s.bas && f < son + 14;
-  });
-  if (!satir) return null;
+  const i = SATIR.findIndex((s) => f >= s.bas && f < s.son + 14);
+  if (i < 0) return null;
+  const satir = SATIR[i];
+  const telefonda = satir.bas < KAPANIS;
+  // in the split, a line sits in its speaker's half; elsewhere above the Shorts UI
+  const y = telefonda ? (satir.kim === "serkan" ? 600 : 1420) : 1440;
+  const ekranDisi = EKRAN_DISI.has(i);
   const t = (f - satir.bas) / fps;
   const gir = interpolate(f - satir.bas, [0, 5], [0, 1], KL);
   return (
     <div
       style={{
         position: "absolute",
-        top: satir.y,
-        left: 90,
-        width: 900,
+        top: y,
+        left: 70,
+        width: 940,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
@@ -255,37 +286,38 @@ const Altyazi: React.FC = () => {
           fontFamily: BODY_FONT,
           fontSize: 38,
           color: "#1b1b1b",
-          background: satir.renk,
+          background: RENK[satir.kim],
           padding: "4px 22px",
           borderRadius: 999,
           marginBottom: 10,
         }}
       >
-        {satir.kim}
-        {satir.ekranDisi ? " (kadraj dışı)" : ""}
+        {AD[satir.kim]}
+        {ekranDisi ? " (kadraj dışı)" : ""}
       </div>
       <div
         style={{
           display: "flex",
           flexWrap: "wrap",
           justifyContent: "center",
-          columnGap: 40,
+          columnGap: 34,
           fontFamily: BODY_FONT,
-          fontSize: 82,
-          lineHeight: 1.1,
+          fontSize: satir.kelimeler.length > 4 ? 68 : 80,
+          lineHeight: 1.12,
           WebkitTextStroke: "13px #111111",
           paintOrder: "stroke fill",
           textShadow: "0 8px 0 rgba(0,0,0,0.25)",
-          fontStyle: satir.ekranDisi ? "italic" : "normal",
+          fontStyle: ekranDisi ? "italic" : "normal",
         }}
       >
         {satir.kelimeler.map(([k, a, b]) => {
           const aktif = t >= a && t < b;
+          const yedi = k.toLocaleLowerCase("tr").startsWith("yedi");
           return (
             <span
               key={k + a}
               style={{
-                color: aktif ? "#F7C600" : "white",
+                color: aktif ? "#F7C600" : yedi ? "#FF6B5B" : "white",
                 scale: aktif ? "1.1" : "1",
                 translate: aktif ? "0px -5px" : "0px 0px",
                 display: "inline-block",
@@ -304,7 +336,7 @@ const Altyazi: React.FC = () => {
 
 const SeriBasligi: React.FC = () => {
   const f = useCurrentFrame();
-  const o = interpolate(f, [4, 14, 72, 86], [0, 1, 1, 0], KL);
+  const o = interpolate(f, [4, 14, 78, 92], [0, 1, 1, 0], KL);
   return (
     <div
       style={{
@@ -353,53 +385,57 @@ const SeriBasligi: React.FC = () => {
 
 export const SonBirElPilot: React.FC = () => {
   const f = useCurrentFrame();
-  // the room murmur ducks while the phone call is on screen
-  const ambiyans = interpolate(f, [86, 100, 262, 276], [0.32, 0.14, 0.14, 0.32], KL);
+  // the room is always alive; it drops a little while someone speaks so every line is clear
+  const konusma = SATIR.some((s) => f >= s.bas - 3 && f < s.son + 3);
+  const ambiyans = (konusma ? 0.62 : 1) * interpolate(f, [SON_BIR_EL_PILOT_SURE - 20, SON_BIR_EL_PILOT_SURE], [1, 0], KL);
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
-      <Sequence name="1 Geniş: çaydan masaya" durationInFrames={90}>
+      <Sequence name="1 Geniş: çaydan masaya" durationInFrames={VS_BAS}>
         <Plan1Genis />
       </Sequence>
-      <Sequence name="2 Telefon VS" from={90} durationInFrames={180}>
+      <Sequence name="2 Telefon VS + kapanış" from={VS_BAS} durationInFrames={VS_SON - VS_BAS}>
         <Plan2Telefon />
       </Sequence>
-      <Sequence name="3 Geniş: telefon iner" from={270} durationInFrames={90}>
+      <Sequence name="3 Geniş: telefon iner, son el" from={VS_SON} durationInFrames={990 - VS_SON}>
         <Plan3GenisDonus />
       </Sequence>
-      <Sequence name="4 Kırmızı 7 sağa gider" from={360} durationInFrames={120}>
+      <Sequence name="4 Kırmızı 7 sağa gider" from={990} durationInFrames={110}>
         <Plan4TasAtis />
       </Sequence>
-      <Sequence name="5 Fikret ve Nihat" from={480} durationInFrames={150}>
+      <Sequence name="5 Fikret ve Nihat" from={1100} durationInFrames={140}>
         <Plan5FikretNihat />
       </Sequence>
-      <Sequence name="6 Serkan yakın" from={630} durationInFrames={SON_BIR_EL_PILOT_SURE - 630}>
+      <Sequence name="6 Serkan yakın" from={1240} durationInFrames={SON_BIR_EL_PILOT_SURE - 1240}>
         <Plan6SerkanYakin />
       </Sequence>
 
-      <Sequence name="Seri başlığı" durationInFrames={90}>
+      <Sequence name="Seri başlığı" durationInFrames={VS_BAS}>
         <SeriBasligi />
       </Sequence>
       <Altyazi />
 
-      {/* voices */}
-      <Audio name="Derya: Çıktın mı?" src={staticFile("voice/son-bir-el-pilot/01-derya-tel.mp3")} from={105} volume={0.95} />
-      <Audio name="Serkan: Montum üstümde." src={staticFile("voice/son-bir-el-pilot/02-serkan.mp3")} from={150} volume={0.9} />
-      <Audio name="Derya: Onu sormadım." src={staticFile("voice/son-bir-el-pilot/03-derya-tel.mp3")} from={210} volume={0.95} />
-      <Audio name="Fikret: Salak, okeyi attı." src={staticFile("voice/son-bir-el-pilot/04-fikret.mp3")} from={525} volume={0.8} />
-      <Audio name="Serkan: Kim attı?" src={staticFile("voice/son-bir-el-pilot/05-serkan.mp3")} from={662} volume={0.9} />
-      <Audio name="Fikret: Sen attın oğlum." src={staticFile("voice/son-bir-el-pilot/06-fikret.mp3")} from={700} volume={0.9} />
+      {SATIR.map((s, i) => (
+        <Audio
+          key={s.dosya}
+          name={`${String(i + 1).padStart(2, "0")} ${AD[s.kim]}: ${s.kelimeler.map((k) => k[0]).join(" ")}`}
+          src={staticFile(s.dosya)}
+          from={s.bas}
+          volume={s.kim === "derya" ? 0.95 : s.kim === "fikret" && i === 13 ? 0.8 : 0.92}
+        />
+      ))}
 
-      {/* room and effects */}
-      <Audio name="Kahvehane uğultusu" src={staticFile("sfx/kahvehane-ambiyans.wav")} volume={ambiyans} loop />
-      <Audio name="Telefon titrer" src={staticFile("sfx/telefon-titresim.wav")} from={14} volume={0.5} />
-      <Audio name="Ekran ikiye bölünür" src={staticFile("sfx/soft-whoosh.wav")} from={88} volume={0.45} />
-      <Audio name="VS" src={staticFile("sfx/pop.mp3")} from={96} volume={0.3} />
-      <Audio name="Telefon kapanır" src={staticFile("sfx/pop.mp3")} from={268} volume={0.3} />
-      <Audio name="Telefon yanlığa" src={staticFile("sfx/okey-tas.wav")} from={300} volume={0.35} />
-      <Audio name="Kırmızı 7 masaya" src={staticFile("sfx/okey-tas.wav")} from={372} volume={0.8} />
-      <Audio name="Cengiz ıstakaya alır" src={staticFile("sfx/okey-tas.wav")} from={452} volume={0.45} />
-      <Audio name="Kamera yayı" src={staticFile("sfx/soft-whoosh.wav")} from={480} volume={0.35} />
-      <Audio name="Kuruş düşer" src={staticFile("sfx/hit.mp3")} from={737} durationInFrames={14} volume={0.3} />
+      <Audio name="Kahvehane (canlı)" src={staticFile("sfx/kahvehane-canli.wav")} volume={ambiyans} />
+      <Audio name="Telefon titrer" src={staticFile("sfx/telefon-titresim.wav")} from={14} volume={0.55} />
+      <Audio name="Telefon titrer 2" src={staticFile("sfx/telefon-titresim.wav")} from={56} volume={0.55} />
+      <Audio name="Ekran ikiye bölünür" src={staticFile("sfx/soft-whoosh.wav")} from={VS_BAS - 2} volume={0.45} />
+      <Audio name="VS" src={staticFile("sfx/pop.mp3")} from={VS_BAS + 6} volume={0.3} />
+      <Audio name="Derya kapatır" src={staticFile("sfx/telefon-kapandi.wav")} from={KAPANIS} volume={0.6} />
+      <Audio name="Bölme kapanır" src={staticFile("sfx/pop.mp3")} from={VS_SON - 2} volume={0.3} />
+      <Audio name="Telefon yanlığa" src={staticFile("sfx/okey-tas.wav")} from={VS_SON + 18} volume={0.45} />
+      <Audio name="Kırmızı 7 masaya" src={staticFile("sfx/okey-tas.wav")} from={1002} volume={0.85} />
+      <Audio name="Cengiz ıstakaya alır" src={staticFile("sfx/okey-tas.wav")} from={1078} volume={0.5} />
+      <Audio name="Kamera yayı" src={staticFile("sfx/soft-whoosh.wav")} from={1100} volume={0.35} />
+      <Audio name="Kuruş düşer" src={staticFile("sfx/hit.mp3")} from={1366} durationInFrames={14} volume={0.3} />
     </AbsoluteFill>
   );
 };
