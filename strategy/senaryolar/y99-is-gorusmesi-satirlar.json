@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "İş görüşmesindeyim, beş dakika sonra giriyorum."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Başarılar kuzen! Hazır mısın?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Hazırım. Kravat taktım."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Süper."
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Bir sorun var ama."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ne?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Hangi şirkete geldiğimi unuttum."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Nasıl unuttun?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Bu hafta beş görüşmem var."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Kapıda ne yazıyor?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Sadece kat numarası."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "İçeri girince ne diyeceksin?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Şirketinizi çok seviyorum. Adını siz söyleyin, ben tekrar edeyim."
+  }
+]

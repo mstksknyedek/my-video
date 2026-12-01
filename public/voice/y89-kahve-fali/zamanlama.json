@@ -1,0 +1,374 @@
+[
+  {
+    "dosya": "voice/y89-kahve-fali/01-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Kızım, gel kahve içelim, falına bakarım.",
+    "ton": null,
+    "sure": 2.808,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "gel",
+        "baslangic": 0.443,
+        "bitis": 0.739
+      },
+      {
+        "kelime": "kahve",
+        "baslangic": 0.739,
+        "bitis": 1.182
+      },
+      {
+        "kelime": "içelim,",
+        "baslangic": 1.182,
+        "bitis": 1.7
+      },
+      {
+        "kelime": "falına",
+        "baslangic": 1.7,
+        "bitis": 2.217
+      },
+      {
+        "kelime": "bakarım.",
+        "baslangic": 2.217,
+        "bitis": 2.808
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Teyzeciğim, ben fala inanmam.",
+    "ton": null,
+    "sure": 1.824,
+    "kelimeler": [
+      {
+        "kelime": "Teyzeciğim,",
+        "baslangic": 0.0,
+        "bitis": 0.717
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.717,
+        "bitis": 0.977
+      },
+      {
+        "kelime": "fala",
+        "baslangic": 0.977,
+        "bitis": 1.303
+      },
+      {
+        "kelime": "inanmam.",
+        "baslangic": 1.303,
+        "bitis": 1.824
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/03-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Ben de inanmam, sadece bakarım.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.266
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.266,
+        "bitis": 0.465
+      },
+      {
+        "kelime": "inanmam,",
+        "baslangic": 0.465,
+        "bitis": 0.996
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 0.996,
+        "bitis": 1.461
+      },
+      {
+        "kelime": "bakarım.",
+        "baslangic": 1.461,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Peki, geliyorum.",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Peki,",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      },
+      {
+        "kelime": "geliyorum.",
+        "baslangic": 0.312,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/05-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Fincanda bir yol görüyorum.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Fincanda",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.504,
+        "bitis": 0.728
+      },
+      {
+        "kelime": "yol",
+        "baslangic": 0.728,
+        "bitis": 0.952
+      },
+      {
+        "kelime": "görüyorum.",
+        "baslangic": 0.952,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne yolu?",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.234
+      },
+      {
+        "kelime": "yolu?",
+        "baslangic": 0.234,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/07-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Senin işe giden yolun.",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.406
+      },
+      {
+        "kelime": "işe",
+        "baslangic": 0.406,
+        "bitis": 0.676
+      },
+      {
+        "kelime": "giden",
+        "baslangic": 0.676,
+        "bitis": 1.082
+      },
+      {
+        "kelime": "yolun.",
+        "baslangic": 1.082,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Her gün gidiyorum zaten.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Her",
+        "baslangic": 0.0,
+        "bitis": 0.224
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 0.224,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "gidiyorum",
+        "baslangic": 0.448,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "zaten.",
+        "baslangic": 1.008,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/09-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Bir de bir kuş var.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.258
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.258,
+        "bitis": 0.451
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.451,
+        "bitis": 0.709
+      },
+      {
+        "kelime": "kuş",
+        "baslangic": 0.709,
+        "bitis": 0.966
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 0.966,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kuş ne demek?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Kuş",
+        "baslangic": 0.0,
+        "bitis": 0.281
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.281,
+        "bitis": 0.491
+      },
+      {
+        "kelime": "demek?",
+        "baslangic": 0.491,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/11-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Haber gelecek.",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Haber",
+        "baslangic": 0.0,
+        "bitis": 0.453
+      },
+      {
+        "kelime": "gelecek.",
+        "baslangic": 0.453,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne haberi?",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.194
+      },
+      {
+        "kelime": "haberi?",
+        "baslangic": 0.194,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y89-kahve-fali/13-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Annen arıyor, eve gel diyor. Ben ona söylemiştim.",
+    "ton": null,
+    "sure": 2.736,
+    "kelimeler": [
+      {
+        "kelime": "Annen",
+        "baslangic": 0.0,
+        "bitis": 0.349
+      },
+      {
+        "kelime": "arıyor,",
+        "baslangic": 0.349,
+        "bitis": 0.757
+      },
+      {
+        "kelime": "eve",
+        "baslangic": 0.757,
+        "bitis": 0.99
+      },
+      {
+        "kelime": "gel",
+        "baslangic": 0.99,
+        "bitis": 1.222
+      },
+      {
+        "kelime": "diyor.",
+        "baslangic": 1.222,
+        "bitis": 1.572
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 1.572,
+        "bitis": 1.805
+      },
+      {
+        "kelime": "ona",
+        "baslangic": 1.805,
+        "bitis": 2.037
+      },
+      {
+        "kelime": "söylemiştim.",
+        "baslangic": 2.037,
+        "bitis": 2.736
+      }
+    ]
+  }
+]

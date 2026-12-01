@@ -1,0 +1,329 @@
+[
+  {
+    "dosya": "voice/y86-pasaport-foto/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Pasaport fotoğrafımı çektirdim.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Pasaport",
+        "baslangic": 0.0,
+        "bitis": 0.502
+      },
+      {
+        "kelime": "fotoğrafımı",
+        "baslangic": 0.502,
+        "bitis": 1.171
+      },
+      {
+        "kelime": "çektirdim.",
+        "baslangic": 1.171,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Nasıl çıkmış baba?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.352
+      },
+      {
+        "kelime": "çıkmış",
+        "baslangic": 0.352,
+        "bitis": 0.763
+      },
+      {
+        "kelime": "baba?",
+        "baslangic": 0.763,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/03-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Fotoğrafçı gülme dedi.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Fotoğrafçı",
+        "baslangic": 0.0,
+        "bitis": 0.672
+      },
+      {
+        "kelime": "gülme",
+        "baslangic": 0.672,
+        "bitis": 1.039
+      },
+      {
+        "kelime": "dedi.",
+        "baslangic": 1.039,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Kural öyle.",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Kural",
+        "baslangic": 0.0,
+        "bitis": 0.393
+      },
+      {
+        "kelime": "öyle.",
+        "baslangic": 0.393,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/05-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Ben de gülmedim.",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.18
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.18,
+        "bitis": 0.315
+      },
+      {
+        "kelime": "gülmedim.",
+        "baslangic": 0.315,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Güzel.",
+    "ton": null,
+    "sure": 0.552,
+    "kelimeler": [
+      {
+        "kelime": "Güzel.",
+        "baslangic": 0.0,
+        "bitis": 0.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/07-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Ama annen arkadan komik yüz yaptı.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.248
+      },
+      {
+        "kelime": "annen",
+        "baslangic": 0.248,
+        "bitis": 0.621
+      },
+      {
+        "kelime": "arkadan",
+        "baslangic": 0.621,
+        "bitis": 1.118
+      },
+      {
+        "kelime": "komik",
+        "baslangic": 1.118,
+        "bitis": 1.491
+      },
+      {
+        "kelime": "yüz",
+        "baslangic": 1.491,
+        "bitis": 1.739
+      },
+      {
+        "kelime": "yaptı.",
+        "baslangic": 1.739,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Güldün mü?",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Güldün",
+        "baslangic": 0.0,
+        "bitis": 0.454
+      },
+      {
+        "kelime": "mü?",
+        "baslangic": 0.454,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/09-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Gülmemeye çalıştım.",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Gülmemeye",
+        "baslangic": 0.0,
+        "bitis": 0.594
+      },
+      {
+        "kelime": "çalıştım.",
+        "baslangic": 0.594,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Sonuç?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Sonuç?",
+        "baslangic": 0.0,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Fotoğrafta hapşırmak üzere gibi görünüyorum.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Fotoğrafta",
+        "baslangic": 0.0,
+        "bitis": 0.618
+      },
+      {
+        "kelime": "hapşırmak",
+        "baslangic": 0.618,
+        "bitis": 1.18
+      },
+      {
+        "kelime": "üzere",
+        "baslangic": 1.18,
+        "bitis": 1.517
+      },
+      {
+        "kelime": "gibi",
+        "baslangic": 1.517,
+        "bitis": 1.798
+      },
+      {
+        "kelime": "görünüyorum.",
+        "baslangic": 1.798,
+        "bitis": 2.472
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Gönder bakayım.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Gönder",
+        "baslangic": 0.0,
+        "bitis": 0.37
+      },
+      {
+        "kelime": "bakayım.",
+        "baslangic": 0.37,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y86-pasaport-foto/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Gönderemem. On yıl bu fotoğrafla yaşayacağım, sen de görme.",
+    "ton": null,
+    "sure": 3.576,
+    "kelimeler": [
+      {
+        "kelime": "Gönderemem.",
+        "baslangic": 0.0,
+        "bitis": 0.69
+      },
+      {
+        "kelime": "On",
+        "baslangic": 0.69,
+        "bitis": 0.878
+      },
+      {
+        "kelime": "yıl",
+        "baslangic": 0.878,
+        "bitis": 1.129
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 1.129,
+        "bitis": 1.317
+      },
+      {
+        "kelime": "fotoğrafla",
+        "baslangic": 1.317,
+        "bitis": 2.008
+      },
+      {
+        "kelime": "yaşayacağım,",
+        "baslangic": 2.008,
+        "bitis": 2.76
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 2.76,
+        "bitis": 3.011
+      },
+      {
+        "kelime": "de",
+        "baslangic": 3.011,
+        "bitis": 3.2
+      },
+      {
+        "kelime": "görme.",
+        "baslangic": 3.2,
+        "bitis": 3.576
+      }
+    ]
+  }
+]

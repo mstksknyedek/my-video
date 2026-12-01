@@ -1,0 +1,409 @@
+[
+  {
+    "dosya": "voice/y82-dolap-temizligi/01-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Anne, dolabı temizliyorum. Bu eski kazağı atayım mı?",
+    "ton": null,
+    "sure": 3.24,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.324
+      },
+      {
+        "kelime": "dolabı",
+        "baslangic": 0.324,
+        "bitis": 0.778
+      },
+      {
+        "kelime": "temizliyorum.",
+        "baslangic": 0.778,
+        "bitis": 1.62
+      },
+      {
+        "kelime": "Bu",
+        "baslangic": 1.62,
+        "bitis": 1.814
+      },
+      {
+        "kelime": "eski",
+        "baslangic": 1.814,
+        "bitis": 2.138
+      },
+      {
+        "kelime": "kazağı",
+        "baslangic": 2.138,
+        "bitis": 2.592
+      },
+      {
+        "kelime": "atayım",
+        "baslangic": 2.592,
+        "bitis": 3.046
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 3.046,
+        "bitis": 3.24
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/02-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Atma, o kazak çok değerli.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "Atma,",
+        "baslangic": 0.0,
+        "bitis": 0.394
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.394,
+        "bitis": 0.551
+      },
+      {
+        "kelime": "kazak",
+        "baslangic": 0.551,
+        "bitis": 1.023
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.023,
+        "bitis": 1.338
+      },
+      {
+        "kelime": "değerli.",
+        "baslangic": 1.338,
+        "bitis": 1.968
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/03-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Delik ama.",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Delik",
+        "baslangic": 0.0,
+        "bitis": 0.562
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 0.562,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/04-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Onu senin dayın ilk maaşıyla almıştı.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Onu",
+        "baslangic": 0.0,
+        "bitis": 0.272
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.272,
+        "bitis": 0.681
+      },
+      {
+        "kelime": "dayın",
+        "baslangic": 0.681,
+        "bitis": 1.09
+      },
+      {
+        "kelime": "ilk",
+        "baslangic": 1.09,
+        "bitis": 1.362
+      },
+      {
+        "kelime": "maaşıyla",
+        "baslangic": 1.362,
+        "bitis": 1.975
+      },
+      {
+        "kelime": "almıştı.",
+        "baslangic": 1.975,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/05-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Peki bu eski ayakkabı?",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.365
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.365,
+        "bitis": 0.585
+      },
+      {
+        "kelime": "eski",
+        "baslangic": 0.585,
+        "bitis": 0.95
+      },
+      {
+        "kelime": "ayakkabı?",
+        "baslangic": 0.95,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/06-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Atma, o babanın nişan ayakkabısı.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Atma,",
+        "baslangic": 0.0,
+        "bitis": 0.39
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.39,
+        "bitis": 0.546
+      },
+      {
+        "kelime": "babanın",
+        "baslangic": 0.546,
+        "bitis": 1.17
+      },
+      {
+        "kelime": "nişan",
+        "baslangic": 1.17,
+        "bitis": 1.638
+      },
+      {
+        "kelime": "ayakkabısı.",
+        "baslangic": 1.638,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/07-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Bu kutu?",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.225
+      },
+      {
+        "kelime": "kutu?",
+        "baslangic": 0.225,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/08-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Atma, içinde senin süt dişlerin var.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Atma,",
+        "baslangic": 0.0,
+        "bitis": 0.357
+      },
+      {
+        "kelime": "içinde",
+        "baslangic": 0.357,
+        "bitis": 0.856
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.856,
+        "bitis": 1.284
+      },
+      {
+        "kelime": "süt",
+        "baslangic": 1.284,
+        "bitis": 1.569
+      },
+      {
+        "kelime": "dişlerin",
+        "baslangic": 1.569,
+        "bitis": 2.211
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 2.211,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/09-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Anne, hiçbir şeyi atmıyoruz yani.",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.319
+      },
+      {
+        "kelime": "hiçbir",
+        "baslangic": 0.319,
+        "bitis": 0.765
+      },
+      {
+        "kelime": "şeyi",
+        "baslangic": 0.765,
+        "bitis": 1.084
+      },
+      {
+        "kelime": "atmıyoruz",
+        "baslangic": 1.084,
+        "bitis": 1.721
+      },
+      {
+        "kelime": "yani.",
+        "baslangic": 1.721,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/10-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Atıyoruz tabii.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Atıyoruz",
+        "baslangic": 0.0,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "tabii.",
+        "baslangic": 0.619,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/11-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neyi?",
+    "ton": null,
+    "sure": 0.528,
+    "kelimeler": [
+      {
+        "kelime": "Neyi?",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/12-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Senin yeni aldığın gereksiz kıyafetleri.",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.4
+      },
+      {
+        "kelime": "yeni",
+        "baslangic": 0.4,
+        "bitis": 0.733
+      },
+      {
+        "kelime": "aldığın",
+        "baslangic": 0.733,
+        "bitis": 1.265
+      },
+      {
+        "kelime": "gereksiz",
+        "baslangic": 1.265,
+        "bitis": 1.865
+      },
+      {
+        "kelime": "kıyafetleri.",
+        "baslangic": 1.865,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y82-dolap-temizligi/13-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Onları da on yıl sonra sen saklarsın.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "Onları",
+        "baslangic": 0.0,
+        "bitis": 0.39
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.39,
+        "bitis": 0.558
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.558,
+        "bitis": 0.725
+      },
+      {
+        "kelime": "yıl",
+        "baslangic": 0.725,
+        "bitis": 0.948
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 0.948,
+        "bitis": 1.283
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.283,
+        "bitis": 1.506
+      },
+      {
+        "kelime": "saklarsın.",
+        "baslangic": 1.506,
+        "bitis": 2.064
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Dizinin son bölümünü izledin mi?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Hayır, yarın izleyeceğim. Sakın anlatma."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Anlatmam, merak etme."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Söz mü?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Söz."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tamam."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Sadece şunu diyeyim, çok şaşıracaksın."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Bir şey söyleme."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Özellikle o kişi ile ilgili."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Kim?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Söyleyemem."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Şimdi bütün gece düşüneceğim."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "O zaman söyleyeyim mi? Şaka şaka, yarın izle."
+  }
+]

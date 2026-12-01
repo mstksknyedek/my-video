@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-patron",
+    "metin": "Günaydın. Bugün bana bir iyilik yapabilir misin?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Tabii Kemal Bey, ne lazım?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Kedime bakar mısın? Toplantıdayım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kediniz nerede?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Ofiste, masamın altında."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kedi ofiste mi?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Evde yalnız kalmayı sevmiyor."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Peki ne yapmam lazım?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Sadece onu mutlu et."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Nasıl?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Ona sunum yap, sunumları seviyor."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kemal Bey, ben kediye mi sunum yapacağım?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Evet. Beğenirse terfi ettiririm."
+  }
+]

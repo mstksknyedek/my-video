@@ -1,0 +1,334 @@
+[
+  {
+    "dosya": "voice/y80-kamp-cadiri/01-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Kamp alanına vardık, çadırı kuruyorum.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Kamp",
+        "baslangic": 0.0,
+        "bitis": 0.263
+      },
+      {
+        "kelime": "alanına",
+        "baslangic": 0.263,
+        "bitis": 0.683
+      },
+      {
+        "kelime": "vardık,",
+        "baslangic": 0.683,
+        "bitis": 1.051
+      },
+      {
+        "kelime": "çadırı",
+        "baslangic": 1.051,
+        "bitis": 1.419
+      },
+      {
+        "kelime": "kuruyorum.",
+        "baslangic": 1.419,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Talimatları okudun mu?",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Talimatları",
+        "baslangic": 0.0,
+        "bitis": 0.694
+      },
+      {
+        "kelime": "okudun",
+        "baslangic": 0.694,
+        "bitis": 1.099
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 1.099,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/03-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Okumadım, gerek yok.",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Okumadım,",
+        "baslangic": 0.0,
+        "bitis": 0.546
+      },
+      {
+        "kelime": "gerek",
+        "baslangic": 0.546,
+        "bitis": 0.909
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 0.909,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Emin misin?",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Emin",
+        "baslangic": 0.0,
+        "bitis": 0.349
+      },
+      {
+        "kelime": "misin?",
+        "baslangic": 0.349,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/05-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Eminim. Çok basit görünüyor.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Eminim.",
+        "baslangic": 0.0,
+        "bitis": 0.417
+      },
+      {
+        "kelime": "Çok",
+        "baslangic": 0.417,
+        "bitis": 0.655
+      },
+      {
+        "kelime": "basit",
+        "baslangic": 0.655,
+        "bitis": 1.012
+      },
+      {
+        "kelime": "görünüyor.",
+        "baslangic": 1.012,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Kurdun mu?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Kurdun",
+        "baslangic": 0.0,
+        "bitis": 0.47
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 0.47,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/07-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Kurdum. Ama bir sorun var.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Kurdum.",
+        "baslangic": 0.0,
+        "bitis": 0.544
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 0.544,
+        "bitis": 0.855
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.855,
+        "bitis": 1.166
+      },
+      {
+        "kelime": "sorun",
+        "baslangic": 1.166,
+        "bitis": 1.633
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.633,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne sorunu?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.202
+      },
+      {
+        "kelime": "sorunu?",
+        "baslangic": 0.202,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/09-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Çadır ters duruyor.",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Çadır",
+        "baslangic": 0.0,
+        "bitis": 0.356
+      },
+      {
+        "kelime": "ters",
+        "baslangic": 0.356,
+        "bitis": 0.653
+      },
+      {
+        "kelime": "duruyor.",
+        "baslangic": 0.653,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Nasıl ters?",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.393
+      },
+      {
+        "kelime": "ters?",
+        "baslangic": 0.393,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/11-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Kapısı tavanda.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Kapısı",
+        "baslangic": 0.0,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "tavanda.",
+        "baslangic": 0.448,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Nasıl gireceksin?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.364
+      },
+      {
+        "kelime": "gireceksin?",
+        "baslangic": 0.364,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y80-kamp-cadiri/13-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Ağaca çıkıp yukarıdan atlayacağım. Yine de talimatı okumuyorum.",
+    "ton": null,
+    "sure": 3.144,
+    "kelimeler": [
+      {
+        "kelime": "Ağaca",
+        "baslangic": 0.0,
+        "bitis": 0.304
+      },
+      {
+        "kelime": "çıkıp",
+        "baslangic": 0.304,
+        "bitis": 0.609
+      },
+      {
+        "kelime": "yukarıdan",
+        "baslangic": 0.609,
+        "bitis": 1.116
+      },
+      {
+        "kelime": "atlayacağım.",
+        "baslangic": 1.116,
+        "bitis": 1.724
+      },
+      {
+        "kelime": "Yine",
+        "baslangic": 1.724,
+        "bitis": 1.978
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.978,
+        "bitis": 2.13
+      },
+      {
+        "kelime": "talimatı",
+        "baslangic": 2.13,
+        "bitis": 2.586
+      },
+      {
+        "kelime": "okumuyorum.",
+        "baslangic": 2.586,
+        "bitis": 3.144
+      }
+    ]
+  }
+]

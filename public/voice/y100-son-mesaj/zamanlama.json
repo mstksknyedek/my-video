@@ -1,0 +1,363 @@
+[
+  {
+    "dosya": "voice/y100-son-mesaj/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kızım, uyudun mu?",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.486
+      },
+      {
+        "kelime": "uyudun",
+        "baslangic": 0.486,
+        "bitis": 1.053
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 1.053,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hayır anne, neden?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Hayır",
+        "baslangic": 0.0,
+        "bitis": 0.364
+      },
+      {
+        "kelime": "anne,",
+        "baslangic": 0.364,
+        "bitis": 0.668
+      },
+      {
+        "kelime": "neden?",
+        "baslangic": 0.668,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Hiç. Seni düşündüm.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Hiç.",
+        "baslangic": 0.0,
+        "bitis": 0.341
+      },
+      {
+        "kelime": "Seni",
+        "baslangic": 0.341,
+        "bitis": 0.768
+      },
+      {
+        "kelime": "düşündüm.",
+        "baslangic": 0.768,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ben de seni.",
+    "ton": null,
+    "sure": 0.744,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.248
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.248,
+        "bitis": 0.434
+      },
+      {
+        "kelime": "seni.",
+        "baslangic": 0.434,
+        "bitis": 0.744
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Bir de buzdolabındaki sütü sen mi içtin?",
+    "ton": null,
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.223
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.223,
+        "bitis": 0.391
+      },
+      {
+        "kelime": "buzdolabındaki",
+        "baslangic": 0.391,
+        "bitis": 1.228
+      },
+      {
+        "kelime": "sütü",
+        "baslangic": 1.228,
+        "bitis": 1.507
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.507,
+        "bitis": 1.73
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.73,
+        "bitis": 1.897
+      },
+      {
+        "kelime": "içtin?",
+        "baslangic": 1.897,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Evet, ben içtim.",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.304
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.304,
+        "bitis": 0.547
+      },
+      {
+        "kelime": "içtim.",
+        "baslangic": 0.547,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kahvaltıda ne içeceğiz?",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Kahvaltıda",
+        "baslangic": 0.0,
+        "bitis": 0.723
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.723,
+        "bitis": 0.92
+      },
+      {
+        "kelime": "içeceğiz?",
+        "baslangic": 0.92,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Çay.",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Çay.",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Çay da bitti.",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Çay",
+        "baslangic": 0.0,
+        "bitis": 0.258
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.258,
+        "bitis": 0.452
+      },
+      {
+        "kelime": "bitti.",
+        "baslangic": 0.452,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "O zaman su.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.144
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.144,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "su.",
+        "baslangic": 0.576,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/11-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Tamam. Seni seviyorum.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Tamam.",
+        "baslangic": 0.0,
+        "bitis": 0.336
+      },
+      {
+        "kelime": "Seni",
+        "baslangic": 0.336,
+        "bitis": 0.616
+      },
+      {
+        "kelime": "seviyorum.",
+        "baslangic": 0.616,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ben de seni.",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.256
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.256,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "seni.",
+        "baslangic": 0.448,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/13-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Sabah markete sen gidiyorsun.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Sabah",
+        "baslangic": 0.0,
+        "bitis": 0.313
+      },
+      {
+        "kelime": "markete",
+        "baslangic": 0.313,
+        "bitis": 0.73
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.73,
+        "bitis": 0.938
+      },
+      {
+        "kelime": "gidiyorsun.",
+        "baslangic": 0.938,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y100-son-mesaj/14-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Biliyordum bu sevgi bedava değil.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "Biliyordum",
+        "baslangic": 0.0,
+        "bitis": 0.656
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.656,
+        "bitis": 0.835
+      },
+      {
+        "kelime": "sevgi",
+        "baslangic": 0.835,
+        "bitis": 1.193
+      },
+      {
+        "kelime": "bedava",
+        "baslangic": 1.193,
+        "bitis": 1.61
+      },
+      {
+        "kelime": "değil.",
+        "baslangic": 1.61,
+        "bitis": 1.968
+      }
+    ]
+  }
+]

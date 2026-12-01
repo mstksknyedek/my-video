@@ -1,0 +1,384 @@
+[
+  {
+    "dosya": "voice/y95-patronun-kedisi/01-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Günaydın. Bugün bana bir iyilik yapabilir misin?",
+    "ton": null,
+    "sure": 2.952,
+    "kelimeler": [
+      {
+        "kelime": "Günaydın.",
+        "baslangic": 0.0,
+        "bitis": 0.565
+      },
+      {
+        "kelime": "Bugün",
+        "baslangic": 0.565,
+        "bitis": 0.942
+      },
+      {
+        "kelime": "bana",
+        "baslangic": 0.942,
+        "bitis": 1.256
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.256,
+        "bitis": 1.507
+      },
+      {
+        "kelime": "iyilik",
+        "baslangic": 1.507,
+        "bitis": 1.947
+      },
+      {
+        "kelime": "yapabilir",
+        "baslangic": 1.947,
+        "bitis": 2.575
+      },
+      {
+        "kelime": "misin?",
+        "baslangic": 2.575,
+        "bitis": 2.952
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Tabii Kemal Bey, ne lazım?",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Tabii",
+        "baslangic": 0.0,
+        "bitis": 0.374
+      },
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.374,
+        "bitis": 0.749
+      },
+      {
+        "kelime": "Bey,",
+        "baslangic": 0.749,
+        "bitis": 0.998
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.998,
+        "bitis": 1.186
+      },
+      {
+        "kelime": "lazım?",
+        "baslangic": 1.186,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/03-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Kedime bakar mısın? Toplantıdayım.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Kedime",
+        "baslangic": 0.0,
+        "bitis": 0.453
+      },
+      {
+        "kelime": "bakar",
+        "baslangic": 0.453,
+        "bitis": 0.841
+      },
+      {
+        "kelime": "mısın?",
+        "baslangic": 0.841,
+        "bitis": 1.23
+      },
+      {
+        "kelime": "Toplantıdayım.",
+        "baslangic": 1.23,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kediniz nerede?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Kediniz",
+        "baslangic": 0.0,
+        "bitis": 0.563
+      },
+      {
+        "kelime": "nerede?",
+        "baslangic": 0.563,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/05-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Ofiste, masamın altında.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Ofiste,",
+        "baslangic": 0.0,
+        "bitis": 0.519
+      },
+      {
+        "kelime": "masamın",
+        "baslangic": 0.519,
+        "bitis": 1.111
+      },
+      {
+        "kelime": "altında.",
+        "baslangic": 1.111,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kedi ofiste mi?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Kedi",
+        "baslangic": 0.0,
+        "bitis": 0.352
+      },
+      {
+        "kelime": "ofiste",
+        "baslangic": 0.352,
+        "bitis": 0.845
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.845,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/07-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Evde yalnız kalmayı sevmiyor.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Evde",
+        "baslangic": 0.0,
+        "bitis": 0.294
+      },
+      {
+        "kelime": "yalnız",
+        "baslangic": 0.294,
+        "bitis": 0.705
+      },
+      {
+        "kelime": "kalmayı",
+        "baslangic": 0.705,
+        "bitis": 1.175
+      },
+      {
+        "kelime": "sevmiyor.",
+        "baslangic": 1.175,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Peki ne yapmam lazım?",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.309
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.309,
+        "bitis": 0.494
+      },
+      {
+        "kelime": "yapmam",
+        "baslangic": 0.494,
+        "bitis": 0.926
+      },
+      {
+        "kelime": "lazım?",
+        "baslangic": 0.926,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/09-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Sadece onu mutlu et.",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "onu",
+        "baslangic": 0.521,
+        "bitis": 0.818
+      },
+      {
+        "kelime": "mutlu",
+        "baslangic": 0.818,
+        "bitis": 1.265
+      },
+      {
+        "kelime": "et.",
+        "baslangic": 1.265,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Nasıl?",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl?",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/11-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Ona sunum yap, sunumları seviyor.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Ona",
+        "baslangic": 0.0,
+        "bitis": 0.261
+      },
+      {
+        "kelime": "sunum",
+        "baslangic": 0.261,
+        "bitis": 0.653
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 0.653,
+        "bitis": 0.914
+      },
+      {
+        "kelime": "sunumları",
+        "baslangic": 0.914,
+        "bitis": 1.566
+      },
+      {
+        "kelime": "seviyor.",
+        "baslangic": 1.566,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kemal Bey, ben kediye mi sunum yapacağım?",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.0,
+        "bitis": 0.313
+      },
+      {
+        "kelime": "Bey,",
+        "baslangic": 0.313,
+        "bitis": 0.522
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.522,
+        "bitis": 0.731
+      },
+      {
+        "kelime": "kediye",
+        "baslangic": 0.731,
+        "bitis": 1.096
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.096,
+        "bitis": 1.253
+      },
+      {
+        "kelime": "sunum",
+        "baslangic": 1.253,
+        "bitis": 1.566
+      },
+      {
+        "kelime": "yapacağım?",
+        "baslangic": 1.566,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y95-patronun-kedisi/13-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Evet. Beğenirse terfi ettiririm.",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Evet.",
+        "baslangic": 0.0,
+        "bitis": 0.364
+      },
+      {
+        "kelime": "Beğenirse",
+        "baslangic": 0.364,
+        "bitis": 1.092
+      },
+      {
+        "kelime": "terfi",
+        "baslangic": 1.092,
+        "bitis": 1.528
+      },
+      {
+        "kelime": "ettiririm.",
+        "baslangic": 1.528,
+        "bitis": 2.256
+      }
+    ]
+  }
+]

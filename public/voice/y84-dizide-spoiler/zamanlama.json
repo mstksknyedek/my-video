@@ -1,0 +1,339 @@
+[
+  {
+    "dosya": "voice/y84-dizide-spoiler/01-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Dizinin son bölümünü izledin mi?",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Dizinin",
+        "baslangic": 0.0,
+        "bitis": 0.486
+      },
+      {
+        "kelime": "son",
+        "baslangic": 0.486,
+        "bitis": 0.729
+      },
+      {
+        "kelime": "bölümünü",
+        "baslangic": 0.729,
+        "bitis": 1.276
+      },
+      {
+        "kelime": "izledin",
+        "baslangic": 1.276,
+        "bitis": 1.762
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.762,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Hayır, yarın izleyeceğim. Sakın anlatma.",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Hayır,",
+        "baslangic": 0.0,
+        "bitis": 0.383
+      },
+      {
+        "kelime": "yarın",
+        "baslangic": 0.383,
+        "bitis": 0.765
+      },
+      {
+        "kelime": "izleyeceğim.",
+        "baslangic": 0.765,
+        "bitis": 1.531
+      },
+      {
+        "kelime": "Sakın",
+        "baslangic": 1.531,
+        "bitis": 1.914
+      },
+      {
+        "kelime": "anlatma.",
+        "baslangic": 1.914,
+        "bitis": 2.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/03-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Anlatmam, merak etme.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Anlatmam,",
+        "baslangic": 0.0,
+        "bitis": 0.605
+      },
+      {
+        "kelime": "merak",
+        "baslangic": 0.605,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "etme.",
+        "baslangic": 1.008,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Söz mü?",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Söz",
+        "baslangic": 0.0,
+        "bitis": 0.329
+      },
+      {
+        "kelime": "mü?",
+        "baslangic": 0.329,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/05-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Söz.",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Söz.",
+        "baslangic": 0.0,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tamam.",
+    "ton": null,
+    "sure": 0.336,
+    "kelimeler": [
+      {
+        "kelime": "Tamam.",
+        "baslangic": 0.0,
+        "bitis": 0.336
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/07-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Sadece şunu diyeyim, çok şaşıracaksın.",
+    "ton": null,
+    "sure": 2.688,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.509
+      },
+      {
+        "kelime": "şunu",
+        "baslangic": 0.509,
+        "bitis": 0.872
+      },
+      {
+        "kelime": "diyeyim,",
+        "baslangic": 0.872,
+        "bitis": 1.453
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.453,
+        "bitis": 1.744
+      },
+      {
+        "kelime": "şaşıracaksın.",
+        "baslangic": 1.744,
+        "bitis": 2.688
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Bir şey söyleme.",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.228
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.228,
+        "bitis": 0.456
+      },
+      {
+        "kelime": "söyleme.",
+        "baslangic": 0.456,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/09-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Özellikle o kişi ile ilgili.",
+    "ton": null,
+    "sure": 1.896,
+    "kelimeler": [
+      {
+        "kelime": "Özellikle",
+        "baslangic": 0.0,
+        "bitis": 0.677
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.677,
+        "bitis": 0.813
+      },
+      {
+        "kelime": "kişi",
+        "baslangic": 0.813,
+        "bitis": 1.151
+      },
+      {
+        "kelime": "ile",
+        "baslangic": 1.151,
+        "bitis": 1.422
+      },
+      {
+        "kelime": "ilgili.",
+        "baslangic": 1.422,
+        "bitis": 1.896
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Kim?",
+    "ton": null,
+    "sure": 0.384,
+    "kelimeler": [
+      {
+        "kelime": "Kim?",
+        "baslangic": 0.0,
+        "bitis": 0.384
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/11-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Söyleyemem.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Söyleyemem.",
+        "baslangic": 0.0,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Şimdi bütün gece düşüneceğim.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Şimdi",
+        "baslangic": 0.0,
+        "bitis": 0.313
+      },
+      {
+        "kelime": "bütün",
+        "baslangic": 0.313,
+        "bitis": 0.626
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 0.626,
+        "bitis": 0.886
+      },
+      {
+        "kelime": "düşüneceğim.",
+        "baslangic": 0.886,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y84-dizide-spoiler/13-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "O zaman söyleyeyim mi? Şaka şaka, yarın izle.",
+    "ton": null,
+    "sure": 3.144,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.146
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.146,
+        "bitis": 0.585
+      },
+      {
+        "kelime": "söyleyeyim",
+        "baslangic": 0.585,
+        "bitis": 1.389
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.389,
+        "bitis": 1.609
+      },
+      {
+        "kelime": "Şaka",
+        "baslangic": 1.609,
+        "bitis": 1.974
+      },
+      {
+        "kelime": "şaka,",
+        "baslangic": 1.974,
+        "bitis": 2.34
+      },
+      {
+        "kelime": "yarın",
+        "baslangic": 2.34,
+        "bitis": 2.778
+      },
+      {
+        "kelime": "izle.",
+        "baslangic": 2.778,
+        "bitis": 3.144
+      }
+    ]
+  }
+]

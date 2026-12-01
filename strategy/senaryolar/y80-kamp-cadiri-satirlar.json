@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Kamp alanına vardık, çadırı kuruyorum."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Talimatları okudun mu?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Okumadım, gerek yok."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Emin misin?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Eminim. Çok basit görünüyor."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Kurdun mu?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Kurdum. Ama bir sorun var."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ne sorunu?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Çadır ters duruyor."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Nasıl ters?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Kapısı tavanda."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Nasıl gireceksin?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Ağaca çıkıp yukarıdan atlayacağım. Yine de talimatı okumuyorum."
+  }
+]

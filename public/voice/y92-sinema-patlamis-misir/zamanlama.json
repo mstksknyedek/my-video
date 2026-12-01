@@ -1,0 +1,339 @@
+[
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sinemaya girdik mi?",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Sinemaya",
+        "baslangic": 0.0,
+        "bitis": 0.534
+      },
+      {
+        "kelime": "girdik",
+        "baslangic": 0.534,
+        "bitis": 0.95
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.95,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Girdik aşkım, yanındayım.",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Girdik",
+        "baslangic": 0.0,
+        "bitis": 0.406
+      },
+      {
+        "kelime": "aşkım,",
+        "baslangic": 0.406,
+        "bitis": 0.754
+      },
+      {
+        "kelime": "yanındayım.",
+        "baslangic": 0.754,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Biliyorum, ama sessiz yazıyorum.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum,",
+        "baslangic": 0.0,
+        "bitis": 0.689
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 0.689,
+        "bitis": 0.965
+      },
+      {
+        "kelime": "sessiz",
+        "baslangic": 0.965,
+        "bitis": 1.447
+      },
+      {
+        "kelime": "yazıyorum.",
+        "baslangic": 1.447,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Patlamış mısır bitti.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Patlamış",
+        "baslangic": 0.0,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "mısır",
+        "baslangic": 0.586,
+        "bitis": 0.977
+      },
+      {
+        "kelime": "bitti.",
+        "baslangic": 0.977,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Film daha başlamadı.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Film",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      },
+      {
+        "kelime": "daha",
+        "baslangic": 0.312,
+        "bitis": 0.624
+      },
+      {
+        "kelime": "başlamadı.",
+        "baslangic": 0.624,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Reklamlar çok uzun.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Reklamlar",
+        "baslangic": 0.0,
+        "bitis": 0.669
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.669,
+        "bitis": 0.937
+      },
+      {
+        "kelime": "uzun.",
+        "baslangic": 0.937,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ben de alayım mı yenisini?",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.21
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.21,
+        "bitis": 0.368
+      },
+      {
+        "kelime": "alayım",
+        "baslangic": 0.368,
+        "bitis": 0.737
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 0.737,
+        "bitis": 0.894
+      },
+      {
+        "kelime": "yenisini?",
+        "baslangic": 0.894,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Al ama büyük al.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Al",
+        "baslangic": 0.0,
+        "bitis": 0.22
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 0.22,
+        "bitis": 0.514
+      },
+      {
+        "kelime": "büyük",
+        "baslangic": 0.514,
+        "bitis": 0.955
+      },
+      {
+        "kelime": "al.",
+        "baslangic": 0.955,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Tamam.",
+    "ton": null,
+    "sure": 0.408,
+    "kelimeler": [
+      {
+        "kelime": "Tamam.",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bir de içecek.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.226
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.226,
+        "bitis": 0.396
+      },
+      {
+        "kelime": "içecek.",
+        "baslangic": 0.396,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Film başlıyor ama.",
+    "ton": null,
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Film",
+        "baslangic": 0.0,
+        "bitis": 0.333
+      },
+      {
+        "kelime": "başlıyor",
+        "baslangic": 0.333,
+        "bitis": 0.933
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 0.933,
+        "bitis": 1.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y92-sinema-patlamis-misir/13-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "O zaman çabuk git, ilk sahneyi sana anlatırım.",
+    "ton": null,
+    "sure": 2.592,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.115
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.115,
+        "bitis": 0.461
+      },
+      {
+        "kelime": "çabuk",
+        "baslangic": 0.461,
+        "bitis": 0.806
+      },
+      {
+        "kelime": "git,",
+        "baslangic": 0.806,
+        "bitis": 1.037
+      },
+      {
+        "kelime": "ilk",
+        "baslangic": 1.037,
+        "bitis": 1.267
+      },
+      {
+        "kelime": "sahneyi",
+        "baslangic": 1.267,
+        "bitis": 1.728
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 1.728,
+        "bitis": 2.016
+      },
+      {
+        "kelime": "anlatırım.",
+        "baslangic": 2.016,
+        "bitis": 2.592
+      }
+    ]
+  }
+]

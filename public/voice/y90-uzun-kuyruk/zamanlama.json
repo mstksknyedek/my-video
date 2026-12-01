@@ -1,0 +1,354 @@
+[
+  {
+    "dosya": "voice/y90-uzun-kuyruk/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Bankadayım, sıra çok uzun.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Bankadayım,",
+        "baslangic": 0.0,
+        "bitis": 0.845
+      },
+      {
+        "kelime": "sıra",
+        "baslangic": 0.845,
+        "bitis": 1.229
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.229,
+        "bitis": 1.536
+      },
+      {
+        "kelime": "uzun.",
+        "baslangic": 1.536,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kaç kişi var önünde?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.264
+      },
+      {
+        "kelime": "kişi",
+        "baslangic": 0.264,
+        "bitis": 0.594
+      },
+      {
+        "kelime": "var",
+        "baslangic": 0.594,
+        "bitis": 0.858
+      },
+      {
+        "kelime": "önünde?",
+        "baslangic": 0.858,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Yirmi kişi.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.0,
+        "bitis": 0.484
+      },
+      {
+        "kelime": "kişi.",
+        "baslangic": 0.484,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sabret.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Sabret.",
+        "baslangic": 0.0,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Bir saattir sabrediyorum.",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.361
+      },
+      {
+        "kelime": "saattir",
+        "baslangic": 0.361,
+        "bitis": 1.083
+      },
+      {
+        "kelime": "sabrediyorum.",
+        "baslangic": 1.083,
+        "bitis": 2.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sıra ilerliyor mu?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Sıra",
+        "baslangic": 0.0,
+        "bitis": 0.367
+      },
+      {
+        "kelime": "ilerliyor",
+        "baslangic": 0.367,
+        "bitis": 1.1
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 1.1,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hayır. Sadece bir gişe açık.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Hayır.",
+        "baslangic": 0.0,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.443,
+        "bitis": 0.959
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.959,
+        "bitis": 1.254
+      },
+      {
+        "kelime": "gişe",
+        "baslangic": 1.254,
+        "bitis": 1.623
+      },
+      {
+        "kelime": "açık.",
+        "baslangic": 1.623,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Diğer gişeler?",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Diğer",
+        "baslangic": 0.0,
+        "bitis": 0.463
+      },
+      {
+        "kelime": "gişeler?",
+        "baslangic": 0.463,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Görevliler öğle yemeğinde.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Görevliler",
+        "baslangic": 0.0,
+        "bitis": 0.66
+      },
+      {
+        "kelime": "öğle",
+        "baslangic": 0.66,
+        "bitis": 0.96
+      },
+      {
+        "kelime": "yemeğinde.",
+        "baslangic": 0.96,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sen de bir şey ye.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.261
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.261,
+        "bitis": 0.457
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.457,
+        "bitis": 0.719
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.719,
+        "bitis": 0.98
+      },
+      {
+        "kelime": "ye.",
+        "baslangic": 0.98,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kantine gidersem sıram gider.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "Kantine",
+        "baslangic": 0.0,
+        "bitis": 0.543
+      },
+      {
+        "kelime": "gidersem",
+        "baslangic": 0.543,
+        "bitis": 1.154
+      },
+      {
+        "kelime": "sıram",
+        "baslangic": 1.154,
+        "bitis": 1.561
+      },
+      {
+        "kelime": "gider.",
+        "baslangic": 1.561,
+        "bitis": 1.968
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sana yemek getireyim mi?",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Sana",
+        "baslangic": 0.0,
+        "bitis": 0.345
+      },
+      {
+        "kelime": "yemek",
+        "baslangic": 0.345,
+        "bitis": 0.759
+      },
+      {
+        "kelime": "getireyim",
+        "baslangic": 0.759,
+        "bitis": 1.449
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.449,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y90-uzun-kuyruk/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Getir. Bankada piknik yapalım, nasılsa vakit çok.",
+    "ton": null,
+    "sure": 3.216,
+    "kelimeler": [
+      {
+        "kelime": "Getir.",
+        "baslangic": 0.0,
+        "bitis": 0.411
+      },
+      {
+        "kelime": "Bankada",
+        "baslangic": 0.411,
+        "bitis": 0.958
+      },
+      {
+        "kelime": "piknik",
+        "baslangic": 0.958,
+        "bitis": 1.437
+      },
+      {
+        "kelime": "yapalım,",
+        "baslangic": 1.437,
+        "bitis": 1.984
+      },
+      {
+        "kelime": "nasılsa",
+        "baslangic": 1.984,
+        "bitis": 2.532
+      },
+      {
+        "kelime": "vakit",
+        "baslangic": 2.532,
+        "bitis": 2.942
+      },
+      {
+        "kelime": "çok.",
+        "baslangic": 2.942,
+        "bitis": 3.216
+      }
+    ]
+  }
+]

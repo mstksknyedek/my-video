@@ -1,0 +1,384 @@
+[
+  {
+    "dosya": "voice/y83-komsu-merdiven/01-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Necati Bey, asansör yine bozuk.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Necati",
+        "baslangic": 0.0,
+        "bitis": 0.532
+      },
+      {
+        "kelime": "Bey,",
+        "baslangic": 0.532,
+        "bitis": 0.836
+      },
+      {
+        "kelime": "asansör",
+        "baslangic": 0.836,
+        "bitis": 1.444
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 1.444,
+        "bitis": 1.824
+      },
+      {
+        "kelime": "bozuk.",
+        "baslangic": 1.824,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/02-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Biliyorum evladım.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.693
+      },
+      {
+        "kelime": "evladım.",
+        "baslangic": 0.693,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/03-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne zaman tamir olacak?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.18
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.18,
+        "bitis": 0.54
+      },
+      {
+        "kelime": "tamir",
+        "baslangic": 0.54,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "olacak?",
+        "baslangic": 0.9,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/04-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Usta pazartesi geliyor.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Usta",
+        "baslangic": 0.0,
+        "bitis": 0.339
+      },
+      {
+        "kelime": "pazartesi",
+        "baslangic": 0.339,
+        "bitis": 1.017
+      },
+      {
+        "kelime": "geliyor.",
+        "baslangic": 1.017,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/05-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ben yedinci kattayım.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.251
+      },
+      {
+        "kelime": "yedinci",
+        "baslangic": 0.251,
+        "bitis": 0.754
+      },
+      {
+        "kelime": "kattayım.",
+        "baslangic": 0.754,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/06-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Merdiven sağlıktır.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Merdiven",
+        "baslangic": 0.0,
+        "bitis": 0.648
+      },
+      {
+        "kelime": "sağlıktır.",
+        "baslangic": 0.648,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/07-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Market poşetleriyle mi?",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Market",
+        "baslangic": 0.0,
+        "bitis": 0.475
+      },
+      {
+        "kelime": "poşetleriyle",
+        "baslangic": 0.475,
+        "bitis": 1.357
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.357,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/08-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "O zaman daha da sağlıklı.",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.119
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.119,
+        "bitis": 0.476
+      },
+      {
+        "kelime": "daha",
+        "baslangic": 0.476,
+        "bitis": 0.774
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.774,
+        "bitis": 0.952
+      },
+      {
+        "kelime": "sağlıklı.",
+        "baslangic": 0.952,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/09-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Siz kaçıncı kattasınız?",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Siz",
+        "baslangic": 0.0,
+        "bitis": 0.255
+      },
+      {
+        "kelime": "kaçıncı",
+        "baslangic": 0.255,
+        "bitis": 0.764
+      },
+      {
+        "kelime": "kattasınız?",
+        "baslangic": 0.764,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/10-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Ben giriş kattayım.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.258
+      },
+      {
+        "kelime": "giriş",
+        "baslangic": 0.258,
+        "bitis": 0.644
+      },
+      {
+        "kelime": "kattayım.",
+        "baslangic": 0.644,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/11-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Siz de merdiven çıkıyor musunuz?",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Siz",
+        "baslangic": 0.0,
+        "bitis": 0.225
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.225,
+        "bitis": 0.394
+      },
+      {
+        "kelime": "merdiven",
+        "baslangic": 0.394,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "çıkıyor",
+        "baslangic": 0.9,
+        "bitis": 1.35
+      },
+      {
+        "kelime": "musunuz?",
+        "baslangic": 1.35,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/12-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Ben aşağı iniyorum, kirayı toplamak için.",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.264
+      },
+      {
+        "kelime": "aşağı",
+        "baslangic": 0.264,
+        "bitis": 0.66
+      },
+      {
+        "kelime": "iniyorum,",
+        "baslangic": 0.66,
+        "bitis": 1.254
+      },
+      {
+        "kelime": "kirayı",
+        "baslangic": 1.254,
+        "bitis": 1.716
+      },
+      {
+        "kelime": "toplamak",
+        "baslangic": 1.716,
+        "bitis": 2.31
+      },
+      {
+        "kelime": "için.",
+        "baslangic": 2.31,
+        "bitis": 2.64
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y83-komsu-merdiven/13-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "O zaman kirayı yedinci kata gelip alın, sağlıklı olsun.",
+    "ton": null,
+    "sure": 3.48,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.129
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.129,
+        "bitis": 0.516
+      },
+      {
+        "kelime": "kirayı",
+        "baslangic": 0.516,
+        "bitis": 0.967
+      },
+      {
+        "kelime": "yedinci",
+        "baslangic": 0.967,
+        "bitis": 1.482
+      },
+      {
+        "kelime": "kata",
+        "baslangic": 1.482,
+        "bitis": 1.804
+      },
+      {
+        "kelime": "gelip",
+        "baslangic": 1.804,
+        "bitis": 2.191
+      },
+      {
+        "kelime": "alın,",
+        "baslangic": 2.191,
+        "bitis": 2.513
+      },
+      {
+        "kelime": "sağlıklı",
+        "baslangic": 2.513,
+        "bitis": 3.093
+      },
+      {
+        "kelime": "olsun.",
+        "baslangic": 3.093,
+        "bitis": 3.48
+      }
+    ]
+  }
+]

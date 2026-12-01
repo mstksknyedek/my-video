@@ -1,0 +1,364 @@
+[
+  {
+    "dosya": "voice/y99-is-gorusmesi/01-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "İş görüşmesindeyim, beş dakika sonra giriyorum.",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "İş",
+        "baslangic": 0.0,
+        "bitis": 0.158
+      },
+      {
+        "kelime": "görüşmesindeyim,",
+        "baslangic": 0.158,
+        "bitis": 1.001
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 1.001,
+        "bitis": 1.212
+      },
+      {
+        "kelime": "dakika",
+        "baslangic": 1.212,
+        "bitis": 1.581
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 1.581,
+        "bitis": 1.897
+      },
+      {
+        "kelime": "giriyorum.",
+        "baslangic": 1.897,
+        "bitis": 2.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Başarılar kuzen! Hazır mısın?",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Başarılar",
+        "baslangic": 0.0,
+        "bitis": 0.866
+      },
+      {
+        "kelime": "kuzen!",
+        "baslangic": 0.866,
+        "bitis": 1.385
+      },
+      {
+        "kelime": "Hazır",
+        "baslangic": 1.385,
+        "bitis": 1.905
+      },
+      {
+        "kelime": "mısın?",
+        "baslangic": 1.905,
+        "bitis": 2.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/03-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Hazırım. Kravat taktım.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Hazırım.",
+        "baslangic": 0.0,
+        "bitis": 0.497
+      },
+      {
+        "kelime": "Kravat",
+        "baslangic": 0.497,
+        "bitis": 0.933
+      },
+      {
+        "kelime": "taktım.",
+        "baslangic": 0.933,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Süper.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Süper.",
+        "baslangic": 0.0,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/05-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Bir sorun var ama.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.261
+      },
+      {
+        "kelime": "sorun",
+        "baslangic": 0.261,
+        "bitis": 0.653
+      },
+      {
+        "kelime": "var",
+        "baslangic": 0.653,
+        "bitis": 0.915
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 0.915,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne?",
+    "ton": null,
+    "sure": 0.456,
+    "kelimeler": [
+      {
+        "kelime": "Ne?",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/07-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Hangi şirkete geldiğimi unuttum.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.338
+      },
+      {
+        "kelime": "şirkete",
+        "baslangic": 0.338,
+        "bitis": 0.788
+      },
+      {
+        "kelime": "geldiğimi",
+        "baslangic": 0.788,
+        "bitis": 1.35
+      },
+      {
+        "kelime": "unuttum.",
+        "baslangic": 1.35,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Nasıl unuttun?",
+    "ton": null,
+    "sure": 0.744,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.319
+      },
+      {
+        "kelime": "unuttun?",
+        "baslangic": 0.319,
+        "bitis": 0.744
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/09-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Bu hafta beş görüşmem var.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.186
+      },
+      {
+        "kelime": "hafta",
+        "baslangic": 0.186,
+        "bitis": 0.557
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 0.557,
+        "bitis": 0.804
+      },
+      {
+        "kelime": "görüşmem",
+        "baslangic": 0.804,
+        "bitis": 1.361
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.361,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Kapıda ne yazıyor?",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Kapıda",
+        "baslangic": 0.0,
+        "bitis": 0.345
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.345,
+        "bitis": 0.493
+      },
+      {
+        "kelime": "yazıyor?",
+        "baslangic": 0.493,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/11-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Sadece kat numarası.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.529
+      },
+      {
+        "kelime": "kat",
+        "baslangic": 0.529,
+        "bitis": 0.832
+      },
+      {
+        "kelime": "numarası.",
+        "baslangic": 0.832,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "İçeri girince ne diyeceksin?",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "İçeri",
+        "baslangic": 0.0,
+        "bitis": 0.278
+      },
+      {
+        "kelime": "girince",
+        "baslangic": 0.278,
+        "bitis": 0.648
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.648,
+        "bitis": 0.787
+      },
+      {
+        "kelime": "diyeceksin?",
+        "baslangic": 0.787,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y99-is-gorusmesi/13-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Şirketinizi çok seviyorum. Adını siz söyleyin, ben tekrar edeyim.",
+    "ton": null,
+    "sure": 4.152,
+    "kelimeler": [
+      {
+        "kelime": "Şirketinizi",
+        "baslangic": 0.0,
+        "bitis": 0.791
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.791,
+        "bitis": 1.054
+      },
+      {
+        "kelime": "seviyorum.",
+        "baslangic": 1.054,
+        "bitis": 1.714
+      },
+      {
+        "kelime": "Adını",
+        "baslangic": 1.714,
+        "bitis": 2.109
+      },
+      {
+        "kelime": "siz",
+        "baslangic": 2.109,
+        "bitis": 2.373
+      },
+      {
+        "kelime": "söyleyin,",
+        "baslangic": 2.373,
+        "bitis": 2.966
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 2.966,
+        "bitis": 3.229
+      },
+      {
+        "kelime": "tekrar",
+        "baslangic": 3.229,
+        "bitis": 3.691
+      },
+      {
+        "kelime": "edeyim.",
+        "baslangic": 3.691,
+        "bitis": 4.152
+      }
+    ]
+  }
+]

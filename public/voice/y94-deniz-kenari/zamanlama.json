@@ -1,0 +1,334 @@
+[
+  {
+    "dosya": "voice/y94-deniz-kenari/01-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Plajdayım, deniz harika.",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Plajdayım,",
+        "baslangic": 0.0,
+        "bitis": 0.887
+      },
+      {
+        "kelime": "deniz",
+        "baslangic": 0.887,
+        "bitis": 1.419
+      },
+      {
+        "kelime": "harika.",
+        "baslangic": 1.419,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Güneş kremi sürdün mü?",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Güneş",
+        "baslangic": 0.0,
+        "bitis": 0.295
+      },
+      {
+        "kelime": "kremi",
+        "baslangic": 0.295,
+        "bitis": 0.589
+      },
+      {
+        "kelime": "sürdün",
+        "baslangic": 0.589,
+        "bitis": 0.933
+      },
+      {
+        "kelime": "mü?",
+        "baslangic": 0.933,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/03-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Sürmeye gerek yok, güneş az.",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Sürmeye",
+        "baslangic": 0.0,
+        "bitis": 0.519
+      },
+      {
+        "kelime": "gerek",
+        "baslangic": 0.519,
+        "bitis": 0.908
+      },
+      {
+        "kelime": "yok,",
+        "baslangic": 0.908,
+        "bitis": 1.168
+      },
+      {
+        "kelime": "güneş",
+        "baslangic": 1.168,
+        "bitis": 1.557
+      },
+      {
+        "kelime": "az.",
+        "baslangic": 1.557,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Saat on iki, güneş tepede.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Saat",
+        "baslangic": 0.0,
+        "bitis": 0.422
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.422,
+        "bitis": 0.676
+      },
+      {
+        "kelime": "iki,",
+        "baslangic": 0.676,
+        "bitis": 1.014
+      },
+      {
+        "kelime": "güneş",
+        "baslangic": 1.014,
+        "bitis": 1.521
+      },
+      {
+        "kelime": "tepede.",
+        "baslangic": 1.521,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/05-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Ben esmer tenliyim, yanmam.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.24
+      },
+      {
+        "kelime": "esmer",
+        "baslangic": 0.24,
+        "bitis": 0.6
+      },
+      {
+        "kelime": "tenliyim,",
+        "baslangic": 0.6,
+        "bitis": 1.14
+      },
+      {
+        "kelime": "yanmam.",
+        "baslangic": 1.14,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Emin misin?",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Emin",
+        "baslangic": 0.0,
+        "bitis": 0.295
+      },
+      {
+        "kelime": "misin?",
+        "baslangic": 0.295,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/07-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Eminim.",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Eminim.",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "İki saat sonra yaz.",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "İki",
+        "baslangic": 0.0,
+        "bitis": 0.227
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.227,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 0.512,
+        "bitis": 0.853
+      },
+      {
+        "kelime": "yaz.",
+        "baslangic": 0.853,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/09-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Tamam.",
+    "ton": null,
+    "sure": 0.36,
+    "kelimeler": [
+      {
+        "kelime": "Tamam.",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "İki saat oldu. Nasılsın?",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "İki",
+        "baslangic": 0.0,
+        "bitis": 0.275
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.275,
+        "bitis": 0.62
+      },
+      {
+        "kelime": "oldu.",
+        "baslangic": 0.62,
+        "bitis": 0.964
+      },
+      {
+        "kelime": "Nasılsın?",
+        "baslangic": 0.964,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/11-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Kırmızıyım.",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "Kırmızıyım.",
+        "baslangic": 0.0,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ne kadar kırmızı?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.174
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.174,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "kırmızı?",
+        "baslangic": 0.521,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y94-deniz-kenari/13-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Domates kadar. Plajdakiler salata yapacak sandı.",
+    "ton": null,
+    "sure": 3.12,
+    "kelimeler": [
+      {
+        "kelime": "Domates",
+        "baslangic": 0.0,
+        "bitis": 0.531
+      },
+      {
+        "kelime": "kadar.",
+        "baslangic": 0.531,
+        "bitis": 0.929
+      },
+      {
+        "kelime": "Plajdakiler",
+        "baslangic": 0.929,
+        "bitis": 1.726
+      },
+      {
+        "kelime": "salata",
+        "baslangic": 1.726,
+        "bitis": 2.191
+      },
+      {
+        "kelime": "yapacak",
+        "baslangic": 2.191,
+        "bitis": 2.722
+      },
+      {
+        "kelime": "sandı.",
+        "baslangic": 2.722,
+        "bitis": 3.12
+      }
+    ]
+  }
+]

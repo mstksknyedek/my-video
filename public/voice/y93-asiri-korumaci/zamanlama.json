@@ -1,0 +1,299 @@
+[
+  {
+    "dosya": "voice/y93-asiri-korumaci/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Kızım neredesin?",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Kızım",
+        "baslangic": 0.0,
+        "bitis": 0.378
+      },
+      {
+        "kelime": "neredesin?",
+        "baslangic": 0.378,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Arkadaşlarla kafedeyim baba.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Arkadaşlarla",
+        "baslangic": 0.0,
+        "bitis": 0.713
+      },
+      {
+        "kelime": "kafedeyim",
+        "baslangic": 0.713,
+        "bitis": 1.262
+      },
+      {
+        "kelime": "baba.",
+        "baslangic": 1.262,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/03-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Hangi kafe?",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "kafe?",
+        "baslangic": 0.432,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Köşedeki kafe.",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Köşedeki",
+        "baslangic": 0.0,
+        "bitis": 0.725
+      },
+      {
+        "kelime": "kafe.",
+        "baslangic": 0.725,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/05-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Konum at.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Konum",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "at.",
+        "baslangic": 0.432,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, köşedeki kafe işte.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.375
+      },
+      {
+        "kelime": "köşedeki",
+        "baslangic": 0.375,
+        "bitis": 1.05
+      },
+      {
+        "kelime": "kafe",
+        "baslangic": 1.05,
+        "bitis": 1.425
+      },
+      {
+        "kelime": "işte.",
+        "baslangic": 1.425,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/07-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Tamam.",
+    "ton": null,
+    "sure": 0.432,
+    "kelimeler": [
+      {
+        "kelime": "Tamam.",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neden sordun?",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.399
+      },
+      {
+        "kelime": "sordun?",
+        "baslangic": 0.399,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/09-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Hiç.",
+    "ton": null,
+    "sure": 0.528,
+    "kelimeler": [
+      {
+        "kelime": "Hiç.",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba?",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Baba?",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Bir şey yok kızım.",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.235
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.235,
+        "bitis": 0.469
+      },
+      {
+        "kelime": "yok",
+        "baslangic": 0.469,
+        "bitis": 0.704
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.704,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, arka masada gazete okuyan sen misin?",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.296
+      },
+      {
+        "kelime": "arka",
+        "baslangic": 0.296,
+        "bitis": 0.591
+      },
+      {
+        "kelime": "masada",
+        "baslangic": 0.591,
+        "bitis": 1.005
+      },
+      {
+        "kelime": "gazete",
+        "baslangic": 1.005,
+        "bitis": 1.419
+      },
+      {
+        "kelime": "okuyan",
+        "baslangic": 1.419,
+        "bitis": 1.833
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.833,
+        "bitis": 2.069
+      },
+      {
+        "kelime": "misin?",
+        "baslangic": 2.069,
+        "bitis": 2.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y93-asiri-korumaci/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Gazete burada daha güzel okunuyor.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Gazete",
+        "baslangic": 0.0,
+        "bitis": 0.41
+      },
+      {
+        "kelime": "burada",
+        "baslangic": 0.41,
+        "bitis": 0.82
+      },
+      {
+        "kelime": "daha",
+        "baslangic": 0.82,
+        "bitis": 1.113
+      },
+      {
+        "kelime": "güzel",
+        "baslangic": 1.113,
+        "bitis": 1.465
+      },
+      {
+        "kelime": "okunuyor.",
+        "baslangic": 1.465,
+        "bitis": 1.992
+      }
+    ]
+  }
+]

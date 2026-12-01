@@ -1,0 +1,344 @@
+[
+  {
+    "dosya": "voice/y88-babaanne-tarif/01-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Babaanne, yaprak sarmayı nasıl yapıyorsun?",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Babaanne,",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "yaprak",
+        "baslangic": 0.537,
+        "bitis": 0.955
+      },
+      {
+        "kelime": "sarmayı",
+        "baslangic": 0.955,
+        "bitis": 1.433
+      },
+      {
+        "kelime": "nasıl",
+        "baslangic": 1.433,
+        "bitis": 1.791
+      },
+      {
+        "kelime": "yapıyorsun?",
+        "baslangic": 1.791,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/02-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Önce bağa gideceksin.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Önce",
+        "baslangic": 0.0,
+        "bitis": 0.429
+      },
+      {
+        "kelime": "bağa",
+        "baslangic": 0.429,
+        "bitis": 0.857
+      },
+      {
+        "kelime": "gideceksin.",
+        "baslangic": 0.857,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/03-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Bağa mı?",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Bağa",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.36,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/04-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Yaprak bağdan toplanır.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Yaprak",
+        "baslangic": 0.0,
+        "bitis": 0.57
+      },
+      {
+        "kelime": "bağdan",
+        "baslangic": 0.57,
+        "bitis": 1.139
+      },
+      {
+        "kelime": "toplanır.",
+        "baslangic": 1.139,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/05-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ben marketten alsam?",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.254
+      },
+      {
+        "kelime": "marketten",
+        "baslangic": 0.254,
+        "bitis": 0.89
+      },
+      {
+        "kelime": "alsam?",
+        "baslangic": 0.89,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/06-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Marketin yaprağı küser.",
+    "ton": null,
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "Marketin",
+        "baslangic": 0.0,
+        "bitis": 0.789
+      },
+      {
+        "kelime": "yaprağı",
+        "baslangic": 0.789,
+        "bitis": 1.49
+      },
+      {
+        "kelime": "küser.",
+        "baslangic": 1.49,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/07-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Yaprak küser mi?",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Yaprak",
+        "baslangic": 0.0,
+        "bitis": 0.441
+      },
+      {
+        "kelime": "küser",
+        "baslangic": 0.441,
+        "bitis": 0.819
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.819,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/08-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Tabii. Sevgiyle toplanmamış yaprak sarılmaz.",
+    "ton": null,
+    "sure": 4.056,
+    "kelimeler": [
+      {
+        "kelime": "Tabii.",
+        "baslangic": 0.0,
+        "bitis": 0.566
+      },
+      {
+        "kelime": "Sevgiyle",
+        "baslangic": 0.566,
+        "bitis": 1.415
+      },
+      {
+        "kelime": "toplanmamış",
+        "baslangic": 1.415,
+        "bitis": 2.547
+      },
+      {
+        "kelime": "yaprak",
+        "baslangic": 2.547,
+        "bitis": 3.207
+      },
+      {
+        "kelime": "sarılmaz.",
+        "baslangic": 3.207,
+        "bitis": 4.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/09-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Peki sonra?",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.327
+      },
+      {
+        "kelime": "sonra?",
+        "baslangic": 0.327,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/10-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Sonra içini hazırlarsın, sararsın, pişirirsin.",
+    "ton": null,
+    "sure": 4.032,
+    "kelimeler": [
+      {
+        "kelime": "Sonra",
+        "baslangic": 0.0,
+        "bitis": 0.55
+      },
+      {
+        "kelime": "içini",
+        "baslangic": 0.55,
+        "bitis": 1.1
+      },
+      {
+        "kelime": "hazırlarsın,",
+        "baslangic": 1.1,
+        "bitis": 2.199
+      },
+      {
+        "kelime": "sararsın,",
+        "baslangic": 2.199,
+        "bitis": 3.024
+      },
+      {
+        "kelime": "pişirirsin.",
+        "baslangic": 3.024,
+        "bitis": 4.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/11-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne kadar sürer?",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.178
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.178,
+        "bitis": 0.533
+      },
+      {
+        "kelime": "sürer?",
+        "baslangic": 0.533,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/12-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Bütün gün.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Bütün",
+        "baslangic": 0.0,
+        "bitis": 0.475
+      },
+      {
+        "kelime": "gün.",
+        "baslangic": 0.475,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y88-babaanne-tarif/13-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Babaanne, ben gelip senin sarmanı yesem?",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Babaanne,",
+        "baslangic": 0.0,
+        "bitis": 0.582
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.582,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "gelip",
+        "baslangic": 0.84,
+        "bitis": 1.228
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 1.228,
+        "bitis": 1.615
+      },
+      {
+        "kelime": "sarmanı",
+        "baslangic": 1.615,
+        "bitis": 2.132
+      },
+      {
+        "kelime": "yesem?",
+        "baslangic": 2.132,
+        "bitis": 2.52
+      }
+    ]
+  }
+]

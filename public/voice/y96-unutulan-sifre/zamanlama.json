@@ -1,0 +1,299 @@
+[
+  {
+    "dosya": "voice/y96-unutulan-sifre/01-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Kızım, e-postanın şifresini unuttum.",
+    "ton": null,
+    "sure": 3.048,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.523
+      },
+      {
+        "kelime": "e-postanın",
+        "baslangic": 0.523,
+        "bitis": 1.48
+      },
+      {
+        "kelime": "şifresini",
+        "baslangic": 1.48,
+        "bitis": 2.351
+      },
+      {
+        "kelime": "unuttum.",
+        "baslangic": 2.351,
+        "bitis": 3.048
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Bir yere yazmamış mıydın dede?",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.294
+      },
+      {
+        "kelime": "yere",
+        "baslangic": 0.294,
+        "bitis": 0.662
+      },
+      {
+        "kelime": "yazmamış",
+        "baslangic": 0.662,
+        "bitis": 1.325
+      },
+      {
+        "kelime": "mıydın",
+        "baslangic": 1.325,
+        "bitis": 1.84
+      },
+      {
+        "kelime": "dede?",
+        "baslangic": 1.84,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/03-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Yazdım.",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Yazdım.",
+        "baslangic": 0.0,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Nereye?",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Nereye?",
+        "baslangic": 0.0,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/05-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Bir kağıda.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.367
+      },
+      {
+        "kelime": "kağıda.",
+        "baslangic": 0.367,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kağıt nerede?",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Kağıt",
+        "baslangic": 0.0,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "nerede?",
+        "baslangic": 0.521,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/07-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Bir kitabın içinde.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.303
+      },
+      {
+        "kelime": "kitabın",
+        "baslangic": 0.303,
+        "bitis": 0.909
+      },
+      {
+        "kelime": "içinde.",
+        "baslangic": 0.909,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hangi kitap?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.42
+      },
+      {
+        "kelime": "kitap?",
+        "baslangic": 0.42,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/09-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Kitaplıkta.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Kitaplıkta.",
+        "baslangic": 0.0,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kaç kitap var?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.281
+      },
+      {
+        "kelime": "kitap",
+        "baslangic": 0.281,
+        "bitis": 0.703
+      },
+      {
+        "kelime": "var?",
+        "baslangic": 0.703,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/11-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Beş yüz.",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Beş",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      },
+      {
+        "kelime": "yüz.",
+        "baslangic": 0.408,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Dede!",
+    "ton": null,
+    "sure": 0.744,
+    "kelimeler": [
+      {
+        "kelime": "Dede!",
+        "baslangic": 0.0,
+        "bitis": 0.744
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y96-unutulan-sifre/13-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Kitapları sırayla okuyorum. Bulunca haber veririm, iki yıl sürer.",
+    "ton": null,
+    "sure": 4.392,
+    "kelimeler": [
+      {
+        "kelime": "Kitapları",
+        "baslangic": 0.0,
+        "bitis": 0.697
+      },
+      {
+        "kelime": "sırayla",
+        "baslangic": 0.697,
+        "bitis": 1.255
+      },
+      {
+        "kelime": "okuyorum.",
+        "baslangic": 1.255,
+        "bitis": 1.882
+      },
+      {
+        "kelime": "Bulunca",
+        "baslangic": 1.882,
+        "bitis": 2.44
+      },
+      {
+        "kelime": "haber",
+        "baslangic": 2.44,
+        "bitis": 2.858
+      },
+      {
+        "kelime": "veririm,",
+        "baslangic": 2.858,
+        "bitis": 3.416
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 3.416,
+        "bitis": 3.695
+      },
+      {
+        "kelime": "yıl",
+        "baslangic": 3.695,
+        "bitis": 3.974
+      },
+      {
+        "kelime": "sürer.",
+        "baslangic": 3.974,
+        "bitis": 4.392
+      }
+    ]
+  }
+]

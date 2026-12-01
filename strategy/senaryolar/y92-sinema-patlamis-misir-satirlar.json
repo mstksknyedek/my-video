@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sinemaya girdik mi?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Girdik aşkım, yanındayım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Biliyorum, ama sessiz yazıyorum."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Neden?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Patlamış mısır bitti."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Film daha başlamadı."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Reklamlar çok uzun."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ben de alayım mı yenisini?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Al ama büyük al."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Tamam."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Bir de içecek."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Film başlıyor ama."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "O zaman çabuk git, ilk sahneyi sana anlatırım."
+  }
+]

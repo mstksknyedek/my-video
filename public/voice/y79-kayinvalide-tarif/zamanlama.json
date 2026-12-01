@@ -1,0 +1,359 @@
+[
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anneciğim, oğlunuzun sevdiği kurabiyenin tarifini verir misiniz?",
+    "ton": null,
+    "sure": 4.608,
+    "kelimeler": [
+      {
+        "kelime": "Anneciğim,",
+        "baslangic": 0.0,
+        "bitis": 0.731
+      },
+      {
+        "kelime": "oğlunuzun",
+        "baslangic": 0.731,
+        "bitis": 1.463
+      },
+      {
+        "kelime": "sevdiği",
+        "baslangic": 1.463,
+        "bitis": 2.048
+      },
+      {
+        "kelime": "kurabiyenin",
+        "baslangic": 2.048,
+        "bitis": 2.926
+      },
+      {
+        "kelime": "tarifini",
+        "baslangic": 2.926,
+        "bitis": 3.584
+      },
+      {
+        "kelime": "verir",
+        "baslangic": 3.584,
+        "bitis": 4.023
+      },
+      {
+        "kelime": "misiniz?",
+        "baslangic": 4.023,
+        "bitis": 4.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/02-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Tabii kızım. Un, şeker, tereyağı.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Tabii",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.432,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "Un,",
+        "baslangic": 0.864,
+        "bitis": 1.08
+      },
+      {
+        "kelime": "şeker,",
+        "baslangic": 1.08,
+        "bitis": 1.512
+      },
+      {
+        "kelime": "tereyağı.",
+        "baslangic": 1.512,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ölçüleri?",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Ölçüleri?",
+        "baslangic": 0.0,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/04-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "İki su bardağı un, bir bardak şeker.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "İki",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "su",
+        "baslangic": 0.288,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "bardağı",
+        "baslangic": 0.504,
+        "bitis": 1.08
+      },
+      {
+        "kelime": "un,",
+        "baslangic": 1.08,
+        "bitis": 1.296
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.296,
+        "bitis": 1.584
+      },
+      {
+        "kelime": "bardak",
+        "baslangic": 1.584,
+        "bitis": 2.088
+      },
+      {
+        "kelime": "şeker.",
+        "baslangic": 2.088,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tereyağı ne kadar?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Tereyağı",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.528,
+        "bitis": 0.704
+      },
+      {
+        "kelime": "kadar?",
+        "baslangic": 0.704,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/06-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Bir paket.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.259
+      },
+      {
+        "kelime": "paket.",
+        "baslangic": 0.259,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Teşekkürler, hemen yapıyorum.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Teşekkürler,",
+        "baslangic": 0.0,
+        "bitis": 0.73
+      },
+      {
+        "kelime": "hemen",
+        "baslangic": 0.73,
+        "bitis": 1.095
+      },
+      {
+        "kelime": "yapıyorum.",
+        "baslangic": 1.095,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/08-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Ama aynı olmaz.",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.378
+      },
+      {
+        "kelime": "aynı",
+        "baslangic": 0.378,
+        "bitis": 0.85
+      },
+      {
+        "kelime": "olmaz.",
+        "baslangic": 0.85,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.48,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.48
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/10-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Bir sır malzeme var.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.307
+      },
+      {
+        "kelime": "sır",
+        "baslangic": 0.307,
+        "bitis": 0.614
+      },
+      {
+        "kelime": "malzeme",
+        "baslangic": 0.614,
+        "bitis": 1.229
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.229,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Nedir?",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Nedir?",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/12-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Söylersem sır olmaz.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Söylersem",
+        "baslangic": 0.0,
+        "bitis": 0.936
+      },
+      {
+        "kelime": "sır",
+        "baslangic": 0.936,
+        "bitis": 1.31
+      },
+      {
+        "kelime": "olmaz.",
+        "baslangic": 1.31,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y79-kayinvalide-tarif/13-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "O zaman kurabiyeyi siz yapın, ben sırrı yerim.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.106
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.106,
+        "bitis": 0.422
+      },
+      {
+        "kelime": "kurabiyeyi",
+        "baslangic": 0.422,
+        "bitis": 1.003
+      },
+      {
+        "kelime": "siz",
+        "baslangic": 1.003,
+        "bitis": 1.214
+      },
+      {
+        "kelime": "yapın,",
+        "baslangic": 1.214,
+        "bitis": 1.531
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.531,
+        "bitis": 1.742
+      },
+      {
+        "kelime": "sırrı",
+        "baslangic": 1.742,
+        "bitis": 2.059
+      },
+      {
+        "kelime": "yerim.",
+        "baslangic": 2.059,
+        "bitis": 2.376
+      }
+    ]
+  }
+]

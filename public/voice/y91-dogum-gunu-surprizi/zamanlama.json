@@ -1,0 +1,374 @@
+[
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Oğlum, akşam eve geç gel.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum,",
+        "baslangic": 0.0,
+        "bitis": 0.414
+      },
+      {
+        "kelime": "akşam",
+        "baslangic": 0.414,
+        "bitis": 0.828
+      },
+      {
+        "kelime": "eve",
+        "baslangic": 0.828,
+        "bitis": 1.104
+      },
+      {
+        "kelime": "geç",
+        "baslangic": 1.104,
+        "bitis": 1.38
+      },
+      {
+        "kelime": "gel.",
+        "baslangic": 1.38,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Neden anne?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.458
+      },
+      {
+        "kelime": "anne?",
+        "baslangic": 0.458,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Hiç. Öylesine.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Hiç.",
+        "baslangic": 0.0,
+        "bitis": 0.391
+      },
+      {
+        "kelime": "Öylesine.",
+        "baslangic": 0.391,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Bugün benim doğum günüm.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Bugün",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 0.312,
+        "bitis": 0.624
+      },
+      {
+        "kelime": "doğum",
+        "baslangic": 0.624,
+        "bitis": 0.936
+      },
+      {
+        "kelime": "günüm.",
+        "baslangic": 0.936,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Öyle mi? Unutmuşum.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Öyle",
+        "baslangic": 0.0,
+        "bitis": 0.447
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.447,
+        "bitis": 0.715
+      },
+      {
+        "kelime": "Unutmuşum.",
+        "baslangic": 0.715,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Anne, mutfaktan pasta kokusu geliyor.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.343
+      },
+      {
+        "kelime": "mutfaktan",
+        "baslangic": 0.343,
+        "bitis": 1.03
+      },
+      {
+        "kelime": "pasta",
+        "baslangic": 1.03,
+        "bitis": 1.442
+      },
+      {
+        "kelime": "kokusu",
+        "baslangic": 1.442,
+        "bitis": 1.923
+      },
+      {
+        "kelime": "geliyor.",
+        "baslangic": 1.923,
+        "bitis": 2.472
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Komşu yapıyor.",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Komşu",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "yapıyor.",
+        "baslangic": 0.36,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Bir de evde balon var.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.262
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.262,
+        "bitis": 0.458
+      },
+      {
+        "kelime": "evde",
+        "baslangic": 0.458,
+        "bitis": 0.785
+      },
+      {
+        "kelime": "balon",
+        "baslangic": 0.785,
+        "bitis": 1.178
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.178,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Komşunun balonları.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Komşunun",
+        "baslangic": 0.0,
+        "bitis": 0.58
+      },
+      {
+        "kelime": "balonları.",
+        "baslangic": 0.58,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Pastada benim adım yazıyor.",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Pastada",
+        "baslangic": 0.0,
+        "bitis": 0.498
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 0.498,
+        "bitis": 0.871
+      },
+      {
+        "kelime": "adım",
+        "baslangic": 0.871,
+        "bitis": 1.182
+      },
+      {
+        "kelime": "yazıyor.",
+        "baslangic": 1.182,
+        "bitis": 1.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/11-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Komşunun oğlunun adı da senin adın.",
+    "ton": null,
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "Komşunun",
+        "baslangic": 0.0,
+        "bitis": 0.518
+      },
+      {
+        "kelime": "oğlunun",
+        "baslangic": 0.518,
+        "bitis": 0.979
+      },
+      {
+        "kelime": "adı",
+        "baslangic": 0.979,
+        "bitis": 1.21
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.21,
+        "bitis": 1.382
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 1.382,
+        "bitis": 1.728
+      },
+      {
+        "kelime": "adın.",
+        "baslangic": 1.728,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Anne, komşunun oğlu yok.",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.386
+      },
+      {
+        "kelime": "komşunun",
+        "baslangic": 0.386,
+        "bitis": 1.081
+      },
+      {
+        "kelime": "oğlu",
+        "baslangic": 1.081,
+        "bitis": 1.467
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 1.467,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y91-dogum-gunu-surprizi/13-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Tamam, saat sekizde gel. Şaşırmış gibi yap.",
+    "ton": null,
+    "sure": 2.688,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.393
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.393,
+        "bitis": 0.721
+      },
+      {
+        "kelime": "sekizde",
+        "baslangic": 0.721,
+        "bitis": 1.246
+      },
+      {
+        "kelime": "gel.",
+        "baslangic": 1.246,
+        "bitis": 1.508
+      },
+      {
+        "kelime": "Şaşırmış",
+        "baslangic": 1.508,
+        "bitis": 2.098
+      },
+      {
+        "kelime": "gibi",
+        "baslangic": 2.098,
+        "bitis": 2.426
+      },
+      {
+        "kelime": "yap.",
+        "baslangic": 2.426,
+        "bitis": 2.688
+      }
+    ]
+  }
+]

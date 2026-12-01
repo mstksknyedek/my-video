@@ -1,0 +1,409 @@
+[
+  {
+    "dosya": "voice/y81-yeni-yil-karari/01-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Mutlu yıllar! Bu yıl kararım belli.",
+    "ton": null,
+    "sure": 2.712,
+    "kelimeler": [
+      {
+        "kelime": "Mutlu",
+        "baslangic": 0.0,
+        "bitis": 0.479
+      },
+      {
+        "kelime": "yıllar!",
+        "baslangic": 0.479,
+        "bitis": 1.037
+      },
+      {
+        "kelime": "Bu",
+        "baslangic": 1.037,
+        "bitis": 1.276
+      },
+      {
+        "kelime": "yıl",
+        "baslangic": 1.276,
+        "bitis": 1.595
+      },
+      {
+        "kelime": "kararım",
+        "baslangic": 1.595,
+        "bitis": 2.233
+      },
+      {
+        "kelime": "belli.",
+        "baslangic": 2.233,
+        "bitis": 2.712
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Mutlu yıllar! Neymiş?",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Mutlu",
+        "baslangic": 0.0,
+        "bitis": 0.511
+      },
+      {
+        "kelime": "yıllar!",
+        "baslangic": 0.511,
+        "bitis": 1.108
+      },
+      {
+        "kelime": "Neymiş?",
+        "baslangic": 1.108,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/03-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Her sabah altıda kalkıp koşacağım.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Her",
+        "baslangic": 0.0,
+        "bitis": 0.248
+      },
+      {
+        "kelime": "sabah",
+        "baslangic": 0.248,
+        "bitis": 0.621
+      },
+      {
+        "kelime": "altıda",
+        "baslangic": 0.621,
+        "bitis": 1.056
+      },
+      {
+        "kelime": "kalkıp",
+        "baslangic": 1.056,
+        "bitis": 1.491
+      },
+      {
+        "kelime": "koşacağım.",
+        "baslangic": 1.491,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Harika, ben de gelirim.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Harika,",
+        "baslangic": 0.0,
+        "bitis": 0.527
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.527,
+        "bitis": 0.828
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.828,
+        "bitis": 1.054
+      },
+      {
+        "kelime": "gelirim.",
+        "baslangic": 1.054,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/05-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Süper, yarın başlıyoruz.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Süper,",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "yarın",
+        "baslangic": 0.432,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "başlıyoruz.",
+        "baslangic": 0.864,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Yarın bayram değil mi? Tatil.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Yarın",
+        "baslangic": 0.0,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "bayram",
+        "baslangic": 0.489,
+        "bitis": 1.059
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 1.059,
+        "bitis": 1.547
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.547,
+        "bitis": 1.791
+      },
+      {
+        "kelime": "Tatil.",
+        "baslangic": 1.791,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/07-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Doğru, o zaman ertesi gün.",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Doğru,",
+        "baslangic": 0.0,
+        "bitis": 0.392
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.392,
+        "bitis": 0.522
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.522,
+        "bitis": 0.914
+      },
+      {
+        "kelime": "ertesi",
+        "baslangic": 0.914,
+        "bitis": 1.371
+      },
+      {
+        "kelime": "gün.",
+        "baslangic": 1.371,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ertesi gün pazartesi, işe gidiyoruz.",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Ertesi",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 0.528,
+        "bitis": 0.83
+      },
+      {
+        "kelime": "pazartesi,",
+        "baslangic": 0.83,
+        "bitis": 1.584
+      },
+      {
+        "kelime": "işe",
+        "baslangic": 1.584,
+        "bitis": 1.886
+      },
+      {
+        "kelime": "gidiyoruz.",
+        "baslangic": 1.886,
+        "bitis": 2.64
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/09-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "O zaman hafta sonu.",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.116
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.116,
+        "bitis": 0.465
+      },
+      {
+        "kelime": "hafta",
+        "baslangic": 0.465,
+        "bitis": 0.813
+      },
+      {
+        "kelime": "sonu.",
+        "baslangic": 0.813,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hafta sonu yağmur var.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Hafta",
+        "baslangic": 0.0,
+        "bitis": 0.439
+      },
+      {
+        "kelime": "sonu",
+        "baslangic": 0.439,
+        "bitis": 0.804
+      },
+      {
+        "kelime": "yağmur",
+        "baslangic": 0.804,
+        "bitis": 1.316
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.316,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/11-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "O zaman şubatta başlarız.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.173
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.173,
+        "bitis": 0.691
+      },
+      {
+        "kelime": "şubatta",
+        "baslangic": 0.691,
+        "bitis": 1.382
+      },
+      {
+        "kelime": "başlarız.",
+        "baslangic": 1.382,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Şubat çok soğuk.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Şubat",
+        "baslangic": 0.0,
+        "bitis": 0.54
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.54,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "soğuk.",
+        "baslangic": 0.9,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y81-yeni-yil-karari/13-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Tamam, bu yılın kararı: seneye karar vereceğiz.",
+    "ton": null,
+    "sure": 2.928,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.39
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.39,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "yılın",
+        "baslangic": 0.586,
+        "bitis": 0.976
+      },
+      {
+        "kelime": "kararı:",
+        "baslangic": 0.976,
+        "bitis": 1.431
+      },
+      {
+        "kelime": "seneye",
+        "baslangic": 1.431,
+        "bitis": 1.887
+      },
+      {
+        "kelime": "karar",
+        "baslangic": 1.887,
+        "bitis": 2.277
+      },
+      {
+        "kelime": "vereceğiz.",
+        "baslangic": 2.277,
+        "bitis": 2.928
+      }
+    ]
+  }
+]

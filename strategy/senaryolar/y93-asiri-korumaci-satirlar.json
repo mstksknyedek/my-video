@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-baba",
+    "metin": "Kızım neredesin?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Arkadaşlarla kafedeyim baba."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Hangi kafe?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Köşedeki kafe."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Konum at."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, köşedeki kafe işte."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Tamam."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neden sordun?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Hiç."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Bir şey yok kızım."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, arka masada gazete okuyan sen misin?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Gazete burada daha güzel okunuyor."
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "dosya": "voice/y87-kardesin-saclari/01-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Abla, berbere gitmedim, saçımı kendim kestim.",
+    "ton": null,
+    "sure": 3.216,
+    "kelimeler": [
+      {
+        "kelime": "Abla,",
+        "baslangic": 0.0,
+        "bitis": 0.374
+      },
+      {
+        "kelime": "berbere",
+        "baslangic": 0.374,
+        "bitis": 0.972
+      },
+      {
+        "kelime": "gitmedim,",
+        "baslangic": 0.972,
+        "bitis": 1.645
+      },
+      {
+        "kelime": "saçımı",
+        "baslangic": 1.645,
+        "bitis": 2.169
+      },
+      {
+        "kelime": "kendim",
+        "baslangic": 2.169,
+        "bitis": 2.692
+      },
+      {
+        "kelime": "kestim.",
+        "baslangic": 2.692,
+        "bitis": 3.216
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne? Nasıl oldu?",
+    "ton": null,
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Ne?",
+        "baslangic": 0.0,
+        "bitis": 0.257
+      },
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.257,
+        "bitis": 0.771
+      },
+      {
+        "kelime": "oldu?",
+        "baslangic": 0.771,
+        "bitis": 1.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/03-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Çok güzel oldu.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.269
+      },
+      {
+        "kelime": "güzel",
+        "baslangic": 0.269,
+        "bitis": 0.672
+      },
+      {
+        "kelime": "oldu.",
+        "baslangic": 0.672,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Fotoğraf at.",
+    "ton": null,
+    "sure": 0.744,
+    "kelimeler": [
+      {
+        "kelime": "Fotoğraf",
+        "baslangic": 0.0,
+        "bitis": 0.558
+      },
+      {
+        "kelime": "at.",
+        "baslangic": 0.558,
+        "bitis": 0.744
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/05-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Sadece bir taraf biraz kısa.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.462
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.462,
+        "bitis": 0.726
+      },
+      {
+        "kelime": "taraf",
+        "baslangic": 0.726,
+        "bitis": 1.122
+      },
+      {
+        "kelime": "biraz",
+        "baslangic": 1.122,
+        "bitis": 1.518
+      },
+      {
+        "kelime": "kısa.",
+        "baslangic": 1.518,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne kadar kısa?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.18
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.18,
+        "bitis": 0.54
+      },
+      {
+        "kelime": "kısa?",
+        "baslangic": 0.54,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/07-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Hiç yok.",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Hiç",
+        "baslangic": 0.0,
+        "bitis": 0.348
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 0.348,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Bir taraf hiç yok mu?",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.224
+      },
+      {
+        "kelime": "taraf",
+        "baslangic": 0.224,
+        "bitis": 0.56
+      },
+      {
+        "kelime": "hiç",
+        "baslangic": 0.56,
+        "bitis": 0.784
+      },
+      {
+        "kelime": "yok",
+        "baslangic": 0.784,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 1.008,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/09-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Moda bu.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Moda",
+        "baslangic": 0.0,
+        "bitis": 0.405
+      },
+      {
+        "kelime": "bu.",
+        "baslangic": 0.405,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Annem gördü mü?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Annem",
+        "baslangic": 0.0,
+        "bitis": 0.365
+      },
+      {
+        "kelime": "gördü",
+        "baslangic": 0.365,
+        "bitis": 0.73
+      },
+      {
+        "kelime": "mü?",
+        "baslangic": 0.73,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/11-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Henüz değil.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Henüz",
+        "baslangic": 0.0,
+        "bitis": 0.444
+      },
+      {
+        "kelime": "değil.",
+        "baslangic": 0.444,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Şapkanı tak.",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Şapkanı",
+        "baslangic": 0.0,
+        "bitis": 0.544
+      },
+      {
+        "kelime": "tak.",
+        "baslangic": 0.544,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y87-kardesin-saclari/13-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Şapka da kısa geldi, onu da kestim.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Şapka",
+        "baslangic": 0.0,
+        "bitis": 0.33
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.33,
+        "bitis": 0.496
+      },
+      {
+        "kelime": "kısa",
+        "baslangic": 0.496,
+        "bitis": 0.771
+      },
+      {
+        "kelime": "geldi,",
+        "baslangic": 0.771,
+        "bitis": 1.101
+      },
+      {
+        "kelime": "onu",
+        "baslangic": 1.101,
+        "bitis": 1.321
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.321,
+        "bitis": 1.487
+      },
+      {
+        "kelime": "kestim.",
+        "baslangic": 1.487,
+        "bitis": 1.872
+      }
+    ]
+  }
+]

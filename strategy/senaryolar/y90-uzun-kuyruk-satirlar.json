@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Bankadayım, sıra çok uzun."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Kaç kişi var önünde?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Yirmi kişi."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sabret."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Bir saattir sabrediyorum."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sıra ilerliyor mu?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hayır. Sadece bir gişe açık."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Diğer gişeler?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Görevliler öğle yemeğinde."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sen de bir şey ye."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kantine gidersem sıram gider."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sana yemek getireyim mi?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Getir. Bankada piknik yapalım, nasılsa vakit çok."
+  }
+]

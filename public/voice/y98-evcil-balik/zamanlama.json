@@ -1,0 +1,344 @@
+[
+  {
+    "dosya": "voice/y98-evcil-balik/01-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Abi, balığın adını değiştirebilir miyim?",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Abi,",
+        "baslangic": 0.0,
+        "bitis": 0.273
+      },
+      {
+        "kelime": "balığın",
+        "baslangic": 0.273,
+        "bitis": 0.82
+      },
+      {
+        "kelime": "adını",
+        "baslangic": 0.82,
+        "bitis": 1.23
+      },
+      {
+        "kelime": "değiştirebilir",
+        "baslangic": 1.23,
+        "bitis": 2.254
+      },
+      {
+        "kelime": "miyim?",
+        "baslangic": 2.254,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/03-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ona Kral diyorum ama bana bakmıyor.",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Ona",
+        "baslangic": 0.0,
+        "bitis": 0.302
+      },
+      {
+        "kelime": "Kral",
+        "baslangic": 0.302,
+        "bitis": 0.679
+      },
+      {
+        "kelime": "diyorum",
+        "baslangic": 0.679,
+        "bitis": 1.282
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 1.282,
+        "bitis": 1.584
+      },
+      {
+        "kelime": "bana",
+        "baslangic": 1.584,
+        "bitis": 1.961
+      },
+      {
+        "kelime": "bakmıyor.",
+        "baslangic": 1.961,
+        "bitis": 2.64
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Balıklar isme bakmaz.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Balıklar",
+        "baslangic": 0.0,
+        "bitis": 0.617
+      },
+      {
+        "kelime": "isme",
+        "baslangic": 0.617,
+        "bitis": 0.96
+      },
+      {
+        "kelime": "bakmaz.",
+        "baslangic": 0.96,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/05-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "O zaman neden yüzüyor?",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.122
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.122,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.489,
+        "bitis": 0.855
+      },
+      {
+        "kelime": "yüzüyor?",
+        "baslangic": 0.855,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Balık olduğu için.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Balık",
+        "baslangic": 0.0,
+        "bitis": 0.336
+      },
+      {
+        "kelime": "olduğu",
+        "baslangic": 0.336,
+        "bitis": 0.728
+      },
+      {
+        "kelime": "için.",
+        "baslangic": 0.728,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/07-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ama dün kediye baktı.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.302
+      },
+      {
+        "kelime": "dün",
+        "baslangic": 0.302,
+        "bitis": 0.603
+      },
+      {
+        "kelime": "kediye",
+        "baslangic": 0.603,
+        "bitis": 1.131
+      },
+      {
+        "kelime": "baktı.",
+        "baslangic": 1.131,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Kedi nerede?",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Kedi",
+        "baslangic": 0.0,
+        "bitis": 0.3
+      },
+      {
+        "kelime": "nerede?",
+        "baslangic": 0.3,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/09-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Akvaryumun başında.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Akvaryumun",
+        "baslangic": 0.0,
+        "bitis": 0.723
+      },
+      {
+        "kelime": "başında.",
+        "baslangic": 0.723,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne zamandır?",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.204
+      },
+      {
+        "kelime": "zamandır?",
+        "baslangic": 0.204,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/11-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Sabahtan beri.",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Sabahtan",
+        "baslangic": 0.0,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "beri.",
+        "baslangic": 0.586,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Hemen kediyi odadan çıkar!",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Hemen",
+        "baslangic": 0.0,
+        "bitis": 0.354
+      },
+      {
+        "kelime": "kediyi",
+        "baslangic": 0.354,
+        "bitis": 0.768
+      },
+      {
+        "kelime": "odadan",
+        "baslangic": 0.768,
+        "bitis": 1.182
+      },
+      {
+        "kelime": "çıkar!",
+        "baslangic": 1.182,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y98-evcil-balik/13-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Çıkardım. Ama Kral şimdi kediyi özledi galiba.",
+    "ton": null,
+    "sure": 3.384,
+    "kelimeler": [
+      {
+        "kelime": "Çıkardım.",
+        "baslangic": 0.0,
+        "bitis": 0.677
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 0.677,
+        "bitis": 0.978
+      },
+      {
+        "kelime": "Kral",
+        "baslangic": 0.978,
+        "bitis": 1.354
+      },
+      {
+        "kelime": "şimdi",
+        "baslangic": 1.354,
+        "bitis": 1.805
+      },
+      {
+        "kelime": "kediyi",
+        "baslangic": 1.805,
+        "bitis": 2.331
+      },
+      {
+        "kelime": "özledi",
+        "baslangic": 2.331,
+        "bitis": 2.858
+      },
+      {
+        "kelime": "galiba.",
+        "baslangic": 2.858,
+        "bitis": 3.384
+      }
+    ]
+  }
+]

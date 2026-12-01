@@ -1,0 +1,329 @@
+[
+  {
+    "dosya": "voice/y97-toplu-tasima/01-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Metrodayım, inanılmaz kalabalık.",
+    "ton": null,
+    "sure": 3.216,
+    "kelimeler": [
+      {
+        "kelime": "Metrodayım,",
+        "baslangic": 0.0,
+        "bitis": 1.141
+      },
+      {
+        "kelime": "inanılmaz",
+        "baslangic": 1.141,
+        "bitis": 2.179
+      },
+      {
+        "kelime": "kalabalık.",
+        "baslangic": 2.179,
+        "bitis": 3.216
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Yer var mı?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Yer",
+        "baslangic": 0.0,
+        "bitis": 0.305
+      },
+      {
+        "kelime": "var",
+        "baslangic": 0.305,
+        "bitis": 0.611
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.611,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/03-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Ayakta duracak yer bile yok.",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Ayakta",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      },
+      {
+        "kelime": "duracak",
+        "baslangic": 0.6,
+        "bitis": 1.286
+      },
+      {
+        "kelime": "yer",
+        "baslangic": 1.286,
+        "bitis": 1.629
+      },
+      {
+        "kelime": "bile",
+        "baslangic": 1.629,
+        "bitis": 2.057
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 2.057,
+        "bitis": 2.4
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kaç durak kaldı?",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.252
+      },
+      {
+        "kelime": "durak",
+        "baslangic": 0.252,
+        "bitis": 0.63
+      },
+      {
+        "kelime": "kaldı?",
+        "baslangic": 0.63,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/05-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Beş.",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Beş.",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Dayan abla.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Dayan",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "abla.",
+        "baslangic": 0.537,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/07-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Dayanıyorum. Ama bir sorun var.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Dayanıyorum.",
+        "baslangic": 0.0,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 1.008,
+        "bitis": 1.344
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.344,
+        "bitis": 1.68
+      },
+      {
+        "kelime": "sorun",
+        "baslangic": 1.68,
+        "bitis": 2.184
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 2.184,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ne?",
+    "ton": null,
+    "sure": 0.432,
+    "kelimeler": [
+      {
+        "kelime": "Ne?",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/09-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Ayağım yerde değil.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Ayağım",
+        "baslangic": 0.0,
+        "bitis": 0.566
+      },
+      {
+        "kelime": "yerde",
+        "baslangic": 0.566,
+        "bitis": 1.051
+      },
+      {
+        "kelime": "değil.",
+        "baslangic": 1.051,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Nasıl yerde değil?",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "yerde",
+        "baslangic": 0.36,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "değil?",
+        "baslangic": 0.72,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/11-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Kalabalık beni havada taşıyor.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Kalabalık",
+        "baslangic": 0.0,
+        "bitis": 0.648
+      },
+      {
+        "kelime": "beni",
+        "baslangic": 0.648,
+        "bitis": 0.972
+      },
+      {
+        "kelime": "havada",
+        "baslangic": 0.972,
+        "bitis": 1.426
+      },
+      {
+        "kelime": "taşıyor.",
+        "baslangic": 1.426,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "İnince ne yapacaksın?",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "İnince",
+        "baslangic": 0.0,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.448,
+        "bitis": 0.64
+      },
+      {
+        "kelime": "yapacaksın?",
+        "baslangic": 0.64,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y97-toplu-tasima/13-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Bilmiyorum, kalabalık nereye inerse oraya ineceğim.",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Bilmiyorum,",
+        "baslangic": 0.0,
+        "bitis": 0.581
+      },
+      {
+        "kelime": "kalabalık",
+        "baslangic": 0.581,
+        "bitis": 1.109
+      },
+      {
+        "kelime": "nereye",
+        "baslangic": 1.109,
+        "bitis": 1.478
+      },
+      {
+        "kelime": "inerse",
+        "baslangic": 1.478,
+        "bitis": 1.848
+      },
+      {
+        "kelime": "oraya",
+        "baslangic": 1.848,
+        "bitis": 2.165
+      },
+      {
+        "kelime": "ineceğim.",
+        "baslangic": 2.165,
+        "bitis": 2.64
+      }
+    ]
+  }
+]
