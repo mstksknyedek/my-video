@@ -2,69 +2,71 @@
   {
     "kim": "sohbet-genc",
     "metin": "Enişteciğim, nasılsın? Çok özledim seni.",
-    "ton": "overly sweet and flattering"
+    "ton": "fazla tatlı, yalandan sevimli"
   },
   {
     "kim": "sohbet-eniste",
     "metin": "Ne istiyorsun?",
-    "ton": "dry and suspicious"
+    "ton": "kuru ve şüpheci, hiç oralı olmadan"
   },
   {
     "kim": "sohbet-genc",
-    "metin": "Hiçbir şey ya, öyle hal hatır soruyorum."
+    "metin": "Hiçbir şey ya, öyle hal hatır soruyorum.",
+    "ton": "masum numarası yapan, hafif telaşlı"
   },
   {
     "kim": "sohbet-eniste",
     "metin": "Üç yıldır hal hatır sormadın. Ne istiyorsun?",
-    "ton": "sarcastic, making a dig"
+    "ton": "alaycı, kaşını kaldırarak"
   },
   {
     "kim": "sohbet-genc",
     "metin": "Cumartesi arabanı alabilir miyim?",
-    "ton": "hopeful, a little hesitant"
+    "ton": "çekingen, çabuk çabuk söyleyen"
   },
   {
     "kim": "sohbet-eniste",
     "metin": "Olur. Bir şartla.",
-    "ton": "calm and sly"
+    "ton": "sakin ve kurnaz, bir şey saklıyormuş gibi"
   },
   {
     "kim": "sohbet-genc",
-    "metin": "Tabii, ne şartı?"
+    "metin": "Tabii, ne şartı?",
+    "ton": "merak ve tedirginlik karışık"
   },
   {
     "kim": "sohbet-eniste",
     "metin": "Ben de geliyorum.",
-    "ton": "pleased, grinning"
+    "ton": "gayet doğal, hiçbir şey olmamış gibi"
   },
   {
     "kim": "sohbet-genc",
     "metin": "Enişte, kız arkadaşımla buluşacağım.",
-    "ton": "panicking, protesting"
+    "ton": "yalvaran, sesi inceleşen"
   },
   {
     "kim": "sohbet-eniste",
     "metin": "Tamam, ben arkada otururum. Sesim çıkmaz.",
-    "ton": "playing innocent"
+    "ton": "fazla anlayışlı numarası, alaycı"
   },
   {
     "kim": "sohbet-genc",
     "metin": "Olmaz enişte!",
-    "ton": "desperate, voice rising"
+    "ton": "panik içinde, yüksek sesle"
   },
   {
     "kim": "sohbet-eniste",
     "metin": "O zaman araba da olmaz.",
-    "ton": "unbothered"
+    "ton": "umursamaz, omuz silkerek"
   },
   {
     "kim": "sohbet-genc",
     "metin": "Peki... Ama sadece arka koltuk.",
-    "ton": "giving up with a sigh"
+    "ton": "pes etmiş, iç çekerek"
   },
   {
     "kim": "sohbet-eniste",
     "metin": "Teyzen de geliyor. Börek yaptı.",
-    "ton": "cheerfully delivering the final blow"
+    "ton": "son darbeyi vuran, zevkle ve neşeli"
   }
 ]

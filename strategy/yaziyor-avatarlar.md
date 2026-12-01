@@ -19,3 +19,4 @@ Dosya: public/brand/avatar/<ad>.png, 512x512. Hikâyede `kisiFoto: "brand/avatar
 | komsu.png | Komşu Teyze | 65 yaşında, pencereden bakan meraklı teyze, bigudili saç |
 | aile-grubu.png | Aile Grubu | anne, baba, iki çocuk, babaanne birlikte kalabalık aile portresi |
 | arkadas-grubu.png | Kankalar | üç genç erkek arkadaş, selfie pozu |
+| ogretmen.png | Ayşe Hoca | 40 yaşında kadın öğretmen, topuz saç, gözlük, elinde kırmızı kalem ve ödev kâğıdı, kaşı kalkık |

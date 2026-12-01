@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-baba",
+    "metin": "Oğlum, bankanın şifresi ne olsun?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Baba, şifreyi bana söyleme!"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Söylemiyorum, soruyorum."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tahmin edilemeyecek bir şey yap."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Doğum tarihim?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Herkesin ilk denediği şey o baba."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Annenin doğum tarihi?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "O da ikinci."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Annenle tanıştığımız gün?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "İşte bu güzel. Hangi tarih?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Bilmiyorum."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Annene sorarsam, şifreden önce beni sıfırlar."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "En iyisi bir iki üç dört yapayım. Kimsenin aklına gelmez."
+  }
+]

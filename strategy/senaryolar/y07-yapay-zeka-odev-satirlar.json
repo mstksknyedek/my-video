@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-hoca",
+    "metin": "Ödevini okudum Emre."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Nasıl olmuş hocam?"
+  },
+  {
+    "kim": "sohbet-hoca",
+    "metin": "Çok güzel. Fazla güzel."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Teşekkür ederim, çok çalıştım."
+  },
+  {
+    "kim": "sohbet-hoca",
+    "metin": "Son cümleyi okuyorum: Başka bir konuda yardımcı olabileceğim bir şey var mı?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "O benim nezaketim hocam."
+  },
+  {
+    "kim": "sohbet-hoca",
+    "metin": "Ödevin konusu dedenin köyüydü."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Evet hocam."
+  },
+  {
+    "kim": "sohbet-hoca",
+    "metin": "Dedenin köyünde metro var diye yazmışsın."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Yeni açıldı hocam."
+  },
+  {
+    "kim": "sohbet-hoca",
+    "metin": "Deden İstanbul'da doğmuş. Köyü yok."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "O zaman ödevi dedeme mi yaptırayım?"
+  },
+  {
+    "kim": "sohbet-hoca",
+    "metin": "Dedenle birlikte yarın okula geliyorsunuz."
+  }
+]

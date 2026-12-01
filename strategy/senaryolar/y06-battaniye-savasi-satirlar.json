@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Aşkım, uyandın mı?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Saat üç. Neden yazıyorsun? Yanımdasın."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Konuşursam uyanırsın diye."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ne istiyorsun?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Battaniyenin tamamı sende."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Hayır, değil."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ben şu an paspasın üstünde yatıyorum."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "O zaman biraz çek."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Çektim. Battaniyeyle birlikte sen de geldin."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kedi bile benden fazla battaniye alıyor."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Kedi de ben de üşüyoruz."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ben de üşüyorum!"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Yarın sana kendi battaniyeni alırım. Şimdi sessiz yaz, tuş sesi geliyor."
+  }
+]

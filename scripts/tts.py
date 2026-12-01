@@ -23,6 +23,7 @@ header to requests for texttospeech.googleapis.com.
 import base64
 import json
 import subprocess
+import os
 import sys
 import time
 import urllib.error
@@ -32,7 +33,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
-GEMINI_MODEL = "gemini-2.5-pro-preview-tts"  # 3.8-flash-tts read the direction aloud; this one does not
+# Tier 1 allows only 50 requests a day per TTS model, so the model can be switched per run:
+#   GEMINI_TTS_MODEL=gemini-2.5-pro-preview-tts python3 scripts/tts.py ...
+# 3.1-flash and 2.5-pro speak clear Turkish; gemini-3.8-flash-tts reads the direction aloud, do not use it.
+GEMINI_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.1-flash-tts-preview")
 
 
 def synth_gemini(text, voice, tarif, ton, out_wav):
@@ -47,7 +51,7 @@ def synth_gemini(text, voice, tarif, ton, out_wav):
     for _ in range(4):
         req = urllib.request.Request(GEMINI_URL.format(GEMINI_MODEL), data=json.dumps(body).encode(),
                                      headers={"Content-Type": "application/json"})
-        for wait in (0, 20, 40, 60, 90):  # per-minute quota: wait and retry on 429
+        for wait in (0, 20, 40, 60, 90):  # per-minute quota or an empty answer: wait and retry
             time.sleep(wait)
             try:
                 with urllib.request.urlopen(req, timeout=120) as r:
@@ -56,7 +60,12 @@ def synth_gemini(text, voice, tarif, ton, out_wav):
             except urllib.error.HTTPError as e:
                 if e.code != 429:
                     raise
+                if "per_day" in e.read().decode(errors="replace"):
+                    sys.exit(f"{GEMINI_MODEL}: daily quota used up. Try again tomorrow or run with another model, "
+                             "e.g. GEMINI_TTS_MODEL=gemini-2.5-flash-preview-tts")
                 print("  quota hit, waiting...")
+            except KeyError:  # an empty answer now and then (no audio part); just ask again
+                print("  empty answer, retrying...")
         else:
             sys.exit("Gemini TTS quota kept refusing")
         raw = base64.b64decode(data["data"])
@@ -125,10 +134,14 @@ def main():
             raw = raw.with_suffix(".wav")
             synth_gemini(metin, cfg["ses"], cfg.get("tarif", ""), line.get("ton"), raw)
         else:
-            raw.write_bytes(synth(metin, cfg["ses"], line.get("hiz", 1.0)))
+            raw.write_bytes(synth(metin, cfg["ses"], line.get("hiz", cfg.get("hiz", 1.0))))
         # Chirp 3 HD files start with 0.1-0.7 s of silence; cut it (keep 50 ms) so word times line up.
         # A character may also set "perde" (pitch factor) and "tempo" to age or deepen the voice.
-        af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
+        af = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
+              "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse")
+        if cfg.get("motor") == "gemini":
+            # Gemini pauses mid-line ("Olur. ... Bir şartla."); cap every inner pause at 0.15 s.
+            af = "silenceremove=stop_periods=-1:stop_duration=0.15:stop_threshold=-40dB:stop_silence=0.15," + af
         if "perde" in cfg or "tempo" in cfg:
             af = (f"rubberband=pitch={cfg.get('perde', 1.0)}:tempo={cfg.get('tempo', 1.0)}"
                   f":formant=preserved,{af}")
@@ -136,7 +149,7 @@ def main():
         raw.unlink()
         chars += len(metin)
         d = duration(f)
-        result.append({"dosya": f"voice/{sys.argv[2]}/{f.name}", "kim": kim, "metin": metin,
+        result.append({"dosya": f"voice/{sys.argv[2]}/{f.name}", "kim": kim, "metin": metin, "ton": line.get("ton"),
                        "sure": round(d, 3), "kelimeler": word_times(metin, d)})
         print(f"{f.name}: {d:.2f}s  {metin}")
     (out_dir / "zamanlama.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

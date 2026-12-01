@@ -26,6 +26,8 @@ export type SohbetSatiri = {
   /** Character key, as in voice/sesler.json. */
   readonly kim: string;
   readonly metin: string;
+  /** Acting direction for the voice ("alaycı ve hızlı"); used by scripts/tts.py for Gemini voices. */
+  readonly ton?: string;
   /** Extra pause before this message, in seconds (for comic timing). */
   readonly bekle?: number;
   /** Sound reaction that fits the moment (gasp, hit, cash register...), file in public/sfx/. */
@@ -74,9 +76,10 @@ export type SohbetProps = {
 
 const FPS = 30;
 // Pace follows the owner's reference video (22 lines in 51 s): lines follow each other almost
-// without a gap, so viewers never wait.
-const ARA = 0.08; // gap after a voice line ends
-const SON_BEKLEME = 1.3; // hold on the last message
+// without a gap, so viewers never wait. Gemini voice files are trimmed at both ends, so a small
+// positive gap keeps two voices from overlapping.
+const ARA = 0.04; // gap after a voice line ends
+const SON_BEKLEME = 1.2; // hold on the last message
 
 // Short "yazıyor..." beat before each bubble; the text itself then fills in word by word with the voice.
 const yazmaSuresi = (_metin: string) => 0.2;
@@ -85,13 +88,13 @@ const tahminiSure = (metin: string) => Math.max(1.1, metin.length / 13);
 type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
 
 const zamanla = (h: Hikaye, sesler: SohbetProps["sesler"]): Zaman[] => {
-  let t = 0.5;
+  let t = 0.15;
   return h.satirlar.map((s, i) => {
     t += s.bekle ?? 0;
     const yazmaBaslar = t;
     const gelir = t + yazmaSuresi(s.metin);
     const sure = sesler?.[i]?.sure ?? tahminiSure(s.metin);
-    t = gelir + sure + ARA;
+    t = gelir + Math.max(0.5, sure + ARA);
     return { yazmaBaslar, gelir, sure };
   });
 };
@@ -112,11 +115,17 @@ export const sohbetMetadata: CalculateMetadataFunction<SohbetProps> = async ({ p
   } catch {
     // No voice yet: silent preview.
   }
-  const z = zamanla(props.hikaye, sesler);
+  // An avatar not drawn yet falls back to the initial instead of breaking the render.
+  let hikaye = props.hikaye;
+  if (hikaye.kisiFoto) {
+    const ok = await fetch(staticFile(hikaye.kisiFoto)).then((r) => r.ok).catch(() => false);
+    if (!ok) hikaye = { ...hikaye, kisiFoto: undefined };
+  }
+  const z = zamanla(hikaye, sesler);
   const son = z[z.length - 1];
   return {
     durationInFrames: Math.ceil((son.gelir + son.sure + SON_BEKLEME) * FPS),
-    props: { ...props, sesler },
+    props: { ...props, hikaye, sesler },
   };
 };
 
