@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Kuzen, yeni araba aldım."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Hayırlı olsun! Ne aldın?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Kırmızı, spor, çok hızlı."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Vay be. Hangi marka?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Markasını söylemeyeyim, nazar değer."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Fotoğraf at bari."
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Fotoğraf da atmayayım, nazar."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Kuzen, bu araba gerçek mi?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Gerçek tabii. Yarın seni de gezdiririm."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Süper, saat kaçta?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Sabah dokuzda parkta buluşalım."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Neden parkta?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Çünkü pedallı. Ama gerçekten çok hızlı."
+  }
+]

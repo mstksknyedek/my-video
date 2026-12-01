@@ -1,0 +1,508 @@
+[
+  {
+    "dosya": "voice/y13-kira-zammi/01-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Günaydın evladım. Kiraya küçük bir düzenleme yapacağız.",
+    "ton": null,
+    "sure": 3.672,
+    "kelimeler": [
+      {
+        "kelime": "Günaydın",
+        "baslangic": 0.0,
+        "bitis": 0.612
+      },
+      {
+        "kelime": "evladım.",
+        "baslangic": 0.612,
+        "bitis": 1.156
+      },
+      {
+        "kelime": "Kiraya",
+        "baslangic": 1.156,
+        "bitis": 1.632
+      },
+      {
+        "kelime": "küçük",
+        "baslangic": 1.632,
+        "bitis": 2.04
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 2.04,
+        "bitis": 2.312
+      },
+      {
+        "kelime": "düzenleme",
+        "baslangic": 2.312,
+        "bitis": 2.992
+      },
+      {
+        "kelime": "yapacağız.",
+        "baslangic": 2.992,
+        "bitis": 3.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Günaydın Necati Bey. Ne kadar küçük?",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Günaydın",
+        "baslangic": 0.0,
+        "bitis": 0.66
+      },
+      {
+        "kelime": "Necati",
+        "baslangic": 0.66,
+        "bitis": 1.174
+      },
+      {
+        "kelime": "Bey.",
+        "baslangic": 1.174,
+        "bitis": 1.467
+      },
+      {
+        "kelime": "Ne",
+        "baslangic": 1.467,
+        "bitis": 1.688
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 1.688,
+        "bitis": 2.128
+      },
+      {
+        "kelime": "küçük?",
+        "baslangic": 2.128,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/03-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Çok küçük. Neredeyse fark etmezsin.",
+    "ton": null,
+    "sure": 2.328,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.274
+      },
+      {
+        "kelime": "küçük.",
+        "baslangic": 0.274,
+        "bitis": 0.685
+      },
+      {
+        "kelime": "Neredeyse",
+        "baslangic": 0.685,
+        "bitis": 1.369
+      },
+      {
+        "kelime": "fark",
+        "baslangic": 1.369,
+        "bitis": 1.712
+      },
+      {
+        "kelime": "etmezsin.",
+        "baslangic": 1.712,
+        "bitis": 2.328
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Rakam söyleyin, korkutmayın.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Rakam",
+        "baslangic": 0.0,
+        "bitis": 0.464
+      },
+      {
+        "kelime": "söyleyin,",
+        "baslangic": 0.464,
+        "bitis": 1.16
+      },
+      {
+        "kelime": "korkutmayın.",
+        "baslangic": 1.16,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/05-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Bin lira.",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Bin",
+        "baslangic": 0.0,
+        "bitis": 0.299
+      },
+      {
+        "kelime": "lira.",
+        "baslangic": 0.299,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Oh, iyiymiş. Bin lira zam, tamam.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Oh,",
+        "baslangic": 0.0,
+        "bitis": 0.238
+      },
+      {
+        "kelime": "iyiymiş.",
+        "baslangic": 0.238,
+        "bitis": 0.871
+      },
+      {
+        "kelime": "Bin",
+        "baslangic": 0.871,
+        "bitis": 1.188
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 1.188,
+        "bitis": 1.584
+      },
+      {
+        "kelime": "zam,",
+        "baslangic": 1.584,
+        "bitis": 1.901
+      },
+      {
+        "kelime": "tamam.",
+        "baslangic": 1.901,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/07-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Bin lira indirim değil, bin lira kalıyor demek istedim.",
+    "ton": null,
+    "sure": 3.456,
+    "kelimeler": [
+      {
+        "kelime": "Bin",
+        "baslangic": 0.0,
+        "bitis": 0.256
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 0.256,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "indirim",
+        "baslangic": 0.576,
+        "bitis": 1.088
+      },
+      {
+        "kelime": "değil,",
+        "baslangic": 1.088,
+        "bitis": 1.472
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 1.472,
+        "bitis": 1.728
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 1.728,
+        "bitis": 2.048
+      },
+      {
+        "kelime": "kalıyor",
+        "baslangic": 2.048,
+        "bitis": 2.56
+      },
+      {
+        "kelime": "demek",
+        "baslangic": 2.56,
+        "bitis": 2.944
+      },
+      {
+        "kelime": "istedim.",
+        "baslangic": 2.944,
+        "bitis": 3.456
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kira bin lira mı kalıyor?",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Kira",
+        "baslangic": 0.0,
+        "bitis": 0.293
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 0.293,
+        "bitis": 0.527
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 0.527,
+        "bitis": 0.82
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 0.82,
+        "bitis": 0.996
+      },
+      {
+        "kelime": "kalıyor?",
+        "baslangic": 0.996,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/09-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Hayır, senin cebinde bin lira kalıyor.",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Hayır,",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.432,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "cebinde",
+        "baslangic": 0.864,
+        "bitis": 1.44
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 1.44,
+        "bitis": 1.728
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 1.728,
+        "bitis": 2.088
+      },
+      {
+        "kelime": "kalıyor.",
+        "baslangic": 2.088,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Necati Bey, bu çok fazla.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Necati",
+        "baslangic": 0.0,
+        "bitis": 0.63
+      },
+      {
+        "kelime": "Bey,",
+        "baslangic": 0.63,
+        "bitis": 0.99
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.99,
+        "bitis": 1.26
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.26,
+        "bitis": 1.62
+      },
+      {
+        "kelime": "fazla.",
+        "baslangic": 1.62,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/11-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Ama bak, kombiyi yeniledim.",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.27
+      },
+      {
+        "kelime": "bak,",
+        "baslangic": 0.27,
+        "bitis": 0.539
+      },
+      {
+        "kelime": "kombiyi",
+        "baslangic": 0.539,
+        "bitis": 1.078
+      },
+      {
+        "kelime": "yeniledim.",
+        "baslangic": 1.078,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kombi on beş yaşında, sesinden uyuyamıyorum.",
+    "ton": null,
+    "sure": 2.736,
+    "kelimeler": [
+      {
+        "kelime": "Kombi",
+        "baslangic": 0.0,
+        "bitis": 0.382
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.382,
+        "bitis": 0.573
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 0.573,
+        "bitis": 0.827
+      },
+      {
+        "kelime": "yaşında,",
+        "baslangic": 0.827,
+        "bitis": 1.336
+      },
+      {
+        "kelime": "sesinden",
+        "baslangic": 1.336,
+        "bitis": 1.909
+      },
+      {
+        "kelime": "uyuyamıyorum.",
+        "baslangic": 1.909,
+        "bitis": 2.736
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/13-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Sesi kiraya dahil. Ninni gibi düşün.",
+    "ton": null,
+    "sure": 2.736,
+    "kelimeler": [
+      {
+        "kelime": "Sesi",
+        "baslangic": 0.0,
+        "bitis": 0.391
+      },
+      {
+        "kelime": "kiraya",
+        "baslangic": 0.391,
+        "bitis": 0.938
+      },
+      {
+        "kelime": "dahil.",
+        "baslangic": 0.938,
+        "bitis": 1.407
+      },
+      {
+        "kelime": "Ninni",
+        "baslangic": 1.407,
+        "bitis": 1.876
+      },
+      {
+        "kelime": "gibi",
+        "baslangic": 1.876,
+        "bitis": 2.267
+      },
+      {
+        "kelime": "düşün.",
+        "baslangic": 2.267,
+        "bitis": 2.736
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y13-kira-zammi/14-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ninni için ayrıca para mı ödüyorum?",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Ninni",
+        "baslangic": 0.0,
+        "bitis": 0.391
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.391,
+        "bitis": 0.717
+      },
+      {
+        "kelime": "ayrıca",
+        "baslangic": 0.717,
+        "bitis": 1.173
+      },
+      {
+        "kelime": "para",
+        "baslangic": 1.173,
+        "bitis": 1.498
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 1.498,
+        "bitis": 1.694
+      },
+      {
+        "kelime": "ödüyorum?",
+        "baslangic": 1.694,
+        "bitis": 2.28
+      }
+    ]
+  }
+]

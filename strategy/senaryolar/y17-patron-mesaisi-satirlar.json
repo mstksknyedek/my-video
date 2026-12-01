@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-patron",
+    "metin": "Müsait misin? Küçük bir şey soracağım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Tabii Kemal Bey, saat on bir ama buyurun."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Raporu yarın sabaha yetiştirebilir miyiz?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hangi raporu?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Haftaya vereceğimiz raporu."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Haftaya değil miydi teslim?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Evet, haftaya. Ama yarın sabah ben bakmak istiyorum."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kemal Bey, rapor daha başlamadı ki."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Tamam, o zaman bu gece başla."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Saat on bir diyorum."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Ben de uyumuyorum, beraber çalışalım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Siz ne yapacaksınız?"
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Ben arada bir müsait misin diye yazacağım."
+  }
+]

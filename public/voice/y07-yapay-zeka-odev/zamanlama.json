@@ -1,0 +1,424 @@
+[
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/01-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Ödevini okudum Emre.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Ödevini",
+        "baslangic": 0.0,
+        "bitis": 0.49
+      },
+      {
+        "kelime": "okudum",
+        "baslangic": 0.49,
+        "bitis": 0.918
+      },
+      {
+        "kelime": "Emre.",
+        "baslangic": 0.918,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Nasıl olmuş hocam?",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.424
+      },
+      {
+        "kelime": "olmuş",
+        "baslangic": 0.424,
+        "bitis": 0.848
+      },
+      {
+        "kelime": "hocam?",
+        "baslangic": 0.848,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/03-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Çok güzel. Fazla güzel.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.279
+      },
+      {
+        "kelime": "güzel.",
+        "baslangic": 0.279,
+        "bitis": 0.698
+      },
+      {
+        "kelime": "Fazla",
+        "baslangic": 0.698,
+        "bitis": 1.117
+      },
+      {
+        "kelime": "güzel.",
+        "baslangic": 1.117,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Teşekkür ederim, çok çalıştım.",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Teşekkür",
+        "baslangic": 0.0,
+        "bitis": 0.506
+      },
+      {
+        "kelime": "ederim,",
+        "baslangic": 0.506,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.9,
+        "bitis": 1.126
+      },
+      {
+        "kelime": "çalıştım.",
+        "baslangic": 1.126,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/05-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Son cümleyi okuyorum: Başka bir konuda yardımcı olabileceğim bir şey var mı?",
+    "ton": null,
+    "sure": 4.2,
+    "kelimeler": [
+      {
+        "kelime": "Son",
+        "baslangic": 0.0,
+        "bitis": 0.224
+      },
+      {
+        "kelime": "cümleyi",
+        "baslangic": 0.224,
+        "bitis": 0.672
+      },
+      {
+        "kelime": "okuyorum:",
+        "baslangic": 0.672,
+        "bitis": 1.176
+      },
+      {
+        "kelime": "Başka",
+        "baslangic": 1.176,
+        "bitis": 1.512
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.512,
+        "bitis": 1.736
+      },
+      {
+        "kelime": "konuda",
+        "baslangic": 1.736,
+        "bitis": 2.128
+      },
+      {
+        "kelime": "yardımcı",
+        "baslangic": 2.128,
+        "bitis": 2.632
+      },
+      {
+        "kelime": "olabileceğim",
+        "baslangic": 2.632,
+        "bitis": 3.36
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 3.36,
+        "bitis": 3.584
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 3.584,
+        "bitis": 3.808
+      },
+      {
+        "kelime": "var",
+        "baslangic": 3.808,
+        "bitis": 4.032
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 4.032,
+        "bitis": 4.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "O benim nezaketim hocam.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.108
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 0.108,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "nezaketim",
+        "baslangic": 0.432,
+        "bitis": 0.972
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 0.972,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/07-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Ödevin konusu dedenin köyüydü.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Ödevin",
+        "baslangic": 0.0,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "konusu",
+        "baslangic": 0.448,
+        "bitis": 0.896
+      },
+      {
+        "kelime": "dedenin",
+        "baslangic": 0.896,
+        "bitis": 1.408
+      },
+      {
+        "kelime": "köyüydü.",
+        "baslangic": 1.408,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Evet hocam.",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Evet",
+        "baslangic": 0.0,
+        "bitis": 0.305
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 0.305,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/09-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Dedenin köyünde metro var diye yazmışsın.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Dedenin",
+        "baslangic": 0.0,
+        "bitis": 0.482
+      },
+      {
+        "kelime": "köyünde",
+        "baslangic": 0.482,
+        "bitis": 0.965
+      },
+      {
+        "kelime": "metro",
+        "baslangic": 0.965,
+        "bitis": 1.326
+      },
+      {
+        "kelime": "var",
+        "baslangic": 1.326,
+        "bitis": 1.568
+      },
+      {
+        "kelime": "diye",
+        "baslangic": 1.568,
+        "bitis": 1.869
+      },
+      {
+        "kelime": "yazmışsın.",
+        "baslangic": 1.869,
+        "bitis": 2.472
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Yeni açıldı hocam.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Yeni",
+        "baslangic": 0.0,
+        "bitis": 0.287
+      },
+      {
+        "kelime": "açıldı",
+        "baslangic": 0.287,
+        "bitis": 0.688
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 0.688,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/11-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Deden İstanbul'da doğmuş. Köyü yok.",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Deden",
+        "baslangic": 0.0,
+        "bitis": 0.453
+      },
+      {
+        "kelime": "İstanbul'da",
+        "baslangic": 0.453,
+        "bitis": 1.36
+      },
+      {
+        "kelime": "doğmuş.",
+        "baslangic": 1.36,
+        "bitis": 1.888
+      },
+      {
+        "kelime": "Köyü",
+        "baslangic": 1.888,
+        "bitis": 2.266
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 2.266,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "O zaman ödevi dedeme mi yaptırayım?",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.107
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.107,
+        "bitis": 0.428
+      },
+      {
+        "kelime": "ödevi",
+        "baslangic": 0.428,
+        "bitis": 0.749
+      },
+      {
+        "kelime": "dedeme",
+        "baslangic": 0.749,
+        "bitis": 1.123
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.123,
+        "bitis": 1.284
+      },
+      {
+        "kelime": "yaptırayım?",
+        "baslangic": 1.284,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y07-yapay-zeka-odev/13-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Dedenle birlikte yarın okula geliyorsunuz.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Dedenle",
+        "baslangic": 0.0,
+        "bitis": 0.48
+      },
+      {
+        "kelime": "birlikte",
+        "baslangic": 0.48,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "yarın",
+        "baslangic": 1.02,
+        "bitis": 1.38
+      },
+      {
+        "kelime": "okula",
+        "baslangic": 1.38,
+        "bitis": 1.74
+      },
+      {
+        "kelime": "geliyorsunuz.",
+        "baslangic": 1.74,
+        "bitis": 2.52
+      }
+    ]
+  }
+]

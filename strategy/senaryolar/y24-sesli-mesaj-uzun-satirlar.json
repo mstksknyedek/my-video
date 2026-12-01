@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Kızım sana sesli mesaj attım, dinledin mi?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Teyzeciğim, on dört dakika!"
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Kısa tuttum aslında."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neler anlattın on dört dakika?"
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Ilk on üç dakika selamlaşma."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Son bir dakika?"
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Asıl konu."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neymiş asıl konu?"
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Onu da ikinci mesajda anlatacağım."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Teyze lütfen yazı ile yaz."
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Tamam yazıyorum."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Bekliyorum."
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Yazdım, sesli mesaj olarak gönderdim."
+  }
+]

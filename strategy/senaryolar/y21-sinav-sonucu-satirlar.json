@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-baba",
+    "metin": "Sınav sonuçları açıklanmış."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Evet baba, açıklandı."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Kaç aldın?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Önce sen söyle, bugün nasıl geçti günün?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Konuyu değiştirme. Kaç aldın?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Baba, puan dediğin bir rakamdan ibaret."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Kaç?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Sınıfın en yüksek notunu Mert aldı."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Sen kaç aldın?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Mert'ten sonra en yüksek notu da Ece aldı."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Oğlum."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ondan sonra da çok kişi var, saymakla bitmez."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Akşam gel, beraber sayarız."
+  }
+]

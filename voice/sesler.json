@@ -50,5 +50,60 @@
     "motor": "gemini",
     "ses": "Gacrux",
     "kisi": "a 50-year-old mother with a warm voice"
+  },
+  "sohbet-dede": {
+    "motor": "gemini",
+    "ses": "Sadaltager",
+    "kisi": "a 75-year-old grandfather with an old, kind voice"
+  },
+  "sohbet-babaanne": {
+    "motor": "gemini",
+    "ses": "Vindemiatrix",
+    "kisi": "a 72-year-old grandmother with an old, gentle voice"
+  },
+  "sohbet-kayinvalide": {
+    "motor": "gemini",
+    "ses": "Pulcherrima",
+    "kisi": "a 60-year-old mother-in-law with a confident voice"
+  },
+  "sohbet-patron": {
+    "motor": "gemini",
+    "ses": "Alnilam",
+    "kisi": "a 45-year-old boss with a firm voice"
+  },
+  "sohbet-arkadas": {
+    "motor": "gemini",
+    "ses": "Zubenelgenubi",
+    "kisi": "a 22-year-old young man, a close friend"
+  },
+  "sohbet-arkadas-kiz": {
+    "motor": "gemini",
+    "ses": "Laomedeia",
+    "kisi": "a 22-year-old young woman, a close friend"
+  },
+  "sohbet-kardes": {
+    "motor": "gemini",
+    "ses": "Fenrir",
+    "kisi": "a 15-year-old boy whose voice is still young"
+  },
+  "sohbet-komsu": {
+    "motor": "gemini",
+    "ses": "Sulafat",
+    "kisi": "a 65-year-old neighbour lady with a warm voice"
+  },
+  "sohbet-ev-sahibi": {
+    "motor": "gemini",
+    "ses": "Rasalgethi",
+    "kisi": "a 62-year-old landlord with a deep voice"
+  },
+  "sohbet-kuzen": {
+    "motor": "gemini",
+    "ses": "Sadachbia",
+    "kisi": "a 25-year-old young man, a cousin"
+  },
+  "sohbet-abla": {
+    "motor": "gemini",
+    "ses": "Despina",
+    "kisi": "a 32-year-old woman, an older sister"
   }
 }

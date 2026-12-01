@@ -1,0 +1,359 @@
+[
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sigarayı bıraktın mı?",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Sigarayı",
+        "baslangic": 0.0,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "bıraktın",
+        "baslangic": 0.586,
+        "bitis": 1.173
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 1.173,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Azaltarak bırakıyorum.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Azaltarak",
+        "baslangic": 0.0,
+        "bitis": 0.611
+      },
+      {
+        "kelime": "bırakıyorum.",
+        "baslangic": 0.611,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Dün kaç tane içtin?",
+    "ton": null,
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Dün",
+        "baslangic": 0.0,
+        "bitis": 0.253
+      },
+      {
+        "kelime": "kaç",
+        "baslangic": 0.253,
+        "bitis": 0.505
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 0.505,
+        "bitis": 0.821
+      },
+      {
+        "kelime": "içtin?",
+        "baslangic": 0.821,
+        "bitis": 1.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "On.",
+    "ton": null,
+    "sure": 0.312,
+    "kelimeler": [
+      {
+        "kelime": "On.",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bugün?",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Bugün?",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Dokuz buçuk.",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Dokuz",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      },
+      {
+        "kelime": "buçuk.",
+        "baslangic": 0.456,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Buçuk ne demek?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Buçuk",
+        "baslangic": 0.0,
+        "bitis": 0.413
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.413,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "demek?",
+        "baslangic": 0.619,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Yarısını balkonda rüzgâr içti.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Yarısını",
+        "baslangic": 0.0,
+        "bitis": 0.54
+      },
+      {
+        "kelime": "balkonda",
+        "baslangic": 0.54,
+        "bitis": 1.08
+      },
+      {
+        "kelime": "rüzgâr",
+        "baslangic": 1.08,
+        "bitis": 1.5
+      },
+      {
+        "kelime": "içti.",
+        "baslangic": 1.5,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bu hızla ne zaman bitiyor?",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.241
+      },
+      {
+        "kelime": "hızla",
+        "baslangic": 0.241,
+        "bitis": 0.723
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.723,
+        "bitis": 0.964
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.964,
+        "bitis": 1.446
+      },
+      {
+        "kelime": "bitiyor?",
+        "baslangic": 1.446,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hesapladım. İki bin otuz bir, mart.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Hesapladım.",
+        "baslangic": 0.0,
+        "bitis": 0.832
+      },
+      {
+        "kelime": "İki",
+        "baslangic": 0.832,
+        "bitis": 1.135
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 1.135,
+        "bitis": 1.437
+      },
+      {
+        "kelime": "otuz",
+        "baslangic": 1.437,
+        "bitis": 1.815
+      },
+      {
+        "kelime": "bir,",
+        "baslangic": 1.815,
+        "bitis": 2.118
+      },
+      {
+        "kelime": "mart.",
+        "baslangic": 2.118,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Doktor, hemen bırakmazsa merdiven çıkamaz dedi.",
+    "ton": null,
+    "sure": 2.976,
+    "kelimeler": [
+      {
+        "kelime": "Doktor,",
+        "baslangic": 0.0,
+        "bitis": 0.453
+      },
+      {
+        "kelime": "hemen",
+        "baslangic": 0.453,
+        "bitis": 0.841
+      },
+      {
+        "kelime": "bırakmazsa",
+        "baslangic": 0.841,
+        "bitis": 1.553
+      },
+      {
+        "kelime": "merdiven",
+        "baslangic": 1.553,
+        "bitis": 2.135
+      },
+      {
+        "kelime": "çıkamaz",
+        "baslangic": 2.135,
+        "bitis": 2.653
+      },
+      {
+        "kelime": "dedi.",
+        "baslangic": 2.653,
+        "bitis": 2.976
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Asansörlü eve taşınırız.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Asansörlü",
+        "baslangic": 0.0,
+        "bitis": 0.65
+      },
+      {
+        "kelime": "eve",
+        "baslangic": 0.65,
+        "bitis": 0.91
+      },
+      {
+        "kelime": "taşınırız.",
+        "baslangic": 0.91,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y09-azaltarak-birakmak/13-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Balkonu olmayan bir eve taşınıyoruz. Kaporayı bile verdim.",
+    "ton": null,
+    "sure": 3.768,
+    "kelimeler": [
+      {
+        "kelime": "Balkonu",
+        "baslangic": 0.0,
+        "bitis": 0.529
+      },
+      {
+        "kelime": "olmayan",
+        "baslangic": 0.529,
+        "bitis": 1.058
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.058,
+        "bitis": 1.322
+      },
+      {
+        "kelime": "eve",
+        "baslangic": 1.322,
+        "bitis": 1.587
+      },
+      {
+        "kelime": "taşınıyoruz.",
+        "baslangic": 1.587,
+        "bitis": 2.38
+      },
+      {
+        "kelime": "Kaporayı",
+        "baslangic": 2.38,
+        "bitis": 2.975
+      },
+      {
+        "kelime": "bile",
+        "baslangic": 2.975,
+        "bitis": 3.305
+      },
+      {
+        "kelime": "verdim.",
+        "baslangic": 3.305,
+        "bitis": 3.768
+      }
+    ]
+  }
+]

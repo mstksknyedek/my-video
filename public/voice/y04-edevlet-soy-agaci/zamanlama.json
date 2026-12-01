@@ -1,0 +1,403 @@
+[
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kızım, o çocuğun soyadı neydi?",
+    "ton": null,
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.417
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.417,
+        "bitis": 0.556
+      },
+      {
+        "kelime": "çocuğun",
+        "baslangic": 0.556,
+        "bitis": 1.112
+      },
+      {
+        "kelime": "soyadı",
+        "baslangic": 1.112,
+        "bitis": 1.599
+      },
+      {
+        "kelime": "neydi?",
+        "baslangic": 1.599,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hangi çocuk anne?",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.356
+      },
+      {
+        "kelime": "çocuk",
+        "baslangic": 0.356,
+        "bitis": 0.712
+      },
+      {
+        "kelime": "anne?",
+        "baslangic": 0.712,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Pazar günü kahveye gelecek olan.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Pazar",
+        "baslangic": 0.0,
+        "bitis": 0.324
+      },
+      {
+        "kelime": "günü",
+        "baslangic": 0.324,
+        "bitis": 0.594
+      },
+      {
+        "kelime": "kahveye",
+        "baslangic": 0.594,
+        "bitis": 1.026
+      },
+      {
+        "kelime": "gelecek",
+        "baslangic": 1.026,
+        "bitis": 1.458
+      },
+      {
+        "kelime": "olan.",
+        "baslangic": 1.458,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Yılmaz. Neden sordun?",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Yılmaz.",
+        "baslangic": 0.0,
+        "bitis": 0.554
+      },
+      {
+        "kelime": "Neden",
+        "baslangic": 0.554,
+        "bitis": 1.03
+      },
+      {
+        "kelime": "sordun?",
+        "baslangic": 1.03,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Hiç. Öyle.",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Hiç.",
+        "baslangic": 0.0,
+        "bitis": 0.363
+      },
+      {
+        "kelime": "Öyle.",
+        "baslangic": 0.363,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Anne, ne yapıyorsun?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.278
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.278,
+        "bitis": 0.445
+      },
+      {
+        "kelime": "yapıyorsun?",
+        "baslangic": 0.445,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Teyzen e-Devlet'e bakıyor.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Teyzen",
+        "baslangic": 0.0,
+        "bitis": 0.426
+      },
+      {
+        "kelime": "e-Devlet'e",
+        "baslangic": 0.426,
+        "bitis": 1.097
+      },
+      {
+        "kelime": "bakıyor.",
+        "baslangic": 1.097,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Anne, başkasının e-Devlet'ine bakılmaz!",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.347
+      },
+      {
+        "kelime": "başkasının",
+        "baslangic": 0.347,
+        "bitis": 1.112
+      },
+      {
+        "kelime": "e-Devlet'ine",
+        "baslangic": 1.112,
+        "bitis": 2.015
+      },
+      {
+        "kelime": "bakılmaz!",
+        "baslangic": 2.015,
+        "bitis": 2.64
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kendi soy ağacına bakıyor. Akraba çıkmayın diye.",
+    "ton": null,
+    "sure": 3.408,
+    "kelimeler": [
+      {
+        "kelime": "Kendi",
+        "baslangic": 0.0,
+        "bitis": 0.435
+      },
+      {
+        "kelime": "soy",
+        "baslangic": 0.435,
+        "bitis": 0.725
+      },
+      {
+        "kelime": "ağacına",
+        "baslangic": 0.725,
+        "bitis": 1.305
+      },
+      {
+        "kelime": "bakıyor.",
+        "baslangic": 1.305,
+        "bitis": 1.885
+      },
+      {
+        "kelime": "Akraba",
+        "baslangic": 1.885,
+        "bitis": 2.393
+      },
+      {
+        "kelime": "çıkmayın",
+        "baslangic": 2.393,
+        "bitis": 3.045
+      },
+      {
+        "kelime": "diye.",
+        "baslangic": 3.045,
+        "bitis": 3.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ve?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Ve?",
+        "baslangic": 0.0,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/11-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Müjde! Akraba değilsiniz.",
+    "ton": null,
+    "sure": 2.328,
+    "kelimeler": [
+      {
+        "kelime": "Müjde!",
+        "baslangic": 0.0,
+        "bitis": 0.582
+      },
+      {
+        "kelime": "Akraba",
+        "baslangic": 0.582,
+        "bitis": 1.261
+      },
+      {
+        "kelime": "değilsiniz.",
+        "baslangic": 1.261,
+        "bitis": 2.328
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Oh be.",
+    "ton": null,
+    "sure": 0.408,
+    "kelimeler": [
+      {
+        "kelime": "Oh",
+        "baslangic": 0.0,
+        "bitis": 0.204
+      },
+      {
+        "kelime": "be.",
+        "baslangic": 0.204,
+        "bitis": 0.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/13-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Ama onun dedesi senin dedene borç vermiş. Hâlâ ödememişiz.",
+    "ton": null,
+    "sure": 3.888,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.273
+      },
+      {
+        "kelime": "onun",
+        "baslangic": 0.273,
+        "bitis": 0.614
+      },
+      {
+        "kelime": "dedesi",
+        "baslangic": 0.614,
+        "bitis": 1.091
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 1.091,
+        "bitis": 1.501
+      },
+      {
+        "kelime": "dedene",
+        "baslangic": 1.501,
+        "bitis": 1.978
+      },
+      {
+        "kelime": "borç",
+        "baslangic": 1.978,
+        "bitis": 2.319
+      },
+      {
+        "kelime": "vermiş.",
+        "baslangic": 2.319,
+        "bitis": 2.797
+      },
+      {
+        "kelime": "Hâlâ",
+        "baslangic": 2.797,
+        "bitis": 3.138
+      },
+      {
+        "kelime": "ödememişiz.",
+        "baslangic": 3.138,
+        "bitis": 3.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y04-edevlet-soy-agaci/14-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kahveyi şekersiz yap, borç büyümesin.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "Kahveyi",
+        "baslangic": 0.0,
+        "bitis": 0.459
+      },
+      {
+        "kelime": "şekersiz",
+        "baslangic": 0.459,
+        "bitis": 0.975
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 0.975,
+        "bitis": 1.204
+      },
+      {
+        "kelime": "borç",
+        "baslangic": 1.204,
+        "bitis": 1.491
+      },
+      {
+        "kelime": "büyümesin.",
+        "baslangic": 1.491,
+        "bitis": 2.064
+      }
+    ]
+  }
+]

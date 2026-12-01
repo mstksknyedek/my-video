@@ -1,0 +1,394 @@
+[
+  {
+    "dosya": "voice/y08-banka-sifresi/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Oğlum, bankanın şifresi ne olsun?",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum,",
+        "baslangic": 0.0,
+        "bitis": 0.459
+      },
+      {
+        "kelime": "bankanın",
+        "baslangic": 0.459,
+        "bitis": 1.147
+      },
+      {
+        "kelime": "şifresi",
+        "baslangic": 1.147,
+        "bitis": 1.76
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.76,
+        "bitis": 1.989
+      },
+      {
+        "kelime": "olsun?",
+        "baslangic": 1.989,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Baba, şifreyi bana söyleme!",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.309
+      },
+      {
+        "kelime": "şifreyi",
+        "baslangic": 0.309,
+        "bitis": 0.804
+      },
+      {
+        "kelime": "bana",
+        "baslangic": 0.804,
+        "bitis": 1.113
+      },
+      {
+        "kelime": "söyleme!",
+        "baslangic": 1.113,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/03-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Söylemiyorum, soruyorum.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Söylemiyorum,",
+        "baslangic": 0.0,
+        "bitis": 0.936
+      },
+      {
+        "kelime": "soruyorum.",
+        "baslangic": 0.936,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tahmin edilemeyecek bir şey yap.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Tahmin",
+        "baslangic": 0.0,
+        "bitis": 0.394
+      },
+      {
+        "kelime": "edilemeyecek",
+        "baslangic": 0.394,
+        "bitis": 1.125
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.125,
+        "bitis": 1.35
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 1.35,
+        "bitis": 1.575
+      },
+      {
+        "kelime": "yap.",
+        "baslangic": 1.575,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/05-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Doğum tarihim?",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Doğum",
+        "baslangic": 0.0,
+        "bitis": 0.483
+      },
+      {
+        "kelime": "tarihim?",
+        "baslangic": 0.483,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Herkesin ilk denediği şey o baba.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "Herkesin",
+        "baslangic": 0.0,
+        "bitis": 0.563
+      },
+      {
+        "kelime": "ilk",
+        "baslangic": 0.563,
+        "bitis": 0.813
+      },
+      {
+        "kelime": "denediği",
+        "baslangic": 0.813,
+        "bitis": 1.376
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 1.376,
+        "bitis": 1.626
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.626,
+        "bitis": 1.751
+      },
+      {
+        "kelime": "baba.",
+        "baslangic": 1.751,
+        "bitis": 2.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/07-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Annenin doğum tarihi?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Annenin",
+        "baslangic": 0.0,
+        "bitis": 0.503
+      },
+      {
+        "kelime": "doğum",
+        "baslangic": 0.503,
+        "bitis": 0.88
+      },
+      {
+        "kelime": "tarihi?",
+        "baslangic": 0.88,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "O da ikinci.",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.18
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.18,
+        "bitis": 0.45
+      },
+      {
+        "kelime": "ikinci.",
+        "baslangic": 0.45,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/09-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Annenle tanıştığımız gün?",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Annenle",
+        "baslangic": 0.0,
+        "bitis": 0.53
+      },
+      {
+        "kelime": "tanıştığımız",
+        "baslangic": 0.53,
+        "bitis": 1.391
+      },
+      {
+        "kelime": "gün?",
+        "baslangic": 1.391,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "İşte bu güzel. Hangi tarih?",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "İşte",
+        "baslangic": 0.0,
+        "bitis": 0.337
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.337,
+        "bitis": 0.539
+      },
+      {
+        "kelime": "güzel.",
+        "baslangic": 0.539,
+        "bitis": 0.943
+      },
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.943,
+        "bitis": 1.348
+      },
+      {
+        "kelime": "tarih?",
+        "baslangic": 1.348,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Bilmiyorum.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Bilmiyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/12-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Annene sorarsam, şifreden önce beni sıfırlar.",
+    "ton": null,
+    "sure": 3.144,
+    "kelimeler": [
+      {
+        "kelime": "Annene",
+        "baslangic": 0.0,
+        "bitis": 0.5
+      },
+      {
+        "kelime": "sorarsam,",
+        "baslangic": 0.5,
+        "bitis": 1.143
+      },
+      {
+        "kelime": "şifreden",
+        "baslangic": 1.143,
+        "bitis": 1.786
+      },
+      {
+        "kelime": "önce",
+        "baslangic": 1.786,
+        "bitis": 2.144
+      },
+      {
+        "kelime": "beni",
+        "baslangic": 2.144,
+        "bitis": 2.501
+      },
+      {
+        "kelime": "sıfırlar.",
+        "baslangic": 2.501,
+        "bitis": 3.144
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y08-banka-sifresi/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "En iyisi bir iki üç dört yapayım. Kimsenin aklına gelmez.",
+    "ton": null,
+    "sure": 3.528,
+    "kelimeler": [
+      {
+        "kelime": "En",
+        "baslangic": 0.0,
+        "bitis": 0.189
+      },
+      {
+        "kelime": "iyisi",
+        "baslangic": 0.189,
+        "bitis": 0.567
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.567,
+        "bitis": 0.819
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.819,
+        "bitis": 1.071
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 1.071,
+        "bitis": 1.26
+      },
+      {
+        "kelime": "dört",
+        "baslangic": 1.26,
+        "bitis": 1.575
+      },
+      {
+        "kelime": "yapayım.",
+        "baslangic": 1.575,
+        "bitis": 2.079
+      },
+      {
+        "kelime": "Kimsenin",
+        "baslangic": 2.079,
+        "bitis": 2.646
+      },
+      {
+        "kelime": "aklına",
+        "baslangic": 2.646,
+        "bitis": 3.087
+      },
+      {
+        "kelime": "gelmez.",
+        "baslangic": 3.087,
+        "bitis": 3.528
+      }
+    ]
+  }
+]

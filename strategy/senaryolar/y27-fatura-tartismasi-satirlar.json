@@ -1,0 +1,62 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Elektrik faturası geldi."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ne kadar?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Söylesem inanmazsın."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Söyle bakalım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Geçen ayın iki katı."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Neden ki?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Sen saç kurutma makinesini çok kullanıyorsun."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ben mi? Sen bütün gece oyun oynuyorsun."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "O oyun değil, strateji çalışması."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Saat dörtte mi?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Strateji gece verimli olur."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "O zaman faturayı da stratejik ödersin."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Tamam, ama saç kurutma makinesini de ben kullanayım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Neden?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Bilgisayar çok ısınıyor, onu soğutuyorum."
+  }
+]

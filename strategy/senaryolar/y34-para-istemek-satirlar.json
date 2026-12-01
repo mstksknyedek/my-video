@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-genc",
+    "metin": "Babacığım, nasılsın?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Ne kadar?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ne ne kadar?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Babacığım dediğine göre para lazım."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Hayır baba, sadece özledim."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Ben de özledim. Akşam eve gel."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Gelirim ama yol parası lazım."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Ne kadar?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Yüz lira."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Otobüs yirmi lira."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Gidiş geliş kırk. Arada simit, çay."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Altmış lira simit çay mı?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Baba, özlem çok acıktırıyor."
+  }
+]

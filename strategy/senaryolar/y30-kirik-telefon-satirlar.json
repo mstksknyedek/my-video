@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, kızmayacağına söz ver."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Ne oldu?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Önce söz ver."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Tamam, söz."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Telefonum düştü, ekran kırıldı."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Önemli değil kızım, sen iyisin ya."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Babacığım, çok iyisin."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Nereye düştü?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Senin araban ile duvar arasına."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Ben arabayı geri geri park ederken mi?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Evet."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "O zaman kırılan telefon değil, benim arabanın farı."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ama sen söz verdin."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Ben sana kızmayacağım. Ben telefona kızacağım."
+  }
+]

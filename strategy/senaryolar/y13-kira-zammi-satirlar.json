@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Günaydın evladım. Kiraya küçük bir düzenleme yapacağız."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Günaydın Necati Bey. Ne kadar küçük?"
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Çok küçük. Neredeyse fark etmezsin."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Rakam söyleyin, korkutmayın."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Bin lira."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Oh, iyiymiş. Bin lira zam, tamam."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Bin lira indirim değil, bin lira kalıyor demek istedim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kira bin lira mı kalıyor?"
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Hayır, senin cebinde bin lira kalıyor."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Necati Bey, bu çok fazla."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Ama bak, kombiyi yeniledim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kombi on beş yaşında, sesinden uyuyamıyorum."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Sesi kiraya dahil. Ninni gibi düşün."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ninni için ayrıca para mı ödüyorum?"
+  }
+]

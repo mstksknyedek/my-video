@@ -1,4 +1,8 @@
-import type { Hikaye } from "./SohbetSahnesi";
+import type { Hikaye, SohbetSatiri } from "./SohbetSahnesi";
+import parti1 from "../../../strategy/yaziyor/parti-1.json";
+import parti2 from "../../../strategy/yaziyor/parti-2.json";
+import parti3 from "../../../strategy/yaziyor/parti-3.json";
+import parti4 from "../../../strategy/yaziyor/parti-4.json";
 
 // "Yazıyor..." playlist: one entry per video. Each story is written by us from scratch
 // (themes may come from the agenda; never copy another channel's script).
@@ -303,6 +307,39 @@ export const Y12PerdeRengi: Hikaye = {
   ],
 };
 
+/* Stories Y13-Y100 live in strategy/yaziyor/parti-*.json in a compact form:
+ * { id, ad (chat header), foto (public/brand/avatar/<foto>.png), ben, o (the two characters), saat, soru,
+ *   s: ["b|text", "o|text", ...] } where b = the phone's owner, o = the other person, and flags before the
+ *   "|" add timing and sound: ! shake + hit, * accent hit, + "tada" after the line, ~ short pause before it.
+ * scripts/yaziyor_toplu.py reads the same files. */
+type KisaHikaye = { id: string; ad: string; foto: string; ben: string; o: string; saat: string; soru: string; s: string[] };
+
+export const klasorAdi = (id: string) => id.replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase();
+
+const ac = (k: KisaHikaye): { id: string; hikaye: Hikaye } => ({
+  id: k.id,
+  hikaye: {
+    kisiAdi: k.ad,
+    kisiFoto: `brand/avatar/${k.foto}.png`,
+    ben: k.ben,
+    sesKlasoru: klasorAdi(k.id),
+    saat: k.saat,
+    soru: k.soru,
+    satirlar: k.s.map((satir): SohbetSatiri => {
+      const i = satir.indexOf("|");
+      const kod = satir.slice(0, i);
+      return {
+        kim: kod.includes("b") ? k.ben : k.o,
+        metin: satir.slice(i + 1),
+        ...(kod.includes("~") ? { bekle: 0.6 } : {}),
+        ...(kod.includes("!") ? { sars: true, efekt: HIT } : {}),
+        ...(kod.includes("*") ? { efekt: VURGU } : {}),
+        ...(kod.includes("+") ? { efekt: TADA } : {}),
+      };
+    }),
+  },
+});
+
 /** Every story, in publishing order. Root.tsx makes one composition per entry. */
 export const HIKAYELER: readonly { id: string; hikaye: Hikaye }[] = [
   { id: "Y01BirTaneEkmek", hikaye: Y01BirTaneEkmek },
@@ -317,4 +354,5 @@ export const HIKAYELER: readonly { id: string; hikaye: Hikaye }[] = [
   { id: "Y10KombiServisi", hikaye: Y10KombiServisi },
   { id: "Y11KapidakiBaba", hikaye: Y11KapidakiBaba },
   { id: "Y12PerdeRengi", hikaye: Y12PerdeRengi },
+  ...([...parti1, ...parti2, ...parti3, ...parti4] as KisaHikaye[]).map(ac),
 ];

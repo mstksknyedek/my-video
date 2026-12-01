@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Abla, bilgisayarını kullanabilir miyim?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ödev için mi?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Evet, ödev için."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hangi ders?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Ejderha avcılığı dersi."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Öyle bir ders yok."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Yeni açıldı, seçmeli."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Cevap hayır."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Tamam, ben de anneme kızılcık tabağını kimin kırdığını söylerim."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Sen nereden biliyorsun?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Ben her şeyi bilirim abla."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Şifre kalp bir iki üç."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Teşekkürler. Ödevim çok uzun sürecek."
+  }
+]

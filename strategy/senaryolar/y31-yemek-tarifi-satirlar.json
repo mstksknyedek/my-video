@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-genc",
+    "metin": "Anne, köfte tarifini atar mısın?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Kıymayı al, soğanı rendele."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ne kadar kıyma?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Yeteri kadar."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Soğan ne kadar?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Kıymaya göre."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tuz?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Kararınca."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Anne, bana rakam lazım."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Oğlum, ben yirmi yıldır göz kararı yapıyorum."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Benim gözüm karar vermiyor."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Tamam, eve gel, ben yaparım."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ben de bunu bekliyordum zaten."
+  }
+]

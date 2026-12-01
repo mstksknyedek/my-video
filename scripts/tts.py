@@ -38,7 +38,11 @@ GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{}:generat
 # Tier 1 allows only 50 requests a day per TTS model, so the model can be switched per run:
 #   GEMINI_TTS_MODEL=gemini-2.5-pro-preview-tts python3 scripts/tts.py ...
 # 3.1-flash and 2.5-pro speak clear Turkish; gemini-3.8-flash-tts reads the direction aloud, do not use it.
-GEMINI_MODEL = os.environ.get("GEMINI_TTS_MODEL", "gemini-3.1-flash-tts-preview")
+# When a model's daily quota runs out the next one takes over (a whole dialogue always comes from one model).
+GEMINI_MODELLER = os.environ.get(
+    "GEMINI_TTS_MODEL", "gemini-3.1-flash-tts-preview,gemini-2.5-pro-preview-tts,gemini-2.5-flash-preview-tts"
+).split(",")
+KOTA_BITTI = 3  # exit code when every model's daily quota is used up (the batch script stops on it)
 
 
 # How every Gemini voice is directed. The owner found "cheeky", "sly" and per-line acting notes too
@@ -50,23 +54,31 @@ TARZ = ("Sound sincere, warm and natural, like real people talking on the phone:
 
 def gemini_audio(body, out_wav):
     """POST a Gemini TTS request and write the answer as a WAV. Waits on the per-minute quota."""
-    req = urllib.request.Request(GEMINI_URL.format(GEMINI_MODEL), data=json.dumps(body).encode(),
-                                 headers={"Content-Type": "application/json"})
     for wait in (0, 20, 40, 60, 90):  # per-minute quota or an empty answer: wait and retry
         time.sleep(wait)
+        req = urllib.request.Request(GEMINI_URL.format(GEMINI_MODELLER[0]), data=json.dumps(body).encode(),
+                                     headers={"Content-Type": "application/json"})
         try:
             with urllib.request.urlopen(req, timeout=300) as r:
                 data = json.load(r)["candidates"][0]["content"]["parts"][0]["inlineData"]
             break
         except urllib.error.HTTPError as e:
+            if e.code >= 500:  # the service had a hiccup
+                print(f"  server error {e.code}, retrying...")
+                continue
             if e.code != 429:
                 raise
             if "per_day" in e.read().decode(errors="replace"):
-                sys.exit(f"{GEMINI_MODEL}: daily quota used up. Try again tomorrow or run with another model, "
-                         "e.g. GEMINI_TTS_MODEL=gemini-2.5-flash-preview-tts")
+                print(f"  {GEMINI_MODELLER.pop(0)}: daily quota used up")
+                if not GEMINI_MODELLER:
+                    print("every Gemini TTS model's daily quota is used up; try again tomorrow")
+                    sys.exit(KOTA_BITTI)
+                return gemini_audio(body, out_wav)
             print("  quota hit, waiting...")
         except KeyError:  # an empty answer now and then (no audio part); just ask again
             print("  empty answer, retrying...")
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:  # dropped connection
+            print(f"  connection problem ({e}), retrying...")
     else:
         sys.exit("Gemini TTS quota kept refusing")
     raw = base64.b64decode(data["data"])

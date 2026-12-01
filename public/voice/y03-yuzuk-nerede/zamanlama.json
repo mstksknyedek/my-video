@@ -1,0 +1,450 @@
+[
+  {
+    "dosya": "voice/y03-yuzuk-nerede/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Fotoğrafta yüzüğün yok. Neden?",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Fotoğrafta",
+        "baslangic": 0.0,
+        "bitis": 0.801
+      },
+      {
+        "kelime": "yüzüğün",
+        "baslangic": 0.801,
+        "bitis": 1.384
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 1.384,
+        "bitis": 1.675
+      },
+      {
+        "kelime": "Neden?",
+        "baslangic": 1.675,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hangi fotoğraf?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.336
+      },
+      {
+        "kelime": "fotoğraf?",
+        "baslangic": 0.336,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Halı saha grubuna attığın fotoğraf.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "Halı",
+        "baslangic": 0.0,
+        "bitis": 0.295
+      },
+      {
+        "kelime": "saha",
+        "baslangic": 0.295,
+        "bitis": 0.59
+      },
+      {
+        "kelime": "grubuna",
+        "baslangic": 0.59,
+        "bitis": 1.061
+      },
+      {
+        "kelime": "attığın",
+        "baslangic": 1.061,
+        "bitis": 1.533
+      },
+      {
+        "kelime": "fotoğraf.",
+        "baslangic": 1.533,
+        "bitis": 2.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Sen o grupta mısın?",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.263
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.263,
+        "bitis": 0.394
+      },
+      {
+        "kelime": "grupta",
+        "baslangic": 0.394,
+        "bitis": 0.854
+      },
+      {
+        "kelime": "mısın?",
+        "baslangic": 0.854,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kaleci Murat'ın karısı ekledi. Soruma cevap ver.",
+    "ton": null,
+    "sure": 2.928,
+    "kelimeler": [
+      {
+        "kelime": "Kaleci",
+        "baslangic": 0.0,
+        "bitis": 0.436
+      },
+      {
+        "kelime": "Murat'ın",
+        "baslangic": 0.436,
+        "bitis": 0.997
+      },
+      {
+        "kelime": "karısı",
+        "baslangic": 0.997,
+        "bitis": 1.433
+      },
+      {
+        "kelime": "ekledi.",
+        "baslangic": 1.433,
+        "bitis": 1.869
+      },
+      {
+        "kelime": "Soruma",
+        "baslangic": 1.869,
+        "bitis": 2.305
+      },
+      {
+        "kelime": "cevap",
+        "baslangic": 2.305,
+        "bitis": 2.679
+      },
+      {
+        "kelime": "ver.",
+        "baslangic": 2.679,
+        "bitis": 2.928
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Top oynarken parmağım şişiyor aşkım.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Top",
+        "baslangic": 0.0,
+        "bitis": 0.235
+      },
+      {
+        "kelime": "oynarken",
+        "baslangic": 0.235,
+        "bitis": 0.763
+      },
+      {
+        "kelime": "parmağım",
+        "baslangic": 0.763,
+        "bitis": 1.291
+      },
+      {
+        "kelime": "şişiyor",
+        "baslangic": 1.291,
+        "bitis": 1.76
+      },
+      {
+        "kelime": "aşkım.",
+        "baslangic": 1.76,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Geçen hafta düğünde de yoktu.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.333
+      },
+      {
+        "kelime": "hafta",
+        "baslangic": 0.333,
+        "bitis": 0.665
+      },
+      {
+        "kelime": "düğünde",
+        "baslangic": 0.665,
+        "bitis": 1.109
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.109,
+        "bitis": 1.275
+      },
+      {
+        "kelime": "yoktu.",
+        "baslangic": 1.275,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Düğünde halay çektim, yine şişti.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Düğünde",
+        "baslangic": 0.0,
+        "bitis": 0.498
+      },
+      {
+        "kelime": "halay",
+        "baslangic": 0.498,
+        "bitis": 0.871
+      },
+      {
+        "kelime": "çektim,",
+        "baslangic": 0.871,
+        "bitis": 1.307
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 1.307,
+        "bitis": 1.618
+      },
+      {
+        "kelime": "şişti.",
+        "baslangic": 1.618,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Halay parmakla mı çekiliyor?",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Halay",
+        "baslangic": 0.0,
+        "bitis": 0.355
+      },
+      {
+        "kelime": "parmakla",
+        "baslangic": 0.355,
+        "bitis": 0.887
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 0.887,
+        "bitis": 1.065
+      },
+      {
+        "kelime": "çekiliyor?",
+        "baslangic": 1.065,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Lavabonun giderine düşmüş olabilir.",
+    "ton": null,
+    "sure": 1.896,
+    "kelimeler": [
+      {
+        "kelime": "Lavabonun",
+        "baslangic": 0.0,
+        "bitis": 0.542
+      },
+      {
+        "kelime": "giderine",
+        "baslangic": 0.542,
+        "bitis": 1.029
+      },
+      {
+        "kelime": "düşmüş",
+        "baslangic": 1.029,
+        "bitis": 1.408
+      },
+      {
+        "kelime": "olabilir.",
+        "baslangic": 1.408,
+        "bitis": 1.896
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tesisatçı az önce geldi. İçinden yüzük, iki küpe ve senin kayıp diş fırçan çıktı.",
+    "ton": null,
+    "sure": 6.192,
+    "kelimeler": [
+      {
+        "kelime": "Tesisatçı",
+        "baslangic": 0.0,
+        "bitis": 0.784
+      },
+      {
+        "kelime": "az",
+        "baslangic": 0.784,
+        "bitis": 1.019
+      },
+      {
+        "kelime": "önce",
+        "baslangic": 1.019,
+        "bitis": 1.411
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 1.411,
+        "bitis": 1.881
+      },
+      {
+        "kelime": "İçinden",
+        "baslangic": 1.881,
+        "bitis": 2.508
+      },
+      {
+        "kelime": "yüzük,",
+        "baslangic": 2.508,
+        "bitis": 2.978
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 2.978,
+        "bitis": 3.292
+      },
+      {
+        "kelime": "küpe",
+        "baslangic": 3.292,
+        "bitis": 3.684
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 3.684,
+        "bitis": 3.919
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 3.919,
+        "bitis": 4.389
+      },
+      {
+        "kelime": "kayıp",
+        "baslangic": 4.389,
+        "bitis": 4.86
+      },
+      {
+        "kelime": "diş",
+        "baslangic": 4.86,
+        "bitis": 5.173
+      },
+      {
+        "kelime": "fırçan",
+        "baslangic": 5.173,
+        "bitis": 5.722
+      },
+      {
+        "kelime": "çıktı.",
+        "baslangic": 5.722,
+        "bitis": 6.192
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y03-yuzuk-nerede/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Yüzüğü buzdolabına koydum. Akşama kadar takmazsan yemek de yok.",
+    "ton": null,
+    "sure": 4.056,
+    "kelimeler": [
+      {
+        "kelime": "Yüzüğü",
+        "baslangic": 0.0,
+        "bitis": 0.458
+      },
+      {
+        "kelime": "buzdolabına",
+        "baslangic": 0.458,
+        "bitis": 1.243
+      },
+      {
+        "kelime": "koydum.",
+        "baslangic": 1.243,
+        "bitis": 1.701
+      },
+      {
+        "kelime": "Akşama",
+        "baslangic": 1.701,
+        "bitis": 2.159
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 2.159,
+        "bitis": 2.551
+      },
+      {
+        "kelime": "takmazsan",
+        "baslangic": 2.551,
+        "bitis": 3.206
+      },
+      {
+        "kelime": "yemek",
+        "baslangic": 3.206,
+        "bitis": 3.598
+      },
+      {
+        "kelime": "de",
+        "baslangic": 3.598,
+        "bitis": 3.794
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 3.794,
+        "bitis": 4.056
+      }
+    ]
+  }
+]

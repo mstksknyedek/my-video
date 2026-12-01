@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Kızım, akşam size uğrayacağım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Tabii anneciğim, bekleriz."
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Zahmet etme, bir şey hazırlama."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Olur mu, yemek yaparım."
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Ne yapacaksın?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Mantı düşünüyorum."
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Mantı güzel. Hazır mantı mı?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Kendim açacağım."
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Peki kızım. Ben yanımda biraz getireyim yine de."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ne getireceksiniz?"
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Mantı."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ama ben mantı yapıyorum."
+  },
+  {
+    "kim": "sohbet-kayinvalide",
+    "metin": "Biliyorum kızım. Ben de yedek getiriyorum."
+  }
+]

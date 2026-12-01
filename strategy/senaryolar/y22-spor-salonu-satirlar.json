@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kalktın mı? Bugün spora başlıyoruz."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Kalktım. Spor kıyafetlerimi de giydim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Süper. Çıkıyorum, salonda buluşuyoruz."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Bir dakika, ayakkabımı bağlıyorum."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ben vardım."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Ben de az kaldı."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Neredesin?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Yolda."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hangi yolda?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Mutfaktan salona giden yolda."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Daha evden çıkmadın mı?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Isınıyorum. Salon ile mutfak arası tam bin adım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ve?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Ve kahvaltı mutfakta. Isınmak açlık yapıyor."
+  }
+]

@@ -1,0 +1,364 @@
+[
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Marketten bir şey ister misin?",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Marketten",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.456,
+        "bitis": 0.638
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.638,
+        "bitis": 0.821
+      },
+      {
+        "kelime": "ister",
+        "baslangic": 0.821,
+        "bitis": 1.094
+      },
+      {
+        "kelime": "misin?",
+        "baslangic": 1.094,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sadece ekmek al aşkım.",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.473
+      },
+      {
+        "kelime": "ekmek",
+        "baslangic": 0.473,
+        "bitis": 0.879
+      },
+      {
+        "kelime": "al",
+        "baslangic": 0.879,
+        "bitis": 1.082
+      },
+      {
+        "kelime": "aşkım.",
+        "baslangic": 1.082,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Tamam, aldım. Kasadayım.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.399
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 0.399,
+        "bitis": 0.799
+      },
+      {
+        "kelime": "Kasadayım.",
+        "baslangic": 0.799,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sepetin fotoğrafını at bakalım.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Sepetin",
+        "baslangic": 0.0,
+        "bitis": 0.403
+      },
+      {
+        "kelime": "fotoğrafını",
+        "baslangic": 0.403,
+        "bitis": 1.006
+      },
+      {
+        "kelime": "at",
+        "baslangic": 1.006,
+        "bitis": 1.157
+      },
+      {
+        "kelime": "bakalım.",
+        "baslangic": 1.157,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Niye ki?",
+    "ton": null,
+    "sure": 0.552,
+    "kelimeler": [
+      {
+        "kelime": "Niye",
+        "baslangic": 0.0,
+        "bitis": 0.345
+      },
+      {
+        "kelime": "ki?",
+        "baslangic": 0.345,
+        "bitis": 0.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "At at.",
+    "ton": null,
+    "sure": 0.552,
+    "kelimeler": [
+      {
+        "kelime": "At",
+        "baslangic": 0.0,
+        "bitis": 0.276
+      },
+      {
+        "kelime": "at.",
+        "baslangic": 0.276,
+        "bitis": 0.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ekmek, cips, kola, bir de mangal.",
+    "ton": null,
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Ekmek,",
+        "baslangic": 0.0,
+        "bitis": 0.557
+      },
+      {
+        "kelime": "cips,",
+        "baslangic": 0.557,
+        "bitis": 1.021
+      },
+      {
+        "kelime": "kola,",
+        "baslangic": 1.021,
+        "bitis": 1.485
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.485,
+        "bitis": 1.856
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.856,
+        "bitis": 2.134
+      },
+      {
+        "kelime": "mangal.",
+        "baslangic": 2.134,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Mangal mı?!",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Mangal",
+        "baslangic": 0.0,
+        "bitis": 0.722
+      },
+      {
+        "kelime": "mı?!",
+        "baslangic": 0.722,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Üç al iki öde vardı, kaçırmak olmazdı.",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Üç",
+        "baslangic": 0.0,
+        "bitis": 0.191
+      },
+      {
+        "kelime": "al",
+        "baslangic": 0.191,
+        "bitis": 0.381
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.381,
+        "bitis": 0.636
+      },
+      {
+        "kelime": "öde",
+        "baslangic": 0.636,
+        "bitis": 0.89
+      },
+      {
+        "kelime": "vardı,",
+        "baslangic": 0.89,
+        "bitis": 1.271
+      },
+      {
+        "kelime": "kaçırmak",
+        "baslangic": 1.271,
+        "bitis": 1.843
+      },
+      {
+        "kelime": "olmazdı.",
+        "baslangic": 1.843,
+        "bitis": 2.352
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Üç mangal mı aldın?",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Üç",
+        "baslangic": 0.0,
+        "bitis": 0.246
+      },
+      {
+        "kelime": "mangal",
+        "baslangic": 0.246,
+        "bitis": 0.821
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 0.821,
+        "bitis": 1.067
+      },
+      {
+        "kelime": "aldın?",
+        "baslangic": 1.067,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Biri sana aşkım. Hediye.",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Biri",
+        "baslangic": 0.0,
+        "bitis": 0.303
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 0.303,
+        "bitis": 0.605
+      },
+      {
+        "kelime": "aşkım.",
+        "baslangic": 0.605,
+        "bitis": 0.968
+      },
+      {
+        "kelime": "Hediye.",
+        "baslangic": 0.968,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ekmek nerede?",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Ekmek",
+        "baslangic": 0.0,
+        "bitis": 0.465
+      },
+      {
+        "kelime": "nerede?",
+        "baslangic": 0.465,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y01-bir-tane-ekmek/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Bir dakika, geri dönüyorum.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.247
+      },
+      {
+        "kelime": "dakika,",
+        "baslangic": 0.247,
+        "bitis": 0.68
+      },
+      {
+        "kelime": "geri",
+        "baslangic": 0.68,
+        "bitis": 0.99
+      },
+      {
+        "kelime": "dönüyorum.",
+        "baslangic": 0.99,
+        "bitis": 1.608
+      }
+    ]
+  }
+]
