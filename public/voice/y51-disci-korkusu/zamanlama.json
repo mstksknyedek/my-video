@@ -1,0 +1,324 @@
+[
+  {
+    "dosya": "voice/y51-disci-korkusu/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Diş randevun ne oldu?",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Diş",
+        "baslangic": 0.0,
+        "bitis": 0.265
+      },
+      {
+        "kelime": "randevun",
+        "baslangic": 0.265,
+        "bitis": 0.862
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.862,
+        "bitis": 1.061
+      },
+      {
+        "kelime": "oldu?",
+        "baslangic": 1.061,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Gittim anne.",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Gittim",
+        "baslangic": 0.0,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "anne.",
+        "baslangic": 0.448,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Aferin. Ne dedi doktor?",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Aferin.",
+        "baslangic": 0.0,
+        "bitis": 0.573
+      },
+      {
+        "kelime": "Ne",
+        "baslangic": 0.573,
+        "bitis": 0.818
+      },
+      {
+        "kelime": "dedi",
+        "baslangic": 0.818,
+        "bitis": 1.227
+      },
+      {
+        "kelime": "doktor?",
+        "baslangic": 1.227,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Aslında doktorun yanına girmedim.",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Aslında",
+        "baslangic": 0.0,
+        "bitis": 0.547
+      },
+      {
+        "kelime": "doktorun",
+        "baslangic": 0.547,
+        "bitis": 1.162
+      },
+      {
+        "kelime": "yanına",
+        "baslangic": 1.162,
+        "bitis": 1.641
+      },
+      {
+        "kelime": "girmedim.",
+        "baslangic": 1.641,
+        "bitis": 2.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Nasıl girmedin?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.365
+      },
+      {
+        "kelime": "girmedin?",
+        "baslangic": 0.365,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Bekleme salonunda bir ses duydum.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Bekleme",
+        "baslangic": 0.0,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "salonunda",
+        "baslangic": 0.448,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.008,
+        "bitis": 1.232
+      },
+      {
+        "kelime": "ses",
+        "baslangic": 1.232,
+        "bitis": 1.456
+      },
+      {
+        "kelime": "duydum.",
+        "baslangic": 1.456,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Ne sesi?",
+    "ton": null,
+    "sure": 0.744,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.279
+      },
+      {
+        "kelime": "sesi?",
+        "baslangic": 0.279,
+        "bitis": 0.744
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Matkap sesi.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Matkap",
+        "baslangic": 0.0,
+        "bitis": 0.56
+      },
+      {
+        "kelime": "sesi.",
+        "baslangic": 0.56,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Oğlum, yirmi yaşındasın.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum,",
+        "baslangic": 0.0,
+        "bitis": 0.501
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 0.501,
+        "bitis": 1.002
+      },
+      {
+        "kelime": "yaşındasın.",
+        "baslangic": 1.002,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Matkap yaş dinlemiyor anne.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Matkap",
+        "baslangic": 0.0,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "yaş",
+        "baslangic": 0.448,
+        "bitis": 0.704
+      },
+      {
+        "kelime": "dinlemiyor",
+        "baslangic": 0.704,
+        "bitis": 1.408
+      },
+      {
+        "kelime": "anne.",
+        "baslangic": 1.408,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/11-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Yarın beraber gidiyoruz.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Yarın",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "beraber",
+        "baslangic": 0.36,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "gidiyoruz.",
+        "baslangic": 0.84,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Elimi tutacak mısın?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Elimi",
+        "baslangic": 0.0,
+        "bitis": 0.317
+      },
+      {
+        "kelime": "tutacak",
+        "baslangic": 0.317,
+        "bitis": 0.739
+      },
+      {
+        "kelime": "mısın?",
+        "baslangic": 0.739,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y51-disci-korkusu/13-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Tutacağım. Kaçmayasın diye.",
+    "ton": null,
+    "sure": 1.824,
+    "kelimeler": [
+      {
+        "kelime": "Tutacağım.",
+        "baslangic": 0.0,
+        "bitis": 0.702
+      },
+      {
+        "kelime": "Kaçmayasın",
+        "baslangic": 0.702,
+        "bitis": 1.473
+      },
+      {
+        "kelime": "diye.",
+        "baslangic": 1.473,
+        "bitis": 1.824
+      }
+    ]
+  }
+]

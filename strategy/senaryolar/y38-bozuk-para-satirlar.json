@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Geçen ay verdiğim beş yüz lirayı hatırlıyor musun?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Hatırlıyorum tabii."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ne zaman ödersin?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Hemen ödüyorum, IBAN at."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Attım."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Gönderdim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Gelmedi."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Taksitle gönderdim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kaç taksit?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Beş yüz."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ayda bir lira mı?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Ödeme kolaylığı kardeşim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kırk bir yıl sürer bu."
+  }
+]

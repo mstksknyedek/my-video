@@ -1,0 +1,463 @@
+[
+  {
+    "dosya": "voice/y16-bayram-ziyareti/01-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Oğlum, bayramda geliyor musunuz?",
+    "ton": null,
+    "sure": 3.192,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum,",
+        "baslangic": 0.0,
+        "bitis": 0.618
+      },
+      {
+        "kelime": "bayramda",
+        "baslangic": 0.618,
+        "bitis": 1.545
+      },
+      {
+        "kelime": "geliyor",
+        "baslangic": 1.545,
+        "bitis": 2.368
+      },
+      {
+        "kelime": "musunuz?",
+        "baslangic": 2.368,
+        "bitis": 3.192
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Geliyoruz babaanneciğim, sabah erkenden.",
+    "ton": null,
+    "sure": 3.768,
+    "kelimeler": [
+      {
+        "kelime": "Geliyoruz",
+        "baslangic": 0.0,
+        "bitis": 0.966
+      },
+      {
+        "kelime": "babaanneciğim,",
+        "baslangic": 0.966,
+        "bitis": 2.319
+      },
+      {
+        "kelime": "sabah",
+        "baslangic": 2.319,
+        "bitis": 2.898
+      },
+      {
+        "kelime": "erkenden.",
+        "baslangic": 2.898,
+        "bitis": 3.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/03-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Çok güzel. Sarma yaptım, börek yaptım, tatlı yaptım.",
+    "ton": null,
+    "sure": 4.776,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.39
+      },
+      {
+        "kelime": "güzel.",
+        "baslangic": 0.39,
+        "bitis": 0.975
+      },
+      {
+        "kelime": "Sarma",
+        "baslangic": 0.975,
+        "bitis": 1.56
+      },
+      {
+        "kelime": "yaptım,",
+        "baslangic": 1.56,
+        "bitis": 2.242
+      },
+      {
+        "kelime": "börek",
+        "baslangic": 2.242,
+        "bitis": 2.827
+      },
+      {
+        "kelime": "yaptım,",
+        "baslangic": 2.827,
+        "bitis": 3.509
+      },
+      {
+        "kelime": "tatlı",
+        "baslangic": 3.509,
+        "bitis": 4.094
+      },
+      {
+        "kelime": "yaptım.",
+        "baslangic": 4.094,
+        "bitis": 4.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ellerine sağlık, şimdiden acıktım.",
+    "ton": null,
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Ellerine",
+        "baslangic": 0.0,
+        "bitis": 0.609
+      },
+      {
+        "kelime": "sağlık,",
+        "baslangic": 0.609,
+        "bitis": 1.082
+      },
+      {
+        "kelime": "şimdiden",
+        "baslangic": 1.082,
+        "bitis": 1.691
+      },
+      {
+        "kelime": "acıktım.",
+        "baslangic": 1.691,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/05-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Bir de sana harçlık ayırdım.",
+    "ton": null,
+    "sure": 1.896,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.271
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.271,
+        "bitis": 0.474
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 0.474,
+        "bitis": 0.813
+      },
+      {
+        "kelime": "harçlık",
+        "baslangic": 0.813,
+        "bitis": 1.354
+      },
+      {
+        "kelime": "ayırdım.",
+        "baslangic": 1.354,
+        "bitis": 1.896
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Babaanne, ben artık yirmi yaşındayım, gerek yok.",
+    "ton": null,
+    "sure": 2.928,
+    "kelimeler": [
+      {
+        "kelime": "Babaanne,",
+        "baslangic": 0.0,
+        "bitis": 0.573
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.573,
+        "bitis": 0.827
+      },
+      {
+        "kelime": "artık",
+        "baslangic": 0.827,
+        "bitis": 1.209
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 1.209,
+        "bitis": 1.591
+      },
+      {
+        "kelime": "yaşındayım,",
+        "baslangic": 1.591,
+        "bitis": 2.291
+      },
+      {
+        "kelime": "gerek",
+        "baslangic": 2.291,
+        "bitis": 2.673
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 2.673,
+        "bitis": 2.928
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/07-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Peki o zaman, kuzenine veririm.",
+    "ton": null,
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.372
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.372,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "zaman,",
+        "baslangic": 0.521,
+        "bitis": 0.967
+      },
+      {
+        "kelime": "kuzenine",
+        "baslangic": 0.967,
+        "bitis": 1.637
+      },
+      {
+        "kelime": "veririm.",
+        "baslangic": 1.637,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Şey, kırılmasın diye alayım ben yine de.",
+    "ton": null,
+    "sure": 2.88,
+    "kelimeler": [
+      {
+        "kelime": "Şey,",
+        "baslangic": 0.0,
+        "bitis": 0.295
+      },
+      {
+        "kelime": "kırılmasın",
+        "baslangic": 0.295,
+        "bitis": 1.108
+      },
+      {
+        "kelime": "diye",
+        "baslangic": 1.108,
+        "bitis": 1.477
+      },
+      {
+        "kelime": "alayım",
+        "baslangic": 1.477,
+        "bitis": 1.994
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.994,
+        "bitis": 2.289
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 2.289,
+        "bitis": 2.658
+      },
+      {
+        "kelime": "de.",
+        "baslangic": 2.658,
+        "bitis": 2.88
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/09-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Bilmiştim.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Bilmiştim.",
+        "baslangic": 0.0,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne kadar ayırdın?",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.191
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.191,
+        "bitis": 0.572
+      },
+      {
+        "kelime": "ayırdın?",
+        "baslangic": 0.572,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/11-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Yirmi lira.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "lira.",
+        "baslangic": 0.537,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Yirmi mi?",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.0,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.512,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/13-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Senin yaşın kadar. Her sene bir lira artıyor.",
+    "ton": null,
+    "sure": 3.48,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.475
+      },
+      {
+        "kelime": "yaşın",
+        "baslangic": 0.475,
+        "bitis": 0.949
+      },
+      {
+        "kelime": "kadar.",
+        "baslangic": 0.949,
+        "bitis": 1.424
+      },
+      {
+        "kelime": "Her",
+        "baslangic": 1.424,
+        "bitis": 1.74
+      },
+      {
+        "kelime": "sene",
+        "baslangic": 1.74,
+        "bitis": 2.135
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 2.135,
+        "bitis": 2.452
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 2.452,
+        "bitis": 2.847
+      },
+      {
+        "kelime": "artıyor.",
+        "baslangic": 2.847,
+        "bitis": 3.48
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y16-bayram-ziyareti/14-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "O zaman seneye yine çocuk olarak geliyorum.",
+    "ton": null,
+    "sure": 2.328,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.108
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.108,
+        "bitis": 0.433
+      },
+      {
+        "kelime": "seneye",
+        "baslangic": 0.433,
+        "bitis": 0.812
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 0.812,
+        "bitis": 1.083
+      },
+      {
+        "kelime": "çocuk",
+        "baslangic": 1.083,
+        "bitis": 1.408
+      },
+      {
+        "kelime": "olarak",
+        "baslangic": 1.408,
+        "bitis": 1.787
+      },
+      {
+        "kelime": "geliyorum.",
+        "baslangic": 1.787,
+        "bitis": 2.328
+      }
+    ]
+  }
+]

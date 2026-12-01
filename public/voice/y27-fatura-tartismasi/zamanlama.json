@@ -1,0 +1,437 @@
+[
+  {
+    "dosya": "voice/y27-fatura-tartismasi/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Elektrik faturası geldi.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Elektrik",
+        "baslangic": 0.0,
+        "bitis": 0.567
+      },
+      {
+        "kelime": "faturası",
+        "baslangic": 0.567,
+        "bitis": 1.134
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 1.134,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ne kadar?",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.264
+      },
+      {
+        "kelime": "kadar?",
+        "baslangic": 0.264,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Söylesem inanmazsın.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Söylesem",
+        "baslangic": 0.0,
+        "bitis": 0.551
+      },
+      {
+        "kelime": "inanmazsın.",
+        "baslangic": 0.551,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Söyle bakalım.",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "Söyle",
+        "baslangic": 0.0,
+        "bitis": 0.37
+      },
+      {
+        "kelime": "bakalım.",
+        "baslangic": 0.37,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Geçen ayın iki katı.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.403
+      },
+      {
+        "kelime": "ayın",
+        "baslangic": 0.403,
+        "bitis": 0.739
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.739,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "katı.",
+        "baslangic": 1.008,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Neden ki?",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.544
+      },
+      {
+        "kelime": "ki?",
+        "baslangic": 0.544,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Sen saç kurutma makinesini çok kullanıyorsun.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.224
+      },
+      {
+        "kelime": "saç",
+        "baslangic": 0.224,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "kurutma",
+        "baslangic": 0.448,
+        "bitis": 0.896
+      },
+      {
+        "kelime": "makinesini",
+        "baslangic": 0.896,
+        "bitis": 1.512
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.512,
+        "bitis": 1.736
+      },
+      {
+        "kelime": "kullanıyorsun.",
+        "baslangic": 1.736,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ben mi? Sen bütün gece oyun oynuyorsun.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.25
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.25,
+        "bitis": 0.438
+      },
+      {
+        "kelime": "Sen",
+        "baslangic": 0.438,
+        "bitis": 0.688
+      },
+      {
+        "kelime": "bütün",
+        "baslangic": 0.688,
+        "bitis": 1.063
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 1.063,
+        "bitis": 1.376
+      },
+      {
+        "kelime": "oyun",
+        "baslangic": 1.376,
+        "bitis": 1.688
+      },
+      {
+        "kelime": "oynuyorsun.",
+        "baslangic": 1.688,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "O oyun değil, strateji çalışması.",
+    "ton": null,
+    "sure": 2.304,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.144
+      },
+      {
+        "kelime": "oyun",
+        "baslangic": 0.144,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "değil,",
+        "baslangic": 0.504,
+        "bitis": 0.936
+      },
+      {
+        "kelime": "strateji",
+        "baslangic": 0.936,
+        "bitis": 1.584
+      },
+      {
+        "kelime": "çalışması.",
+        "baslangic": 1.584,
+        "bitis": 2.304
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Saat dörtte mi?",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Saat",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "dörtte",
+        "baslangic": 0.36,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.864,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Strateji gece verimli olur.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Strateji",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 0.528,
+        "bitis": 0.821
+      },
+      {
+        "kelime": "verimli",
+        "baslangic": 0.821,
+        "bitis": 1.291
+      },
+      {
+        "kelime": "olur.",
+        "baslangic": 1.291,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "O zaman faturayı da stratejik ödersin.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.12
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.12,
+        "bitis": 0.48
+      },
+      {
+        "kelime": "faturayı",
+        "baslangic": 0.48,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.02,
+        "bitis": 1.2
+      },
+      {
+        "kelime": "stratejik",
+        "baslangic": 1.2,
+        "bitis": 1.8
+      },
+      {
+        "kelime": "ödersin.",
+        "baslangic": 1.8,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Tamam, ama saç kurutma makinesini de ben kullanayım.",
+    "ton": null,
+    "sure": 2.928,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.344
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 0.344,
+        "bitis": 0.574
+      },
+      {
+        "kelime": "saç",
+        "baslangic": 0.574,
+        "bitis": 0.804
+      },
+      {
+        "kelime": "kurutma",
+        "baslangic": 0.804,
+        "bitis": 1.263
+      },
+      {
+        "kelime": "makinesini",
+        "baslangic": 1.263,
+        "bitis": 1.895
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.895,
+        "bitis": 2.067
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 2.067,
+        "bitis": 2.296
+      },
+      {
+        "kelime": "kullanayım.",
+        "baslangic": 2.296,
+        "bitis": 2.928
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/14-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y27-fatura-tartismasi/15-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Bilgisayar çok ısınıyor, onu soğutuyorum.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Bilgisayar",
+        "baslangic": 0.0,
+        "bitis": 0.548
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.548,
+        "bitis": 0.747
+      },
+      {
+        "kelime": "ısınıyor,",
+        "baslangic": 0.747,
+        "bitis": 1.195
+      },
+      {
+        "kelime": "onu",
+        "baslangic": 1.195,
+        "bitis": 1.394
+      },
+      {
+        "kelime": "soğutuyorum.",
+        "baslangic": 1.394,
+        "bitis": 1.992
+      }
+    ]
+  }
+]

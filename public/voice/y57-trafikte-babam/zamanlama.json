@@ -1,0 +1,299 @@
+[
+  {
+    "dosya": "voice/y57-trafikte-babam/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Trafikteyim, biraz gecikeceğim.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Trafikteyim,",
+        "baslangic": 0.0,
+        "bitis": 0.662
+      },
+      {
+        "kelime": "biraz",
+        "baslangic": 0.662,
+        "bitis": 0.994
+      },
+      {
+        "kelime": "gecikeceğim.",
+        "baslangic": 0.994,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne kadar?",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.232
+      },
+      {
+        "kelime": "kadar?",
+        "baslangic": 0.232,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/03-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Yarım saat kadar.",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Yarım",
+        "baslangic": 0.0,
+        "bitis": 0.398
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.398,
+        "bitis": 0.73
+      },
+      {
+        "kelime": "kadar.",
+        "baslangic": 0.73,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Nerede kaldın?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Nerede",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      },
+      {
+        "kelime": "kaldın?",
+        "baslangic": 0.456,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/05-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Evin önündeki sokakta.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Evin",
+        "baslangic": 0.0,
+        "bitis": 0.311
+      },
+      {
+        "kelime": "önündeki",
+        "baslangic": 0.311,
+        "bitis": 0.871
+      },
+      {
+        "kelime": "sokakta.",
+        "baslangic": 0.871,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Daha sokaktan çıkmadın mı?",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Daha",
+        "baslangic": 0.0,
+        "bitis": 0.3
+      },
+      {
+        "kelime": "sokaktan",
+        "baslangic": 0.3,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "çıkmadın",
+        "baslangic": 0.84,
+        "bitis": 1.38
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 1.38,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/07-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Önümde bir araba park etmeye çalışıyor.",
+    "ton": null,
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "Önümde",
+        "baslangic": 0.0,
+        "bitis": 0.362
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.362,
+        "bitis": 0.569
+      },
+      {
+        "kelime": "araba",
+        "baslangic": 0.569,
+        "bitis": 0.879
+      },
+      {
+        "kelime": "park",
+        "baslangic": 0.879,
+        "bitis": 1.137
+      },
+      {
+        "kelime": "etmeye",
+        "baslangic": 1.137,
+        "bitis": 1.499
+      },
+      {
+        "kelime": "çalışıyor.",
+        "baslangic": 1.499,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne zamandır?",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.252
+      },
+      {
+        "kelime": "zamandır?",
+        "baslangic": 0.252,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/09-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Yirmi dakikadır.",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.0,
+        "bitis": 0.423
+      },
+      {
+        "kelime": "dakikadır.",
+        "baslangic": 0.423,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Korna çal baba.",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Korna",
+        "baslangic": 0.0,
+        "bitis": 0.461
+      },
+      {
+        "kelime": "çal",
+        "baslangic": 0.461,
+        "bitis": 0.768
+      },
+      {
+        "kelime": "baba.",
+        "baslangic": 0.768,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Çalamam.",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "Çalamam.",
+        "baslangic": 0.0,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y57-trafikte-babam/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Park etmeye çalışan annen.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Park",
+        "baslangic": 0.0,
+        "bitis": 0.305
+      },
+      {
+        "kelime": "etmeye",
+        "baslangic": 0.305,
+        "bitis": 0.731
+      },
+      {
+        "kelime": "çalışan",
+        "baslangic": 0.731,
+        "bitis": 1.218
+      },
+      {
+        "kelime": "annen.",
+        "baslangic": 1.218,
+        "bitis": 1.584
+      }
+    ]
+  }
+]

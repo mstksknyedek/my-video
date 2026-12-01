@@ -1,0 +1,340 @@
+[
+  {
+    "dosya": "voice/y46-grup-fotografi/01-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Düğün fotoğraflarını gördün mü?",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Düğün",
+        "baslangic": 0.0,
+        "bitis": 0.441
+      },
+      {
+        "kelime": "fotoğraflarını",
+        "baslangic": 0.441,
+        "bitis": 1.545
+      },
+      {
+        "kelime": "gördün",
+        "baslangic": 1.545,
+        "bitis": 2.059
+      },
+      {
+        "kelime": "mü?",
+        "baslangic": 2.059,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Gördüm, çok güzel olmuş.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Gördüm,",
+        "baslangic": 0.0,
+        "bitis": 0.416
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.416,
+        "bitis": 0.654
+      },
+      {
+        "kelime": "güzel",
+        "baslangic": 0.654,
+        "bitis": 1.011
+      },
+      {
+        "kelime": "olmuş.",
+        "baslangic": 1.011,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/03-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Ben hiçbirinde yokum.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.197
+      },
+      {
+        "kelime": "hiçbirinde",
+        "baslangic": 0.197,
+        "bitis": 0.737
+      },
+      {
+        "kelime": "yokum.",
+        "baslangic": 0.737,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Nasıl yoksun?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.388
+      },
+      {
+        "kelime": "yoksun?",
+        "baslangic": 0.388,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/05-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Her fotoğrafta ben çekiyordum.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Her",
+        "baslangic": 0.0,
+        "bitis": 0.202
+      },
+      {
+        "kelime": "fotoğrafta",
+        "baslangic": 0.202,
+        "bitis": 0.756
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.756,
+        "bitis": 0.958
+      },
+      {
+        "kelime": "çekiyordum.",
+        "baslangic": 0.958,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ah, çok kötü.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Ah,",
+        "baslangic": 0.0,
+        "bitis": 0.294
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.294,
+        "bitis": 0.686
+      },
+      {
+        "kelime": "kötü.",
+        "baslangic": 0.686,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/07-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Bir tanede varım ama.",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.201
+      },
+      {
+        "kelime": "tanede",
+        "baslangic": 0.201,
+        "bitis": 0.553
+      },
+      {
+        "kelime": "varım",
+        "baslangic": 0.553,
+        "bitis": 0.855
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 0.855,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hangisinde?",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "Hangisinde?",
+        "baslangic": 0.0,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/09-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Arka planda, pastadan bir parça yerken.",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Arka",
+        "baslangic": 0.0,
+        "bitis": 0.309
+      },
+      {
+        "kelime": "planda,",
+        "baslangic": 0.309,
+        "bitis": 0.743
+      },
+      {
+        "kelime": "pastadan",
+        "baslangic": 0.743,
+        "bitis": 1.3
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.3,
+        "bitis": 1.547
+      },
+      {
+        "kelime": "parça",
+        "baslangic": 1.547,
+        "bitis": 1.919
+      },
+      {
+        "kelime": "yerken.",
+        "baslangic": 1.919,
+        "bitis": 2.352
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Gelin pastayı kesmeden mi?",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Gelin",
+        "baslangic": 0.0,
+        "bitis": 0.366
+      },
+      {
+        "kelime": "pastayı",
+        "baslangic": 0.366,
+        "bitis": 0.853
+      },
+      {
+        "kelime": "kesmeden",
+        "baslangic": 0.853,
+        "bitis": 1.401
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.401,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/11-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Evet. Şimdi bütün aile o fotoğrafı istiyor.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Evet.",
+        "baslangic": 0.0,
+        "bitis": 0.297
+      },
+      {
+        "kelime": "Şimdi",
+        "baslangic": 0.297,
+        "bitis": 0.654
+      },
+      {
+        "kelime": "bütün",
+        "baslangic": 0.654,
+        "bitis": 1.01
+      },
+      {
+        "kelime": "aile",
+        "baslangic": 1.01,
+        "bitis": 1.307
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.307,
+        "bitis": 1.426
+      },
+      {
+        "kelime": "fotoğrafı",
+        "baslangic": 1.426,
+        "bitis": 2.021
+      },
+      {
+        "kelime": "istiyor.",
+        "baslangic": 2.021,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y46-grup-fotografi/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Albümün kapağı olacak bence.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Albümün",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      },
+      {
+        "kelime": "kapağı",
+        "baslangic": 0.528,
+        "bitis": 0.99
+      },
+      {
+        "kelime": "olacak",
+        "baslangic": 0.99,
+        "bitis": 1.452
+      },
+      {
+        "kelime": "bence.",
+        "baslangic": 1.452,
+        "bitis": 1.848
+      }
+    ]
+  }
+]

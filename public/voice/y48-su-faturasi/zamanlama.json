@@ -1,0 +1,394 @@
+[
+  {
+    "dosya": "voice/y48-su-faturasi/01-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Kızım, su faturası çok yüksek gelmiş.",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      },
+      {
+        "kelime": "su",
+        "baslangic": 0.408,
+        "bitis": 0.612
+      },
+      {
+        "kelime": "faturası",
+        "baslangic": 0.612,
+        "bitis": 1.224
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.224,
+        "bitis": 1.496
+      },
+      {
+        "kelime": "yüksek",
+        "baslangic": 1.496,
+        "bitis": 1.972
+      },
+      {
+        "kelime": "gelmiş.",
+        "baslangic": 1.972,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ama ben az su kullanıyorum Necati Bey.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.227
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.227,
+        "bitis": 0.455
+      },
+      {
+        "kelime": "az",
+        "baslangic": 0.455,
+        "bitis": 0.625
+      },
+      {
+        "kelime": "su",
+        "baslangic": 0.625,
+        "bitis": 0.796
+      },
+      {
+        "kelime": "kullanıyorum",
+        "baslangic": 0.796,
+        "bitis": 1.535
+      },
+      {
+        "kelime": "Necati",
+        "baslangic": 1.535,
+        "bitis": 1.933
+      },
+      {
+        "kelime": "Bey.",
+        "baslangic": 1.933,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/03-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Saksılar çok mu su içiyor?",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Saksılar",
+        "baslangic": 0.0,
+        "bitis": 0.615
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.615,
+        "bitis": 0.888
+      },
+      {
+        "kelime": "mu",
+        "baslangic": 0.888,
+        "bitis": 1.093
+      },
+      {
+        "kelime": "su",
+        "baslangic": 1.093,
+        "bitis": 1.298
+      },
+      {
+        "kelime": "içiyor?",
+        "baslangic": 1.298,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bir tane kaktüsüm var.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.236
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 0.236,
+        "bitis": 0.53
+      },
+      {
+        "kelime": "kaktüsüm",
+        "baslangic": 0.53,
+        "bitis": 1.06
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.06,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/05-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Kaktüs su içmez ki.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Kaktüs",
+        "baslangic": 0.0,
+        "bitis": 0.477
+      },
+      {
+        "kelime": "su",
+        "baslangic": 0.477,
+        "bitis": 0.682
+      },
+      {
+        "kelime": "içmez",
+        "baslangic": 0.682,
+        "bitis": 1.091
+      },
+      {
+        "kelime": "ki.",
+        "baslangic": 1.091,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ben de onu diyorum.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.207
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.207,
+        "bitis": 0.363
+      },
+      {
+        "kelime": "onu",
+        "baslangic": 0.363,
+        "bitis": 0.57
+      },
+      {
+        "kelime": "diyorum.",
+        "baslangic": 0.57,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/07-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Peki bu su nereye gidiyor?",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.245
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.245,
+        "bitis": 0.391
+      },
+      {
+        "kelime": "su",
+        "baslangic": 0.391,
+        "bitis": 0.538
+      },
+      {
+        "kelime": "nereye",
+        "baslangic": 0.538,
+        "bitis": 0.881
+      },
+      {
+        "kelime": "gidiyor?",
+        "baslangic": 0.881,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bahçeye bakın isterseniz.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Bahçeye",
+        "baslangic": 0.0,
+        "bitis": 0.461
+      },
+      {
+        "kelime": "bakın",
+        "baslangic": 0.461,
+        "bitis": 0.806
+      },
+      {
+        "kelime": "isterseniz.",
+        "baslangic": 0.806,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/09-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Baktım, bahçe yemyeşil.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Baktım,",
+        "baslangic": 0.0,
+        "bitis": 0.588
+      },
+      {
+        "kelime": "bahçe",
+        "baslangic": 0.588,
+        "bitis": 1.092
+      },
+      {
+        "kelime": "yemyeşil.",
+        "baslangic": 1.092,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sizin bahçe mi?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Sizin",
+        "baslangic": 0.0,
+        "bitis": 0.394
+      },
+      {
+        "kelime": "bahçe",
+        "baslangic": 0.394,
+        "bitis": 0.787
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.787,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/11-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Evet.",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Evet.",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Hortum hangi daireye bağlı?",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Hortum",
+        "baslangic": 0.0,
+        "bitis": 0.392
+      },
+      {
+        "kelime": "hangi",
+        "baslangic": 0.392,
+        "bitis": 0.728
+      },
+      {
+        "kelime": "daireye",
+        "baslangic": 0.728,
+        "bitis": 1.176
+      },
+      {
+        "kelime": "bağlı?",
+        "baslangic": 1.176,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y48-su-faturasi/13-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Faturayı ben öderim kızım, iyi günler.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Faturayı",
+        "baslangic": 0.0,
+        "bitis": 0.508
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.508,
+        "bitis": 0.734
+      },
+      {
+        "kelime": "öderim",
+        "baslangic": 0.734,
+        "bitis": 1.129
+      },
+      {
+        "kelime": "kızım,",
+        "baslangic": 1.129,
+        "bitis": 1.467
+      },
+      {
+        "kelime": "iyi",
+        "baslangic": 1.467,
+        "bitis": 1.693
+      },
+      {
+        "kelime": "günler.",
+        "baslangic": 1.693,
+        "bitis": 2.088
+      }
+    ]
+  }
+]

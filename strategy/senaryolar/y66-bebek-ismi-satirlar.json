@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Kızım, bebeğe ne isim koyacaksınız?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Daha karar vermedik babaanne."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Benim adımı koyun."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Senin adın çok güzel ama..."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Ama ne?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Erkek olursa olmaz."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Erkek mi?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Evet, erkek."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "O zaman dedenin adını koyun."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Dedenin adı ne güzel."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "İkinci ad da benim adım olsun."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Erkek bebeğe mi?"
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Herkes kısaca babaanne der, sorun olmaz."
+  }
+]

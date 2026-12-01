@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-anne",
+    "metin": "Kızım, yeni telefona yazı yazamıyorum."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Nasıl yazamıyorsun? Şu an yazıyorsun."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Bu mesajı baban yazıyor."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Babam neden yazıyor?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Çünkü ben söylüyorum, o yazıyor."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Anne, sesli yazmayı açayım mı?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Açtık. Telefon her şeyi yanlış yazıyor."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne yazıyor?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Ben pilav diyorum, o pil var yazıyor."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Daha yavaş konuş."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Yavaş konuşunca da uyuyor."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kim uyuyor anne?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Baban. Şimdi bu mesajı ben yazdım, gördün mü?"
+  }
+]

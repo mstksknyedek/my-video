@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-genc",
+    "metin": "Enişte, yazlığın anahtarı sende mi?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Bende. Neden sordun?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Hafta sonu arkadaşlarla gideceğiz."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Kaç kişi?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Dört kişi."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Olur. Bir şartla."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Yine mi şart?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Bahçedeki çimleri biçeceksiniz."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tamam, kolay."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Bir de çiti boyayacaksınız."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Peki."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Bir de çatıyı tamir edeceksiniz."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Enişte, bu tatil mi iş mi?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Hafta sonu ben de geliyorum. Ustabaşı benim."
+  }
+]

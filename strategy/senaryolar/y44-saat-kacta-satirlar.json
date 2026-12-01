@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hazır mısın? Rezervasyon sekizde."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Beş dakika."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Yarım saat önce de beş dakika dedin."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "O başka beş dakikaydı."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kaç tane beş dakika var?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Saçım, makyajım, ayakkabım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Üç tane yani."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Bir de çanta seçimi."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Dört."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, hazırım."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Gerçekten mi?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Evet, aşağı iniyorum."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ben de bu arada uyuyakalmışım, beş dakika."
+  }
+]

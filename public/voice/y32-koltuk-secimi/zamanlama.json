@@ -1,0 +1,369 @@
+[
+  {
+    "dosya": "voice/y32-koltuk-secimi/01-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Sinema biletlerini aldım.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Sinema",
+        "baslangic": 0.0,
+        "bitis": 0.376
+      },
+      {
+        "kelime": "biletlerini",
+        "baslangic": 0.376,
+        "bitis": 1.021
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 1.021,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Süper! Hangi koltuklar?",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Süper!",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.432,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "koltuklar?",
+        "baslangic": 0.864,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/03-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "En ön sıra.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "En",
+        "baslangic": 0.0,
+        "bitis": 0.216
+      },
+      {
+        "kelime": "ön",
+        "baslangic": 0.216,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "sıra.",
+        "baslangic": 0.432,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "En ön mü? Boynumuz tutulur.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "En",
+        "baslangic": 0.0,
+        "bitis": 0.238
+      },
+      {
+        "kelime": "ön",
+        "baslangic": 0.238,
+        "bitis": 0.476
+      },
+      {
+        "kelime": "mü?",
+        "baslangic": 0.476,
+        "bitis": 0.714
+      },
+      {
+        "kelime": "Boynumuz",
+        "baslangic": 0.714,
+        "bitis": 1.429
+      },
+      {
+        "kelime": "tutulur.",
+        "baslangic": 1.429,
+        "bitis": 2.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/05-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Ama çok ucuzdu.",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.288,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "ucuzdu.",
+        "baslangic": 0.576,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne kadar ucuz?",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.201
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.201,
+        "bitis": 0.602
+      },
+      {
+        "kelime": "ucuz?",
+        "baslangic": 0.602,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/07-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Yarı fiyatına.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Yarı",
+        "baslangic": 0.0,
+        "bitis": 0.317
+      },
+      {
+        "kelime": "fiyatına.",
+        "baslangic": 0.317,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Neden yarı fiyatına?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.396
+      },
+      {
+        "kelime": "yarı",
+        "baslangic": 0.396,
+        "bitis": 0.726
+      },
+      {
+        "kelime": "fiyatına?",
+        "baslangic": 0.726,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/09-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Film başladıktan yarım saat sonra giriyoruz.",
+    "ton": null,
+    "sure": 2.304,
+    "kelimeler": [
+      {
+        "kelime": "Film",
+        "baslangic": 0.0,
+        "bitis": 0.262
+      },
+      {
+        "kelime": "başladıktan",
+        "baslangic": 0.262,
+        "bitis": 0.89
+      },
+      {
+        "kelime": "yarım",
+        "baslangic": 0.89,
+        "bitis": 1.204
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 1.204,
+        "bitis": 1.466
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 1.466,
+        "bitis": 1.78
+      },
+      {
+        "kelime": "giriyoruz.",
+        "baslangic": 1.78,
+        "bitis": 2.304
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Filmin yarısını kaçıracağız!",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Filmin",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "yarısını",
+        "baslangic": 0.432,
+        "bitis": 0.987
+      },
+      {
+        "kelime": "kaçıracağız!",
+        "baslangic": 0.987,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/11-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Merak etme, ilk yarıyı ben internetten okudum.",
+    "ton": null,
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Merak",
+        "baslangic": 0.0,
+        "bitis": 0.298
+      },
+      {
+        "kelime": "etme,",
+        "baslangic": 0.298,
+        "bitis": 0.546
+      },
+      {
+        "kelime": "ilk",
+        "baslangic": 0.546,
+        "bitis": 0.744
+      },
+      {
+        "kelime": "yarıyı",
+        "baslangic": 0.744,
+        "bitis": 1.091
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.091,
+        "bitis": 1.29
+      },
+      {
+        "kelime": "internetten",
+        "baslangic": 1.29,
+        "bitis": 1.885
+      },
+      {
+        "kelime": "okudum.",
+        "baslangic": 1.885,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne oluyor?",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.238
+      },
+      {
+        "kelime": "oluyor?",
+        "baslangic": 0.238,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y32-koltuk-secimi/13-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Bilmiyorum, ben de ilk yarıyı ucuz okudum.",
+    "ton": null,
+    "sure": 2.184,
+    "kelimeler": [
+      {
+        "kelime": "Bilmiyorum,",
+        "baslangic": 0.0,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.586,
+        "bitis": 0.799
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.799,
+        "bitis": 0.959
+      },
+      {
+        "kelime": "ilk",
+        "baslangic": 0.959,
+        "bitis": 1.172
+      },
+      {
+        "kelime": "yarıyı",
+        "baslangic": 1.172,
+        "bitis": 1.545
+      },
+      {
+        "kelime": "ucuz",
+        "baslangic": 1.545,
+        "bitis": 1.811
+      },
+      {
+        "kelime": "okudum.",
+        "baslangic": 1.811,
+        "bitis": 2.184
+      }
+    ]
+  }
+]

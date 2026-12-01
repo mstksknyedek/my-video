@@ -1,0 +1,384 @@
+[
+  {
+    "dosya": "voice/y25-dede-teknoloji/01-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Torunum, telefona bir şey oldu.",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Torunum,",
+        "baslangic": 0.0,
+        "bitis": 0.685
+      },
+      {
+        "kelime": "telefona",
+        "baslangic": 0.685,
+        "bitis": 1.455
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.455,
+        "bitis": 1.798
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 1.798,
+        "bitis": 2.14
+      },
+      {
+        "kelime": "oldu.",
+        "baslangic": 2.14,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne oldu dedeciğim?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.172
+      },
+      {
+        "kelime": "oldu",
+        "baslangic": 0.172,
+        "bitis": 0.459
+      },
+      {
+        "kelime": "dedeciğim?",
+        "baslangic": 0.459,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/03-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Ekran kocaman oldu, harfler devasa.",
+    "ton": null,
+    "sure": 3.552,
+    "kelimeler": [
+      {
+        "kelime": "Ekran",
+        "baslangic": 0.0,
+        "bitis": 0.627
+      },
+      {
+        "kelime": "kocaman",
+        "baslangic": 0.627,
+        "bitis": 1.463
+      },
+      {
+        "kelime": "oldu,",
+        "baslangic": 1.463,
+        "bitis": 1.985
+      },
+      {
+        "kelime": "harfler",
+        "baslangic": 1.985,
+        "bitis": 2.821
+      },
+      {
+        "kelime": "devasa.",
+        "baslangic": 2.821,
+        "bitis": 3.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Büyütmeye basmışsın, iki parmakla küçült.",
+    "ton": null,
+    "sure": 2.304,
+    "kelimeler": [
+      {
+        "kelime": "Büyütmeye",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "basmışsın,",
+        "baslangic": 0.576,
+        "bitis": 1.152
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 1.152,
+        "bitis": 1.382
+      },
+      {
+        "kelime": "parmakla",
+        "baslangic": 1.382,
+        "bitis": 1.901
+      },
+      {
+        "kelime": "küçült.",
+        "baslangic": 1.901,
+        "bitis": 2.304
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/05-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Hangi iki parmak?",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.491
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.491,
+        "bitis": 0.819
+      },
+      {
+        "kelime": "parmak?",
+        "baslangic": 0.819,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Baş parmak ve işaret parmağı.",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Baş",
+        "baslangic": 0.0,
+        "bitis": 0.242
+      },
+      {
+        "kelime": "parmak",
+        "baslangic": 0.242,
+        "bitis": 0.665
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 0.665,
+        "bitis": 0.846
+      },
+      {
+        "kelime": "işaret",
+        "baslangic": 0.846,
+        "bitis": 1.269
+      },
+      {
+        "kelime": "parmağı.",
+        "baslangic": 1.269,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/07-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Yaptım. Şimdi harfler karınca kadar.",
+    "ton": null,
+    "sure": 3.168,
+    "kelimeler": [
+      {
+        "kelime": "Yaptım.",
+        "baslangic": 0.0,
+        "bitis": 0.634
+      },
+      {
+        "kelime": "Şimdi",
+        "baslangic": 0.634,
+        "bitis": 1.177
+      },
+      {
+        "kelime": "harfler",
+        "baslangic": 1.177,
+        "bitis": 1.901
+      },
+      {
+        "kelime": "karınca",
+        "baslangic": 1.901,
+        "bitis": 2.625
+      },
+      {
+        "kelime": "kadar.",
+        "baslangic": 2.625,
+        "bitis": 3.168
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Biraz geri aç.",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Biraz",
+        "baslangic": 0.0,
+        "bitis": 0.401
+      },
+      {
+        "kelime": "geri",
+        "baslangic": 0.401,
+        "bitis": 0.735
+      },
+      {
+        "kelime": "aç.",
+        "baslangic": 0.735,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/09-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Açtım. Şimdi de ekran döndü.",
+    "ton": null,
+    "sure": 2.592,
+    "kelimeler": [
+      {
+        "kelime": "Açtım.",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "Şimdi",
+        "baslangic": 0.576,
+        "bitis": 1.152
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.152,
+        "bitis": 1.44
+      },
+      {
+        "kelime": "ekran",
+        "baslangic": 1.44,
+        "bitis": 2.016
+      },
+      {
+        "kelime": "döndü.",
+        "baslangic": 2.016,
+        "bitis": 2.592
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Dede, telefonu yan tutuyorsun.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Dede,",
+        "baslangic": 0.0,
+        "bitis": 0.319
+      },
+      {
+        "kelime": "telefonu",
+        "baslangic": 0.319,
+        "bitis": 0.892
+      },
+      {
+        "kelime": "yan",
+        "baslangic": 0.892,
+        "bitis": 1.147
+      },
+      {
+        "kelime": "tutuyorsun.",
+        "baslangic": 1.147,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/11-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Dik tutunca okuyamıyorum.",
+    "ton": null,
+    "sure": 1.896,
+    "kelimeler": [
+      {
+        "kelime": "Dik",
+        "baslangic": 0.0,
+        "bitis": 0.303
+      },
+      {
+        "kelime": "tutunca",
+        "baslangic": 0.303,
+        "bitis": 0.91
+      },
+      {
+        "kelime": "okuyamıyorum.",
+        "baslangic": 0.91,
+        "bitis": 1.896
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Gözlüğün nerede?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Gözlüğün",
+        "baslangic": 0.0,
+        "bitis": 0.553
+      },
+      {
+        "kelime": "nerede?",
+        "baslangic": 0.553,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y25-dede-teknoloji/13-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Ekranda. Büyüttüğüm resim o zaten.",
+    "ton": null,
+    "sure": 2.808,
+    "kelimeler": [
+      {
+        "kelime": "Ekranda.",
+        "baslangic": 0.0,
+        "bitis": 0.681
+      },
+      {
+        "kelime": "Büyüttüğüm",
+        "baslangic": 0.681,
+        "bitis": 1.617
+      },
+      {
+        "kelime": "resim",
+        "baslangic": 1.617,
+        "bitis": 2.127
+      },
+      {
+        "kelime": "o",
+        "baslangic": 2.127,
+        "bitis": 2.297
+      },
+      {
+        "kelime": "zaten.",
+        "baslangic": 2.297,
+        "bitis": 2.808
+      }
+    ]
+  }
+]

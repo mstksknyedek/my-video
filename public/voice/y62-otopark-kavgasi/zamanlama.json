@@ -1,0 +1,364 @@
+[
+  {
+    "dosya": "voice/y62-otopark-kavgasi/01-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Kuzen, alışveriş merkezindeyim, arabamı bulamıyorum.",
+    "ton": null,
+    "sure": 2.976,
+    "kelimeler": [
+      {
+        "kelime": "Kuzen,",
+        "baslangic": 0.0,
+        "bitis": 0.357
+      },
+      {
+        "kelime": "alışveriş",
+        "baslangic": 0.357,
+        "bitis": 0.952
+      },
+      {
+        "kelime": "merkezindeyim,",
+        "baslangic": 0.952,
+        "bitis": 1.786
+      },
+      {
+        "kelime": "arabamı",
+        "baslangic": 1.786,
+        "bitis": 2.262
+      },
+      {
+        "kelime": "bulamıyorum.",
+        "baslangic": 2.262,
+        "bitis": 2.976
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hangi kata park ettin?",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.34
+      },
+      {
+        "kelime": "kata",
+        "baslangic": 0.34,
+        "bitis": 0.624
+      },
+      {
+        "kelime": "park",
+        "baslangic": 0.624,
+        "bitis": 0.908
+      },
+      {
+        "kelime": "ettin?",
+        "baslangic": 0.908,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/03-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Hatırlamıyorum.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Hatırlamıyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hangi renk bölümdeydi?",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.465
+      },
+      {
+        "kelime": "renk",
+        "baslangic": 0.465,
+        "bitis": 0.852
+      },
+      {
+        "kelime": "bölümdeydi?",
+        "baslangic": 0.852,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/05-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Bir renk vardı ama.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.268
+      },
+      {
+        "kelime": "renk",
+        "baslangic": 0.268,
+        "bitis": 0.603
+      },
+      {
+        "kelime": "vardı",
+        "baslangic": 0.603,
+        "bitis": 1.004
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 1.004,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Fotoğraf çektin mi?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Fotoğraf",
+        "baslangic": 0.0,
+        "bitis": 0.5
+      },
+      {
+        "kelime": "çektin",
+        "baslangic": 0.5,
+        "bitis": 0.889
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.889,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/07-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Çektim.",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Çektim.",
+        "baslangic": 0.0,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Süper, ne yazıyor?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Süper,",
+        "baslangic": 0.0,
+        "bitis": 0.466
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.466,
+        "bitis": 0.699
+      },
+      {
+        "kelime": "yazıyor?",
+        "baslangic": 0.699,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/09-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Fotoğrafta sadece arabam var.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Fotoğrafta",
+        "baslangic": 0.0,
+        "bitis": 0.701
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 0.701,
+        "bitis": 1.147
+      },
+      {
+        "kelime": "arabam",
+        "baslangic": 1.147,
+        "bitis": 1.593
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.593,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Arka planda bir şey yok mu?",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Arka",
+        "baslangic": 0.0,
+        "bitis": 0.271
+      },
+      {
+        "kelime": "planda",
+        "baslangic": 0.271,
+        "bitis": 0.651
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.651,
+        "bitis": 0.868
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.868,
+        "bitis": 1.084
+      },
+      {
+        "kelime": "yok",
+        "baslangic": 1.084,
+        "bitis": 1.301
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 1.301,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/11-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "Bir sütun var.",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.267
+      },
+      {
+        "kelime": "sütun",
+        "baslangic": 0.267,
+        "bitis": 0.669
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 0.669,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kaç sütun var orada?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.211
+      },
+      {
+        "kelime": "sütun",
+        "baslangic": 0.211,
+        "bitis": 0.528
+      },
+      {
+        "kelime": "var",
+        "baslangic": 0.528,
+        "bitis": 0.739
+      },
+      {
+        "kelime": "orada?",
+        "baslangic": 0.739,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y62-otopark-kavgasi/13-sohbet-kuzen.mp3",
+    "kim": "sohbet-kuzen",
+    "metin": "İki yüz. Ben sütun sütun geziyorum, akşama görüşürüz.",
+    "ton": null,
+    "sure": 3.288,
+    "kelimeler": [
+      {
+        "kelime": "İki",
+        "baslangic": 0.0,
+        "bitis": 0.258
+      },
+      {
+        "kelime": "yüz.",
+        "baslangic": 0.258,
+        "bitis": 0.516
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 0.516,
+        "bitis": 0.774
+      },
+      {
+        "kelime": "sütun",
+        "baslangic": 0.774,
+        "bitis": 1.16
+      },
+      {
+        "kelime": "sütun",
+        "baslangic": 1.16,
+        "bitis": 1.547
+      },
+      {
+        "kelime": "geziyorum,",
+        "baslangic": 1.547,
+        "bitis": 2.192
+      },
+      {
+        "kelime": "akşama",
+        "baslangic": 2.192,
+        "bitis": 2.643
+      },
+      {
+        "kelime": "görüşürüz.",
+        "baslangic": 2.643,
+        "bitis": 3.288
+      }
+    ]
+  }
+]

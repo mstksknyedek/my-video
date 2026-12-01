@@ -1,0 +1,359 @@
+[
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/01-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Kızım, akşam size uğrayacağım.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.412
+      },
+      {
+        "kelime": "akşam",
+        "baslangic": 0.412,
+        "bitis": 0.824
+      },
+      {
+        "kelime": "size",
+        "baslangic": 0.824,
+        "bitis": 1.168
+      },
+      {
+        "kelime": "uğrayacağım.",
+        "baslangic": 1.168,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tabii anneciğim, bekleriz.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Tabii",
+        "baslangic": 0.0,
+        "bitis": 0.351
+      },
+      {
+        "kelime": "anneciğim,",
+        "baslangic": 0.351,
+        "bitis": 0.937
+      },
+      {
+        "kelime": "bekleriz.",
+        "baslangic": 0.937,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/03-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Zahmet etme, bir şey hazırlama.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "Zahmet",
+        "baslangic": 0.0,
+        "bitis": 0.459
+      },
+      {
+        "kelime": "etme,",
+        "baslangic": 0.459,
+        "bitis": 0.787
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.787,
+        "bitis": 1.05
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 1.05,
+        "bitis": 1.312
+      },
+      {
+        "kelime": "hazırlama.",
+        "baslangic": 1.312,
+        "bitis": 1.968
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Olur mu, yemek yaparım.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Olur",
+        "baslangic": 0.0,
+        "bitis": 0.305
+      },
+      {
+        "kelime": "mu,",
+        "baslangic": 0.305,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "yemek",
+        "baslangic": 0.489,
+        "bitis": 0.855
+      },
+      {
+        "kelime": "yaparım.",
+        "baslangic": 0.855,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/05-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Ne yapacaksın?",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.201
+      },
+      {
+        "kelime": "yapacaksın?",
+        "baslangic": 0.201,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Mantı düşünüyorum.",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Mantı",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "düşünüyorum.",
+        "baslangic": 0.36,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/07-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Mantı güzel. Hazır mantı mı?",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Mantı",
+        "baslangic": 0.0,
+        "bitis": 0.427
+      },
+      {
+        "kelime": "güzel.",
+        "baslangic": 0.427,
+        "bitis": 0.853
+      },
+      {
+        "kelime": "Hazır",
+        "baslangic": 0.853,
+        "bitis": 1.28
+      },
+      {
+        "kelime": "mantı",
+        "baslangic": 1.28,
+        "bitis": 1.707
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 1.707,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kendim açacağım.",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Kendim",
+        "baslangic": 0.0,
+        "bitis": 0.399
+      },
+      {
+        "kelime": "açacağım.",
+        "baslangic": 0.399,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/09-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Peki kızım. Ben yanımda biraz getireyim yine de.",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.273
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.273,
+        "bitis": 0.601
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 0.601,
+        "bitis": 0.82
+      },
+      {
+        "kelime": "yanımda",
+        "baslangic": 0.82,
+        "bitis": 1.257
+      },
+      {
+        "kelime": "biraz",
+        "baslangic": 1.257,
+        "bitis": 1.585
+      },
+      {
+        "kelime": "getireyim",
+        "baslangic": 1.585,
+        "bitis": 2.131
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 2.131,
+        "bitis": 2.404
+      },
+      {
+        "kelime": "de.",
+        "baslangic": 2.404,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ne getireceksiniz?",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.192
+      },
+      {
+        "kelime": "getireceksiniz?",
+        "baslangic": 0.192,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/11-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Mantı.",
+    "ton": null,
+    "sure": 0.552,
+    "kelimeler": [
+      {
+        "kelime": "Mantı.",
+        "baslangic": 0.0,
+        "bitis": 0.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ama ben mantı yapıyorum.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.216
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.216,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "mantı",
+        "baslangic": 0.432,
+        "bitis": 0.756
+      },
+      {
+        "kelime": "yapıyorum.",
+        "baslangic": 0.756,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y23-kayinvalide-ziyaret/13-sohbet-kayinvalide.mp3",
+    "kim": "sohbet-kayinvalide",
+    "metin": "Biliyorum kızım. Ben de yedek getiriyorum.",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.539
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.539,
+        "bitis": 0.862
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 0.862,
+        "bitis": 1.077
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.077,
+        "bitis": 1.239
+      },
+      {
+        "kelime": "yedek",
+        "baslangic": 1.239,
+        "bitis": 1.562
+      },
+      {
+        "kelime": "getiriyorum.",
+        "baslangic": 1.562,
+        "bitis": 2.208
+      }
+    ]
+  }
+]

@@ -1,0 +1,304 @@
+[
+  {
+    "dosya": "voice/y71-eniste-mangal/01-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Pazar mangal yapıyoruz, gelirsin.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Pazar",
+        "baslangic": 0.0,
+        "bitis": 0.338
+      },
+      {
+        "kelime": "mangal",
+        "baslangic": 0.338,
+        "bitis": 0.731
+      },
+      {
+        "kelime": "yapıyoruz,",
+        "baslangic": 0.731,
+        "bitis": 1.294
+      },
+      {
+        "kelime": "gelirsin.",
+        "baslangic": 1.294,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Gelirim enişte, ne getireyim?",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Gelirim",
+        "baslangic": 0.0,
+        "bitis": 0.507
+      },
+      {
+        "kelime": "enişte,",
+        "baslangic": 0.507,
+        "bitis": 0.951
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.951,
+        "bitis": 1.142
+      },
+      {
+        "kelime": "getireyim?",
+        "baslangic": 1.142,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/03-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Hiçbir şey. Her şey hazır.",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "Hiçbir",
+        "baslangic": 0.0,
+        "bitis": 0.417
+      },
+      {
+        "kelime": "şey.",
+        "baslangic": 0.417,
+        "bitis": 0.655
+      },
+      {
+        "kelime": "Her",
+        "baslangic": 0.655,
+        "bitis": 0.893
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.893,
+        "bitis": 1.131
+      },
+      {
+        "kelime": "hazır.",
+        "baslangic": 1.131,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Et?",
+    "ton": null,
+    "sure": 0.384,
+    "kelimeler": [
+      {
+        "kelime": "Et?",
+        "baslangic": 0.0,
+        "bitis": 0.384
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/05-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Hazır.",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Hazır.",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kömür?",
+    "ton": null,
+    "sure": 0.456,
+    "kelimeler": [
+      {
+        "kelime": "Kömür?",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/07-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Hazır.",
+    "ton": null,
+    "sure": 0.528,
+    "kelimeler": [
+      {
+        "kelime": "Hazır.",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Mangal?",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Mangal?",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/09-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Hazır. Sen de hazır ol.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Hazır.",
+        "baslangic": 0.0,
+        "bitis": 0.412
+      },
+      {
+        "kelime": "Sen",
+        "baslangic": 0.412,
+        "bitis": 0.687
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.687,
+        "bitis": 0.893
+      },
+      {
+        "kelime": "hazır",
+        "baslangic": 0.893,
+        "bitis": 1.306
+      },
+      {
+        "kelime": "ol.",
+        "baslangic": 1.306,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.408,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/11-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Çünkü mangalı sen yakacaksın.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Çünkü",
+        "baslangic": 0.0,
+        "bitis": 0.303
+      },
+      {
+        "kelime": "mangalı",
+        "baslangic": 0.303,
+        "bitis": 0.707
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.707,
+        "bitis": 0.909
+      },
+      {
+        "kelime": "yakacaksın.",
+        "baslangic": 0.909,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ama siz usta değil misiniz?",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.21
+      },
+      {
+        "kelime": "siz",
+        "baslangic": 0.21,
+        "bitis": 0.42
+      },
+      {
+        "kelime": "usta",
+        "baslangic": 0.42,
+        "bitis": 0.682
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 0.682,
+        "bitis": 0.996
+      },
+      {
+        "kelime": "misiniz?",
+        "baslangic": 0.996,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y71-eniste-mangal/13-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Ustalar yakmaz, yorum yapar.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Ustalar",
+        "baslangic": 0.0,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "yakmaz,",
+        "baslangic": 0.619,
+        "bitis": 1.16
+      },
+      {
+        "kelime": "yorum",
+        "baslangic": 1.16,
+        "bitis": 1.624
+      },
+      {
+        "kelime": "yapar.",
+        "baslangic": 1.624,
+        "bitis": 2.088
+      }
+    ]
+  }
+]

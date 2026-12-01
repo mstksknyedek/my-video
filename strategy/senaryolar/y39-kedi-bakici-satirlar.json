@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-abla",
+    "metin": "Kediye bakıyor musun?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Bakıyorum abla."
+  },
+  {
+    "kim": "sohbet-abla",
+    "metin": "Mamasını verdin mi?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Verdim."
+  },
+  {
+    "kim": "sohbet-abla",
+    "metin": "Suyunu değiştirdin mi?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Değiştirdim."
+  },
+  {
+    "kim": "sohbet-abla",
+    "metin": "Şu an ne yapıyor?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Bana bakıyor."
+  },
+  {
+    "kim": "sohbet-abla",
+    "metin": "Neden sana bakıyor?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Çünkü çiçeğini devirdi ve ne diyeceğimi merak ediyor."
+  },
+  {
+    "kim": "sohbet-abla",
+    "metin": "Hangi çiçeği?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Senin en sevdiğin."
+  },
+  {
+    "kim": "sohbet-abla",
+    "metin": "Kediye bir şey söyleme."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Ben de ona onu diyorum, sen söyle diye."
+  }
+]

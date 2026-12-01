@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Anne, diyetisyene gittim, kilo vermem lazımmış."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Hiç kilolu değilsin ki oğlum."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Doktor öyle diyor."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Doktor seni yemekten önce mi gördü?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Evet."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Tamam, o zaman normal."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Anne, akşam yemeğinde az yiyeceğim."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Az yemek yaptım zaten."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ne yaptın?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Sadece mantı, börek, sarma, bir de tatlı."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Bu az mı?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Her birinden az."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Her birinden az da toplamda çok."
+  }
+]

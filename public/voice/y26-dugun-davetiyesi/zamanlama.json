@@ -1,0 +1,399 @@
+[
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/01-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Düğün davetiyelerini seçtin mi?",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Düğün",
+        "baslangic": 0.0,
+        "bitis": 0.358
+      },
+      {
+        "kelime": "davetiyelerini",
+        "baslangic": 0.358,
+        "bitis": 1.252
+      },
+      {
+        "kelime": "seçtin",
+        "baslangic": 1.252,
+        "bitis": 1.669
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.669,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Seçtim abla, sade ve şık.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Seçtim",
+        "baslangic": 0.0,
+        "bitis": 0.63
+      },
+      {
+        "kelime": "abla,",
+        "baslangic": 0.63,
+        "bitis": 1.08
+      },
+      {
+        "kelime": "sade",
+        "baslangic": 1.08,
+        "bitis": 1.53
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 1.53,
+        "bitis": 1.8
+      },
+      {
+        "kelime": "şık.",
+        "baslangic": 1.8,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/03-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Fotoğraf at.",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Fotoğraf",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "at.",
+        "baslangic": 0.576,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Beyaz kart, altın yazı.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Beyaz",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "kart,",
+        "baslangic": 0.504,
+        "bitis": 0.924
+      },
+      {
+        "kelime": "altın",
+        "baslangic": 0.924,
+        "bitis": 1.428
+      },
+      {
+        "kelime": "yazı.",
+        "baslangic": 1.428,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/05-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Çok sade. Biraz parıltı ekle.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.326
+      },
+      {
+        "kelime": "sade.",
+        "baslangic": 0.326,
+        "bitis": 0.733
+      },
+      {
+        "kelime": "Biraz",
+        "baslangic": 0.733,
+        "bitis": 1.221
+      },
+      {
+        "kelime": "parıltı",
+        "baslangic": 1.221,
+        "bitis": 1.873
+      },
+      {
+        "kelime": "ekle.",
+        "baslangic": 1.873,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Abla, parıltı moda değil artık.",
+    "ton": null,
+    "sure": 1.896,
+    "kelimeler": [
+      {
+        "kelime": "Abla,",
+        "baslangic": 0.0,
+        "bitis": 0.316
+      },
+      {
+        "kelime": "parıltı",
+        "baslangic": 0.316,
+        "bitis": 0.822
+      },
+      {
+        "kelime": "moda",
+        "baslangic": 0.822,
+        "bitis": 1.138
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 1.138,
+        "bitis": 1.517
+      },
+      {
+        "kelime": "artık.",
+        "baslangic": 1.517,
+        "bitis": 1.896
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/07-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Bir de güvercin resmi.",
+    "ton": null,
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.218
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.218,
+        "bitis": 0.382
+      },
+      {
+        "kelime": "güvercin",
+        "baslangic": 0.382,
+        "bitis": 0.873
+      },
+      {
+        "kelime": "resmi.",
+        "baslangic": 0.873,
+        "bitis": 1.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Güvercin mi?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Güvercin",
+        "baslangic": 0.0,
+        "bitis": 0.684
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.684,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/09-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "İki tane, gagalarında kalp.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "İki",
+        "baslangic": 0.0,
+        "bitis": 0.306
+      },
+      {
+        "kelime": "tane,",
+        "baslangic": 0.306,
+        "bitis": 0.69
+      },
+      {
+        "kelime": "gagalarında",
+        "baslangic": 0.69,
+        "bitis": 1.609
+      },
+      {
+        "kelime": "kalp.",
+        "baslangic": 1.609,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Abla, bu benim düğünüm.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Abla,",
+        "baslangic": 0.0,
+        "bitis": 0.425
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.425,
+        "bitis": 0.681
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 0.681,
+        "bitis": 1.191
+      },
+      {
+        "kelime": "düğünüm.",
+        "baslangic": 1.191,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/11-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Biliyorum canım. Ama misafirler benim arkadaşlarım.",
+    "ton": null,
+    "sure": 3.552,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.71
+      },
+      {
+        "kelime": "canım.",
+        "baslangic": 0.71,
+        "bitis": 1.137
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 1.137,
+        "bitis": 1.421
+      },
+      {
+        "kelime": "misafirler",
+        "baslangic": 1.421,
+        "bitis": 2.202
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 2.202,
+        "bitis": 2.628
+      },
+      {
+        "kelime": "arkadaşlarım.",
+        "baslangic": 2.628,
+        "bitis": 3.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kaç kişi?",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.309
+      },
+      {
+        "kelime": "kişi?",
+        "baslangic": 0.309,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y26-dugun-davetiyesi/13-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Üç yüz. Senin davetiyen de üç yüz tane olacak.",
+    "ton": null,
+    "sure": 3.312,
+    "kelimeler": [
+      {
+        "kelime": "Üç",
+        "baslangic": 0.0,
+        "bitis": 0.221
+      },
+      {
+        "kelime": "yüz.",
+        "baslangic": 0.221,
+        "bitis": 0.515
+      },
+      {
+        "kelime": "Senin",
+        "baslangic": 0.515,
+        "bitis": 0.957
+      },
+      {
+        "kelime": "davetiyen",
+        "baslangic": 0.957,
+        "bitis": 1.693
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.693,
+        "bitis": 1.914
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 1.914,
+        "bitis": 2.134
+      },
+      {
+        "kelime": "yüz",
+        "baslangic": 2.134,
+        "bitis": 2.429
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 2.429,
+        "bitis": 2.797
+      },
+      {
+        "kelime": "olacak.",
+        "baslangic": 2.797,
+        "bitis": 3.312
+      }
+    ]
+  }
+]

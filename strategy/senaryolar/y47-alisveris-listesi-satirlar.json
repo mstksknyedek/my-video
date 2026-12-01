@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Listeyi attım, sadece listedekileri al."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Söz, listenin dışına çıkmayacağım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Süt, yumurta, peynir."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Aldım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Domates, salatalık."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Aldım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Başka bir şey almadın değil mi?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Listede başka ne vardı?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Hiçbir şey."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "O zaman çikolatayı nereye yazayım?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Çikolata mı aldın?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Listenin arkasına yazdım, sen görmedin."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Benim için de bir tane yaz o zaman."
+  }
+]

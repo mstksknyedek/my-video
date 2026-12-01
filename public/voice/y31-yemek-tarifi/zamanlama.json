@@ -1,0 +1,349 @@
+[
+  {
+    "dosya": "voice/y31-yemek-tarifi/01-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Anne, köfte tarifini atar mısın?",
+    "ton": null,
+    "sure": 2.184,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.352
+      },
+      {
+        "kelime": "köfte",
+        "baslangic": 0.352,
+        "bitis": 0.775
+      },
+      {
+        "kelime": "tarifini",
+        "baslangic": 0.775,
+        "bitis": 1.409
+      },
+      {
+        "kelime": "atar",
+        "baslangic": 1.409,
+        "bitis": 1.761
+      },
+      {
+        "kelime": "mısın?",
+        "baslangic": 1.761,
+        "bitis": 2.184
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/02-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kıymayı al, soğanı rendele.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Kıymayı",
+        "baslangic": 0.0,
+        "bitis": 0.761
+      },
+      {
+        "kelime": "al,",
+        "baslangic": 0.761,
+        "bitis": 1.046
+      },
+      {
+        "kelime": "soğanı",
+        "baslangic": 1.046,
+        "bitis": 1.711
+      },
+      {
+        "kelime": "rendele.",
+        "baslangic": 1.711,
+        "bitis": 2.472
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/03-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne kadar kıyma?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.206
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.206,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "kıyma?",
+        "baslangic": 0.619,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/04-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Yeteri kadar.",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Yeteri",
+        "baslangic": 0.0,
+        "bitis": 0.569
+      },
+      {
+        "kelime": "kadar.",
+        "baslangic": 0.569,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/05-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Soğan ne kadar?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Soğan",
+        "baslangic": 0.0,
+        "bitis": 0.413
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.413,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "kadar?",
+        "baslangic": 0.619,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/06-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kıymaya göre.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Kıymaya",
+        "baslangic": 0.0,
+        "bitis": 0.606
+      },
+      {
+        "kelime": "göre.",
+        "baslangic": 0.606,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/07-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tuz?",
+    "ton": null,
+    "sure": 0.528,
+    "kelimeler": [
+      {
+        "kelime": "Tuz?",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/08-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kararınca.",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Kararınca.",
+        "baslangic": 0.0,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/09-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Anne, bana rakam lazım.",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.404
+      },
+      {
+        "kelime": "bana",
+        "baslangic": 0.404,
+        "bitis": 0.807
+      },
+      {
+        "kelime": "rakam",
+        "baslangic": 0.807,
+        "bitis": 1.292
+      },
+      {
+        "kelime": "lazım.",
+        "baslangic": 1.292,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/10-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Oğlum, ben yirmi yıldır göz kararı yapıyorum.",
+    "ton": null,
+    "sure": 3.192,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum,",
+        "baslangic": 0.0,
+        "bitis": 0.435
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.435,
+        "bitis": 0.725
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 0.725,
+        "bitis": 1.161
+      },
+      {
+        "kelime": "yıldır",
+        "baslangic": 1.161,
+        "bitis": 1.669
+      },
+      {
+        "kelime": "göz",
+        "baslangic": 1.669,
+        "bitis": 1.959
+      },
+      {
+        "kelime": "kararı",
+        "baslangic": 1.959,
+        "bitis": 2.467
+      },
+      {
+        "kelime": "yapıyorum.",
+        "baslangic": 2.467,
+        "bitis": 3.192
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/11-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Benim gözüm karar vermiyor.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Benim",
+        "baslangic": 0.0,
+        "bitis": 0.411
+      },
+      {
+        "kelime": "gözüm",
+        "baslangic": 0.411,
+        "bitis": 0.821
+      },
+      {
+        "kelime": "karar",
+        "baslangic": 0.821,
+        "bitis": 1.232
+      },
+      {
+        "kelime": "vermiyor.",
+        "baslangic": 1.232,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/12-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Tamam, eve gel, ben yaparım.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.393
+      },
+      {
+        "kelime": "eve",
+        "baslangic": 0.393,
+        "bitis": 0.655
+      },
+      {
+        "kelime": "gel,",
+        "baslangic": 0.655,
+        "bitis": 0.918
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.918,
+        "bitis": 1.18
+      },
+      {
+        "kelime": "yaparım.",
+        "baslangic": 1.18,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y31-yemek-tarifi/13-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ben de bunu bekliyordum zaten.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.221
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.221,
+        "bitis": 0.386
+      },
+      {
+        "kelime": "bunu",
+        "baslangic": 0.386,
+        "bitis": 0.662
+      },
+      {
+        "kelime": "bekliyordum",
+        "baslangic": 0.662,
+        "bitis": 1.325
+      },
+      {
+        "kelime": "zaten.",
+        "baslangic": 1.325,
+        "bitis": 1.656
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-baba",
+    "metin": "Veli toplantısından çıktım."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Nasıl geçti baba?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Öğretmenin seni çok övdü."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Gerçekten mi?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Evet. Çok sosyalmişsin."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Teşekkürler."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Derste herkesle konuşuyormuşsun."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Arkadaşlık önemli baba."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Çok yaratıcıymışsın."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Evet, öyleyim."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Ödev yapmamak için her gün yeni bir bahane buluyormuşsun."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Baba, bu da bir yetenek."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Evet. Eve gelince o yeteneği sınayacağız."
+  }
+]

@@ -1,0 +1,309 @@
+[
+  {
+    "dosya": "voice/y38-bozuk-para/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Geçen ay verdiğim beş yüz lirayı hatırlıyor musun?",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.274
+      },
+      {
+        "kelime": "ay",
+        "baslangic": 0.274,
+        "bitis": 0.41
+      },
+      {
+        "kelime": "verdiğim",
+        "baslangic": 0.41,
+        "bitis": 0.821
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 0.821,
+        "bitis": 1.003
+      },
+      {
+        "kelime": "yüz",
+        "baslangic": 1.003,
+        "bitis": 1.186
+      },
+      {
+        "kelime": "lirayı",
+        "baslangic": 1.186,
+        "bitis": 1.505
+      },
+      {
+        "kelime": "hatırlıyor",
+        "baslangic": 1.505,
+        "bitis": 2.006
+      },
+      {
+        "kelime": "musun?",
+        "baslangic": 2.006,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/02-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Hatırlıyorum tabii.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Hatırlıyorum",
+        "baslangic": 0.0,
+        "bitis": 0.706
+      },
+      {
+        "kelime": "tabii.",
+        "baslangic": 0.706,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ne zaman ödersin?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.174
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.174,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "ödersin?",
+        "baslangic": 0.521,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/04-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Hemen ödüyorum, IBAN at.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Hemen",
+        "baslangic": 0.0,
+        "bitis": 0.394
+      },
+      {
+        "kelime": "ödüyorum,",
+        "baslangic": 0.394,
+        "bitis": 0.986
+      },
+      {
+        "kelime": "IBAN",
+        "baslangic": 0.986,
+        "bitis": 1.315
+      },
+      {
+        "kelime": "at.",
+        "baslangic": 1.315,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Attım.",
+    "ton": null,
+    "sure": 0.552,
+    "kelimeler": [
+      {
+        "kelime": "Attım.",
+        "baslangic": 0.0,
+        "bitis": 0.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/06-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Gönderdim.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Gönderdim.",
+        "baslangic": 0.0,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Gelmedi.",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Gelmedi.",
+        "baslangic": 0.0,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/08-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Taksitle gönderdim.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Taksitle",
+        "baslangic": 0.0,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "gönderdim.",
+        "baslangic": 0.489,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kaç taksit?",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.279
+      },
+      {
+        "kelime": "taksit?",
+        "baslangic": 0.279,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/10-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Beş yüz.",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Beş",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      },
+      {
+        "kelime": "yüz.",
+        "baslangic": 0.312,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ayda bir lira mı?",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Ayda",
+        "baslangic": 0.0,
+        "bitis": 0.261
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.261,
+        "bitis": 0.47
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 0.47,
+        "bitis": 0.731
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.731,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/12-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Ödeme kolaylığı kardeşim.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Ödeme",
+        "baslangic": 0.0,
+        "bitis": 0.323
+      },
+      {
+        "kelime": "kolaylığı",
+        "baslangic": 0.323,
+        "bitis": 0.86
+      },
+      {
+        "kelime": "kardeşim.",
+        "baslangic": 0.86,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y38-bozuk-para/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kırk bir yıl sürer bu.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Kırk",
+        "baslangic": 0.0,
+        "bitis": 0.3
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.3,
+        "bitis": 0.54
+      },
+      {
+        "kelime": "yıl",
+        "baslangic": 0.54,
+        "bitis": 0.78
+      },
+      {
+        "kelime": "sürer",
+        "baslangic": 0.78,
+        "bitis": 1.14
+      },
+      {
+        "kelime": "bu.",
+        "baslangic": 1.14,
+        "bitis": 1.32
+      }
+    ]
+  }
+]

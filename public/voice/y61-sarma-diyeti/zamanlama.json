@@ -1,0 +1,344 @@
+[
+  {
+    "dosya": "voice/y61-sarma-diyeti/01-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Kızım akşama gel, sarma yaptım.",
+    "ton": null,
+    "sure": 2.76,
+    "kelimeler": [
+      {
+        "kelime": "Kızım",
+        "baslangic": 0.0,
+        "bitis": 0.552
+      },
+      {
+        "kelime": "akşama",
+        "baslangic": 0.552,
+        "bitis": 1.196
+      },
+      {
+        "kelime": "gel,",
+        "baslangic": 1.196,
+        "bitis": 1.564
+      },
+      {
+        "kelime": "sarma",
+        "baslangic": 1.564,
+        "bitis": 2.116
+      },
+      {
+        "kelime": "yaptım.",
+        "baslangic": 2.116,
+        "bitis": 2.76
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Teyzeciğim, diyetteyim.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Teyzeciğim,",
+        "baslangic": 0.0,
+        "bitis": 0.936
+      },
+      {
+        "kelime": "diyetteyim.",
+        "baslangic": 0.936,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/03-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Sarma diyet yemeği. İçi pirinç.",
+    "ton": null,
+    "sure": 2.616,
+    "kelimeler": [
+      {
+        "kelime": "Sarma",
+        "baslangic": 0.0,
+        "bitis": 0.523
+      },
+      {
+        "kelime": "diyet",
+        "baslangic": 0.523,
+        "bitis": 1.046
+      },
+      {
+        "kelime": "yemeği.",
+        "baslangic": 1.046,
+        "bitis": 1.657
+      },
+      {
+        "kelime": "İçi",
+        "baslangic": 1.657,
+        "bitis": 2.006
+      },
+      {
+        "kelime": "pirinç.",
+        "baslangic": 2.006,
+        "bitis": 2.616
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Pirinç diyet değil ki.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Pirinç",
+        "baslangic": 0.0,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "diyet",
+        "baslangic": 0.512,
+        "bitis": 0.95
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 0.95,
+        "bitis": 1.389
+      },
+      {
+        "kelime": "ki.",
+        "baslangic": 1.389,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/05-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Zeytinyağlı ama.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Zeytinyağlı",
+        "baslangic": 0.0,
+        "bitis": 0.972
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 0.972,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Yağ da diyet değil.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Yağ",
+        "baslangic": 0.0,
+        "bitis": 0.283
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.283,
+        "bitis": 0.495
+      },
+      {
+        "kelime": "diyet",
+        "baslangic": 0.495,
+        "bitis": 0.92
+      },
+      {
+        "kelime": "değil.",
+        "baslangic": 0.92,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/07-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Yaprağı diyet.",
+    "ton": null,
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Yaprağı",
+        "baslangic": 0.0,
+        "bitis": 0.686
+      },
+      {
+        "kelime": "diyet.",
+        "baslangic": 0.686,
+        "bitis": 1.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Tamam, sadece yaprağını yerim.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.442
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 0.442,
+        "bitis": 0.958
+      },
+      {
+        "kelime": "yaprağını",
+        "baslangic": 0.958,
+        "bitis": 1.694
+      },
+      {
+        "kelime": "yerim.",
+        "baslangic": 1.694,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/09-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Olur. Bir de börek var.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Olur.",
+        "baslangic": 0.0,
+        "bitis": 0.387
+      },
+      {
+        "kelime": "Bir",
+        "baslangic": 0.387,
+        "bitis": 0.697
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.697,
+        "bitis": 0.929
+      },
+      {
+        "kelime": "börek",
+        "baslangic": 0.929,
+        "bitis": 1.394
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.394,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Teyze!",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Teyze!",
+        "baslangic": 0.0,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/11-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Böreğin de sadece yaprağını ye.",
+    "ton": null,
+    "sure": 1.896,
+    "kelimeler": [
+      {
+        "kelime": "Böreğin",
+        "baslangic": 0.0,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.489,
+        "bitis": 0.673
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 0.673,
+        "bitis": 1.101
+      },
+      {
+        "kelime": "yaprağını",
+        "baslangic": 1.101,
+        "bitis": 1.713
+      },
+      {
+        "kelime": "ye.",
+        "baslangic": 1.713,
+        "bitis": 1.896
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Geliyorum.",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Geliyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y61-sarma-diyeti/13-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Tatlının da yaprağını hazırladım, baklava.",
+    "ton": null,
+    "sure": 2.832,
+    "kelimeler": [
+      {
+        "kelime": "Tatlının",
+        "baslangic": 0.0,
+        "bitis": 0.622
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.622,
+        "bitis": 0.829
+      },
+      {
+        "kelime": "yaprağını",
+        "baslangic": 0.829,
+        "bitis": 1.52
+      },
+      {
+        "kelime": "hazırladım,",
+        "baslangic": 1.52,
+        "bitis": 2.279
+      },
+      {
+        "kelime": "baklava.",
+        "baslangic": 2.279,
+        "bitis": 2.832
+      }
+    ]
+  }
+]

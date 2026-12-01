@@ -1,0 +1,374 @@
+[
+  {
+    "dosya": "voice/y18-kardesin-oyunu/01-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Abla, bilgisayarını kullanabilir miyim?",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Abla,",
+        "baslangic": 0.0,
+        "bitis": 0.268
+      },
+      {
+        "kelime": "bilgisayarını",
+        "baslangic": 0.268,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "kullanabilir",
+        "baslangic": 1.02,
+        "bitis": 1.718
+      },
+      {
+        "kelime": "miyim?",
+        "baslangic": 1.718,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ödev için mi?",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Ödev",
+        "baslangic": 0.0,
+        "bitis": 0.388
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.388,
+        "bitis": 0.775
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.775,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/03-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Evet, ödev için.",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      },
+      {
+        "kelime": "ödev",
+        "baslangic": 0.312,
+        "bitis": 0.624
+      },
+      {
+        "kelime": "için.",
+        "baslangic": 0.624,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hangi ders?",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.524
+      },
+      {
+        "kelime": "ders?",
+        "baslangic": 0.524,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/05-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ejderha avcılığı dersi.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Ejderha",
+        "baslangic": 0.0,
+        "bitis": 0.676
+      },
+      {
+        "kelime": "avcılığı",
+        "baslangic": 0.676,
+        "bitis": 1.437
+      },
+      {
+        "kelime": "dersi.",
+        "baslangic": 1.437,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Öyle bir ders yok.",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Öyle",
+        "baslangic": 0.0,
+        "bitis": 0.307
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.307,
+        "bitis": 0.552
+      },
+      {
+        "kelime": "ders",
+        "baslangic": 0.552,
+        "bitis": 0.859
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 0.859,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/07-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Yeni açıldı, seçmeli.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Yeni",
+        "baslangic": 0.0,
+        "bitis": 0.378
+      },
+      {
+        "kelime": "açıldı,",
+        "baslangic": 0.378,
+        "bitis": 0.907
+      },
+      {
+        "kelime": "seçmeli.",
+        "baslangic": 0.907,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Cevap hayır.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Cevap",
+        "baslangic": 0.0,
+        "bitis": 0.48
+      },
+      {
+        "kelime": "hayır.",
+        "baslangic": 0.48,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/09-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Tamam, ben de anneme kızılcık tabağını kimin kırdığını söylerim.",
+    "ton": null,
+    "sure": 3.576,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.341
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.341,
+        "bitis": 0.568
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.568,
+        "bitis": 0.738
+      },
+      {
+        "kelime": "anneme",
+        "baslangic": 0.738,
+        "bitis": 1.135
+      },
+      {
+        "kelime": "kızılcık",
+        "baslangic": 1.135,
+        "bitis": 1.646
+      },
+      {
+        "kelime": "tabağını",
+        "baslangic": 1.646,
+        "bitis": 2.157
+      },
+      {
+        "kelime": "kimin",
+        "baslangic": 2.157,
+        "bitis": 2.498
+      },
+      {
+        "kelime": "kırdığını",
+        "baslangic": 2.498,
+        "bitis": 3.065
+      },
+      {
+        "kelime": "söylerim.",
+        "baslangic": 3.065,
+        "bitis": 3.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Sen nereden biliyorsun?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.23
+      },
+      {
+        "kelime": "nereden",
+        "baslangic": 0.23,
+        "bitis": 0.689
+      },
+      {
+        "kelime": "biliyorsun?",
+        "baslangic": 0.689,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/11-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ben her şeyi bilirim abla.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.21
+      },
+      {
+        "kelime": "her",
+        "baslangic": 0.21,
+        "bitis": 0.421
+      },
+      {
+        "kelime": "şeyi",
+        "baslangic": 0.421,
+        "bitis": 0.684
+      },
+      {
+        "kelime": "bilirim",
+        "baslangic": 0.684,
+        "bitis": 1.105
+      },
+      {
+        "kelime": "abla.",
+        "baslangic": 1.105,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Şifre kalp bir iki üç.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Şifre",
+        "baslangic": 0.0,
+        "bitis": 0.393
+      },
+      {
+        "kelime": "kalp",
+        "baslangic": 0.393,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.72,
+        "bitis": 0.982
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.982,
+        "bitis": 1.244
+      },
+      {
+        "kelime": "üç.",
+        "baslangic": 1.244,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y18-kardesin-oyunu/13-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Teşekkürler. Ödevim çok uzun sürecek.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Teşekkürler.",
+        "baslangic": 0.0,
+        "bitis": 0.824
+      },
+      {
+        "kelime": "Ödevim",
+        "baslangic": 0.824,
+        "bitis": 1.305
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.305,
+        "bitis": 1.579
+      },
+      {
+        "kelime": "uzun",
+        "baslangic": 1.579,
+        "bitis": 1.923
+      },
+      {
+        "kelime": "sürecek.",
+        "baslangic": 1.923,
+        "bitis": 2.472
+      }
+    ]
+  }
+]

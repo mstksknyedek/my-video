@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-dede",
+    "metin": "Kızım, telefonum saati yanlış gösteriyor."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ne kadar yanlış dede?"
+  },
+  {
+    "kim": "sohbet-dede",
+    "metin": "Bir saat ileri."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Telefon kendisi ayarlar, doğrudur."
+  },
+  {
+    "kim": "sohbet-dede",
+    "metin": "Duvardaki saat başka diyor."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Duvardaki saati kim ayarladı?"
+  },
+  {
+    "kim": "sohbet-dede",
+    "metin": "Ben, kırk yıl önce."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Dede, o saat kırk yıldır aynı mı?"
+  },
+  {
+    "kim": "sohbet-dede",
+    "metin": "Evet, hiç bozulmadı."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Pili hiç değişmedi mi?"
+  },
+  {
+    "kim": "sohbet-dede",
+    "metin": "Pili yok."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Nasıl çalışıyor?"
+  },
+  {
+    "kim": "sohbet-dede",
+    "metin": "Çalışmıyor. Ama her gün iki kere doğru gösteriyor."
+  }
+]

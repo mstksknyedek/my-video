@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Kızım, su faturası çok yüksek gelmiş."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ama ben az su kullanıyorum Necati Bey."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Saksılar çok mu su içiyor?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Bir tane kaktüsüm var."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Kaktüs su içmez ki."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ben de onu diyorum."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Peki bu su nereye gidiyor?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Bahçeye bakın isterseniz."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Baktım, bahçe yemyeşil."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Sizin bahçe mi?"
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Evet."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Hortum hangi daireye bağlı?"
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Faturayı ben öderim kızım, iyi günler."
+  }
+]

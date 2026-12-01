@@ -1,0 +1,354 @@
+[
+  {
+    "dosya": "voice/y44-saat-kacta/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hazır mısın? Rezervasyon sekizde.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Hazır",
+        "baslangic": 0.0,
+        "bitis": 0.351
+      },
+      {
+        "kelime": "mısın?",
+        "baslangic": 0.351,
+        "bitis": 0.702
+      },
+      {
+        "kelime": "Rezervasyon",
+        "baslangic": 0.702,
+        "bitis": 1.404
+      },
+      {
+        "kelime": "sekizde.",
+        "baslangic": 1.404,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Beş dakika.",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Beş",
+        "baslangic": 0.0,
+        "bitis": 0.262
+      },
+      {
+        "kelime": "dakika.",
+        "baslangic": 0.262,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Yarım saat önce de beş dakika dedin.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Yarım",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.288,
+        "bitis": 0.528
+      },
+      {
+        "kelime": "önce",
+        "baslangic": 0.528,
+        "bitis": 0.768
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.768,
+        "bitis": 0.912
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 0.912,
+        "bitis": 1.104
+      },
+      {
+        "kelime": "dakika",
+        "baslangic": 1.104,
+        "bitis": 1.44
+      },
+      {
+        "kelime": "dedin.",
+        "baslangic": 1.44,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "O başka beş dakikaydı.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.12
+      },
+      {
+        "kelime": "başka",
+        "baslangic": 0.12,
+        "bitis": 0.48
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 0.48,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "dakikaydı.",
+        "baslangic": 0.72,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kaç tane beş dakika var?",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.204
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 0.204,
+        "bitis": 0.459
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 0.459,
+        "bitis": 0.663
+      },
+      {
+        "kelime": "dakika",
+        "baslangic": 0.663,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "var?",
+        "baslangic": 1.02,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Saçım, makyajım, ayakkabım.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Saçım,",
+        "baslangic": 0.0,
+        "bitis": 0.518
+      },
+      {
+        "kelime": "makyajım,",
+        "baslangic": 0.518,
+        "bitis": 1.296
+      },
+      {
+        "kelime": "ayakkabım.",
+        "baslangic": 1.296,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Üç tane yani.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Üç",
+        "baslangic": 0.0,
+        "bitis": 0.183
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 0.183,
+        "bitis": 0.487
+      },
+      {
+        "kelime": "yani.",
+        "baslangic": 0.487,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bir de çanta seçimi.",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.211
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.211,
+        "bitis": 0.37
+      },
+      {
+        "kelime": "çanta",
+        "baslangic": 0.37,
+        "bitis": 0.686
+      },
+      {
+        "kelime": "seçimi.",
+        "baslangic": 0.686,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Dört.",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Dört.",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, hazırım.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.381
+      },
+      {
+        "kelime": "hazırım.",
+        "baslangic": 0.381,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Gerçekten mi?",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Gerçekten",
+        "baslangic": 0.0,
+        "bitis": 0.462
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.462,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Evet, aşağı iniyorum.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.324
+      },
+      {
+        "kelime": "aşağı",
+        "baslangic": 0.324,
+        "bitis": 0.713
+      },
+      {
+        "kelime": "iniyorum.",
+        "baslangic": 0.713,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y44-saat-kacta/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ben de bu arada uyuyakalmışım, beş dakika.",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.258
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.258,
+        "bitis": 0.451
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.451,
+        "bitis": 0.644
+      },
+      {
+        "kelime": "arada",
+        "baslangic": 0.644,
+        "bitis": 1.03
+      },
+      {
+        "kelime": "uyuyakalmışım,",
+        "baslangic": 1.03,
+        "bitis": 1.932
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 1.932,
+        "bitis": 2.189
+      },
+      {
+        "kelime": "dakika.",
+        "baslangic": 2.189,
+        "bitis": 2.64
+      }
+    ]
+  }
+]

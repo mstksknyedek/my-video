@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-genc",
+    "metin": "Anne, ilk maaşımı aldım!"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Oğlum, çok sevindim. Ne yapacaksın?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Sana bir hediye alacağım."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Gerek yok kuzum, sen kendine al."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Olmaz, ne istersin?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Hiçbir şey istemem."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Söyle lütfen."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Yeni bir tencere seti olabilir."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tamam, alıyorum."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Bir de çaydanlık."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tamam."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Bir de bulaşık makinesi bozuldu."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Anne, maaşım bir tane."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Biliyorum oğlum. Taksit yap, ben de sana yemek yaparım."
+  }
+]

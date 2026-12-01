@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kemal Bey yine toplantıyı uzatıyor, uyuyacağım."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Anlamadım?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Pardon Kemal Bey, yanlış kişiye attım."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Kime atacaktın?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Eşime."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Eşin de toplantıda mı?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hayır, o evde."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Peki ben toplantıyı uzatıyor muyum?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kesinlikle hayır, çok verimli."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Peki neden uyuyacaksın?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Huzurdan Kemal Bey. Çok huzurlu bir toplantı."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "O zaman sen sunum yap."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Uyumadan önce mi, uyandıktan sonra mı?"
+  }
+]

@@ -1,0 +1,369 @@
+[
+  {
+    "dosya": "voice/y63-dugun-hediyesi/01-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Abla, nişan için ne hediye alalım?",
+    "ton": null,
+    "sure": 2.304,
+    "kelimeler": [
+      {
+        "kelime": "Abla,",
+        "baslangic": 0.0,
+        "bitis": 0.349
+      },
+      {
+        "kelime": "nişan",
+        "baslangic": 0.349,
+        "bitis": 0.768
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.768,
+        "bitis": 1.117
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.117,
+        "bitis": 1.327
+      },
+      {
+        "kelime": "hediye",
+        "baslangic": 1.327,
+        "bitis": 1.815
+      },
+      {
+        "kelime": "alalım?",
+        "baslangic": 1.815,
+        "bitis": 2.304
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/02-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Ben bir tost makinesi aldım.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.247
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.247,
+        "bitis": 0.494
+      },
+      {
+        "kelime": "tost",
+        "baslangic": 0.494,
+        "bitis": 0.802
+      },
+      {
+        "kelime": "makinesi",
+        "baslangic": 0.802,
+        "bitis": 1.358
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 1.358,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/03-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ben de alayım mı?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.232
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.232,
+        "bitis": 0.405
+      },
+      {
+        "kelime": "alayım",
+        "baslangic": 0.405,
+        "bitis": 0.81
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.81,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/04-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Hayır, iki tane olmasın.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Hayır,",
+        "baslangic": 0.0,
+        "bitis": 0.407
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.407,
+        "bitis": 0.678
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 0.678,
+        "bitis": 1.017
+      },
+      {
+        "kelime": "olmasın.",
+        "baslangic": 1.017,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/05-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Çay seti?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Çay",
+        "baslangic": 0.0,
+        "bitis": 0.373
+      },
+      {
+        "kelime": "seti?",
+        "baslangic": 0.373,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/06-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Teyzem çay seti almış.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Teyzem",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "çay",
+        "baslangic": 0.504,
+        "bitis": 0.792
+      },
+      {
+        "kelime": "seti",
+        "baslangic": 0.792,
+        "bitis": 1.152
+      },
+      {
+        "kelime": "almış.",
+        "baslangic": 1.152,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/07-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Saat?",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Saat?",
+        "baslangic": 0.0,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/08-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Dayım saat almış.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Dayım",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.432,
+        "bitis": 0.792
+      },
+      {
+        "kelime": "almış.",
+        "baslangic": 0.792,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/09-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Abla, ne kaldı?",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Abla,",
+        "baslangic": 0.0,
+        "bitis": 0.506
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.506,
+        "bitis": 0.809
+      },
+      {
+        "kelime": "kaldı?",
+        "baslangic": 0.809,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/10-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Sadece ütü kaldı.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "ütü",
+        "baslangic": 0.504,
+        "bitis": 0.792
+      },
+      {
+        "kelime": "kaldı.",
+        "baslangic": 0.792,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/11-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Tamam, ütü alırım.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.415
+      },
+      {
+        "kelime": "ütü",
+        "baslangic": 0.415,
+        "bitis": 0.692
+      },
+      {
+        "kelime": "alırım.",
+        "baslangic": 0.692,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/12-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Olmaz, ütüyü de ben alacaktım.",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Olmaz,",
+        "baslangic": 0.0,
+        "bitis": 0.422
+      },
+      {
+        "kelime": "ütüyü",
+        "baslangic": 0.422,
+        "bitis": 0.844
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.844,
+        "bitis": 1.055
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.055,
+        "bitis": 1.337
+      },
+      {
+        "kelime": "alacaktım.",
+        "baslangic": 1.337,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y63-dugun-hediyesi/13-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "O zaman ben tost makinesinin kutusunu alırım.",
+    "ton": null,
+    "sure": 2.856,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.127
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.127,
+        "bitis": 0.508
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.508,
+        "bitis": 0.762
+      },
+      {
+        "kelime": "tost",
+        "baslangic": 0.762,
+        "bitis": 1.079
+      },
+      {
+        "kelime": "makinesinin",
+        "baslangic": 1.079,
+        "bitis": 1.841
+      },
+      {
+        "kelime": "kutusunu",
+        "baslangic": 1.841,
+        "bitis": 2.412
+      },
+      {
+        "kelime": "alırım.",
+        "baslangic": 2.412,
+        "bitis": 2.856
+      }
+    ]
+  }
+]

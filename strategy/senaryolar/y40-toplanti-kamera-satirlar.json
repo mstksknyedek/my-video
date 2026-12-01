@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-patron",
+    "metin": "Toplantı başlıyor, kameranı aç."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Açıyorum Kemal Bey."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Arkandaki halı çok renkli."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Annemin halısı, kaldıramadım."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Bir de sesin yankılanıyor."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Mutfaktayım, kusura bakmayın."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Neden mutfaktasın?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "İnternet en iyi burada çekiyor."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Peki arkanda biri tencereyle geçti."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Annem, yemek yapıyor."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Annene söyle, kamerayı görmüş, el sallıyor."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kemal Bey, size de börek ayırmış."
+  },
+  {
+    "kim": "sohbet-patron",
+    "metin": "Toplantıyı yarına erteliyorum, adres at."
+  }
+]

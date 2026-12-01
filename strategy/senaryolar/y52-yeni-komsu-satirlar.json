@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Yeni taşındın değil mi evladım?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Evet teyzeciğim, dün taşındık."
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Hoş geldiniz. Üç kişisiniz."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Evet, nereden bildiniz?"
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Kamyondan üç yatak indi."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ha, doğru."
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Bir de kediniz var."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kediyi de mi gördünüz?"
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Mama torbasını gördüm."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Teyze siz dedektif misiniz?"
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Hayır evladım, emekli öğretmenim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Anladım."
+  },
+  {
+    "kim": "sohbet-komsu",
+    "metin": "Bir de buzdolabınız yeni. Hayırlı olsun."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Teyze, garantisi de sizde mi?"
+  }
+]

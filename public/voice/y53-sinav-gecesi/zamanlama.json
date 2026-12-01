@@ -1,0 +1,338 @@
+[
+  {
+    "dosya": "voice/y53-sinav-gecesi/01-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Uyudun mu?",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Uyudun",
+        "baslangic": 0.0,
+        "bitis": 0.622
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 0.622,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hayır, çalışıyorum. Yarın sınav var.",
+    "ton": null,
+    "sure": 3.096,
+    "kelimeler": [
+      {
+        "kelime": "Hayır,",
+        "baslangic": 0.0,
+        "bitis": 0.546
+      },
+      {
+        "kelime": "çalışıyorum.",
+        "baslangic": 0.546,
+        "bitis": 1.639
+      },
+      {
+        "kelime": "Yarın",
+        "baslangic": 1.639,
+        "bitis": 2.185
+      },
+      {
+        "kelime": "sınav",
+        "baslangic": 2.185,
+        "bitis": 2.732
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 2.732,
+        "bitis": 3.096
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/03-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Ben de. Kaçıncı ünitedesin?",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.306
+      },
+      {
+        "kelime": "de.",
+        "baslangic": 0.306,
+        "bitis": 0.536
+      },
+      {
+        "kelime": "Kaçıncı",
+        "baslangic": 0.536,
+        "bitis": 1.149
+      },
+      {
+        "kelime": "ünitedesin?",
+        "baslangic": 1.149,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Birinci.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Birinci.",
+        "baslangic": 0.0,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/05-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Kaç ünite var?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.281
+      },
+      {
+        "kelime": "ünite",
+        "baslangic": 0.281,
+        "bitis": 0.703
+      },
+      {
+        "kelime": "var?",
+        "baslangic": 0.703,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "On iki.",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "On",
+        "baslangic": 0.0,
+        "bitis": 0.329
+      },
+      {
+        "kelime": "iki.",
+        "baslangic": 0.329,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/07-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Saat iki.",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Saat",
+        "baslangic": 0.0,
+        "bitis": 0.467
+      },
+      {
+        "kelime": "iki.",
+        "baslangic": 0.467,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Biliyorum.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/09-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Bir plan yapalım.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.237
+      },
+      {
+        "kelime": "plan",
+        "baslangic": 0.237,
+        "bitis": 0.534
+      },
+      {
+        "kelime": "yapalım.",
+        "baslangic": 0.534,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne planı?",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.32
+      },
+      {
+        "kelime": "planı?",
+        "baslangic": 0.32,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/11-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Sen tek sayıları oku, ben çift sayıları.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.256
+      },
+      {
+        "kelime": "tek",
+        "baslangic": 0.256,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "sayıları",
+        "baslangic": 0.512,
+        "bitis": 1.088
+      },
+      {
+        "kelime": "oku,",
+        "baslangic": 1.088,
+        "bitis": 1.344
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.344,
+        "bitis": 1.6
+      },
+      {
+        "kelime": "çift",
+        "baslangic": 1.6,
+        "bitis": 1.92
+      },
+      {
+        "kelime": "sayıları.",
+        "baslangic": 1.92,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Sonra?",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Sonra?",
+        "baslangic": 0.0,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/13-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Sonra yarın sınavda yan yana otururuz.",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Sonra",
+        "baslangic": 0.0,
+        "bitis": 0.356
+      },
+      {
+        "kelime": "yarın",
+        "baslangic": 0.356,
+        "bitis": 0.712
+      },
+      {
+        "kelime": "sınavda",
+        "baslangic": 0.712,
+        "bitis": 1.187
+      },
+      {
+        "kelime": "yan",
+        "baslangic": 1.187,
+        "bitis": 1.425
+      },
+      {
+        "kelime": "yana",
+        "baslangic": 1.425,
+        "bitis": 1.722
+      },
+      {
+        "kelime": "otururuz.",
+        "baslangic": 1.722,
+        "bitis": 2.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y53-sinav-gecesi/14-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Zeynep, sınav sözlü.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Zeynep,",
+        "baslangic": 0.0,
+        "bitis": 0.707
+      },
+      {
+        "kelime": "sınav",
+        "baslangic": 0.707,
+        "bitis": 1.314
+      },
+      {
+        "kelime": "sözlü.",
+        "baslangic": 1.314,
+        "bitis": 1.92
+      }
+    ]
+  }
+]

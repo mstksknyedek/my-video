@@ -1,0 +1,419 @@
+[
+  {
+    "dosya": "voice/y55-yeni-telefon/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kızım, yeni telefona yazı yazamıyorum.",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.381
+      },
+      {
+        "kelime": "yeni",
+        "baslangic": 0.381,
+        "bitis": 0.699
+      },
+      {
+        "kelime": "telefona",
+        "baslangic": 0.699,
+        "bitis": 1.271
+      },
+      {
+        "kelime": "yazı",
+        "baslangic": 1.271,
+        "bitis": 1.589
+      },
+      {
+        "kelime": "yazamıyorum.",
+        "baslangic": 1.589,
+        "bitis": 2.352
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Nasıl yazamıyorsun? Şu an yazıyorsun.",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.368
+      },
+      {
+        "kelime": "yazamıyorsun?",
+        "baslangic": 0.368,
+        "bitis": 1.165
+      },
+      {
+        "kelime": "Şu",
+        "baslangic": 1.165,
+        "bitis": 1.349
+      },
+      {
+        "kelime": "an",
+        "baslangic": 1.349,
+        "bitis": 1.533
+      },
+      {
+        "kelime": "yazıyorsun.",
+        "baslangic": 1.533,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Bu mesajı baban yazıyor.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.198
+      },
+      {
+        "kelime": "mesajı",
+        "baslangic": 0.198,
+        "bitis": 0.66
+      },
+      {
+        "kelime": "baban",
+        "baslangic": 0.66,
+        "bitis": 1.056
+      },
+      {
+        "kelime": "yazıyor.",
+        "baslangic": 1.056,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Babam neden yazıyor?",
+    "ton": null,
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Babam",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.36,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "yazıyor?",
+        "baslangic": 0.72,
+        "bitis": 1.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Çünkü ben söylüyorum, o yazıyor.",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Çünkü",
+        "baslangic": 0.0,
+        "bitis": 0.395
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.395,
+        "bitis": 0.658
+      },
+      {
+        "kelime": "söylüyorum,",
+        "baslangic": 0.658,
+        "bitis": 1.382
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.382,
+        "bitis": 1.514
+      },
+      {
+        "kelime": "yazıyor.",
+        "baslangic": 1.514,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Anne, sesli yazmayı açayım mı?",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.302
+      },
+      {
+        "kelime": "sesli",
+        "baslangic": 0.302,
+        "bitis": 0.665
+      },
+      {
+        "kelime": "yazmayı",
+        "baslangic": 0.665,
+        "bitis": 1.148
+      },
+      {
+        "kelime": "açayım",
+        "baslangic": 1.148,
+        "bitis": 1.571
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 1.571,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Açtık. Telefon her şeyi yanlış yazıyor.",
+    "ton": null,
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Açtık.",
+        "baslangic": 0.0,
+        "bitis": 0.44
+      },
+      {
+        "kelime": "Telefon",
+        "baslangic": 0.44,
+        "bitis": 1.026
+      },
+      {
+        "kelime": "her",
+        "baslangic": 1.026,
+        "bitis": 1.319
+      },
+      {
+        "kelime": "şeyi",
+        "baslangic": 1.319,
+        "bitis": 1.685
+      },
+      {
+        "kelime": "yanlış",
+        "baslangic": 1.685,
+        "bitis": 2.198
+      },
+      {
+        "kelime": "yazıyor.",
+        "baslangic": 2.198,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne yazıyor?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.183
+      },
+      {
+        "kelime": "yazıyor?",
+        "baslangic": 0.183,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Ben pilav diyorum, o pil var yazıyor.",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.293
+      },
+      {
+        "kelime": "pilav",
+        "baslangic": 0.293,
+        "bitis": 0.733
+      },
+      {
+        "kelime": "diyorum,",
+        "baslangic": 0.733,
+        "bitis": 1.32
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.32,
+        "bitis": 1.467
+      },
+      {
+        "kelime": "pil",
+        "baslangic": 1.467,
+        "bitis": 1.76
+      },
+      {
+        "kelime": "var",
+        "baslangic": 1.76,
+        "bitis": 2.053
+      },
+      {
+        "kelime": "yazıyor.",
+        "baslangic": 2.053,
+        "bitis": 2.64
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Daha yavaş konuş.",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Daha",
+        "baslangic": 0.0,
+        "bitis": 0.339
+      },
+      {
+        "kelime": "yavaş",
+        "baslangic": 0.339,
+        "bitis": 0.745
+      },
+      {
+        "kelime": "konuş.",
+        "baslangic": 0.745,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/11-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Yavaş konuşunca da uyuyor.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Yavaş",
+        "baslangic": 0.0,
+        "bitis": 0.415
+      },
+      {
+        "kelime": "konuşunca",
+        "baslangic": 0.415,
+        "bitis": 1.108
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.108,
+        "bitis": 1.315
+      },
+      {
+        "kelime": "uyuyor.",
+        "baslangic": 1.315,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kim uyuyor anne?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Kim",
+        "baslangic": 0.0,
+        "bitis": 0.246
+      },
+      {
+        "kelime": "uyuyor",
+        "baslangic": 0.246,
+        "bitis": 0.676
+      },
+      {
+        "kelime": "anne?",
+        "baslangic": 0.676,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y55-yeni-telefon/13-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Baban. Şimdi bu mesajı ben yazdım, gördün mü?",
+    "ton": null,
+    "sure": 2.808,
+    "kelimeler": [
+      {
+        "kelime": "Baban.",
+        "baslangic": 0.0,
+        "bitis": 0.392
+      },
+      {
+        "kelime": "Şimdi",
+        "baslangic": 0.392,
+        "bitis": 0.784
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.784,
+        "bitis": 0.98
+      },
+      {
+        "kelime": "mesajı",
+        "baslangic": 0.98,
+        "bitis": 1.437
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.437,
+        "bitis": 1.698
+      },
+      {
+        "kelime": "yazdım,",
+        "baslangic": 1.698,
+        "bitis": 2.155
+      },
+      {
+        "kelime": "gördün",
+        "baslangic": 2.155,
+        "bitis": 2.612
+      },
+      {
+        "kelime": "mü?",
+        "baslangic": 2.612,
+        "bitis": 2.808
+      }
+    ]
+  }
+]

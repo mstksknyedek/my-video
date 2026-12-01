@@ -1,0 +1,363 @@
+[
+  {
+    "dosya": "voice/y29-tatil-plani/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bu yaz tatile nereye gidelim?",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.174
+      },
+      {
+        "kelime": "yaz",
+        "baslangic": 0.174,
+        "bitis": 0.406
+      },
+      {
+        "kelime": "tatile",
+        "baslangic": 0.406,
+        "bitis": 0.811
+      },
+      {
+        "kelime": "nereye",
+        "baslangic": 0.811,
+        "bitis": 1.217
+      },
+      {
+        "kelime": "gidelim?",
+        "baslangic": 1.217,
+        "bitis": 1.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Sen nereyi istersen aşkım.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.225
+      },
+      {
+        "kelime": "nereyi",
+        "baslangic": 0.225,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "istersen",
+        "baslangic": 0.619,
+        "bitis": 1.126
+      },
+      {
+        "kelime": "aşkım.",
+        "baslangic": 1.126,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Deniz kenarı bir otel.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Deniz",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "kenarı",
+        "baslangic": 0.36,
+        "bitis": 0.78
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.78,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "otel.",
+        "baslangic": 1.02,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Harika, bakarım.",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Harika,",
+        "baslangic": 0.0,
+        "bitis": 0.493
+      },
+      {
+        "kelime": "bakarım.",
+        "baslangic": 0.493,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ama kalabalık olmasın.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.24
+      },
+      {
+        "kelime": "kalabalık",
+        "baslangic": 0.24,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "olmasın.",
+        "baslangic": 0.84,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Tamam, sakin bir yer.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.382
+      },
+      {
+        "kelime": "sakin",
+        "baslangic": 0.382,
+        "bitis": 0.763
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.763,
+        "bitis": 1.018
+      },
+      {
+        "kelime": "yer.",
+        "baslangic": 1.018,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ama sıkıcı da olmasın.",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.253
+      },
+      {
+        "kelime": "sıkıcı",
+        "baslangic": 0.253,
+        "bitis": 0.696
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.696,
+        "bitis": 0.886
+      },
+      {
+        "kelime": "olmasın.",
+        "baslangic": 0.886,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Sakin ama eğlenceli.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Sakin",
+        "baslangic": 0.0,
+        "bitis": 0.439
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 0.439,
+        "bitis": 0.732
+      },
+      {
+        "kelime": "eğlenceli.",
+        "baslangic": 0.732,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bir de ucuz olsun.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.213
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.213,
+        "bitis": 0.373
+      },
+      {
+        "kelime": "ucuz",
+        "baslangic": 0.373,
+        "bitis": 0.64
+      },
+      {
+        "kelime": "olsun.",
+        "baslangic": 0.64,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ucuz, sakin, eğlenceli, deniz kenarı.",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Ucuz,",
+        "baslangic": 0.0,
+        "bitis": 0.353
+      },
+      {
+        "kelime": "sakin,",
+        "baslangic": 0.353,
+        "bitis": 0.776
+      },
+      {
+        "kelime": "eğlenceli,",
+        "baslangic": 0.776,
+        "bitis": 1.482
+      },
+      {
+        "kelime": "deniz",
+        "baslangic": 1.482,
+        "bitis": 1.906
+      },
+      {
+        "kelime": "kenarı.",
+        "baslangic": 1.906,
+        "bitis": 2.4
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Aynen.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Aynen.",
+        "baslangic": 0.0,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Buldum.",
+    "ton": null,
+    "sure": 0.408,
+    "kelimeler": [
+      {
+        "kelime": "Buldum.",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/13-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Neresi?",
+    "ton": null,
+    "sure": 0.36,
+    "kelimeler": [
+      {
+        "kelime": "Neresi?",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y29-tatil-plani/14-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Annemlerin yazlığı. Annem de çok eğlencelidir.",
+    "ton": null,
+    "sure": 3.192,
+    "kelimeler": [
+      {
+        "kelime": "Annemlerin",
+        "baslangic": 0.0,
+        "bitis": 0.78
+      },
+      {
+        "kelime": "yazlığı.",
+        "baslangic": 0.78,
+        "bitis": 1.348
+      },
+      {
+        "kelime": "Annem",
+        "baslangic": 1.348,
+        "bitis": 1.773
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.773,
+        "bitis": 1.986
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.986,
+        "bitis": 2.27
+      },
+      {
+        "kelime": "eğlencelidir.",
+        "baslangic": 2.27,
+        "bitis": 3.192
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-anne",
+    "metin": "Servis kapıda, neredesin?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Geliyorum anne, ayakkabımı giyiyorum."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "On dakikadır ayakkabı giyiyorsun."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Bağcıklar çok zor."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Senin ayakkabın cırtlı."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Cırtı da zor."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Servis gidiyor bak."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Gitsin, sen bırakırsın."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Ben pijamayla mı bırakacağım?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Arabadan inmezsin."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Peki."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Ayakkabımı giydim, gidelim."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Ben de servise binip okula gittim. Sen yürü."
+  }
+]

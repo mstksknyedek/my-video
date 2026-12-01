@@ -1,0 +1,369 @@
+[
+  {
+    "dosya": "voice/y66-bebek-ismi/01-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Kızım, bebeğe ne isim koyacaksınız?",
+    "ton": null,
+    "sure": 2.856,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "bebeğe",
+        "baslangic": 0.504,
+        "bitis": 1.092
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.092,
+        "bitis": 1.344
+      },
+      {
+        "kelime": "isim",
+        "baslangic": 1.344,
+        "bitis": 1.764
+      },
+      {
+        "kelime": "koyacaksınız?",
+        "baslangic": 1.764,
+        "bitis": 2.856
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Daha karar vermedik babaanne.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Daha",
+        "baslangic": 0.0,
+        "bitis": 0.335
+      },
+      {
+        "kelime": "karar",
+        "baslangic": 0.335,
+        "bitis": 0.737
+      },
+      {
+        "kelime": "vermedik",
+        "baslangic": 0.737,
+        "bitis": 1.341
+      },
+      {
+        "kelime": "babaanne.",
+        "baslangic": 1.341,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/03-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Benim adımı koyun.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Benim",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      },
+      {
+        "kelime": "adımı",
+        "baslangic": 0.408,
+        "bitis": 0.816
+      },
+      {
+        "kelime": "koyun.",
+        "baslangic": 0.816,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Senin adın çok güzel ama...",
+    "ton": null,
+    "sure": 1.824,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.438
+      },
+      {
+        "kelime": "adın",
+        "baslangic": 0.438,
+        "bitis": 0.803
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.803,
+        "bitis": 1.094
+      },
+      {
+        "kelime": "güzel",
+        "baslangic": 1.094,
+        "bitis": 1.532
+      },
+      {
+        "kelime": "ama...",
+        "baslangic": 1.532,
+        "bitis": 1.824
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/05-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Ama ne?",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.37
+      },
+      {
+        "kelime": "ne?",
+        "baslangic": 0.37,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Erkek olursa olmaz.",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Erkek",
+        "baslangic": 0.0,
+        "bitis": 0.515
+      },
+      {
+        "kelime": "olursa",
+        "baslangic": 0.515,
+        "bitis": 1.117
+      },
+      {
+        "kelime": "olmaz.",
+        "baslangic": 1.117,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/07-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Erkek mi?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Erkek",
+        "baslangic": 0.0,
+        "bitis": 0.608
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.608,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Evet, erkek.",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.425
+      },
+      {
+        "kelime": "erkek.",
+        "baslangic": 0.425,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/09-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "O zaman dedenin adını koyun.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.149
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.149,
+        "bitis": 0.597
+      },
+      {
+        "kelime": "dedenin",
+        "baslangic": 0.597,
+        "bitis": 1.193
+      },
+      {
+        "kelime": "adını",
+        "baslangic": 1.193,
+        "bitis": 1.641
+      },
+      {
+        "kelime": "koyun.",
+        "baslangic": 1.641,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Dedenin adı ne güzel.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Dedenin",
+        "baslangic": 0.0,
+        "bitis": 0.558
+      },
+      {
+        "kelime": "adı",
+        "baslangic": 0.558,
+        "bitis": 0.837
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.837,
+        "bitis": 1.046
+      },
+      {
+        "kelime": "güzel.",
+        "baslangic": 1.046,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/11-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "İkinci ad da benim adım olsun.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "İkinci",
+        "baslangic": 0.0,
+        "bitis": 0.431
+      },
+      {
+        "kelime": "ad",
+        "baslangic": 0.431,
+        "bitis": 0.616
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.616,
+        "bitis": 0.801
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 0.801,
+        "bitis": 1.17
+      },
+      {
+        "kelime": "adım",
+        "baslangic": 1.17,
+        "bitis": 1.478
+      },
+      {
+        "kelime": "olsun.",
+        "baslangic": 1.478,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Erkek bebeğe mi?",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Erkek",
+        "baslangic": 0.0,
+        "bitis": 0.414
+      },
+      {
+        "kelime": "bebeğe",
+        "baslangic": 0.414,
+        "bitis": 0.897
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.897,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y66-bebek-ismi/13-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Herkes kısaca babaanne der, sorun olmaz.",
+    "ton": null,
+    "sure": 3.096,
+    "kelimeler": [
+      {
+        "kelime": "Herkes",
+        "baslangic": 0.0,
+        "bitis": 0.556
+      },
+      {
+        "kelime": "kısaca",
+        "baslangic": 0.556,
+        "bitis": 1.111
+      },
+      {
+        "kelime": "babaanne",
+        "baslangic": 1.111,
+        "bitis": 1.826
+      },
+      {
+        "kelime": "der,",
+        "baslangic": 1.826,
+        "bitis": 2.143
+      },
+      {
+        "kelime": "sorun",
+        "baslangic": 2.143,
+        "bitis": 2.62
+      },
+      {
+        "kelime": "olmaz.",
+        "baslangic": 2.62,
+        "bitis": 3.096
+      }
+    ]
+  }
+]

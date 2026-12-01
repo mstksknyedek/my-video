@@ -1,0 +1,363 @@
+[
+  {
+    "dosya": "voice/y39-kedi-bakici/01-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Kediye bakıyor musun?",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Kediye",
+        "baslangic": 0.0,
+        "bitis": 0.416
+      },
+      {
+        "kelime": "bakıyor",
+        "baslangic": 0.416,
+        "bitis": 0.891
+      },
+      {
+        "kelime": "musun?",
+        "baslangic": 0.891,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/02-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Bakıyorum abla.",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Bakıyorum",
+        "baslangic": 0.0,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "abla.",
+        "baslangic": 0.72,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/03-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Mamasını verdin mi?",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Mamasını",
+        "baslangic": 0.0,
+        "bitis": 0.523
+      },
+      {
+        "kelime": "verdin",
+        "baslangic": 0.523,
+        "bitis": 0.93
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.93,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/04-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Verdim.",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Verdim.",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/05-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Suyunu değiştirdin mi?",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Suyunu",
+        "baslangic": 0.0,
+        "bitis": 0.397
+      },
+      {
+        "kelime": "değiştirdin",
+        "baslangic": 0.397,
+        "bitis": 1.078
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.078,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/06-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Değiştirdim.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "Değiştirdim.",
+        "baslangic": 0.0,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/07-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Şu an ne yapıyor?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Şu",
+        "baslangic": 0.0,
+        "bitis": 0.182
+      },
+      {
+        "kelime": "an",
+        "baslangic": 0.182,
+        "bitis": 0.364
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.364,
+        "bitis": 0.546
+      },
+      {
+        "kelime": "yapıyor?",
+        "baslangic": 0.546,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/08-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Bana bakıyor.",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Bana",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "bakıyor.",
+        "baslangic": 0.36,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/09-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Neden sana bakıyor?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.333
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 0.333,
+        "bitis": 0.611
+      },
+      {
+        "kelime": "bakıyor?",
+        "baslangic": 0.611,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/10-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Çünkü çiçeğini devirdi ve ne diyeceğimi merak ediyor.",
+    "ton": null,
+    "sure": 3.624,
+    "kelimeler": [
+      {
+        "kelime": "Çünkü",
+        "baslangic": 0.0,
+        "bitis": 0.41
+      },
+      {
+        "kelime": "çiçeğini",
+        "baslangic": 0.41,
+        "bitis": 1.026
+      },
+      {
+        "kelime": "devirdi",
+        "baslangic": 1.026,
+        "bitis": 1.573
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 1.573,
+        "bitis": 1.778
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.778,
+        "bitis": 1.983
+      },
+      {
+        "kelime": "diyeceğimi",
+        "baslangic": 1.983,
+        "bitis": 2.735
+      },
+      {
+        "kelime": "merak",
+        "baslangic": 2.735,
+        "bitis": 3.145
+      },
+      {
+        "kelime": "ediyor.",
+        "baslangic": 3.145,
+        "bitis": 3.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/11-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Hangi çiçeği?",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "çiçeği?",
+        "baslangic": 0.443,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/12-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Senin en sevdiğin.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.536
+      },
+      {
+        "kelime": "en",
+        "baslangic": 0.536,
+        "bitis": 0.804
+      },
+      {
+        "kelime": "sevdiğin.",
+        "baslangic": 0.804,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/13-sohbet-abla.mp3",
+    "kim": "sohbet-abla",
+    "metin": "Kediye bir şey söyleme.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Kediye",
+        "baslangic": 0.0,
+        "bitis": 0.38
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.38,
+        "bitis": 0.597
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.597,
+        "bitis": 0.814
+      },
+      {
+        "kelime": "söyleme.",
+        "baslangic": 0.814,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y39-kedi-bakici/14-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ben de ona onu diyorum, sen söyle diye.",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.255
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.255,
+        "bitis": 0.447
+      },
+      {
+        "kelime": "ona",
+        "baslangic": 0.447,
+        "bitis": 0.702
+      },
+      {
+        "kelime": "onu",
+        "baslangic": 0.702,
+        "bitis": 0.957
+      },
+      {
+        "kelime": "diyorum,",
+        "baslangic": 0.957,
+        "bitis": 1.467
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.467,
+        "bitis": 1.722
+      },
+      {
+        "kelime": "söyle",
+        "baslangic": 1.722,
+        "bitis": 2.105
+      },
+      {
+        "kelime": "diye.",
+        "baslangic": 2.105,
+        "bitis": 2.424
+      }
+    ]
+  }
+]

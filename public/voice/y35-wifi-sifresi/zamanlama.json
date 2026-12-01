@@ -1,0 +1,389 @@
+[
+  {
+    "dosya": "voice/y35-wifi-sifresi/01-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Oğlum, sizin internetin şifresi neydi?",
+    "ton": null,
+    "sure": 2.952,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum,",
+        "baslangic": 0.0,
+        "bitis": 0.479
+      },
+      {
+        "kelime": "sizin",
+        "baslangic": 0.479,
+        "bitis": 0.957
+      },
+      {
+        "kelime": "internetin",
+        "baslangic": 0.957,
+        "bitis": 1.835
+      },
+      {
+        "kelime": "şifresi",
+        "baslangic": 1.835,
+        "bitis": 2.473
+      },
+      {
+        "kelime": "neydi?",
+        "baslangic": 2.473,
+        "bitis": 2.952
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Neden sordunuz Nermin Teyze?",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.329
+      },
+      {
+        "kelime": "sordunuz",
+        "baslangic": 0.329,
+        "bitis": 0.823
+      },
+      {
+        "kelime": "Nermin",
+        "baslangic": 0.823,
+        "bitis": 1.207
+      },
+      {
+        "kelime": "Teyze?",
+        "baslangic": 1.207,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/03-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Bizimki çekmiyor, sizinki çok güzel çekiyor.",
+    "ton": null,
+    "sure": 3.12,
+    "kelimeler": [
+      {
+        "kelime": "Bizimki",
+        "baslangic": 0.0,
+        "bitis": 0.58
+      },
+      {
+        "kelime": "çekmiyor,",
+        "baslangic": 0.58,
+        "bitis": 1.233
+      },
+      {
+        "kelime": "sizinki",
+        "baslangic": 1.233,
+        "bitis": 1.814
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.814,
+        "bitis": 2.104
+      },
+      {
+        "kelime": "güzel",
+        "baslangic": 2.104,
+        "bitis": 2.54
+      },
+      {
+        "kelime": "çekiyor.",
+        "baslangic": 2.54,
+        "bitis": 3.12
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Siz bizim internete nasıl bağlandınız?",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Siz",
+        "baslangic": 0.0,
+        "bitis": 0.27
+      },
+      {
+        "kelime": "bizim",
+        "baslangic": 0.27,
+        "bitis": 0.676
+      },
+      {
+        "kelime": "internete",
+        "baslangic": 0.676,
+        "bitis": 1.352
+      },
+      {
+        "kelime": "nasıl",
+        "baslangic": 1.352,
+        "bitis": 1.757
+      },
+      {
+        "kelime": "bağlandınız?",
+        "baslangic": 1.757,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/05-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Geçen sene annen vermişti.",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.41
+      },
+      {
+        "kelime": "sene",
+        "baslangic": 0.41,
+        "bitis": 0.751
+      },
+      {
+        "kelime": "annen",
+        "baslangic": 0.751,
+        "bitis": 1.161
+      },
+      {
+        "kelime": "vermişti.",
+        "baslangic": 1.161,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ben şifreyi değiştirdim ama.",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.25
+      },
+      {
+        "kelime": "şifreyi",
+        "baslangic": 0.25,
+        "bitis": 0.751
+      },
+      {
+        "kelime": "değiştirdim",
+        "baslangic": 0.751,
+        "bitis": 1.502
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 1.502,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/07-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Biliyorum, o yüzden soruyorum.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum,",
+        "baslangic": 0.0,
+        "bitis": 0.737
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.737,
+        "bitis": 0.884
+      },
+      {
+        "kelime": "yüzden",
+        "baslangic": 0.884,
+        "bitis": 1.399
+      },
+      {
+        "kelime": "soruyorum.",
+        "baslangic": 1.399,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Teyze, bu biraz garip oldu.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Teyze,",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.432,
+        "bitis": 0.648
+      },
+      {
+        "kelime": "biraz",
+        "baslangic": 0.648,
+        "bitis": 1.08
+      },
+      {
+        "kelime": "garip",
+        "baslangic": 1.08,
+        "bitis": 1.512
+      },
+      {
+        "kelime": "oldu.",
+        "baslangic": 1.512,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/09-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Karşılığında sana börek gönderirim.",
+    "ton": null,
+    "sure": 2.928,
+    "kelimeler": [
+      {
+        "kelime": "Karşılığında",
+        "baslangic": 0.0,
+        "bitis": 1.088
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 1.088,
+        "bitis": 1.506
+      },
+      {
+        "kelime": "börek",
+        "baslangic": 1.506,
+        "bitis": 2.008
+      },
+      {
+        "kelime": "gönderirim.",
+        "baslangic": 2.008,
+        "bitis": 2.928
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne böreği?",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.209
+      },
+      {
+        "kelime": "böreği?",
+        "baslangic": 0.209,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/11-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Kıymalı.",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Kıymalı.",
+        "baslangic": 0.0,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Şifre ıspanak bir iki üç.",
+    "ton": null,
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Şifre",
+        "baslangic": 0.0,
+        "bitis": 0.536
+      },
+      {
+        "kelime": "ıspanak",
+        "baslangic": 0.536,
+        "bitis": 1.25
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.25,
+        "bitis": 1.607
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 1.607,
+        "bitis": 1.964
+      },
+      {
+        "kelime": "üç.",
+        "baslangic": 1.964,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y35-wifi-sifresi/13-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Ispanaklı da yaparım o zaman.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Ispanaklı",
+        "baslangic": 0.0,
+        "bitis": 0.497
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.497,
+        "bitis": 0.646
+      },
+      {
+        "kelime": "yaparım",
+        "baslangic": 0.646,
+        "bitis": 1.043
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.043,
+        "bitis": 1.142
+      },
+      {
+        "kelime": "zaman.",
+        "baslangic": 1.142,
+        "bitis": 1.44
+      }
+    ]
+  }
+]

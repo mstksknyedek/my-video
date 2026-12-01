@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Pazar mangal yapıyoruz, gelirsin."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Gelirim enişte, ne getireyim?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Hiçbir şey. Her şey hazır."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Et?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Hazır."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kömür?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Hazır."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Mangal?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Hazır. Sen de hazır ol."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Neden?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Çünkü mangalı sen yakacaksın."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ama siz usta değil misiniz?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Ustalar yakmaz, yorum yapar."
+  }
+]

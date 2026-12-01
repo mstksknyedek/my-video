@@ -1,0 +1,394 @@
+[
+  {
+    "dosya": "voice/y19-komsunun-kedisi/01-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Kızım, senin kedi bizim balkonda.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.473
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.473,
+        "bitis": 0.945
+      },
+      {
+        "kelime": "kedi",
+        "baslangic": 0.945,
+        "bitis": 1.339
+      },
+      {
+        "kelime": "bizim",
+        "baslangic": 1.339,
+        "bitis": 1.811
+      },
+      {
+        "kelime": "balkonda.",
+        "baslangic": 1.811,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Aa, kusura bakmayın Nermin Hanım, hemen alırım.",
+    "ton": null,
+    "sure": 3.0,
+    "kelimeler": [
+      {
+        "kelime": "Aa,",
+        "baslangic": 0.0,
+        "bitis": 0.2
+      },
+      {
+        "kelime": "kusura",
+        "baslangic": 0.2,
+        "bitis": 0.667
+      },
+      {
+        "kelime": "bakmayın",
+        "baslangic": 0.667,
+        "bitis": 1.267
+      },
+      {
+        "kelime": "Nermin",
+        "baslangic": 1.267,
+        "bitis": 1.733
+      },
+      {
+        "kelime": "Hanım,",
+        "baslangic": 1.733,
+        "bitis": 2.133
+      },
+      {
+        "kelime": "hemen",
+        "baslangic": 2.133,
+        "bitis": 2.533
+      },
+      {
+        "kelime": "alırım.",
+        "baslangic": 2.533,
+        "bitis": 3.0
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/03-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Acele etme, kahve içiyoruz.",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Acele",
+        "baslangic": 0.0,
+        "bitis": 0.51
+      },
+      {
+        "kelime": "etme,",
+        "baslangic": 0.51,
+        "bitis": 0.934
+      },
+      {
+        "kelime": "kahve",
+        "baslangic": 0.934,
+        "bitis": 1.444
+      },
+      {
+        "kelime": "içiyoruz.",
+        "baslangic": 1.444,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kim kahve içiyor?",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Kim",
+        "baslangic": 0.0,
+        "bitis": 0.265
+      },
+      {
+        "kelime": "kahve",
+        "baslangic": 0.265,
+        "bitis": 0.664
+      },
+      {
+        "kelime": "içiyor?",
+        "baslangic": 0.664,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/05-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Ben ve kedi.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 0.432,
+        "bitis": 0.756
+      },
+      {
+        "kelime": "kedi.",
+        "baslangic": 0.756,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kedi kahve içmez ki.",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Kedi",
+        "baslangic": 0.0,
+        "bitis": 0.354
+      },
+      {
+        "kelime": "kahve",
+        "baslangic": 0.354,
+        "bitis": 0.779
+      },
+      {
+        "kelime": "içmez",
+        "baslangic": 0.779,
+        "bitis": 1.204
+      },
+      {
+        "kelime": "ki.",
+        "baslangic": 1.204,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/07-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Ben içiyorum, o da beni dinliyor.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.261
+      },
+      {
+        "kelime": "içiyorum,",
+        "baslangic": 0.261,
+        "bitis": 0.848
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.848,
+        "bitis": 0.979
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.979,
+        "bitis": 1.175
+      },
+      {
+        "kelime": "beni",
+        "baslangic": 1.175,
+        "bitis": 1.501
+      },
+      {
+        "kelime": "dinliyor.",
+        "baslangic": 1.501,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Neyi dinliyor?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Neyi",
+        "baslangic": 0.0,
+        "bitis": 0.326
+      },
+      {
+        "kelime": "dinliyor?",
+        "baslangic": 0.326,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/09-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Üst kattaki gençlerin dedikodusunu.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Üst",
+        "baslangic": 0.0,
+        "bitis": 0.261
+      },
+      {
+        "kelime": "kattaki",
+        "baslangic": 0.261,
+        "bitis": 0.782
+      },
+      {
+        "kelime": "gençlerin",
+        "baslangic": 0.782,
+        "bitis": 1.433
+      },
+      {
+        "kelime": "dedikodusunu.",
+        "baslangic": 1.433,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Nermin Hanım, kedim dedikodu sevmez.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Nermin",
+        "baslangic": 0.0,
+        "bitis": 0.494
+      },
+      {
+        "kelime": "Hanım,",
+        "baslangic": 0.494,
+        "bitis": 0.918
+      },
+      {
+        "kelime": "kedim",
+        "baslangic": 0.918,
+        "bitis": 1.342
+      },
+      {
+        "kelime": "dedikodu",
+        "baslangic": 1.342,
+        "bitis": 1.978
+      },
+      {
+        "kelime": "sevmez.",
+        "baslangic": 1.978,
+        "bitis": 2.472
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/11-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Sevmez mi? Kulaklarını hiç indirmedi.",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Sevmez",
+        "baslangic": 0.0,
+        "bitis": 0.495
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.495,
+        "bitis": 0.707
+      },
+      {
+        "kelime": "Kulaklarını",
+        "baslangic": 0.707,
+        "bitis": 1.555
+      },
+      {
+        "kelime": "hiç",
+        "baslangic": 1.555,
+        "bitis": 1.837
+      },
+      {
+        "kelime": "indirmedi.",
+        "baslangic": 1.837,
+        "bitis": 2.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Geliyorum şimdi.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Geliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.63
+      },
+      {
+        "kelime": "şimdi.",
+        "baslangic": 0.63,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y19-komsunun-kedisi/13-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Gel, senin hakkında da konuşacağız.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Gel,",
+        "baslangic": 0.0,
+        "bitis": 0.28
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.28,
+        "bitis": 0.699
+      },
+      {
+        "kelime": "hakkında",
+        "baslangic": 0.699,
+        "bitis": 1.328
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.328,
+        "bitis": 1.537
+      },
+      {
+        "kelime": "konuşacağız.",
+        "baslangic": 1.537,
+        "bitis": 2.376
+      }
+    ]
+  }
+]

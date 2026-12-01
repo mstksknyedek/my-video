@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Kuzen, alışveriş merkezindeyim, arabamı bulamıyorum."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hangi kata park ettin?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Hatırlamıyorum."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hangi renk bölümdeydi?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Bir renk vardı ama."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Fotoğraf çektin mi?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Çektim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Süper, ne yazıyor?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Fotoğrafta sadece arabam var."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Arka planda bir şey yok mu?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "Bir sütun var."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Kaç sütun var orada?"
+  },
+  {
+    "kim": "sohbet-kuzen",
+    "metin": "İki yüz. Ben sütun sütun geziyorum, akşama görüşürüz."
+  }
+]

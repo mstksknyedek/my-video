@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Piknik alanına vardım, neredesin?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ben de vardım. Mangal sende mi?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Hayır, sende değil mi?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Hayır. Kömür sende mi?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Hayır."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Et?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Hayır."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Biz ne getirdik?"
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Ben piknik örtüsü getirdim."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ben de çatal."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Bir örtü bir çatal."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Çok güzel piknik oldu ya."
+  },
+  {
+    "kim": "sohbet-arkadas",
+    "metin": "Ben eve dönüyorum, annem köfte yapmış. Sen de gel."
+  }
+]

@@ -1,0 +1,384 @@
+[
+  {
+    "dosya": "voice/y40-toplanti-kamera/01-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Toplantı başlıyor, kameranı aç.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Toplantı",
+        "baslangic": 0.0,
+        "bitis": 0.511
+      },
+      {
+        "kelime": "başlıyor,",
+        "baslangic": 0.511,
+        "bitis": 1.022
+      },
+      {
+        "kelime": "kameranı",
+        "baslangic": 1.022,
+        "bitis": 1.534
+      },
+      {
+        "kelime": "aç.",
+        "baslangic": 1.534,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Açıyorum Kemal Bey.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Açıyorum",
+        "baslangic": 0.0,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.489,
+        "bitis": 0.815
+      },
+      {
+        "kelime": "Bey.",
+        "baslangic": 0.815,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/03-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Arkandaki halı çok renkli.",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Arkandaki",
+        "baslangic": 0.0,
+        "bitis": 0.628
+      },
+      {
+        "kelime": "halı",
+        "baslangic": 0.628,
+        "bitis": 0.942
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.942,
+        "bitis": 1.193
+      },
+      {
+        "kelime": "renkli.",
+        "baslangic": 1.193,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Annemin halısı, kaldıramadım.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Annemin",
+        "baslangic": 0.0,
+        "bitis": 0.535
+      },
+      {
+        "kelime": "halısı,",
+        "baslangic": 0.535,
+        "bitis": 1.003
+      },
+      {
+        "kelime": "kaldıramadım.",
+        "baslangic": 1.003,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/05-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Bir de sesin yankılanıyor.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.24
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.24,
+        "bitis": 0.42
+      },
+      {
+        "kelime": "sesin",
+        "baslangic": 0.42,
+        "bitis": 0.78
+      },
+      {
+        "kelime": "yankılanıyor.",
+        "baslangic": 0.78,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Mutfaktayım, kusura bakmayın.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Mutfaktayım,",
+        "baslangic": 0.0,
+        "bitis": 0.658
+      },
+      {
+        "kelime": "kusura",
+        "baslangic": 0.658,
+        "bitis": 1.042
+      },
+      {
+        "kelime": "bakmayın.",
+        "baslangic": 1.042,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/07-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Neden mutfaktasın?",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.416
+      },
+      {
+        "kelime": "mutfaktasın?",
+        "baslangic": 0.416,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "İnternet en iyi burada çekiyor.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "İnternet",
+        "baslangic": 0.0,
+        "bitis": 0.481
+      },
+      {
+        "kelime": "en",
+        "baslangic": 0.481,
+        "bitis": 0.641
+      },
+      {
+        "kelime": "iyi",
+        "baslangic": 0.641,
+        "bitis": 0.855
+      },
+      {
+        "kelime": "burada",
+        "baslangic": 0.855,
+        "bitis": 1.229
+      },
+      {
+        "kelime": "çekiyor.",
+        "baslangic": 1.229,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/09-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Peki arkanda biri tencereyle geçti.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.326
+      },
+      {
+        "kelime": "arkanda",
+        "baslangic": 0.326,
+        "bitis": 0.847
+      },
+      {
+        "kelime": "biri",
+        "baslangic": 0.847,
+        "bitis": 1.173
+      },
+      {
+        "kelime": "tencereyle",
+        "baslangic": 1.173,
+        "bitis": 1.889
+      },
+      {
+        "kelime": "geçti.",
+        "baslangic": 1.889,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Annem, yemek yapıyor.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Annem,",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "yemek",
+        "baslangic": 0.432,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "yapıyor.",
+        "baslangic": 0.864,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/11-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Annene söyle, kamerayı görmüş, el sallıyor.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Annene",
+        "baslangic": 0.0,
+        "bitis": 0.406
+      },
+      {
+        "kelime": "söyle,",
+        "baslangic": 0.406,
+        "bitis": 0.753
+      },
+      {
+        "kelime": "kamerayı",
+        "baslangic": 0.753,
+        "bitis": 1.275
+      },
+      {
+        "kelime": "görmüş,",
+        "baslangic": 1.275,
+        "bitis": 1.681
+      },
+      {
+        "kelime": "el",
+        "baslangic": 1.681,
+        "bitis": 1.854
+      },
+      {
+        "kelime": "sallıyor.",
+        "baslangic": 1.854,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kemal Bey, size de börek ayırmış.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.0,
+        "bitis": 0.387
+      },
+      {
+        "kelime": "Bey,",
+        "baslangic": 0.387,
+        "bitis": 0.645
+      },
+      {
+        "kelime": "size",
+        "baslangic": 0.645,
+        "bitis": 0.968
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.968,
+        "bitis": 1.161
+      },
+      {
+        "kelime": "börek",
+        "baslangic": 1.161,
+        "bitis": 1.548
+      },
+      {
+        "kelime": "ayırmış.",
+        "baslangic": 1.548,
+        "bitis": 2.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y40-toplanti-kamera/13-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Toplantıyı yarına erteliyorum, adres at.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Toplantıyı",
+        "baslangic": 0.0,
+        "bitis": 0.596
+      },
+      {
+        "kelime": "yarına",
+        "baslangic": 0.596,
+        "bitis": 0.975
+      },
+      {
+        "kelime": "erteliyorum,",
+        "baslangic": 0.975,
+        "bitis": 1.625
+      },
+      {
+        "kelime": "adres",
+        "baslangic": 1.625,
+        "bitis": 1.95
+      },
+      {
+        "kelime": "at.",
+        "baslangic": 1.95,
+        "bitis": 2.112
+      }
+    ]
+  }
+]

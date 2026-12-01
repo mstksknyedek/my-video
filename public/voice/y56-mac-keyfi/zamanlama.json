@@ -1,0 +1,403 @@
+[
+  {
+    "dosya": "voice/y56-mac-keyfi/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Maçı izliyor musun?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Maçı",
+        "baslangic": 0.0,
+        "bitis": 0.272
+      },
+      {
+        "kelime": "izliyor",
+        "baslangic": 0.272,
+        "bitis": 0.706
+      },
+      {
+        "kelime": "musun?",
+        "baslangic": 0.706,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "İzliyorum baba, çok heyecanlı.",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "İzliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.513
+      },
+      {
+        "kelime": "baba,",
+        "baslangic": 0.513,
+        "bitis": 0.77
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.77,
+        "bitis": 0.975
+      },
+      {
+        "kelime": "heyecanlı.",
+        "baslangic": 0.975,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/03-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Bu hakem ne yapıyor?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.198
+      },
+      {
+        "kelime": "hakem",
+        "baslangic": 0.198,
+        "bitis": 0.594
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.594,
+        "bitis": 0.792
+      },
+      {
+        "kelime": "yapıyor?",
+        "baslangic": 0.792,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Bence doğru karar verdi.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Bence",
+        "baslangic": 0.0,
+        "bitis": 0.324
+      },
+      {
+        "kelime": "doğru",
+        "baslangic": 0.324,
+        "bitis": 0.648
+      },
+      {
+        "kelime": "karar",
+        "baslangic": 0.648,
+        "bitis": 0.972
+      },
+      {
+        "kelime": "verdi.",
+        "baslangic": 0.972,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/05-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Sen hangi taraftasın?",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.242
+      },
+      {
+        "kelime": "hangi",
+        "baslangic": 0.242,
+        "bitis": 0.606
+      },
+      {
+        "kelime": "taraftasın?",
+        "baslangic": 0.606,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Senin tarafında baba.",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.329
+      },
+      {
+        "kelime": "tarafında",
+        "baslangic": 0.329,
+        "bitis": 0.878
+      },
+      {
+        "kelime": "baba.",
+        "baslangic": 0.878,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/07-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "O zaman bu karar yanlış.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.134
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.134,
+        "bitis": 0.536
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.536,
+        "bitis": 0.737
+      },
+      {
+        "kelime": "karar",
+        "baslangic": 0.737,
+        "bitis": 1.139
+      },
+      {
+        "kelime": "yanlış.",
+        "baslangic": 1.139,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tamam, yanlış.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "yanlış.",
+        "baslangic": 0.443,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/09-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Gol oldu mu?",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Gol",
+        "baslangic": 0.0,
+        "bitis": 0.256
+      },
+      {
+        "kelime": "oldu",
+        "baslangic": 0.256,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 0.576,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Sen izlemiyor musun?",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.187
+      },
+      {
+        "kelime": "izlemiyor",
+        "baslangic": 0.187,
+        "bitis": 0.655
+      },
+      {
+        "kelime": "musun?",
+        "baslangic": 0.655,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "İzliyorum ama annen kanalı değiştirdi.",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "İzliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.644
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 0.644,
+        "bitis": 0.902
+      },
+      {
+        "kelime": "annen",
+        "baslangic": 0.902,
+        "bitis": 1.288
+      },
+      {
+        "kelime": "kanalı",
+        "baslangic": 1.288,
+        "bitis": 1.739
+      },
+      {
+        "kelime": "değiştirdi.",
+        "baslangic": 1.739,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne izliyor?",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.19
+      },
+      {
+        "kelime": "izliyor?",
+        "baslangic": 0.19,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Yemek yarışması. Ben de sana soruyorum.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Yemek",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "yarışması.",
+        "baslangic": 0.36,
+        "bitis": 0.96
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 0.96,
+        "bitis": 1.2
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.2,
+        "bitis": 1.38
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 1.38,
+        "bitis": 1.68
+      },
+      {
+        "kelime": "soruyorum.",
+        "baslangic": 1.68,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y56-mac-keyfi/14-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Baba, tam şu an gol oldu. Hangisine sevinelim?",
+    "ton": null,
+    "sure": 2.928,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.333
+      },
+      {
+        "kelime": "tam",
+        "baslangic": 0.333,
+        "bitis": 0.599
+      },
+      {
+        "kelime": "şu",
+        "baslangic": 0.599,
+        "bitis": 0.799
+      },
+      {
+        "kelime": "an",
+        "baslangic": 0.799,
+        "bitis": 0.998
+      },
+      {
+        "kelime": "gol",
+        "baslangic": 0.998,
+        "bitis": 1.264
+      },
+      {
+        "kelime": "oldu.",
+        "baslangic": 1.264,
+        "bitis": 1.597
+      },
+      {
+        "kelime": "Hangisine",
+        "baslangic": 1.597,
+        "bitis": 2.263
+      },
+      {
+        "kelime": "sevinelim?",
+        "baslangic": 2.263,
+        "bitis": 2.928
+      }
+    ]
+  }
+]

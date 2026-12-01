@@ -1,0 +1,408 @@
+[
+  {
+    "dosya": "voice/y59-ilk-maas/01-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Anne, ilk maaşımı aldım!",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "ilk",
+        "baslangic": 0.443,
+        "bitis": 0.798
+      },
+      {
+        "kelime": "maaşımı",
+        "baslangic": 0.798,
+        "bitis": 1.508
+      },
+      {
+        "kelime": "aldım!",
+        "baslangic": 1.508,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/02-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Oğlum, çok sevindim. Ne yapacaksın?",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum,",
+        "baslangic": 0.0,
+        "bitis": 0.428
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.428,
+        "bitis": 0.713
+      },
+      {
+        "kelime": "sevindim.",
+        "baslangic": 0.713,
+        "bitis": 1.354
+      },
+      {
+        "kelime": "Ne",
+        "baslangic": 1.354,
+        "bitis": 1.568
+      },
+      {
+        "kelime": "yapacaksın?",
+        "baslangic": 1.568,
+        "bitis": 2.352
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/03-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Sana bir hediye alacağım.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Sana",
+        "baslangic": 0.0,
+        "bitis": 0.269
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.269,
+        "bitis": 0.484
+      },
+      {
+        "kelime": "hediye",
+        "baslangic": 0.484,
+        "bitis": 0.86
+      },
+      {
+        "kelime": "alacağım.",
+        "baslangic": 0.86,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/04-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Gerek yok kuzum, sen kendine al.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Gerek",
+        "baslangic": 0.0,
+        "bitis": 0.413
+      },
+      {
+        "kelime": "yok",
+        "baslangic": 0.413,
+        "bitis": 0.689
+      },
+      {
+        "kelime": "kuzum,",
+        "baslangic": 0.689,
+        "bitis": 1.102
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.102,
+        "bitis": 1.378
+      },
+      {
+        "kelime": "kendine",
+        "baslangic": 1.378,
+        "bitis": 1.929
+      },
+      {
+        "kelime": "al.",
+        "baslangic": 1.929,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/05-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Olmaz, ne istersin?",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Olmaz,",
+        "baslangic": 0.0,
+        "bitis": 0.544
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.544,
+        "bitis": 0.816
+      },
+      {
+        "kelime": "istersin?",
+        "baslangic": 0.816,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/06-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Hiçbir şey istemem.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Hiçbir",
+        "baslangic": 0.0,
+        "bitis": 0.38
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.38,
+        "bitis": 0.597
+      },
+      {
+        "kelime": "istemem.",
+        "baslangic": 0.597,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/07-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Söyle lütfen.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Söyle",
+        "baslangic": 0.0,
+        "bitis": 0.454
+      },
+      {
+        "kelime": "lütfen.",
+        "baslangic": 0.454,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/08-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Yeni bir tencere seti olabilir.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Yeni",
+        "baslangic": 0.0,
+        "bitis": 0.337
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.337,
+        "bitis": 0.606
+      },
+      {
+        "kelime": "tencere",
+        "baslangic": 0.606,
+        "bitis": 1.145
+      },
+      {
+        "kelime": "seti",
+        "baslangic": 1.145,
+        "bitis": 1.482
+      },
+      {
+        "kelime": "olabilir.",
+        "baslangic": 1.482,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/09-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tamam, alıyorum.",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.442
+      },
+      {
+        "kelime": "alıyorum.",
+        "baslangic": 0.442,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/10-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Bir de çaydanlık.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.311
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.311,
+        "bitis": 0.544
+      },
+      {
+        "kelime": "çaydanlık.",
+        "baslangic": 0.544,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/11-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tamam.",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Tamam.",
+        "baslangic": 0.0,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/12-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Bir de bulaşık makinesi bozuldu.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.24
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.24,
+        "bitis": 0.42
+      },
+      {
+        "kelime": "bulaşık",
+        "baslangic": 0.42,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "makinesi",
+        "baslangic": 0.9,
+        "bitis": 1.44
+      },
+      {
+        "kelime": "bozuldu.",
+        "baslangic": 1.44,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/13-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Anne, maaşım bir tane.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.463
+      },
+      {
+        "kelime": "maaşım",
+        "baslangic": 0.463,
+        "bitis": 1.111
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.111,
+        "bitis": 1.481
+      },
+      {
+        "kelime": "tane.",
+        "baslangic": 1.481,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y59-ilk-maas/14-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Biliyorum oğlum. Taksit yap, ben de sana yemek yaparım.",
+    "ton": null,
+    "sure": 3.648,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.688
+      },
+      {
+        "kelime": "oğlum.",
+        "baslangic": 0.688,
+        "bitis": 1.101
+      },
+      {
+        "kelime": "Taksit",
+        "baslangic": 1.101,
+        "bitis": 1.583
+      },
+      {
+        "kelime": "yap,",
+        "baslangic": 1.583,
+        "bitis": 1.858
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.858,
+        "bitis": 2.134
+      },
+      {
+        "kelime": "de",
+        "baslangic": 2.134,
+        "bitis": 2.34
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 2.34,
+        "bitis": 2.684
+      },
+      {
+        "kelime": "yemek",
+        "baslangic": 2.684,
+        "bitis": 3.097
+      },
+      {
+        "kelime": "yaparım.",
+        "baslangic": 3.097,
+        "bitis": 3.648
+      }
+    ]
+  }
+]

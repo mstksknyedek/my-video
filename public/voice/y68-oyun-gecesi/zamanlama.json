@@ -1,0 +1,379 @@
+[
+  {
+    "dosya": "voice/y68-oyun-gecesi/01-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Bu akşam kutu oyunu gecesi, geliyor musun?",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.167
+      },
+      {
+        "kelime": "akşam",
+        "baslangic": 0.167,
+        "bitis": 0.5
+      },
+      {
+        "kelime": "kutu",
+        "baslangic": 0.5,
+        "bitis": 0.779
+      },
+      {
+        "kelime": "oyunu",
+        "baslangic": 0.779,
+        "bitis": 1.112
+      },
+      {
+        "kelime": "gecesi,",
+        "baslangic": 1.112,
+        "bitis": 1.501
+      },
+      {
+        "kelime": "geliyor",
+        "baslangic": 1.501,
+        "bitis": 1.946
+      },
+      {
+        "kelime": "musun?",
+        "baslangic": 1.946,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Geliyorum, ama bu sefer kavga yok.",
+    "ton": null,
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "Geliyorum,",
+        "baslangic": 0.0,
+        "bitis": 0.611
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 0.611,
+        "bitis": 0.855
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.855,
+        "bitis": 1.039
+      },
+      {
+        "kelime": "sefer",
+        "baslangic": 1.039,
+        "bitis": 1.405
+      },
+      {
+        "kelime": "kavga",
+        "baslangic": 1.405,
+        "bitis": 1.772
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 1.772,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/03-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Ne kavgası?",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.223
+      },
+      {
+        "kelime": "kavgası?",
+        "baslangic": 0.223,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Geçen sefer kocan tahtayı devirdi.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.364
+      },
+      {
+        "kelime": "sefer",
+        "baslangic": 0.364,
+        "bitis": 0.728
+      },
+      {
+        "kelime": "kocan",
+        "baslangic": 0.728,
+        "bitis": 1.093
+      },
+      {
+        "kelime": "tahtayı",
+        "baslangic": 1.093,
+        "bitis": 1.578
+      },
+      {
+        "kelime": "devirdi.",
+        "baslangic": 1.578,
+        "bitis": 2.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/05-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Yanlışlıkla oldu.",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Yanlışlıkla",
+        "baslangic": 0.0,
+        "bitis": 1.0
+      },
+      {
+        "kelime": "oldu.",
+        "baslangic": 1.0,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kaybetmek üzereydi.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Kaybetmek",
+        "baslangic": 0.0,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "üzereydi.",
+        "baslangic": 0.72,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/07-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Tesadüf.",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Tesadüf.",
+        "baslangic": 0.0,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Önceki sefer de kartları yuttu.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "Önceki",
+        "baslangic": 0.0,
+        "bitis": 0.444
+      },
+      {
+        "kelime": "sefer",
+        "baslangic": 0.444,
+        "bitis": 0.825
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.825,
+        "bitis": 1.016
+      },
+      {
+        "kelime": "kartları",
+        "baslangic": 1.016,
+        "bitis": 1.587
+      },
+      {
+        "kelime": "yuttu.",
+        "baslangic": 1.587,
+        "bitis": 1.968
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/09-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "O da tesadüf.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.159
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.159,
+        "bitis": 0.397
+      },
+      {
+        "kelime": "tesadüf.",
+        "baslangic": 0.397,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kartı yutmak tesadüf mü?",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Kartı",
+        "baslangic": 0.0,
+        "bitis": 0.438
+      },
+      {
+        "kelime": "yutmak",
+        "baslangic": 0.438,
+        "bitis": 0.949
+      },
+      {
+        "kelime": "tesadüf",
+        "baslangic": 0.949,
+        "bitis": 1.533
+      },
+      {
+        "kelime": "mü?",
+        "baslangic": 1.533,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/11-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Ağzındaydı, düşündü.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Ağzındaydı,",
+        "baslangic": 0.0,
+        "bitis": 0.959
+      },
+      {
+        "kelime": "düşündü.",
+        "baslangic": 0.959,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bu akşam ne oynuyoruz?",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.173
+      },
+      {
+        "kelime": "akşam",
+        "baslangic": 0.173,
+        "bitis": 0.52
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.52,
+        "bitis": 0.694
+      },
+      {
+        "kelime": "oynuyoruz?",
+        "baslangic": 0.694,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y68-oyun-gecesi/13-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Yumuşak taşlı bir oyun aldım. Yutulursa da sorun yok.",
+    "ton": null,
+    "sure": 2.76,
+    "kelimeler": [
+      {
+        "kelime": "Yumuşak",
+        "baslangic": 0.0,
+        "bitis": 0.425
+      },
+      {
+        "kelime": "taşlı",
+        "baslangic": 0.425,
+        "bitis": 0.743
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.743,
+        "bitis": 0.955
+      },
+      {
+        "kelime": "oyun",
+        "baslangic": 0.955,
+        "bitis": 1.221
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 1.221,
+        "bitis": 1.539
+      },
+      {
+        "kelime": "Yutulursa",
+        "baslangic": 1.539,
+        "bitis": 2.07
+      },
+      {
+        "kelime": "da",
+        "baslangic": 2.07,
+        "bitis": 2.229
+      },
+      {
+        "kelime": "sorun",
+        "baslangic": 2.229,
+        "bitis": 2.548
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 2.548,
+        "bitis": 2.76
+      }
+    ]
+  }
+]

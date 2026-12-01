@@ -1,0 +1,384 @@
+[
+  {
+    "dosya": "voice/y67-yanlis-kisi/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kemal Bey yine toplantıyı uzatıyor, uyuyacağım.",
+    "ton": null,
+    "sure": 3.672,
+    "kelimeler": [
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.0,
+        "bitis": 0.479
+      },
+      {
+        "kelime": "Bey",
+        "baslangic": 0.479,
+        "bitis": 0.798
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 0.798,
+        "bitis": 1.197
+      },
+      {
+        "kelime": "toplantıyı",
+        "baslangic": 1.197,
+        "bitis": 2.075
+      },
+      {
+        "kelime": "uzatıyor,",
+        "baslangic": 2.075,
+        "bitis": 2.794
+      },
+      {
+        "kelime": "uyuyacağım.",
+        "baslangic": 2.794,
+        "bitis": 3.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/02-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Anlamadım?",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Anlamadım?",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Pardon Kemal Bey, yanlış kişiye attım.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Pardon",
+        "baslangic": 0.0,
+        "bitis": 0.4
+      },
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.4,
+        "bitis": 0.742
+      },
+      {
+        "kelime": "Bey,",
+        "baslangic": 0.742,
+        "bitis": 0.97
+      },
+      {
+        "kelime": "yanlış",
+        "baslangic": 0.97,
+        "bitis": 1.37
+      },
+      {
+        "kelime": "kişiye",
+        "baslangic": 1.37,
+        "bitis": 1.77
+      },
+      {
+        "kelime": "attım.",
+        "baslangic": 1.77,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/04-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Kime atacaktın?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Kime",
+        "baslangic": 0.0,
+        "bitis": 0.304
+      },
+      {
+        "kelime": "atacaktın?",
+        "baslangic": 0.304,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Eşime.",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Eşime.",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/06-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Eşin de toplantıda mı?",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Eşin",
+        "baslangic": 0.0,
+        "bitis": 0.262
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.262,
+        "bitis": 0.419
+      },
+      {
+        "kelime": "toplantıda",
+        "baslangic": 0.419,
+        "bitis": 0.995
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.995,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hayır, o evde.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Hayır,",
+        "baslangic": 0.0,
+        "bitis": 0.598
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.598,
+        "bitis": 0.798
+      },
+      {
+        "kelime": "evde.",
+        "baslangic": 0.798,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/08-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Peki ben toplantıyı uzatıyor muyum?",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.302
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.302,
+        "bitis": 0.543
+      },
+      {
+        "kelime": "toplantıyı",
+        "baslangic": 0.543,
+        "bitis": 1.207
+      },
+      {
+        "kelime": "uzatıyor",
+        "baslangic": 1.207,
+        "bitis": 1.75
+      },
+      {
+        "kelime": "muyum?",
+        "baslangic": 1.75,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kesinlikle hayır, çok verimli.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Kesinlikle",
+        "baslangic": 0.0,
+        "bitis": 0.701
+      },
+      {
+        "kelime": "hayır,",
+        "baslangic": 0.701,
+        "bitis": 1.083
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.083,
+        "bitis": 1.338
+      },
+      {
+        "kelime": "verimli.",
+        "baslangic": 1.338,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/10-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "Peki neden uyuyacaksın?",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.365
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.365,
+        "bitis": 0.803
+      },
+      {
+        "kelime": "uyuyacaksın?",
+        "baslangic": 0.803,
+        "bitis": 1.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Huzurdan Kemal Bey. Çok huzurlu bir toplantı.",
+    "ton": null,
+    "sure": 3.0,
+    "kelimeler": [
+      {
+        "kelime": "Huzurdan",
+        "baslangic": 0.0,
+        "bitis": 0.614
+      },
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.614,
+        "bitis": 1.023
+      },
+      {
+        "kelime": "Bey.",
+        "baslangic": 1.023,
+        "bitis": 1.295
+      },
+      {
+        "kelime": "Çok",
+        "baslangic": 1.295,
+        "bitis": 1.568
+      },
+      {
+        "kelime": "huzurlu",
+        "baslangic": 1.568,
+        "bitis": 2.114
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 2.114,
+        "bitis": 2.386
+      },
+      {
+        "kelime": "toplantı.",
+        "baslangic": 2.386,
+        "bitis": 3.0
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/12-sohbet-patron.mp3",
+    "kim": "sohbet-patron",
+    "metin": "O zaman sen sunum yap.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.137
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.137,
+        "bitis": 0.55
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.55,
+        "bitis": 0.825
+      },
+      {
+        "kelime": "sunum",
+        "baslangic": 0.825,
+        "bitis": 1.237
+      },
+      {
+        "kelime": "yap.",
+        "baslangic": 1.237,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y67-yanlis-kisi/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Uyumadan önce mi, uyandıktan sonra mı?",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Uyumadan",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "önce",
+        "baslangic": 0.537,
+        "bitis": 0.835
+      },
+      {
+        "kelime": "mi,",
+        "baslangic": 0.835,
+        "bitis": 1.014
+      },
+      {
+        "kelime": "uyandıktan",
+        "baslangic": 1.014,
+        "bitis": 1.671
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 1.671,
+        "bitis": 2.029
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 2.029,
+        "bitis": 2.208
+      }
+    ]
+  }
+]

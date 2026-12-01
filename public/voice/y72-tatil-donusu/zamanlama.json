@@ -1,0 +1,369 @@
+[
+  {
+    "dosya": "voice/y72-tatil-donusu/01-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Tatilden döndünüz mü kızım?",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Tatilden",
+        "baslangic": 0.0,
+        "bitis": 0.68
+      },
+      {
+        "kelime": "döndünüz",
+        "baslangic": 0.68,
+        "bitis": 1.36
+      },
+      {
+        "kelime": "mü",
+        "baslangic": 1.36,
+        "bitis": 1.587
+      },
+      {
+        "kelime": "kızım?",
+        "baslangic": 1.587,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Döndük teyzeciğim, nereden bildiniz?",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Döndük",
+        "baslangic": 0.0,
+        "bitis": 0.384
+      },
+      {
+        "kelime": "teyzeciğim,",
+        "baslangic": 0.384,
+        "bitis": 0.987
+      },
+      {
+        "kelime": "nereden",
+        "baslangic": 0.987,
+        "bitis": 1.426
+      },
+      {
+        "kelime": "bildiniz?",
+        "baslangic": 1.426,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/03-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Işığınız yandı.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Işığınız",
+        "baslangic": 0.0,
+        "bitis": 0.763
+      },
+      {
+        "kelime": "yandı.",
+        "baslangic": 0.763,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Siz ışığımıza mı bakıyordunuz?",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Siz",
+        "baslangic": 0.0,
+        "bitis": 0.227
+      },
+      {
+        "kelime": "ışığımıza",
+        "baslangic": 0.227,
+        "bitis": 0.795
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 0.795,
+        "bitis": 0.966
+      },
+      {
+        "kelime": "bakıyordunuz?",
+        "baslangic": 0.966,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/05-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Çiçeklerinizi suladım ya.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "Çiçeklerinizi",
+        "baslangic": 0.0,
+        "bitis": 1.102
+      },
+      {
+        "kelime": "suladım",
+        "baslangic": 1.102,
+        "bitis": 1.732
+      },
+      {
+        "kelime": "ya.",
+        "baslangic": 1.732,
+        "bitis": 1.968
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ama size anahtar vermedik.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.24
+      },
+      {
+        "kelime": "size",
+        "baslangic": 0.24,
+        "bitis": 0.54
+      },
+      {
+        "kelime": "anahtar",
+        "baslangic": 0.54,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "vermedik.",
+        "baslangic": 1.02,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/07-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Balkondan suladım, hortumla.",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Balkondan",
+        "baslangic": 0.0,
+        "bitis": 0.836
+      },
+      {
+        "kelime": "suladım,",
+        "baslangic": 0.836,
+        "bitis": 1.504
+      },
+      {
+        "kelime": "hortumla.",
+        "baslangic": 1.504,
+        "bitis": 2.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Teyze, biz dördüncü kattayız.",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Teyze,",
+        "baslangic": 0.0,
+        "bitis": 0.437
+      },
+      {
+        "kelime": "biz",
+        "baslangic": 0.437,
+        "bitis": 0.729
+      },
+      {
+        "kelime": "dördüncü",
+        "baslangic": 0.729,
+        "bitis": 1.384
+      },
+      {
+        "kelime": "kattayız.",
+        "baslangic": 1.384,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/09-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Ben de beşinci kattayım.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.26
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.26,
+        "bitis": 0.455
+      },
+      {
+        "kelime": "beşinci",
+        "baslangic": 0.455,
+        "bitis": 0.975
+      },
+      {
+        "kelime": "kattayım.",
+        "baslangic": 0.975,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Aşağı doğru mu suladınız?",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Aşağı",
+        "baslangic": 0.0,
+        "bitis": 0.386
+      },
+      {
+        "kelime": "doğru",
+        "baslangic": 0.386,
+        "bitis": 0.772
+      },
+      {
+        "kelime": "mu",
+        "baslangic": 0.772,
+        "bitis": 0.965
+      },
+      {
+        "kelime": "suladınız?",
+        "baslangic": 0.965,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/11-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Evet, yağmur gibi.",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.515
+      },
+      {
+        "kelime": "yağmur",
+        "baslangic": 0.515,
+        "bitis": 1.237
+      },
+      {
+        "kelime": "gibi.",
+        "baslangic": 1.237,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "O yüzden balkondaki çamaşırlar ıslak.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.136
+      },
+      {
+        "kelime": "yüzden",
+        "baslangic": 0.136,
+        "bitis": 0.613
+      },
+      {
+        "kelime": "balkondaki",
+        "baslangic": 0.613,
+        "bitis": 1.362
+      },
+      {
+        "kelime": "çamaşırlar",
+        "baslangic": 1.362,
+        "bitis": 2.111
+      },
+      {
+        "kelime": "ıslak.",
+        "baslangic": 2.111,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y72-tatil-donusu/13-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Onları da yıkadım say, iyi tatiller.",
+    "ton": null,
+    "sure": 2.856,
+    "kelimeler": [
+      {
+        "kelime": "Onları",
+        "baslangic": 0.0,
+        "bitis": 0.571
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.571,
+        "bitis": 0.816
+      },
+      {
+        "kelime": "yıkadım",
+        "baslangic": 0.816,
+        "bitis": 1.469
+      },
+      {
+        "kelime": "say,",
+        "baslangic": 1.469,
+        "bitis": 1.795
+      },
+      {
+        "kelime": "iyi",
+        "baslangic": 1.795,
+        "bitis": 2.122
+      },
+      {
+        "kelime": "tatiller.",
+        "baslangic": 2.122,
+        "bitis": 2.856
+      }
+    ]
+  }
+]

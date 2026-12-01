@@ -1,0 +1,364 @@
+[
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Elektrikler kesildi, mum nerede?",
+    "ton": null,
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "Elektrikler",
+        "baslangic": 0.0,
+        "bitis": 0.78
+      },
+      {
+        "kelime": "kesildi,",
+        "baslangic": 0.78,
+        "bitis": 1.301
+      },
+      {
+        "kelime": "mum",
+        "baslangic": 1.301,
+        "bitis": 1.561
+      },
+      {
+        "kelime": "nerede?",
+        "baslangic": 1.561,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Mutfak çekmecesinde.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Mutfak",
+        "baslangic": 0.0,
+        "bitis": 0.412
+      },
+      {
+        "kelime": "çekmecesinde.",
+        "baslangic": 0.412,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hangi çekmece?",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.401
+      },
+      {
+        "kelime": "çekmece?",
+        "baslangic": 0.401,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Soldan üçüncü.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Soldan",
+        "baslangic": 0.0,
+        "bitis": 0.516
+      },
+      {
+        "kelime": "üçüncü.",
+        "baslangic": 0.516,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Karanlıkta hangisi üçüncü?",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Karanlıkta",
+        "baslangic": 0.0,
+        "bitis": 0.701
+      },
+      {
+        "kelime": "hangisi",
+        "baslangic": 0.701,
+        "bitis": 1.21
+      },
+      {
+        "kelime": "üçüncü?",
+        "baslangic": 1.21,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Telefonun fenerini aç.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Telefonun",
+        "baslangic": 0.0,
+        "bitis": 0.622
+      },
+      {
+        "kelime": "fenerini",
+        "baslangic": 0.622,
+        "bitis": 1.181
+      },
+      {
+        "kelime": "aç.",
+        "baslangic": 1.181,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Telefonun şarjı bitti.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Telefonun",
+        "baslangic": 0.0,
+        "bitis": 0.622
+      },
+      {
+        "kelime": "şarjı",
+        "baslangic": 0.622,
+        "bitis": 0.995
+      },
+      {
+        "kelime": "bitti.",
+        "baslangic": 0.995,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Elektrik kesik, şarj edemedim.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Elektrik",
+        "baslangic": 0.0,
+        "bitis": 0.529
+      },
+      {
+        "kelime": "kesik,",
+        "baslangic": 0.529,
+        "bitis": 0.881
+      },
+      {
+        "kelime": "şarj",
+        "baslangic": 0.881,
+        "bitis": 1.175
+      },
+      {
+        "kelime": "edemedim.",
+        "baslangic": 1.175,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Elektrik beş dakika önce kesildi.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "Elektrik",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 0.537,
+        "bitis": 0.775
+      },
+      {
+        "kelime": "dakika",
+        "baslangic": 0.775,
+        "bitis": 1.193
+      },
+      {
+        "kelime": "önce",
+        "baslangic": 1.193,
+        "bitis": 1.491
+      },
+      {
+        "kelime": "kesildi.",
+        "baslangic": 1.491,
+        "bitis": 1.968
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ondan önce de oyun oynuyordum.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Ondan",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "önce",
+        "baslangic": 0.288,
+        "bitis": 0.528
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.528,
+        "bitis": 0.672
+      },
+      {
+        "kelime": "oyun",
+        "baslangic": 0.672,
+        "bitis": 0.912
+      },
+      {
+        "kelime": "oynuyordum.",
+        "baslangic": 0.912,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, ben geliyorum, oyunu da ben bitireceğim.",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.326
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.326,
+        "bitis": 0.544
+      },
+      {
+        "kelime": "geliyorum,",
+        "baslangic": 0.544,
+        "bitis": 1.088
+      },
+      {
+        "kelime": "oyunu",
+        "baslangic": 1.088,
+        "bitis": 1.414
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.414,
+        "bitis": 1.578
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.578,
+        "bitis": 1.795
+      },
+      {
+        "kelime": "bitireceğim.",
+        "baslangic": 1.795,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y70-elektrik-kesintisi/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Elektrik geldi. Mum da senin elinde değil mi?",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Elektrik",
+        "baslangic": 0.0,
+        "bitis": 0.491
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 0.491,
+        "bitis": 0.818
+      },
+      {
+        "kelime": "Mum",
+        "baslangic": 0.818,
+        "bitis": 1.036
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.036,
+        "bitis": 1.2
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 1.2,
+        "bitis": 1.527
+      },
+      {
+        "kelime": "elinde",
+        "baslangic": 1.527,
+        "bitis": 1.909
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 1.909,
+        "bitis": 2.236
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 2.236,
+        "bitis": 2.4
+      }
+    ]
+  }
+]

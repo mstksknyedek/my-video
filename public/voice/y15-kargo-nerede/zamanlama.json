@@ -1,0 +1,393 @@
+[
+  {
+    "dosya": "voice/y15-kargo-nerede/01-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Anne, kapıya kargo geldi mi?",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "kapıya",
+        "baslangic": 0.36,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "kargo",
+        "baslangic": 0.864,
+        "bitis": 1.296
+      },
+      {
+        "kelime": "geldi",
+        "baslangic": 1.296,
+        "bitis": 1.728
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.728,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/02-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Geldi kızım. Kocaman bir kutu.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Geldi",
+        "baslangic": 0.0,
+        "bitis": 0.442
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.442,
+        "bitis": 0.884
+      },
+      {
+        "kelime": "Kocaman",
+        "baslangic": 0.884,
+        "bitis": 1.473
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.473,
+        "bitis": 1.768
+      },
+      {
+        "kelime": "kutu.",
+        "baslangic": 1.768,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/03-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Oh, sakın açma, sürpriz.",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Oh,",
+        "baslangic": 0.0,
+        "bitis": 0.242
+      },
+      {
+        "kelime": "sakın",
+        "baslangic": 0.242,
+        "bitis": 0.727
+      },
+      {
+        "kelime": "açma,",
+        "baslangic": 0.727,
+        "bitis": 1.13
+      },
+      {
+        "kelime": "sürpriz.",
+        "baslangic": 1.13,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/04-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Açmadım.",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Açmadım.",
+        "baslangic": 0.0,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/05-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Teşekkürler anneciğim.",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Teşekkürler",
+        "baslangic": 0.0,
+        "bitis": 0.759
+      },
+      {
+        "kelime": "anneciğim.",
+        "baslangic": 0.759,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/06-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Sadece salladım biraz.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.542
+      },
+      {
+        "kelime": "salladım",
+        "baslangic": 0.542,
+        "bitis": 1.239
+      },
+      {
+        "kelime": "biraz.",
+        "baslangic": 1.239,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/07-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "İçinde tabak var anne!",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "İçinde",
+        "baslangic": 0.0,
+        "bitis": 0.573
+      },
+      {
+        "kelime": "tabak",
+        "baslangic": 0.573,
+        "bitis": 1.064
+      },
+      {
+        "kelime": "var",
+        "baslangic": 1.064,
+        "bitis": 1.391
+      },
+      {
+        "kelime": "anne!",
+        "baslangic": 1.391,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/08-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Artık yok.",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Artık",
+        "baslangic": 0.0,
+        "bitis": 0.49
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 0.49,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/09-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Nasıl yok?",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.49
+      },
+      {
+        "kelime": "yok?",
+        "baslangic": 0.49,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/10-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Artık bir sürü küçük tabak var.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Artık",
+        "baslangic": 0.0,
+        "bitis": 0.386
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.386,
+        "bitis": 0.643
+      },
+      {
+        "kelime": "sürü",
+        "baslangic": 0.643,
+        "bitis": 0.964
+      },
+      {
+        "kelime": "küçük",
+        "baslangic": 0.964,
+        "bitis": 1.349
+      },
+      {
+        "kelime": "tabak",
+        "baslangic": 1.349,
+        "bitis": 1.735
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.735,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/11-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Anne, o senin doğum günü hediyendi.",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.356
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.356,
+        "bitis": 0.499
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.499,
+        "bitis": 0.927
+      },
+      {
+        "kelime": "doğum",
+        "baslangic": 0.927,
+        "bitis": 1.355
+      },
+      {
+        "kelime": "günü",
+        "baslangic": 1.355,
+        "bitis": 1.711
+      },
+      {
+        "kelime": "hediyendi.",
+        "baslangic": 1.711,
+        "bitis": 2.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/12-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "O zaman çok sevindim kızım.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.116
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.116,
+        "bitis": 0.462
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.462,
+        "bitis": 0.693
+      },
+      {
+        "kelime": "sevindim",
+        "baslangic": 0.693,
+        "bitis": 1.213
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 1.213,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/13-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kırıldığı için mi?",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Kırıldığı",
+        "baslangic": 0.0,
+        "bitis": 0.653
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.653,
+        "bitis": 0.98
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.98,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y15-kargo-nerede/14-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Yok, mozaik yapmayı hep istiyordum.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Yok,",
+        "baslangic": 0.0,
+        "bitis": 0.291
+      },
+      {
+        "kelime": "mozaik",
+        "baslangic": 0.291,
+        "bitis": 0.8
+      },
+      {
+        "kelime": "yapmayı",
+        "baslangic": 0.8,
+        "bitis": 1.381
+      },
+      {
+        "kelime": "hep",
+        "baslangic": 1.381,
+        "bitis": 1.672
+      },
+      {
+        "kelime": "istiyordum.",
+        "baslangic": 1.672,
+        "bitis": 2.472
+      }
+    ]
+  }
+]

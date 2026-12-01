@@ -1,0 +1,344 @@
+[
+  {
+    "dosya": "voice/y43-uzaktan-ders/01-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Mert, derstesin değil mi?",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Mert,",
+        "baslangic": 0.0,
+        "bitis": 0.35
+      },
+      {
+        "kelime": "derstesin",
+        "baslangic": 0.35,
+        "bitis": 1.05
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 1.05,
+        "bitis": 1.47
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.47,
+        "bitis": 1.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/02-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Evet hocam, buradayım.",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Evet",
+        "baslangic": 0.0,
+        "bitis": 0.263
+      },
+      {
+        "kelime": "hocam,",
+        "baslangic": 0.263,
+        "bitis": 0.578
+      },
+      {
+        "kelime": "buradayım.",
+        "baslangic": 0.578,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/03-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Kameranda sadece tavan görünüyor.",
+    "ton": null,
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "Kameranda",
+        "baslangic": 0.0,
+        "bitis": 0.611
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 0.611,
+        "bitis": 1.039
+      },
+      {
+        "kelime": "tavan",
+        "baslangic": 1.039,
+        "bitis": 1.405
+      },
+      {
+        "kelime": "görünüyor.",
+        "baslangic": 1.405,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/04-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Kamera bozuk hocam.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Kamera",
+        "baslangic": 0.0,
+        "bitis": 0.354
+      },
+      {
+        "kelime": "bozuk",
+        "baslangic": 0.354,
+        "bitis": 0.657
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 0.657,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/05-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Tavan çok net ama.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Tavan",
+        "baslangic": 0.0,
+        "bitis": 0.416
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.416,
+        "bitis": 0.693
+      },
+      {
+        "kelime": "net",
+        "baslangic": 0.693,
+        "bitis": 0.971
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 0.971,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/06-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Tavanımız çok güzel hocam.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Tavanımız",
+        "baslangic": 0.0,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.489,
+        "bitis": 0.685
+      },
+      {
+        "kelime": "güzel",
+        "baslangic": 0.685,
+        "bitis": 0.978
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 0.978,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/07-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Bir de horlama sesi geliyor.",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.233
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.233,
+        "bitis": 0.408
+      },
+      {
+        "kelime": "horlama",
+        "baslangic": 0.408,
+        "bitis": 0.874
+      },
+      {
+        "kelime": "sesi",
+        "baslangic": 0.874,
+        "bitis": 1.166
+      },
+      {
+        "kelime": "geliyor.",
+        "baslangic": 1.166,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/08-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "O kardeşim hocam.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.138
+      },
+      {
+        "kelime": "kardeşim",
+        "baslangic": 0.138,
+        "bitis": 0.761
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 0.761,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/09-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Senin kardeşin yok.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.409
+      },
+      {
+        "kelime": "kardeşin",
+        "baslangic": 0.409,
+        "bitis": 1.023
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 1.023,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/10-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Yeni doğdu hocam.",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Yeni",
+        "baslangic": 0.0,
+        "bitis": 0.275
+      },
+      {
+        "kelime": "doğdu",
+        "baslangic": 0.275,
+        "bitis": 0.606
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 0.606,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/11-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Tebrikler. Adı ne?",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Tebrikler.",
+        "baslangic": 0.0,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "Adı",
+        "baslangic": 0.72,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "ne?",
+        "baslangic": 1.008,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/12-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Mert.",
+    "ton": null,
+    "sure": 0.432,
+    "kelimeler": [
+      {
+        "kelime": "Mert.",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y43-uzaktan-ders/13-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Mert'e söyle, uyanınca sözlüye kalkacak.",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Mert'e",
+        "baslangic": 0.0,
+        "bitis": 0.457
+      },
+      {
+        "kelime": "söyle,",
+        "baslangic": 0.457,
+        "bitis": 0.848
+      },
+      {
+        "kelime": "uyanınca",
+        "baslangic": 0.848,
+        "bitis": 1.435
+      },
+      {
+        "kelime": "sözlüye",
+        "baslangic": 1.435,
+        "bitis": 1.957
+      },
+      {
+        "kelime": "kalkacak.",
+        "baslangic": 1.957,
+        "bitis": 2.544
+      }
+    ]
+  }
+]

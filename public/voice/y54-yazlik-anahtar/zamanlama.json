@@ -1,0 +1,378 @@
+[
+  {
+    "dosya": "voice/y54-yazlik-anahtar/01-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Enişte, yazlığın anahtarı sende mi?",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Enişte,",
+        "baslangic": 0.0,
+        "bitis": 0.484
+      },
+      {
+        "kelime": "yazlığın",
+        "baslangic": 0.484,
+        "bitis": 1.107
+      },
+      {
+        "kelime": "anahtarı",
+        "baslangic": 1.107,
+        "bitis": 1.729
+      },
+      {
+        "kelime": "sende",
+        "baslangic": 1.729,
+        "bitis": 2.144
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 2.144,
+        "bitis": 2.352
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/02-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Bende. Neden sordun?",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Bende.",
+        "baslangic": 0.0,
+        "bitis": 0.44
+      },
+      {
+        "kelime": "Neden",
+        "baslangic": 0.44,
+        "bitis": 0.879
+      },
+      {
+        "kelime": "sordun?",
+        "baslangic": 0.879,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/03-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Hafta sonu arkadaşlarla gideceğiz.",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Hafta",
+        "baslangic": 0.0,
+        "bitis": 0.309
+      },
+      {
+        "kelime": "sonu",
+        "baslangic": 0.309,
+        "bitis": 0.567
+      },
+      {
+        "kelime": "arkadaşlarla",
+        "baslangic": 0.567,
+        "bitis": 1.237
+      },
+      {
+        "kelime": "gideceğiz.",
+        "baslangic": 1.237,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/04-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Kaç kişi?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.299
+      },
+      {
+        "kelime": "kişi?",
+        "baslangic": 0.299,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/05-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Dört kişi.",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Dört",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      },
+      {
+        "kelime": "kişi.",
+        "baslangic": 0.312,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/06-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Olur. Bir şartla.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Olur.",
+        "baslangic": 0.0,
+        "bitis": 0.405
+      },
+      {
+        "kelime": "Bir",
+        "baslangic": 0.405,
+        "bitis": 0.729
+      },
+      {
+        "kelime": "şartla.",
+        "baslangic": 0.729,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/07-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Yine mi şart?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Yine",
+        "baslangic": 0.0,
+        "bitis": 0.323
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 0.323,
+        "bitis": 0.517
+      },
+      {
+        "kelime": "şart?",
+        "baslangic": 0.517,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/08-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Bahçedeki çimleri biçeceksiniz.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Bahçedeki",
+        "baslangic": 0.0,
+        "bitis": 0.581
+      },
+      {
+        "kelime": "çimleri",
+        "baslangic": 0.581,
+        "bitis": 1.045
+      },
+      {
+        "kelime": "biçeceksiniz.",
+        "baslangic": 1.045,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/09-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tamam, kolay.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.492
+      },
+      {
+        "kelime": "kolay.",
+        "baslangic": 0.492,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/10-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Bir de çiti boyayacaksınız.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.235
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.235,
+        "bitis": 0.411
+      },
+      {
+        "kelime": "çiti",
+        "baslangic": 0.411,
+        "bitis": 0.704
+      },
+      {
+        "kelime": "boyayacaksınız.",
+        "baslangic": 0.704,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/11-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Peki.",
+    "ton": null,
+    "sure": 0.456,
+    "kelimeler": [
+      {
+        "kelime": "Peki.",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/12-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Bir de çatıyı tamir edeceksiniz.",
+    "ton": null,
+    "sure": 1.896,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.237
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.237,
+        "bitis": 0.415
+      },
+      {
+        "kelime": "çatıyı",
+        "baslangic": 0.415,
+        "bitis": 0.829
+      },
+      {
+        "kelime": "tamir",
+        "baslangic": 0.829,
+        "bitis": 1.185
+      },
+      {
+        "kelime": "edeceksiniz.",
+        "baslangic": 1.185,
+        "bitis": 1.896
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/13-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Enişte, bu tatil mi iş mi?",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Enişte,",
+        "baslangic": 0.0,
+        "bitis": 0.598
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.598,
+        "bitis": 0.854
+      },
+      {
+        "kelime": "tatil",
+        "baslangic": 0.854,
+        "bitis": 1.367
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.367,
+        "bitis": 1.623
+      },
+      {
+        "kelime": "iş",
+        "baslangic": 1.623,
+        "bitis": 1.88
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.88,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y54-yazlik-anahtar/14-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Hafta sonu ben de geliyorum. Ustabaşı benim.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Hafta",
+        "baslangic": 0.0,
+        "bitis": 0.345
+      },
+      {
+        "kelime": "sonu",
+        "baslangic": 0.345,
+        "bitis": 0.632
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.632,
+        "bitis": 0.862
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.862,
+        "bitis": 1.035
+      },
+      {
+        "kelime": "geliyorum.",
+        "baslangic": 1.035,
+        "bitis": 1.61
+      },
+      {
+        "kelime": "Ustabaşı",
+        "baslangic": 1.61,
+        "bitis": 2.127
+      },
+      {
+        "kelime": "benim.",
+        "baslangic": 2.127,
+        "bitis": 2.472
+      }
+    ]
+  }
+]

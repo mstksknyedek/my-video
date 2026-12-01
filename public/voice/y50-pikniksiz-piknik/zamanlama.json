@@ -1,0 +1,364 @@
+[
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/01-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Piknik alanına vardım, neredesin?",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Piknik",
+        "baslangic": 0.0,
+        "bitis": 0.389
+      },
+      {
+        "kelime": "alanına",
+        "baslangic": 0.389,
+        "bitis": 0.833
+      },
+      {
+        "kelime": "vardım,",
+        "baslangic": 0.833,
+        "bitis": 1.221
+      },
+      {
+        "kelime": "neredesin?",
+        "baslangic": 1.221,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ben de vardım. Mangal sende mi?",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.23
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.23,
+        "bitis": 0.403
+      },
+      {
+        "kelime": "vardım.",
+        "baslangic": 0.403,
+        "bitis": 0.806
+      },
+      {
+        "kelime": "Mangal",
+        "baslangic": 0.806,
+        "bitis": 1.21
+      },
+      {
+        "kelime": "sende",
+        "baslangic": 1.21,
+        "bitis": 1.555
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.555,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/03-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Hayır, sende değil mi?",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Hayır,",
+        "baslangic": 0.0,
+        "bitis": 0.37
+      },
+      {
+        "kelime": "sende",
+        "baslangic": 0.37,
+        "bitis": 0.741
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 0.741,
+        "bitis": 1.111
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.111,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Hayır. Kömür sende mi?",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "Hayır.",
+        "baslangic": 0.0,
+        "bitis": 0.425
+      },
+      {
+        "kelime": "Kömür",
+        "baslangic": 0.425,
+        "bitis": 0.85
+      },
+      {
+        "kelime": "sende",
+        "baslangic": 0.85,
+        "bitis": 1.275
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.275,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/05-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Hayır.",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Hayır.",
+        "baslangic": 0.0,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Et?",
+    "ton": null,
+    "sure": 0.408,
+    "kelimeler": [
+      {
+        "kelime": "Et?",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/07-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Hayır.",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Hayır.",
+        "baslangic": 0.0,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Biz ne getirdik?",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Biz",
+        "baslangic": 0.0,
+        "bitis": 0.18
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.18,
+        "bitis": 0.315
+      },
+      {
+        "kelime": "getirdik?",
+        "baslangic": 0.315,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/09-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Ben piknik örtüsü getirdim.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.185
+      },
+      {
+        "kelime": "piknik",
+        "baslangic": 0.185,
+        "bitis": 0.508
+      },
+      {
+        "kelime": "örtüsü",
+        "baslangic": 0.508,
+        "bitis": 0.832
+      },
+      {
+        "kelime": "getirdim.",
+        "baslangic": 0.832,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ben de çatal.",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.214
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.214,
+        "bitis": 0.375
+      },
+      {
+        "kelime": "çatal.",
+        "baslangic": 0.375,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/11-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Bir örtü bir çatal.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.207
+      },
+      {
+        "kelime": "örtü",
+        "baslangic": 0.207,
+        "bitis": 0.466
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.466,
+        "bitis": 0.673
+      },
+      {
+        "kelime": "çatal.",
+        "baslangic": 0.673,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Çok güzel piknik oldu ya.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.257
+      },
+      {
+        "kelime": "güzel",
+        "baslangic": 0.257,
+        "bitis": 0.643
+      },
+      {
+        "kelime": "piknik",
+        "baslangic": 0.643,
+        "bitis": 1.093
+      },
+      {
+        "kelime": "oldu",
+        "baslangic": 1.093,
+        "bitis": 1.415
+      },
+      {
+        "kelime": "ya.",
+        "baslangic": 1.415,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y50-pikniksiz-piknik/13-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Ben eve dönüyorum, annem köfte yapmış. Sen de gel.",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.204
+      },
+      {
+        "kelime": "eve",
+        "baslangic": 0.204,
+        "bitis": 0.408
+      },
+      {
+        "kelime": "dönüyorum,",
+        "baslangic": 0.408,
+        "bitis": 0.918
+      },
+      {
+        "kelime": "annem",
+        "baslangic": 0.918,
+        "bitis": 1.224
+      },
+      {
+        "kelime": "köfte",
+        "baslangic": 1.224,
+        "bitis": 1.53
+      },
+      {
+        "kelime": "yapmış.",
+        "baslangic": 1.53,
+        "bitis": 1.887
+      },
+      {
+        "kelime": "Sen",
+        "baslangic": 1.887,
+        "bitis": 2.091
+      },
+      {
+        "kelime": "de",
+        "baslangic": 2.091,
+        "bitis": 2.244
+      },
+      {
+        "kelime": "gel.",
+        "baslangic": 2.244,
+        "bitis": 2.448
+      }
+    ]
+  }
+]

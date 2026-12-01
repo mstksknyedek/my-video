@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-genc",
+    "metin": "Bulaşık sırası sende."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Hayır, dün ben yıkadım."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Dün makine yıkadı."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Ama makineyi ben çalıştırdım."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Bugün makine bozuk, elde yıkanacak."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "O zaman sıra sende."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Neden?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Çünkü elde yıkamak senin uzmanlık alanın."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ne zamandan beri?"
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Geçen bayramdan beri. Annem öyle dedi."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Annem öyle bir şey demedi."
+  },
+  {
+    "kim": "sohbet-kardes",
+    "metin": "Annem şimdi buraya geliyor, sorarız."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tamam, ben yıkıyorum. Sen de kuruluyorsun."
+  }
+]

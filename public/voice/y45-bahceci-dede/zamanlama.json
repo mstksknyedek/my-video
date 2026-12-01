@@ -1,0 +1,363 @@
+[
+  {
+    "dosya": "voice/y45-bahceci-dede/01-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Torunum, bahçede domatesler oldu.",
+    "ton": null,
+    "sure": 3.192,
+    "kelimeler": [
+      {
+        "kelime": "Torunum,",
+        "baslangic": 0.0,
+        "bitis": 0.798
+      },
+      {
+        "kelime": "bahçede",
+        "baslangic": 0.798,
+        "bitis": 1.596
+      },
+      {
+        "kelime": "domatesler",
+        "baslangic": 1.596,
+        "bitis": 2.693
+      },
+      {
+        "kelime": "oldu.",
+        "baslangic": 2.693,
+        "bitis": 3.192
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Harika dede, çok severim.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Harika",
+        "baslangic": 0.0,
+        "bitis": 0.56
+      },
+      {
+        "kelime": "dede,",
+        "baslangic": 0.56,
+        "bitis": 0.96
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.96,
+        "bitis": 1.28
+      },
+      {
+        "kelime": "severim.",
+        "baslangic": 1.28,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/03-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Sana biraz gönderiyorum.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Sana",
+        "baslangic": 0.0,
+        "bitis": 0.415
+      },
+      {
+        "kelime": "biraz",
+        "baslangic": 0.415,
+        "bitis": 0.913
+      },
+      {
+        "kelime": "gönderiyorum.",
+        "baslangic": 0.913,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Teşekkürler, ne kadar?",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Teşekkürler,",
+        "baslangic": 0.0,
+        "bitis": 1.001
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.001,
+        "bitis": 1.251
+      },
+      {
+        "kelime": "kadar?",
+        "baslangic": 1.251,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/05-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Biraz işte.",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Biraz",
+        "baslangic": 0.0,
+        "bitis": 0.589
+      },
+      {
+        "kelime": "işte.",
+        "baslangic": 0.589,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Bir kilo mu?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.224
+      },
+      {
+        "kelime": "kilo",
+        "baslangic": 0.224,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 0.504,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/07-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Biraz daha fazla.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Biraz",
+        "baslangic": 0.0,
+        "bitis": 0.584
+      },
+      {
+        "kelime": "daha",
+        "baslangic": 0.584,
+        "bitis": 1.072
+      },
+      {
+        "kelime": "fazla.",
+        "baslangic": 1.072,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "İki kilo?",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "İki",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "kilo?",
+        "baslangic": 0.288,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/09-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Kargoyla gönderdim, kapıya bak.",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Kargoyla",
+        "baslangic": 0.0,
+        "bitis": 0.763
+      },
+      {
+        "kelime": "gönderdim,",
+        "baslangic": 0.763,
+        "bitis": 1.611
+      },
+      {
+        "kelime": "kapıya",
+        "baslangic": 1.611,
+        "bitis": 2.205
+      },
+      {
+        "kelime": "bak.",
+        "baslangic": 2.205,
+        "bitis": 2.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kapıda bir kasa var.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Kapıda",
+        "baslangic": 0.0,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.512,
+        "bitis": 0.805
+      },
+      {
+        "kelime": "kasa",
+        "baslangic": 0.805,
+        "bitis": 1.171
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.171,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/11-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Bir tane mi?",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.272
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 0.272,
+        "bitis": 0.612
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.612,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Evet.",
+    "ton": null,
+    "sure": 0.552,
+    "kelimeler": [
+      {
+        "kelime": "Evet.",
+        "baslangic": 0.0,
+        "bitis": 0.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/13-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Diğer dördü yarın geliyor.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Diğer",
+        "baslangic": 0.0,
+        "bitis": 0.493
+      },
+      {
+        "kelime": "dördü",
+        "baslangic": 0.493,
+        "bitis": 0.986
+      },
+      {
+        "kelime": "yarın",
+        "baslangic": 0.986,
+        "bitis": 1.479
+      },
+      {
+        "kelime": "geliyor.",
+        "baslangic": 1.479,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y45-bahceci-dede/14-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Dede, apartmana salça fabrikası kuruyorum o zaman.",
+    "ton": null,
+    "sure": 3.12,
+    "kelimeler": [
+      {
+        "kelime": "Dede,",
+        "baslangic": 0.0,
+        "bitis": 0.318
+      },
+      {
+        "kelime": "apartmana",
+        "baslangic": 0.318,
+        "bitis": 0.955
+      },
+      {
+        "kelime": "salça",
+        "baslangic": 0.955,
+        "bitis": 1.337
+      },
+      {
+        "kelime": "fabrikası",
+        "baslangic": 1.337,
+        "bitis": 1.974
+      },
+      {
+        "kelime": "kuruyorum",
+        "baslangic": 1.974,
+        "bitis": 2.611
+      },
+      {
+        "kelime": "o",
+        "baslangic": 2.611,
+        "bitis": 2.738
+      },
+      {
+        "kelime": "zaman.",
+        "baslangic": 2.738,
+        "bitis": 3.12
+      }
+    ]
+  }
+]

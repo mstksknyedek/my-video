@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-anne",
+    "metin": "Diş randevun ne oldu?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Gittim anne."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Aferin. Ne dedi doktor?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Aslında doktorun yanına girmedim."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Nasıl girmedin?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Bekleme salonunda bir ses duydum."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Ne sesi?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Matkap sesi."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Oğlum, yirmi yaşındasın."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Matkap yaş dinlemiyor anne."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Yarın beraber gidiyoruz."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Elimi tutacak mısın?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Tutacağım. Kaçmayasın diye."
+  }
+]

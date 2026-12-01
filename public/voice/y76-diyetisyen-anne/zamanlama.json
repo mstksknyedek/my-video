@@ -1,0 +1,394 @@
+[
+  {
+    "dosya": "voice/y76-diyetisyen-anne/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Anne, diyetisyene gittim, kilo vermem lazımmış.",
+    "ton": null,
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.309
+      },
+      {
+        "kelime": "diyetisyene",
+        "baslangic": 0.309,
+        "bitis": 1.052
+      },
+      {
+        "kelime": "gittim,",
+        "baslangic": 1.052,
+        "bitis": 1.485
+      },
+      {
+        "kelime": "kilo",
+        "baslangic": 1.485,
+        "bitis": 1.794
+      },
+      {
+        "kelime": "vermem",
+        "baslangic": 1.794,
+        "bitis": 2.227
+      },
+      {
+        "kelime": "lazımmış.",
+        "baslangic": 2.227,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/02-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Hiç kilolu değilsin ki oğlum.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Hiç",
+        "baslangic": 0.0,
+        "bitis": 0.238
+      },
+      {
+        "kelime": "kilolu",
+        "baslangic": 0.238,
+        "bitis": 0.655
+      },
+      {
+        "kelime": "değilsin",
+        "baslangic": 0.655,
+        "bitis": 1.192
+      },
+      {
+        "kelime": "ki",
+        "baslangic": 1.192,
+        "bitis": 1.37
+      },
+      {
+        "kelime": "oğlum.",
+        "baslangic": 1.37,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Doktor öyle diyor.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Doktor",
+        "baslangic": 0.0,
+        "bitis": 0.401
+      },
+      {
+        "kelime": "öyle",
+        "baslangic": 0.401,
+        "bitis": 0.688
+      },
+      {
+        "kelime": "diyor.",
+        "baslangic": 0.688,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/04-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Doktor seni yemekten önce mi gördü?",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Doktor",
+        "baslangic": 0.0,
+        "bitis": 0.398
+      },
+      {
+        "kelime": "seni",
+        "baslangic": 0.398,
+        "bitis": 0.683
+      },
+      {
+        "kelime": "yemekten",
+        "baslangic": 0.683,
+        "bitis": 1.195
+      },
+      {
+        "kelime": "önce",
+        "baslangic": 1.195,
+        "bitis": 1.48
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.48,
+        "bitis": 1.651
+      },
+      {
+        "kelime": "gördü?",
+        "baslangic": 1.651,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Evet.",
+    "ton": null,
+    "sure": 0.528,
+    "kelimeler": [
+      {
+        "kelime": "Evet.",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/06-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Tamam, o zaman normal.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.377
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.377,
+        "bitis": 0.503
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.503,
+        "bitis": 0.88
+      },
+      {
+        "kelime": "normal.",
+        "baslangic": 0.88,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Anne, akşam yemeğinde az yiyeceğim.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.275
+      },
+      {
+        "kelime": "akşam",
+        "baslangic": 0.275,
+        "bitis": 0.606
+      },
+      {
+        "kelime": "yemeğinde",
+        "baslangic": 0.606,
+        "bitis": 1.156
+      },
+      {
+        "kelime": "az",
+        "baslangic": 1.156,
+        "bitis": 1.321
+      },
+      {
+        "kelime": "yiyeceğim.",
+        "baslangic": 1.321,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/08-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Az yemek yaptım zaten.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Az",
+        "baslangic": 0.0,
+        "bitis": 0.196
+      },
+      {
+        "kelime": "yemek",
+        "baslangic": 0.196,
+        "bitis": 0.589
+      },
+      {
+        "kelime": "yaptım",
+        "baslangic": 0.589,
+        "bitis": 1.047
+      },
+      {
+        "kelime": "zaten.",
+        "baslangic": 1.047,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ne yaptın?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.202
+      },
+      {
+        "kelime": "yaptın?",
+        "baslangic": 0.202,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/10-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Sadece mantı, börek, sarma, bir de tatlı.",
+    "ton": null,
+    "sure": 3.024,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.557
+      },
+      {
+        "kelime": "mantı,",
+        "baslangic": 0.557,
+        "bitis": 1.035
+      },
+      {
+        "kelime": "börek,",
+        "baslangic": 1.035,
+        "bitis": 1.512
+      },
+      {
+        "kelime": "sarma,",
+        "baslangic": 1.512,
+        "bitis": 1.989
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.989,
+        "bitis": 2.308
+      },
+      {
+        "kelime": "de",
+        "baslangic": 2.308,
+        "bitis": 2.547
+      },
+      {
+        "kelime": "tatlı.",
+        "baslangic": 2.547,
+        "bitis": 3.024
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Bu az mı?",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.296
+      },
+      {
+        "kelime": "az",
+        "baslangic": 0.296,
+        "bitis": 0.592
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.592,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/12-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Her birinden az.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Her",
+        "baslangic": 0.0,
+        "bitis": 0.294
+      },
+      {
+        "kelime": "birinden",
+        "baslangic": 0.294,
+        "bitis": 0.956
+      },
+      {
+        "kelime": "az.",
+        "baslangic": 0.956,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y76-diyetisyen-anne/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Her birinden az da toplamda çok.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Her",
+        "baslangic": 0.0,
+        "bitis": 0.285
+      },
+      {
+        "kelime": "birinden",
+        "baslangic": 0.285,
+        "bitis": 0.926
+      },
+      {
+        "kelime": "az",
+        "baslangic": 0.926,
+        "bitis": 1.14
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.14,
+        "bitis": 1.354
+      },
+      {
+        "kelime": "toplamda",
+        "baslangic": 1.354,
+        "bitis": 1.995
+      },
+      {
+        "kelime": "çok.",
+        "baslangic": 1.995,
+        "bitis": 2.28
+      }
+    ]
+  }
+]

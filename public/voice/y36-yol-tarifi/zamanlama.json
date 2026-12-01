@@ -1,0 +1,423 @@
+[
+  {
+    "dosya": "voice/y36-yol-tarifi/01-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, düğün salonunu bulamıyorum.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.338
+      },
+      {
+        "kelime": "düğün",
+        "baslangic": 0.338,
+        "bitis": 0.743
+      },
+      {
+        "kelime": "salonunu",
+        "baslangic": 0.743,
+        "bitis": 1.35
+      },
+      {
+        "kelime": "bulamıyorum.",
+        "baslangic": 1.35,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/02-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Navigasyonu kapat, ben tarif edeceğim.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Navigasyonu",
+        "baslangic": 0.0,
+        "bitis": 0.646
+      },
+      {
+        "kelime": "kapat,",
+        "baslangic": 0.646,
+        "bitis": 0.969
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.969,
+        "bitis": 1.184
+      },
+      {
+        "kelime": "tarif",
+        "baslangic": 1.184,
+        "bitis": 1.507
+      },
+      {
+        "kelime": "edeceğim.",
+        "baslangic": 1.507,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/03-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Navigasyon çok güzel gösteriyor ama.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Navigasyon",
+        "baslangic": 0.0,
+        "bitis": 0.726
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.726,
+        "bitis": 0.99
+      },
+      {
+        "kelime": "güzel",
+        "baslangic": 0.99,
+        "bitis": 1.386
+      },
+      {
+        "kelime": "gösteriyor",
+        "baslangic": 1.386,
+        "bitis": 2.112
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 2.112,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/04-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "O makine. Ben yirmi yıldır bu yollardayım.",
+    "ton": null,
+    "sure": 2.592,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.126
+      },
+      {
+        "kelime": "makine.",
+        "baslangic": 0.126,
+        "bitis": 0.569
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 0.569,
+        "bitis": 0.822
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 0.822,
+        "bitis": 1.201
+      },
+      {
+        "kelime": "yıldır",
+        "baslangic": 1.201,
+        "bitis": 1.644
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 1.644,
+        "bitis": 1.833
+      },
+      {
+        "kelime": "yollardayım.",
+        "baslangic": 1.833,
+        "bitis": 2.592
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/05-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Tamam, dinliyorum.",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.398
+      },
+      {
+        "kelime": "dinliyorum.",
+        "baslangic": 0.398,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/06-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Eski bakkalın oradan sağa dön.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Eski",
+        "baslangic": 0.0,
+        "bitis": 0.3
+      },
+      {
+        "kelime": "bakkalın",
+        "baslangic": 0.3,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "oradan",
+        "baslangic": 0.84,
+        "bitis": 1.26
+      },
+      {
+        "kelime": "sağa",
+        "baslangic": 1.26,
+        "bitis": 1.56
+      },
+      {
+        "kelime": "dön.",
+        "baslangic": 1.56,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/07-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Hangi bakkal?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.454
+      },
+      {
+        "kelime": "bakkal?",
+        "baslangic": 0.454,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/08-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Hani Hüseyin Efendi'nin bakkalı.",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Hani",
+        "baslangic": 0.0,
+        "bitis": 0.278
+      },
+      {
+        "kelime": "Hüseyin",
+        "baslangic": 0.278,
+        "bitis": 0.722
+      },
+      {
+        "kelime": "Efendi'nin",
+        "baslangic": 0.722,
+        "bitis": 1.332
+      },
+      {
+        "kelime": "bakkalı.",
+        "baslangic": 1.332,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/09-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, ben Hüseyin Efendi'yi tanımıyorum.",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.326
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.326,
+        "bitis": 0.587
+      },
+      {
+        "kelime": "Hüseyin",
+        "baslangic": 0.587,
+        "bitis": 1.109
+      },
+      {
+        "kelime": "Efendi'yi",
+        "baslangic": 1.109,
+        "bitis": 1.761
+      },
+      {
+        "kelime": "tanımıyorum.",
+        "baslangic": 1.761,
+        "bitis": 2.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/10-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Bakkal da yok zaten, yıkıldı. Ama yeri orası.",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Bakkal",
+        "baslangic": 0.0,
+        "bitis": 0.434
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.434,
+        "bitis": 0.62
+      },
+      {
+        "kelime": "yok",
+        "baslangic": 0.62,
+        "bitis": 0.867
+      },
+      {
+        "kelime": "zaten,",
+        "baslangic": 0.867,
+        "bitis": 1.239
+      },
+      {
+        "kelime": "yıkıldı.",
+        "baslangic": 1.239,
+        "bitis": 1.735
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 1.735,
+        "bitis": 1.983
+      },
+      {
+        "kelime": "yeri",
+        "baslangic": 1.983,
+        "bitis": 2.292
+      },
+      {
+        "kelime": "orası.",
+        "baslangic": 2.292,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/11-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Yerini nasıl bileceğim?",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Yerini",
+        "baslangic": 0.0,
+        "bitis": 0.511
+      },
+      {
+        "kelime": "nasıl",
+        "baslangic": 0.511,
+        "bitis": 0.95
+      },
+      {
+        "kelime": "bileceğim?",
+        "baslangic": 0.95,
+        "bitis": 1.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/12-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Navigasyonu aç kızım.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Navigasyonu",
+        "baslangic": 0.0,
+        "bitis": 0.699
+      },
+      {
+        "kelime": "aç",
+        "baslangic": 0.699,
+        "bitis": 0.874
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.874,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/13-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba!",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Baba!",
+        "baslangic": 0.0,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y36-yol-tarifi/14-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Ama bakkalın oradan sağa dönsün.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.249
+      },
+      {
+        "kelime": "bakkalın",
+        "baslangic": 0.249,
+        "bitis": 0.809
+      },
+      {
+        "kelime": "oradan",
+        "baslangic": 0.809,
+        "bitis": 1.245
+      },
+      {
+        "kelime": "sağa",
+        "baslangic": 1.245,
+        "bitis": 1.556
+      },
+      {
+        "kelime": "dönsün.",
+        "baslangic": 1.556,
+        "bitis": 1.992
+      }
+    ]
+  }
+]

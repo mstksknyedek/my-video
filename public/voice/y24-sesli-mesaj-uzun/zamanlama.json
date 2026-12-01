@@ -1,0 +1,369 @@
+[
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/01-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Kızım sana sesli mesaj attım, dinledin mi?",
+    "ton": null,
+    "sure": 3.072,
+    "kelimeler": [
+      {
+        "kelime": "Kızım",
+        "baslangic": 0.0,
+        "bitis": 0.45
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 0.45,
+        "bitis": 0.824
+      },
+      {
+        "kelime": "sesli",
+        "baslangic": 0.824,
+        "bitis": 1.274
+      },
+      {
+        "kelime": "mesaj",
+        "baslangic": 1.274,
+        "bitis": 1.723
+      },
+      {
+        "kelime": "attım,",
+        "baslangic": 1.723,
+        "bitis": 2.173
+      },
+      {
+        "kelime": "dinledin",
+        "baslangic": 2.173,
+        "bitis": 2.847
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 2.847,
+        "bitis": 3.072
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Teyzeciğim, on dört dakika!",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Teyzeciğim,",
+        "baslangic": 0.0,
+        "bitis": 1.046
+      },
+      {
+        "kelime": "on",
+        "baslangic": 1.046,
+        "bitis": 1.331
+      },
+      {
+        "kelime": "dört",
+        "baslangic": 1.331,
+        "bitis": 1.806
+      },
+      {
+        "kelime": "dakika!",
+        "baslangic": 1.806,
+        "bitis": 2.472
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/03-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Kısa tuttum aslında.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Kısa",
+        "baslangic": 0.0,
+        "bitis": 0.378
+      },
+      {
+        "kelime": "tuttum",
+        "baslangic": 0.378,
+        "bitis": 0.907
+      },
+      {
+        "kelime": "aslında.",
+        "baslangic": 0.907,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neler anlattın on dört dakika?",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Neler",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "anlattın",
+        "baslangic": 0.36,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.9,
+        "bitis": 1.08
+      },
+      {
+        "kelime": "dört",
+        "baslangic": 1.08,
+        "bitis": 1.38
+      },
+      {
+        "kelime": "dakika?",
+        "baslangic": 1.38,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/05-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Ilk on üç dakika selamlaşma.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Ilk",
+        "baslangic": 0.0,
+        "bitis": 0.278
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.278,
+        "bitis": 0.486
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 0.486,
+        "bitis": 0.694
+      },
+      {
+        "kelime": "dakika",
+        "baslangic": 0.694,
+        "bitis": 1.18
+      },
+      {
+        "kelime": "selamlaşma.",
+        "baslangic": 1.18,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Son bir dakika?",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Son",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.288,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "dakika?",
+        "baslangic": 0.576,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/07-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Asıl konu.",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Asıl",
+        "baslangic": 0.0,
+        "bitis": 0.384
+      },
+      {
+        "kelime": "konu.",
+        "baslangic": 0.384,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neymiş asıl konu?",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Neymiş",
+        "baslangic": 0.0,
+        "bitis": 0.464
+      },
+      {
+        "kelime": "asıl",
+        "baslangic": 0.464,
+        "bitis": 0.796
+      },
+      {
+        "kelime": "konu?",
+        "baslangic": 0.796,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/09-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Onu da ikinci mesajda anlatacağım.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Onu",
+        "baslangic": 0.0,
+        "bitis": 0.229
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.229,
+        "bitis": 0.4
+      },
+      {
+        "kelime": "ikinci",
+        "baslangic": 0.4,
+        "bitis": 0.8
+      },
+      {
+        "kelime": "mesajda",
+        "baslangic": 0.8,
+        "bitis": 1.258
+      },
+      {
+        "kelime": "anlatacağım.",
+        "baslangic": 1.258,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Teyze lütfen yazı ile yaz.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Teyze",
+        "baslangic": 0.0,
+        "bitis": 0.449
+      },
+      {
+        "kelime": "lütfen",
+        "baslangic": 0.449,
+        "bitis": 0.972
+      },
+      {
+        "kelime": "yazı",
+        "baslangic": 0.972,
+        "bitis": 1.346
+      },
+      {
+        "kelime": "ile",
+        "baslangic": 1.346,
+        "bitis": 1.645
+      },
+      {
+        "kelime": "yaz.",
+        "baslangic": 1.645,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/11-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Tamam yazıyorum.",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Tamam",
+        "baslangic": 0.0,
+        "bitis": 0.396
+      },
+      {
+        "kelime": "yazıyorum.",
+        "baslangic": 0.396,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Bekliyorum.",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Bekliyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y24-sesli-mesaj-uzun/13-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Yazdım, sesli mesaj olarak gönderdim.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Yazdım,",
+        "baslangic": 0.0,
+        "bitis": 0.462
+      },
+      {
+        "kelime": "sesli",
+        "baslangic": 0.462,
+        "bitis": 0.858
+      },
+      {
+        "kelime": "mesaj",
+        "baslangic": 0.858,
+        "bitis": 1.254
+      },
+      {
+        "kelime": "olarak",
+        "baslangic": 1.254,
+        "bitis": 1.716
+      },
+      {
+        "kelime": "gönderdim.",
+        "baslangic": 1.716,
+        "bitis": 2.376
+      }
+    ]
+  }
+]

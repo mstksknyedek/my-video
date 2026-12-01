@@ -1,0 +1,367 @@
+[
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Hafta sonu için bir liste yaptım.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Hafta",
+        "baslangic": 0.0,
+        "bitis": 0.284
+      },
+      {
+        "kelime": "sonu",
+        "baslangic": 0.284,
+        "bitis": 0.52
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.52,
+        "bitis": 0.756
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.756,
+        "bitis": 0.945
+      },
+      {
+        "kelime": "liste",
+        "baslangic": 0.945,
+        "bitis": 1.229
+      },
+      {
+        "kelime": "yaptım.",
+        "baslangic": 1.229,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ne listesi?",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.223
+      },
+      {
+        "kelime": "listesi?",
+        "baslangic": 0.223,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ev işleri. Çok kısa.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Ev",
+        "baslangic": 0.0,
+        "bitis": 0.216
+      },
+      {
+        "kelime": "işleri.",
+        "baslangic": 0.216,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "Çok",
+        "baslangic": 0.72,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "kısa.",
+        "baslangic": 1.008,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ne kadar kısa?",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.175
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.175,
+        "bitis": 0.525
+      },
+      {
+        "kelime": "kısa?",
+        "baslangic": 0.525,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Sadece yirmi madde.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Sadece",
+        "baslangic": 0.0,
+        "bitis": 0.46
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 0.46,
+        "bitis": 0.854
+      },
+      {
+        "kelime": "madde.",
+        "baslangic": 0.854,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Yirmi mi?",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.0,
+        "bitis": 0.592
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.592,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ama kolaylar. Mesela perdeleri yıka.",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.277
+      },
+      {
+        "kelime": "kolaylar.",
+        "baslangic": 0.277,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "Mesela",
+        "baslangic": 0.9,
+        "bitis": 1.385
+      },
+      {
+        "kelime": "perdeleri",
+        "baslangic": 1.385,
+        "bitis": 2.078
+      },
+      {
+        "kelime": "yıka.",
+        "baslangic": 2.078,
+        "bitis": 2.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Tamam.",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Tamam.",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Dolapları düzenle.",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Dolapları",
+        "baslangic": 0.0,
+        "bitis": 0.68
+      },
+      {
+        "kelime": "düzenle.",
+        "baslangic": 0.68,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Tamam.",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Tamam.",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Balkonu boya.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Balkonu",
+        "baslangic": 0.0,
+        "bitis": 0.591
+      },
+      {
+        "kelime": "boya.",
+        "baslangic": 0.591,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Balkonu mu?",
+    "ton": null,
+    "sure": 0.936,
+    "kelimeler": [
+      {
+        "kelime": "Balkonu",
+        "baslangic": 0.0,
+        "bitis": 0.681
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 0.681,
+        "bitis": 0.936
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/13-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bir de en son madde var.",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.232
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.232,
+        "bitis": 0.406
+      },
+      {
+        "kelime": "en",
+        "baslangic": 0.406,
+        "bitis": 0.58
+      },
+      {
+        "kelime": "son",
+        "baslangic": 0.58,
+        "bitis": 0.812
+      },
+      {
+        "kelime": "madde",
+        "baslangic": 0.812,
+        "bitis": 1.16
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.16,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/14-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ne?",
+    "ton": null,
+    "sure": 0.456,
+    "kelimeler": [
+      {
+        "kelime": "Ne?",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y78-ev-isleri-listesi/15-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Pazar akşamı dinlen. Onu ben yapacağım.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Pazar",
+        "baslangic": 0.0,
+        "bitis": 0.333
+      },
+      {
+        "kelime": "akşamı",
+        "baslangic": 0.333,
+        "bitis": 0.723
+      },
+      {
+        "kelime": "dinlen.",
+        "baslangic": 0.723,
+        "bitis": 1.112
+      },
+      {
+        "kelime": "Onu",
+        "baslangic": 1.112,
+        "bitis": 1.334
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.334,
+        "bitis": 1.556
+      },
+      {
+        "kelime": "yapacağım.",
+        "baslangic": 1.556,
+        "bitis": 2.112
+      }
+    ]
+  }
+]

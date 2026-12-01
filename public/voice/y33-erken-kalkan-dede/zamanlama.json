@@ -1,0 +1,404 @@
+[
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/01-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Günaydın kızım, uyandın mı?",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Günaydın",
+        "baslangic": 0.0,
+        "bitis": 0.889
+      },
+      {
+        "kelime": "kızım,",
+        "baslangic": 0.889,
+        "bitis": 1.482
+      },
+      {
+        "kelime": "uyandın",
+        "baslangic": 1.482,
+        "bitis": 2.272
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 2.272,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Dede, saat altı.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Dede,",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.6,
+        "bitis": 1.2
+      },
+      {
+        "kelime": "altı.",
+        "baslangic": 1.2,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/03-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Ben dörtten beri ayaktayım.",
+    "ton": null,
+    "sure": 2.616,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.388
+      },
+      {
+        "kelime": "dörtten",
+        "baslangic": 0.388,
+        "bitis": 1.163
+      },
+      {
+        "kelime": "beri",
+        "baslangic": 1.163,
+        "bitis": 1.647
+      },
+      {
+        "kelime": "ayaktayım.",
+        "baslangic": 1.647,
+        "bitis": 2.616
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ben dün gece ikide yattım.",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.314
+      },
+      {
+        "kelime": "dün",
+        "baslangic": 0.314,
+        "bitis": 0.628
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 0.628,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "ikide",
+        "baslangic": 1.02,
+        "bitis": 1.491
+      },
+      {
+        "kelime": "yattım.",
+        "baslangic": 1.491,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/05-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Neden bu kadar geç?",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Neden",
+        "baslangic": 0.0,
+        "bitis": 0.409
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.409,
+        "bitis": 0.614
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.614,
+        "bitis": 1.023
+      },
+      {
+        "kelime": "geç?",
+        "baslangic": 1.023,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Dizi izliyordum.",
+    "ton": null,
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Dizi",
+        "baslangic": 0.0,
+        "bitis": 0.375
+      },
+      {
+        "kelime": "izliyordum.",
+        "baslangic": 0.375,
+        "bitis": 1.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/07-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Bizim zamanımızda dizi yoktu.",
+    "ton": null,
+    "sure": 2.184,
+    "kelimeler": [
+      {
+        "kelime": "Bizim",
+        "baslangic": 0.0,
+        "bitis": 0.452
+      },
+      {
+        "kelime": "zamanımızda",
+        "baslangic": 0.452,
+        "bitis": 1.356
+      },
+      {
+        "kelime": "dizi",
+        "baslangic": 1.356,
+        "bitis": 1.732
+      },
+      {
+        "kelime": "yoktu.",
+        "baslangic": 1.732,
+        "bitis": 2.184
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ne yapardınız?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.221
+      },
+      {
+        "kelime": "yapardınız?",
+        "baslangic": 0.221,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/09-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Erken yatardık. Sonra da torunları erkenden uyandırırdık.",
+    "ton": null,
+    "sure": 4.608,
+    "kelimeler": [
+      {
+        "kelime": "Erken",
+        "baslangic": 0.0,
+        "bitis": 0.494
+      },
+      {
+        "kelime": "yatardık.",
+        "baslangic": 0.494,
+        "bitis": 1.234
+      },
+      {
+        "kelime": "Sonra",
+        "baslangic": 1.234,
+        "bitis": 1.728
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.728,
+        "bitis": 1.975
+      },
+      {
+        "kelime": "torunları",
+        "baslangic": 1.975,
+        "bitis": 2.798
+      },
+      {
+        "kelime": "erkenden",
+        "baslangic": 2.798,
+        "bitis": 3.538
+      },
+      {
+        "kelime": "uyandırırdık.",
+        "baslangic": 3.538,
+        "bitis": 4.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Dede, senin torunun yoktu o zaman.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Dede,",
+        "baslangic": 0.0,
+        "bitis": 0.382
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.382,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "torunun",
+        "baslangic": 0.84,
+        "bitis": 1.451
+      },
+      {
+        "kelime": "yoktu",
+        "baslangic": 1.451,
+        "bitis": 1.909
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.909,
+        "bitis": 2.062
+      },
+      {
+        "kelime": "zaman.",
+        "baslangic": 2.062,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/11-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Olsun, şimdi telafi ediyorum.",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Olsun,",
+        "baslangic": 0.0,
+        "bitis": 0.473
+      },
+      {
+        "kelime": "şimdi",
+        "baslangic": 0.473,
+        "bitis": 0.946
+      },
+      {
+        "kelime": "telafi",
+        "baslangic": 0.946,
+        "bitis": 1.498
+      },
+      {
+        "kelime": "ediyorum.",
+        "baslangic": 1.498,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Peki neden yazdın?",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.42
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.42,
+        "bitis": 0.924
+      },
+      {
+        "kelime": "yazdın?",
+        "baslangic": 0.924,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y33-erken-kalkan-dede/13-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Günaydın demek için. Bir de dizinin sonunu sormak için.",
+    "ton": null,
+    "sure": 3.672,
+    "kelimeler": [
+      {
+        "kelime": "Günaydın",
+        "baslangic": 0.0,
+        "bitis": 0.612
+      },
+      {
+        "kelime": "demek",
+        "baslangic": 0.612,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "için.",
+        "baslangic": 1.02,
+        "bitis": 1.36
+      },
+      {
+        "kelime": "Bir",
+        "baslangic": 1.36,
+        "bitis": 1.632
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.632,
+        "bitis": 1.836
+      },
+      {
+        "kelime": "dizinin",
+        "baslangic": 1.836,
+        "bitis": 2.38
+      },
+      {
+        "kelime": "sonunu",
+        "baslangic": 2.38,
+        "bitis": 2.856
+      },
+      {
+        "kelime": "sormak",
+        "baslangic": 2.856,
+        "bitis": 3.332
+      },
+      {
+        "kelime": "için.",
+        "baslangic": 3.332,
+        "bitis": 3.672
+      }
+    ]
+  }
+]

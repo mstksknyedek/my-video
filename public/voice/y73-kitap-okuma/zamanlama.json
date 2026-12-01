@@ -1,0 +1,424 @@
+[
+  {
+    "dosya": "voice/y73-kitap-okuma/01-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Elif, kitap özetini aldım.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Elif,",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      },
+      {
+        "kelime": "kitap",
+        "baslangic": 0.312,
+        "bitis": 0.686
+      },
+      {
+        "kelime": "özetini",
+        "baslangic": 0.686,
+        "bitis": 1.186
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 1.186,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Beğendiniz mi hocam?",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Beğendiniz",
+        "baslangic": 0.0,
+        "bitis": 0.634
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 0.634,
+        "bitis": 0.806
+      },
+      {
+        "kelime": "hocam?",
+        "baslangic": 0.806,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/03-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Çok ilginç. Kitapta bir ejderha yok.",
+    "ton": null,
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.318
+      },
+      {
+        "kelime": "ilginç.",
+        "baslangic": 0.318,
+        "bitis": 0.875
+      },
+      {
+        "kelime": "Kitapta",
+        "baslangic": 0.875,
+        "bitis": 1.511
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.511,
+        "bitis": 1.829
+      },
+      {
+        "kelime": "ejderha",
+        "baslangic": 1.829,
+        "bitis": 2.466
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 2.466,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Mecaz anlamda var hocam.",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Mecaz",
+        "baslangic": 0.0,
+        "bitis": 0.354
+      },
+      {
+        "kelime": "anlamda",
+        "baslangic": 0.354,
+        "bitis": 0.826
+      },
+      {
+        "kelime": "var",
+        "baslangic": 0.826,
+        "bitis": 1.062
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 1.062,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/05-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Ana karakter de bir balıkçı değil.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Ana",
+        "baslangic": 0.0,
+        "bitis": 0.229
+      },
+      {
+        "kelime": "karakter",
+        "baslangic": 0.229,
+        "bitis": 0.743
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.743,
+        "bitis": 0.915
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.915,
+        "bitis": 1.144
+      },
+      {
+        "kelime": "balıkçı",
+        "baslangic": 1.144,
+        "bitis": 1.601
+      },
+      {
+        "kelime": "değil.",
+        "baslangic": 1.601,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ruhu balıkçı hocam.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Ruhu",
+        "baslangic": 0.0,
+        "bitis": 0.328
+      },
+      {
+        "kelime": "balıkçı",
+        "baslangic": 0.328,
+        "bitis": 0.854
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 0.854,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/07-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Kitap bir şehirde geçiyor, sen deniz yazmışsın.",
+    "ton": null,
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Kitap",
+        "baslangic": 0.0,
+        "bitis": 0.363
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.363,
+        "bitis": 0.605
+      },
+      {
+        "kelime": "şehirde",
+        "baslangic": 0.605,
+        "bitis": 1.089
+      },
+      {
+        "kelime": "geçiyor,",
+        "baslangic": 1.089,
+        "bitis": 1.574
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.574,
+        "bitis": 1.816
+      },
+      {
+        "kelime": "deniz",
+        "baslangic": 1.816,
+        "bitis": 2.179
+      },
+      {
+        "kelime": "yazmışsın.",
+        "baslangic": 2.179,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Şehirde deniz yok muydu?",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Şehirde",
+        "baslangic": 0.0,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "deniz",
+        "baslangic": 0.512,
+        "bitis": 0.896
+      },
+      {
+        "kelime": "yok",
+        "baslangic": 0.896,
+        "bitis": 1.152
+      },
+      {
+        "kelime": "muydu?",
+        "baslangic": 1.152,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/09-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Kitabı okudun mu Elif?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Kitabı",
+        "baslangic": 0.0,
+        "bitis": 0.42
+      },
+      {
+        "kelime": "okudun",
+        "baslangic": 0.42,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "mu",
+        "baslangic": 0.84,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "Elif?",
+        "baslangic": 1.02,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kapağını çok dikkatli okudum.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Kapağını",
+        "baslangic": 0.0,
+        "bitis": 0.499
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.499,
+        "bitis": 0.721
+      },
+      {
+        "kelime": "dikkatli",
+        "baslangic": 0.721,
+        "bitis": 1.22
+      },
+      {
+        "kelime": "okudum.",
+        "baslangic": 1.22,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/11-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Kapakta ne var?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Kapakta",
+        "baslangic": 0.0,
+        "bitis": 0.55
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.55,
+        "bitis": 0.757
+      },
+      {
+        "kelime": "var?",
+        "baslangic": 0.757,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Bir balıkçı ve bir ejderha.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.228
+      },
+      {
+        "kelime": "balıkçı",
+        "baslangic": 0.228,
+        "bitis": 0.683
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 0.683,
+        "bitis": 0.853
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.853,
+        "bitis": 1.081
+      },
+      {
+        "kelime": "ejderha.",
+        "baslangic": 1.081,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y73-kitap-okuma/13-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "O başka kitap Elif. Yanlış kitabın kapağını okumuşsun.",
+    "ton": null,
+    "sure": 3.192,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.12
+      },
+      {
+        "kelime": "başka",
+        "baslangic": 0.12,
+        "bitis": 0.482
+      },
+      {
+        "kelime": "kitap",
+        "baslangic": 0.482,
+        "bitis": 0.843
+      },
+      {
+        "kelime": "Elif.",
+        "baslangic": 0.843,
+        "bitis": 1.144
+      },
+      {
+        "kelime": "Yanlış",
+        "baslangic": 1.144,
+        "bitis": 1.566
+      },
+      {
+        "kelime": "kitabın",
+        "baslangic": 1.566,
+        "bitis": 2.048
+      },
+      {
+        "kelime": "kapağını",
+        "baslangic": 2.048,
+        "bitis": 2.59
+      },
+      {
+        "kelime": "okumuşsun.",
+        "baslangic": 2.59,
+        "bitis": 3.192
+      }
+    ]
+  }
+]

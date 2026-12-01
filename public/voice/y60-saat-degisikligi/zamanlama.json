@@ -1,0 +1,389 @@
+[
+  {
+    "dosya": "voice/y60-saat-degisikligi/01-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Kızım, telefonum saati yanlış gösteriyor.",
+    "ton": null,
+    "sure": 3.528,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.529
+      },
+      {
+        "kelime": "telefonum",
+        "baslangic": 0.529,
+        "bitis": 1.411
+      },
+      {
+        "kelime": "saati",
+        "baslangic": 1.411,
+        "bitis": 1.94
+      },
+      {
+        "kelime": "yanlış",
+        "baslangic": 1.94,
+        "bitis": 2.558
+      },
+      {
+        "kelime": "gösteriyor.",
+        "baslangic": 2.558,
+        "bitis": 3.528
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ne kadar yanlış dede?",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.195
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.195,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "yanlış",
+        "baslangic": 0.586,
+        "bitis": 1.042
+      },
+      {
+        "kelime": "dede?",
+        "baslangic": 1.042,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/03-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Bir saat ileri.",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.294
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.294,
+        "bitis": 0.662
+      },
+      {
+        "kelime": "ileri.",
+        "baslangic": 0.662,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Telefon kendisi ayarlar, doğrudur.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Telefon",
+        "baslangic": 0.0,
+        "bitis": 0.518
+      },
+      {
+        "kelime": "kendisi",
+        "baslangic": 0.518,
+        "bitis": 1.036
+      },
+      {
+        "kelime": "ayarlar,",
+        "baslangic": 1.036,
+        "bitis": 1.553
+      },
+      {
+        "kelime": "doğrudur.",
+        "baslangic": 1.553,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/05-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Duvardaki saat başka diyor.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Duvardaki",
+        "baslangic": 0.0,
+        "bitis": 0.738
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.738,
+        "bitis": 1.107
+      },
+      {
+        "kelime": "başka",
+        "baslangic": 1.107,
+        "bitis": 1.549
+      },
+      {
+        "kelime": "diyor.",
+        "baslangic": 1.549,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Duvardaki saati kim ayarladı?",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Duvardaki",
+        "baslangic": 0.0,
+        "bitis": 0.67
+      },
+      {
+        "kelime": "saati",
+        "baslangic": 0.67,
+        "bitis": 1.073
+      },
+      {
+        "kelime": "kim",
+        "baslangic": 1.073,
+        "bitis": 1.341
+      },
+      {
+        "kelime": "ayarladı?",
+        "baslangic": 1.341,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/07-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Ben, kırk yıl önce.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Ben,",
+        "baslangic": 0.0,
+        "bitis": 0.336
+      },
+      {
+        "kelime": "kırk",
+        "baslangic": 0.336,
+        "bitis": 0.756
+      },
+      {
+        "kelime": "yıl",
+        "baslangic": 0.756,
+        "bitis": 1.092
+      },
+      {
+        "kelime": "önce.",
+        "baslangic": 1.092,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Dede, o saat kırk yıldır aynı mı?",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Dede,",
+        "baslangic": 0.0,
+        "bitis": 0.413
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.413,
+        "bitis": 0.578
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.578,
+        "bitis": 0.99
+      },
+      {
+        "kelime": "kırk",
+        "baslangic": 0.99,
+        "bitis": 1.403
+      },
+      {
+        "kelime": "yıldır",
+        "baslangic": 1.403,
+        "bitis": 1.98
+      },
+      {
+        "kelime": "aynı",
+        "baslangic": 1.98,
+        "bitis": 2.393
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 2.393,
+        "bitis": 2.64
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/09-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Evet, hiç bozulmadı.",
+    "ton": null,
+    "sure": 1.488,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.392
+      },
+      {
+        "kelime": "hiç",
+        "baslangic": 0.392,
+        "bitis": 0.705
+      },
+      {
+        "kelime": "bozulmadı.",
+        "baslangic": 0.705,
+        "bitis": 1.488
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Pili hiç değişmedi mi?",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Pili",
+        "baslangic": 0.0,
+        "bitis": 0.311
+      },
+      {
+        "kelime": "hiç",
+        "baslangic": 0.311,
+        "bitis": 0.56
+      },
+      {
+        "kelime": "değişmedi",
+        "baslangic": 0.56,
+        "bitis": 1.181
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.181,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/11-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Pili yok.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Pili",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "yok.",
+        "baslangic": 0.36,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Nasıl çalışıyor?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.369
+      },
+      {
+        "kelime": "çalışıyor?",
+        "baslangic": 0.369,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y60-saat-degisikligi/13-sohbet-dede.mp3",
+    "kim": "sohbet-dede",
+    "metin": "Çalışmıyor. Ama her gün iki kere doğru gösteriyor.",
+    "ton": null,
+    "sure": 3.552,
+    "kelimeler": [
+      {
+        "kelime": "Çalışmıyor.",
+        "baslangic": 0.0,
+        "bitis": 0.797
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 0.797,
+        "bitis": 1.087
+      },
+      {
+        "kelime": "her",
+        "baslangic": 1.087,
+        "bitis": 1.377
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 1.377,
+        "bitis": 1.667
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 1.667,
+        "bitis": 1.957
+      },
+      {
+        "kelime": "kere",
+        "baslangic": 1.957,
+        "bitis": 2.32
+      },
+      {
+        "kelime": "doğru",
+        "baslangic": 2.32,
+        "bitis": 2.755
+      },
+      {
+        "kelime": "gösteriyor.",
+        "baslangic": 2.755,
+        "bitis": 3.552
+      }
+    ]
+  }
+]

@@ -1,0 +1,399 @@
+[
+  {
+    "dosya": "voice/y21-sinav-sonucu/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Sınav sonuçları açıklanmış.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Sınav",
+        "baslangic": 0.0,
+        "bitis": 0.384
+      },
+      {
+        "kelime": "sonuçları",
+        "baslangic": 0.384,
+        "bitis": 1.024
+      },
+      {
+        "kelime": "açıklanmış.",
+        "baslangic": 1.024,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Evet baba, açıklandı.",
+    "ton": null,
+    "sure": 1.344,
+    "kelimeler": [
+      {
+        "kelime": "Evet",
+        "baslangic": 0.0,
+        "bitis": 0.336
+      },
+      {
+        "kelime": "baba,",
+        "baslangic": 0.336,
+        "bitis": 0.672
+      },
+      {
+        "kelime": "açıklandı.",
+        "baslangic": 0.672,
+        "bitis": 1.344
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/03-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Kaç aldın?",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Kaç",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "aldın?",
+        "baslangic": 0.288,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Önce sen söyle, bugün nasıl geçti günün?",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Önce",
+        "baslangic": 0.0,
+        "bitis": 0.308
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.308,
+        "bitis": 0.554
+      },
+      {
+        "kelime": "söyle,",
+        "baslangic": 0.554,
+        "bitis": 0.923
+      },
+      {
+        "kelime": "bugün",
+        "baslangic": 0.923,
+        "bitis": 1.292
+      },
+      {
+        "kelime": "nasıl",
+        "baslangic": 1.292,
+        "bitis": 1.662
+      },
+      {
+        "kelime": "geçti",
+        "baslangic": 1.662,
+        "bitis": 2.031
+      },
+      {
+        "kelime": "günün?",
+        "baslangic": 2.031,
+        "bitis": 2.4
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/05-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Konuyu değiştirme. Kaç aldın?",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Konuyu",
+        "baslangic": 0.0,
+        "bitis": 0.462
+      },
+      {
+        "kelime": "değiştirme.",
+        "baslangic": 0.462,
+        "bitis": 1.188
+      },
+      {
+        "kelime": "Kaç",
+        "baslangic": 1.188,
+        "bitis": 1.452
+      },
+      {
+        "kelime": "aldın?",
+        "baslangic": 1.452,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Baba, puan dediğin bir rakamdan ibaret.",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.322
+      },
+      {
+        "kelime": "puan",
+        "baslangic": 0.322,
+        "bitis": 0.644
+      },
+      {
+        "kelime": "dediğin",
+        "baslangic": 0.644,
+        "bitis": 1.16
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.16,
+        "bitis": 1.417
+      },
+      {
+        "kelime": "rakamdan",
+        "baslangic": 1.417,
+        "bitis": 1.997
+      },
+      {
+        "kelime": "ibaret.",
+        "baslangic": 1.997,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/07-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Kaç?",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Kaç?",
+        "baslangic": 0.0,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Sınıfın en yüksek notunu Mert aldı.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Sınıfın",
+        "baslangic": 0.0,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "en",
+        "baslangic": 0.521,
+        "bitis": 0.717
+      },
+      {
+        "kelime": "yüksek",
+        "baslangic": 0.717,
+        "bitis": 1.173
+      },
+      {
+        "kelime": "notunu",
+        "baslangic": 1.173,
+        "bitis": 1.629
+      },
+      {
+        "kelime": "Mert",
+        "baslangic": 1.629,
+        "bitis": 1.954
+      },
+      {
+        "kelime": "aldı.",
+        "baslangic": 1.954,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/09-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Sen kaç aldın?",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.302
+      },
+      {
+        "kelime": "kaç",
+        "baslangic": 0.302,
+        "bitis": 0.603
+      },
+      {
+        "kelime": "aldın?",
+        "baslangic": 0.603,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Mert'ten sonra en yüksek notu da Ece aldı.",
+    "ton": null,
+    "sure": 2.304,
+    "kelimeler": [
+      {
+        "kelime": "Mert'ten",
+        "baslangic": 0.0,
+        "bitis": 0.494
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 0.494,
+        "bitis": 0.823
+      },
+      {
+        "kelime": "en",
+        "baslangic": 0.823,
+        "bitis": 0.987
+      },
+      {
+        "kelime": "yüksek",
+        "baslangic": 0.987,
+        "bitis": 1.371
+      },
+      {
+        "kelime": "notu",
+        "baslangic": 1.371,
+        "bitis": 1.646
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.646,
+        "bitis": 1.81
+      },
+      {
+        "kelime": "Ece",
+        "baslangic": 1.81,
+        "bitis": 2.03
+      },
+      {
+        "kelime": "aldı.",
+        "baslangic": 2.03,
+        "bitis": 2.304
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Oğlum.",
+    "ton": null,
+    "sure": 0.528,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum.",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ondan sonra da çok kişi var, saymakla bitmez.",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Ondan",
+        "baslangic": 0.0,
+        "bitis": 0.301
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 0.301,
+        "bitis": 0.602
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.602,
+        "bitis": 0.753
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.753,
+        "bitis": 0.953
+      },
+      {
+        "kelime": "kişi",
+        "baslangic": 0.953,
+        "bitis": 1.204
+      },
+      {
+        "kelime": "var,",
+        "baslangic": 1.204,
+        "bitis": 1.405
+      },
+      {
+        "kelime": "saymakla",
+        "baslangic": 1.405,
+        "bitis": 1.857
+      },
+      {
+        "kelime": "bitmez.",
+        "baslangic": 1.857,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y21-sinav-sonucu/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Akşam gel, beraber sayarız.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Akşam",
+        "baslangic": 0.0,
+        "bitis": 0.371
+      },
+      {
+        "kelime": "gel,",
+        "baslangic": 0.371,
+        "bitis": 0.618
+      },
+      {
+        "kelime": "beraber",
+        "baslangic": 0.618,
+        "bitis": 1.113
+      },
+      {
+        "kelime": "sayarız.",
+        "baslangic": 1.113,
+        "bitis": 1.608
+      }
+    ]
+  }
+]

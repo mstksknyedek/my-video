@@ -1,0 +1,389 @@
+[
+  {
+    "dosya": "voice/y42-hediye-fikri/01-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Annemin doğum günü yarın, ne alalım?",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Annemin",
+        "baslangic": 0.0,
+        "bitis": 0.494
+      },
+      {
+        "kelime": "doğum",
+        "baslangic": 0.494,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "günü",
+        "baslangic": 0.864,
+        "bitis": 1.173
+      },
+      {
+        "kelime": "yarın,",
+        "baslangic": 1.173,
+        "bitis": 1.543
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.543,
+        "bitis": 1.728
+      },
+      {
+        "kelime": "alalım?",
+        "baslangic": 1.728,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/02-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Oyun konsolu.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Oyun",
+        "baslangic": 0.0,
+        "bitis": 0.369
+      },
+      {
+        "kelime": "konsolu.",
+        "baslangic": 0.369,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/03-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Annem oyun oynamıyor.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Annem",
+        "baslangic": 0.0,
+        "bitis": 0.377
+      },
+      {
+        "kelime": "oyun",
+        "baslangic": 0.377,
+        "bitis": 0.691
+      },
+      {
+        "kelime": "oynamıyor.",
+        "baslangic": 0.691,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/04-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Başlar belki.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "Başlar",
+        "baslangic": 0.0,
+        "bitis": 0.543
+      },
+      {
+        "kelime": "belki.",
+        "baslangic": 0.543,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/05-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ciddi ol, bütçemiz az.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Ciddi",
+        "baslangic": 0.0,
+        "bitis": 0.473
+      },
+      {
+        "kelime": "ol,",
+        "baslangic": 0.473,
+        "bitis": 0.71
+      },
+      {
+        "kelime": "bütçemiz",
+        "baslangic": 0.71,
+        "bitis": 1.419
+      },
+      {
+        "kelime": "az.",
+        "baslangic": 1.419,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/06-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ne kadar var?",
+    "ton": null,
+    "sure": 0.816,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.188
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 0.188,
+        "bitis": 0.565
+      },
+      {
+        "kelime": "var?",
+        "baslangic": 0.565,
+        "bitis": 0.816
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/07-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Benim üç yüz, senin ne kadar?",
+    "ton": null,
+    "sure": 1.824,
+    "kelimeler": [
+      {
+        "kelime": "Benim",
+        "baslangic": 0.0,
+        "bitis": 0.391
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 0.391,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "yüz,",
+        "baslangic": 0.586,
+        "bitis": 0.847
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.847,
+        "bitis": 1.238
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.238,
+        "bitis": 1.433
+      },
+      {
+        "kelime": "kadar?",
+        "baslangic": 1.433,
+        "bitis": 1.824
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/08-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Benim yirmi lira var.",
+    "ton": null,
+    "sure": 1.128,
+    "kelimeler": [
+      {
+        "kelime": "Benim",
+        "baslangic": 0.0,
+        "bitis": 0.322
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 0.322,
+        "bitis": 0.645
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 0.645,
+        "bitis": 0.913
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 0.913,
+        "bitis": 1.128
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/09-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Yirmi lira mı?",
+    "ton": null,
+    "sure": 1.2,
+    "kelimeler": [
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.0,
+        "bitis": 0.514
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 0.514,
+        "bitis": 0.943
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.943,
+        "bitis": 1.2
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/10-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ama çok değerli bir yirmi lira.",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.217
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.217,
+        "bitis": 0.434
+      },
+      {
+        "kelime": "değerli",
+        "baslangic": 0.434,
+        "bitis": 0.867
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.867,
+        "bitis": 1.084
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 1.084,
+        "bitis": 1.409
+      },
+      {
+        "kelime": "lira.",
+        "baslangic": 1.409,
+        "bitis": 1.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/11-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/12-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Annemin cüzdanından aldım. Ona geri vereceğiz, çok sevinecek.",
+    "ton": null,
+    "sure": 3.312,
+    "kelimeler": [
+      {
+        "kelime": "Annemin",
+        "baslangic": 0.0,
+        "bitis": 0.449
+      },
+      {
+        "kelime": "cüzdanından",
+        "baslangic": 0.449,
+        "bitis": 1.123
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 1.123,
+        "bitis": 1.46
+      },
+      {
+        "kelime": "Ona",
+        "baslangic": 1.46,
+        "bitis": 1.684
+      },
+      {
+        "kelime": "geri",
+        "baslangic": 1.684,
+        "bitis": 1.965
+      },
+      {
+        "kelime": "vereceğiz,",
+        "baslangic": 1.965,
+        "bitis": 2.526
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 2.526,
+        "bitis": 2.751
+      },
+      {
+        "kelime": "sevinecek.",
+        "baslangic": 2.751,
+        "bitis": 3.312
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y42-hediye-fikri/13-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kartı da sen yazıyorsun o zaman.",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Kartı",
+        "baslangic": 0.0,
+        "bitis": 0.315
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.315,
+        "bitis": 0.473
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.473,
+        "bitis": 0.682
+      },
+      {
+        "kelime": "yazıyorsun",
+        "baslangic": 0.682,
+        "bitis": 1.26
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.26,
+        "bitis": 1.365
+      },
+      {
+        "kelime": "zaman.",
+        "baslangic": 1.365,
+        "bitis": 1.68
+      }
+    ]
+  }
+]

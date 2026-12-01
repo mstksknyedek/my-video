@@ -1,0 +1,364 @@
+[
+  {
+    "dosya": "voice/y47-alisveris-listesi/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Listeyi attım, sadece listedekileri al.",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Listeyi",
+        "baslangic": 0.0,
+        "bitis": 0.51
+      },
+      {
+        "kelime": "attım,",
+        "baslangic": 0.51,
+        "bitis": 0.893
+      },
+      {
+        "kelime": "sadece",
+        "baslangic": 0.893,
+        "bitis": 1.34
+      },
+      {
+        "kelime": "listedekileri",
+        "baslangic": 1.34,
+        "bitis": 2.233
+      },
+      {
+        "kelime": "al.",
+        "baslangic": 2.233,
+        "bitis": 2.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Söz, listenin dışına çıkmayacağım.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Söz,",
+        "baslangic": 0.0,
+        "bitis": 0.227
+      },
+      {
+        "kelime": "listenin",
+        "baslangic": 0.227,
+        "bitis": 0.737
+      },
+      {
+        "kelime": "dışına",
+        "baslangic": 0.737,
+        "bitis": 1.135
+      },
+      {
+        "kelime": "çıkmayacağım.",
+        "baslangic": 1.135,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Süt, yumurta, peynir.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Süt,",
+        "baslangic": 0.0,
+        "bitis": 0.394
+      },
+      {
+        "kelime": "yumurta,",
+        "baslangic": 0.394,
+        "bitis": 1.182
+      },
+      {
+        "kelime": "peynir.",
+        "baslangic": 1.182,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Aldım.",
+    "ton": null,
+    "sure": 0.504,
+    "kelimeler": [
+      {
+        "kelime": "Aldım.",
+        "baslangic": 0.0,
+        "bitis": 0.504
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Domates, salatalık.",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Domates,",
+        "baslangic": 0.0,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "salatalık.",
+        "baslangic": 0.619,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Aldım.",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Aldım.",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Başka bir şey almadın değil mi?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Başka",
+        "baslangic": 0.0,
+        "bitis": 0.255
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.255,
+        "bitis": 0.426
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.426,
+        "bitis": 0.596
+      },
+      {
+        "kelime": "almadın",
+        "baslangic": 0.596,
+        "bitis": 0.937
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 0.937,
+        "bitis": 1.192
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.192,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Listede başka ne vardı?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Listede",
+        "baslangic": 0.0,
+        "bitis": 0.459
+      },
+      {
+        "kelime": "başka",
+        "baslangic": 0.459,
+        "bitis": 0.803
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.803,
+        "bitis": 0.976
+      },
+      {
+        "kelime": "vardı?",
+        "baslangic": 0.976,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Hiçbir şey.",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Hiçbir",
+        "baslangic": 0.0,
+        "bitis": 0.535
+      },
+      {
+        "kelime": "şey.",
+        "baslangic": 0.535,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "O zaman çikolatayı nereye yazayım?",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.117
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.117,
+        "bitis": 0.469
+      },
+      {
+        "kelime": "çikolatayı",
+        "baslangic": 0.469,
+        "bitis": 1.113
+      },
+      {
+        "kelime": "nereye",
+        "baslangic": 1.113,
+        "bitis": 1.523
+      },
+      {
+        "kelime": "yazayım?",
+        "baslangic": 1.523,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Çikolata mı aldın?",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Çikolata",
+        "baslangic": 0.0,
+        "bitis": 0.54
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 0.54,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "aldın?",
+        "baslangic": 0.72,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Listenin arkasına yazdım, sen görmedin.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Listenin",
+        "baslangic": 0.0,
+        "bitis": 0.409
+      },
+      {
+        "kelime": "arkasına",
+        "baslangic": 0.409,
+        "bitis": 0.819
+      },
+      {
+        "kelime": "yazdım,",
+        "baslangic": 0.819,
+        "bitis": 1.137
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.137,
+        "bitis": 1.319
+      },
+      {
+        "kelime": "görmedin.",
+        "baslangic": 1.319,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y47-alisveris-listesi/13-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Benim için de bir tane yaz o zaman.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Benim",
+        "baslangic": 0.0,
+        "bitis": 0.341
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.341,
+        "bitis": 0.626
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.626,
+        "bitis": 0.797
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.797,
+        "bitis": 1.024
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 1.024,
+        "bitis": 1.309
+      },
+      {
+        "kelime": "yaz",
+        "baslangic": 1.309,
+        "bitis": 1.537
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.537,
+        "bitis": 1.651
+      },
+      {
+        "kelime": "zaman.",
+        "baslangic": 1.651,
+        "bitis": 1.992
+      }
+    ]
+  }
+]

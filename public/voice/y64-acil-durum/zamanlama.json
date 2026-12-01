@@ -1,0 +1,374 @@
+[
+  {
+    "dosya": "voice/y64-acil-durum/01-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Acil! Uyanık mısın?",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Acil!",
+        "baslangic": 0.0,
+        "bitis": 0.367
+      },
+      {
+        "kelime": "Uyanık",
+        "baslangic": 0.367,
+        "bitis": 0.88
+      },
+      {
+        "kelime": "mısın?",
+        "baslangic": 0.88,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Uyanığım, ne oldu?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Uyanığım,",
+        "baslangic": 0.0,
+        "bitis": 0.546
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.546,
+        "bitis": 0.728
+      },
+      {
+        "kelime": "oldu?",
+        "baslangic": 0.728,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/03-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Çok önemli bir şey soracağım.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.209
+      },
+      {
+        "kelime": "önemli",
+        "baslangic": 0.209,
+        "bitis": 0.574
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.574,
+        "bitis": 0.782
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.782,
+        "bitis": 0.991
+      },
+      {
+        "kelime": "soracağım.",
+        "baslangic": 0.991,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Korkuttun, sor.",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Korkuttun,",
+        "baslangic": 0.0,
+        "bitis": 0.703
+      },
+      {
+        "kelime": "sor.",
+        "baslangic": 0.703,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/05-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Kafamı kurcalıyor, uyuyamıyorum.",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Kafamı",
+        "baslangic": 0.0,
+        "bitis": 0.379
+      },
+      {
+        "kelime": "kurcalıyor,",
+        "baslangic": 0.379,
+        "bitis": 0.975
+      },
+      {
+        "kelime": "uyuyamıyorum.",
+        "baslangic": 0.975,
+        "bitis": 1.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Söyle hadi.",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Söyle",
+        "baslangic": 0.0,
+        "bitis": 0.38
+      },
+      {
+        "kelime": "hadi.",
+        "baslangic": 0.38,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/07-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Penguenlerin dizi var mı?",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Penguenlerin",
+        "baslangic": 0.0,
+        "bitis": 0.811
+      },
+      {
+        "kelime": "dizi",
+        "baslangic": 0.811,
+        "bitis": 1.123
+      },
+      {
+        "kelime": "var",
+        "baslangic": 1.123,
+        "bitis": 1.373
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 1.373,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Gece yarısı bunu mu soruyorsun?",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Gece",
+        "baslangic": 0.0,
+        "bitis": 0.225
+      },
+      {
+        "kelime": "yarısı",
+        "baslangic": 0.225,
+        "bitis": 0.539
+      },
+      {
+        "kelime": "bunu",
+        "baslangic": 0.539,
+        "bitis": 0.763
+      },
+      {
+        "kelime": "mu",
+        "baslangic": 0.763,
+        "bitis": 0.898
+      },
+      {
+        "kelime": "soruyorsun?",
+        "baslangic": 0.898,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/09-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Evet, çok merak ettim.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.28
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.28,
+        "bitis": 0.504
+      },
+      {
+        "kelime": "merak",
+        "baslangic": 0.504,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "ettim.",
+        "baslangic": 0.84,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Var. Tüylerin altında.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Var.",
+        "baslangic": 0.0,
+        "bitis": 0.279
+      },
+      {
+        "kelime": "Tüylerin",
+        "baslangic": 0.279,
+        "bitis": 0.906
+      },
+      {
+        "kelime": "altında.",
+        "baslangic": 0.906,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/11-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Teşekkürler kardeşim, şimdi rahat uyurum.",
+    "ton": null,
+    "sure": 2.016,
+    "kelimeler": [
+      {
+        "kelime": "Teşekkürler",
+        "baslangic": 0.0,
+        "bitis": 0.605
+      },
+      {
+        "kelime": "kardeşim,",
+        "baslangic": 0.605,
+        "bitis": 1.058
+      },
+      {
+        "kelime": "şimdi",
+        "baslangic": 1.058,
+        "bitis": 1.361
+      },
+      {
+        "kelime": "rahat",
+        "baslangic": 1.361,
+        "bitis": 1.663
+      },
+      {
+        "kelime": "uyurum.",
+        "baslangic": 1.663,
+        "bitis": 2.016
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ben şimdi uyuyamıyorum.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.167
+      },
+      {
+        "kelime": "şimdi",
+        "baslangic": 0.167,
+        "bitis": 0.417
+      },
+      {
+        "kelime": "uyuyamıyorum.",
+        "baslangic": 0.417,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y64-acil-durum/13-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Flamingoların dizi geriye mi büküyor, onu da sen araştır.",
+    "ton": null,
+    "sure": 2.976,
+    "kelimeler": [
+      {
+        "kelime": "Flamingoların",
+        "baslangic": 0.0,
+        "bitis": 0.744
+      },
+      {
+        "kelime": "dizi",
+        "baslangic": 0.744,
+        "bitis": 1.01
+      },
+      {
+        "kelime": "geriye",
+        "baslangic": 1.01,
+        "bitis": 1.382
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.382,
+        "bitis": 1.541
+      },
+      {
+        "kelime": "büküyor,",
+        "baslangic": 1.541,
+        "bitis": 1.966
+      },
+      {
+        "kelime": "onu",
+        "baslangic": 1.966,
+        "bitis": 2.179
+      },
+      {
+        "kelime": "da",
+        "baslangic": 2.179,
+        "bitis": 2.338
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 2.338,
+        "bitis": 2.551
+      },
+      {
+        "kelime": "araştır.",
+        "baslangic": 2.551,
+        "bitis": 2.976
+      }
+    ]
+  }
+]

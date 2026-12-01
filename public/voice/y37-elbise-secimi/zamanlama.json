@@ -1,0 +1,349 @@
+[
+  {
+    "dosya": "voice/y37-elbise-secimi/01-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Akşam için iki elbise var, mavi mi kırmızı mı?",
+    "ton": null,
+    "sure": 3.096,
+    "kelimeler": [
+      {
+        "kelime": "Akşam",
+        "baslangic": 0.0,
+        "bitis": 0.413
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.413,
+        "bitis": 0.757
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.757,
+        "bitis": 1.032
+      },
+      {
+        "kelime": "elbise",
+        "baslangic": 1.032,
+        "bitis": 1.514
+      },
+      {
+        "kelime": "var,",
+        "baslangic": 1.514,
+        "bitis": 1.789
+      },
+      {
+        "kelime": "mavi",
+        "baslangic": 1.789,
+        "bitis": 2.133
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 2.133,
+        "bitis": 2.339
+      },
+      {
+        "kelime": "kırmızı",
+        "baslangic": 2.339,
+        "bitis": 2.89
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 2.89,
+        "bitis": 3.096
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/02-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Kırmızı kesinlikle.",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Kırmızı",
+        "baslangic": 0.0,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "kesinlikle.",
+        "baslangic": 0.586,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/03-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ama mavi daha rahat.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "mavi",
+        "baslangic": 0.288,
+        "bitis": 0.648
+      },
+      {
+        "kelime": "daha",
+        "baslangic": 0.648,
+        "bitis": 1.008
+      },
+      {
+        "kelime": "rahat.",
+        "baslangic": 1.008,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/04-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "O zaman mavi.",
+    "ton": null,
+    "sure": 0.792,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.122
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.122,
+        "bitis": 0.487
+      },
+      {
+        "kelime": "mavi.",
+        "baslangic": 0.487,
+        "bitis": 0.792
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/05-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Kırmızı daha şık ama.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Kırmızı",
+        "baslangic": 0.0,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "daha",
+        "baslangic": 0.521,
+        "bitis": 0.847
+      },
+      {
+        "kelime": "şık",
+        "baslangic": 0.847,
+        "bitis": 1.107
+      },
+      {
+        "kelime": "ama.",
+        "baslangic": 1.107,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/06-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Kırmızı giy o zaman.",
+    "ton": null,
+    "sure": 1.056,
+    "kelimeler": [
+      {
+        "kelime": "Kırmızı",
+        "baslangic": 0.0,
+        "bitis": 0.422
+      },
+      {
+        "kelime": "giy",
+        "baslangic": 0.422,
+        "bitis": 0.634
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.634,
+        "bitis": 0.739
+      },
+      {
+        "kelime": "zaman.",
+        "baslangic": 0.739,
+        "bitis": 1.056
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/07-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ama kırmızı ile ayakkabım uymuyor.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.251
+      },
+      {
+        "kelime": "kırmızı",
+        "baslangic": 0.251,
+        "bitis": 0.754
+      },
+      {
+        "kelime": "ile",
+        "baslangic": 0.754,
+        "bitis": 1.005
+      },
+      {
+        "kelime": "ayakkabım",
+        "baslangic": 1.005,
+        "bitis": 1.633
+      },
+      {
+        "kelime": "uymuyor.",
+        "baslangic": 1.633,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/08-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Mavi.",
+    "ton": null,
+    "sure": 0.648,
+    "kelimeler": [
+      {
+        "kelime": "Mavi.",
+        "baslangic": 0.0,
+        "bitis": 0.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/09-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Tamam, maviyi giydim.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.389
+      },
+      {
+        "kelime": "maviyi",
+        "baslangic": 0.389,
+        "bitis": 0.842
+      },
+      {
+        "kelime": "giydim.",
+        "baslangic": 0.842,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/10-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Süper, fotoğraf at.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Süper,",
+        "baslangic": 0.0,
+        "bitis": 0.488
+      },
+      {
+        "kelime": "fotoğraf",
+        "baslangic": 0.488,
+        "bitis": 1.22
+      },
+      {
+        "kelime": "at.",
+        "baslangic": 1.22,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/11-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Attım.",
+    "ton": null,
+    "sure": 0.456,
+    "kelimeler": [
+      {
+        "kelime": "Attım.",
+        "baslangic": 0.0,
+        "bitis": 0.456
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/12-sohbet-arkadas-kiz.mp3",
+    "kim": "sohbet-arkadas-kiz",
+    "metin": "Bu yeşil.",
+    "ton": null,
+    "sure": 0.336,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.112
+      },
+      {
+        "kelime": "yeşil.",
+        "baslangic": 0.112,
+        "bitis": 0.336
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y37-elbise-secimi/13-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Son anda üçüncü elbiseyi denedim.",
+    "ton": null,
+    "sure": 2.712,
+    "kelimeler": [
+      {
+        "kelime": "Son",
+        "baslangic": 0.0,
+        "bitis": 0.329
+      },
+      {
+        "kelime": "anda",
+        "baslangic": 0.329,
+        "bitis": 0.74
+      },
+      {
+        "kelime": "üçüncü",
+        "baslangic": 0.74,
+        "bitis": 1.315
+      },
+      {
+        "kelime": "elbiseyi",
+        "baslangic": 1.315,
+        "bitis": 2.055
+      },
+      {
+        "kelime": "denedim.",
+        "baslangic": 2.055,
+        "bitis": 2.712
+      }
+    ]
+  }
+]

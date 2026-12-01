@@ -1,0 +1,339 @@
+[
+  {
+    "dosya": "voice/y41-okul-servisi/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Servis kapıda, neredesin?",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Servis",
+        "baslangic": 0.0,
+        "bitis": 0.476
+      },
+      {
+        "kelime": "kapıda,",
+        "baslangic": 0.476,
+        "bitis": 0.952
+      },
+      {
+        "kelime": "neredesin?",
+        "baslangic": 0.952,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/02-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Geliyorum anne, ayakkabımı giyiyorum.",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Geliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.74
+      },
+      {
+        "kelime": "anne,",
+        "baslangic": 0.74,
+        "bitis": 1.11
+      },
+      {
+        "kelime": "ayakkabımı",
+        "baslangic": 1.11,
+        "bitis": 1.924
+      },
+      {
+        "kelime": "giyiyorum.",
+        "baslangic": 1.924,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "On dakikadır ayakkabı giyiyorsun.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "On",
+        "baslangic": 0.0,
+        "bitis": 0.179
+      },
+      {
+        "kelime": "dakikadır",
+        "baslangic": 0.179,
+        "bitis": 0.775
+      },
+      {
+        "kelime": "ayakkabı",
+        "baslangic": 0.775,
+        "bitis": 1.312
+      },
+      {
+        "kelime": "giyiyorsun.",
+        "baslangic": 1.312,
+        "bitis": 1.968
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/04-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Bağcıklar çok zor.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Bağcıklar",
+        "baslangic": 0.0,
+        "bitis": 0.853
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.853,
+        "bitis": 1.195
+      },
+      {
+        "kelime": "zor.",
+        "baslangic": 1.195,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Senin ayakkabın cırtlı.",
+    "ton": null,
+    "sure": 1.824,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.476
+      },
+      {
+        "kelime": "ayakkabın",
+        "baslangic": 0.476,
+        "bitis": 1.269
+      },
+      {
+        "kelime": "cırtlı.",
+        "baslangic": 1.269,
+        "bitis": 1.824
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/06-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Cırtı da zor.",
+    "ton": null,
+    "sure": 0.96,
+    "kelimeler": [
+      {
+        "kelime": "Cırtı",
+        "baslangic": 0.0,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.443,
+        "bitis": 0.665
+      },
+      {
+        "kelime": "zor.",
+        "baslangic": 0.665,
+        "bitis": 0.96
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Servis gidiyor bak.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Servis",
+        "baslangic": 0.0,
+        "bitis": 0.486
+      },
+      {
+        "kelime": "gidiyor",
+        "baslangic": 0.486,
+        "bitis": 1.042
+      },
+      {
+        "kelime": "bak.",
+        "baslangic": 1.042,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/08-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Gitsin, sen bırakırsın.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Gitsin,",
+        "baslangic": 0.0,
+        "bitis": 0.481
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.481,
+        "bitis": 0.756
+      },
+      {
+        "kelime": "bırakırsın.",
+        "baslangic": 0.756,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Ben pijamayla mı bırakacağım?",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.212
+      },
+      {
+        "kelime": "pijamayla",
+        "baslangic": 0.212,
+        "bitis": 0.742
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 0.742,
+        "bitis": 0.9
+      },
+      {
+        "kelime": "bırakacağım?",
+        "baslangic": 0.9,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/10-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Arabadan inmezsin.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Arabadan",
+        "baslangic": 0.0,
+        "bitis": 0.66
+      },
+      {
+        "kelime": "inmezsin.",
+        "baslangic": 0.66,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/11-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Peki.",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Peki.",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/12-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ayakkabımı giydim, gidelim.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Ayakkabımı",
+        "baslangic": 0.0,
+        "bitis": 0.609
+      },
+      {
+        "kelime": "giydim,",
+        "baslangic": 0.609,
+        "bitis": 0.997
+      },
+      {
+        "kelime": "gidelim.",
+        "baslangic": 0.997,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y41-okul-servisi/13-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Ben de servise binip okula gittim. Sen yürü.",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.223
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.223,
+        "bitis": 0.391
+      },
+      {
+        "kelime": "servise",
+        "baslangic": 0.391,
+        "bitis": 0.837
+      },
+      {
+        "kelime": "binip",
+        "baslangic": 0.837,
+        "bitis": 1.172
+      },
+      {
+        "kelime": "okula",
+        "baslangic": 1.172,
+        "bitis": 1.507
+      },
+      {
+        "kelime": "gittim.",
+        "baslangic": 1.507,
+        "bitis": 1.898
+      },
+      {
+        "kelime": "Sen",
+        "baslangic": 1.898,
+        "bitis": 2.121
+      },
+      {
+        "kelime": "yürü.",
+        "baslangic": 2.121,
+        "bitis": 2.4
+      }
+    ]
+  }
+]

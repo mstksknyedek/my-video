@@ -1,0 +1,394 @@
+[
+  {
+    "dosya": "voice/y65-bulasik-sirasi/01-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Bulaşık sırası sende.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Bulaşık",
+        "baslangic": 0.0,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "sırası",
+        "baslangic": 0.448,
+        "bitis": 0.84
+      },
+      {
+        "kelime": "sende.",
+        "baslangic": 0.84,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/02-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Hayır, dün ben yıkadım.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Hayır,",
+        "baslangic": 0.0,
+        "bitis": 0.419
+      },
+      {
+        "kelime": "dün",
+        "baslangic": 0.419,
+        "bitis": 0.698
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.698,
+        "bitis": 0.977
+      },
+      {
+        "kelime": "yıkadım.",
+        "baslangic": 0.977,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/03-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Dün makine yıkadı.",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Dün",
+        "baslangic": 0.0,
+        "bitis": 0.261
+      },
+      {
+        "kelime": "makine",
+        "baslangic": 0.261,
+        "bitis": 0.719
+      },
+      {
+        "kelime": "yıkadı.",
+        "baslangic": 0.719,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/04-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Ama makineyi ben çalıştırdım.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.218
+      },
+      {
+        "kelime": "makineyi",
+        "baslangic": 0.218,
+        "bitis": 0.71
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.71,
+        "bitis": 0.929
+      },
+      {
+        "kelime": "çalıştırdım.",
+        "baslangic": 0.929,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/05-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Bugün makine bozuk, elde yıkanacak.",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Bugün",
+        "baslangic": 0.0,
+        "bitis": 0.343
+      },
+      {
+        "kelime": "makine",
+        "baslangic": 0.343,
+        "bitis": 0.743
+      },
+      {
+        "kelime": "bozuk,",
+        "baslangic": 0.743,
+        "bitis": 1.086
+      },
+      {
+        "kelime": "elde",
+        "baslangic": 1.086,
+        "bitis": 1.372
+      },
+      {
+        "kelime": "yıkanacak.",
+        "baslangic": 1.372,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/06-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "O zaman sıra sende.",
+    "ton": null,
+    "sure": 1.008,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.106
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.106,
+        "bitis": 0.424
+      },
+      {
+        "kelime": "sıra",
+        "baslangic": 0.424,
+        "bitis": 0.69
+      },
+      {
+        "kelime": "sende.",
+        "baslangic": 0.69,
+        "bitis": 1.008
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/07-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Neden?",
+    "ton": null,
+    "sure": 0.48,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.48
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/08-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Çünkü elde yıkamak senin uzmanlık alanın.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Çünkü",
+        "baslangic": 0.0,
+        "bitis": 0.348
+      },
+      {
+        "kelime": "elde",
+        "baslangic": 0.348,
+        "bitis": 0.637
+      },
+      {
+        "kelime": "yıkamak",
+        "baslangic": 0.637,
+        "bitis": 1.101
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 1.101,
+        "bitis": 1.449
+      },
+      {
+        "kelime": "uzmanlık",
+        "baslangic": 1.449,
+        "bitis": 1.97
+      },
+      {
+        "kelime": "alanın.",
+        "baslangic": 1.97,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/09-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne zamandan beri?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.174
+      },
+      {
+        "kelime": "zamandan",
+        "baslangic": 0.174,
+        "bitis": 0.695
+      },
+      {
+        "kelime": "beri?",
+        "baslangic": 0.695,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/10-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Geçen bayramdan beri. Annem öyle dedi.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.346
+      },
+      {
+        "kelime": "bayramdan",
+        "baslangic": 0.346,
+        "bitis": 0.924
+      },
+      {
+        "kelime": "beri.",
+        "baslangic": 0.924,
+        "bitis": 1.212
+      },
+      {
+        "kelime": "Annem",
+        "baslangic": 1.212,
+        "bitis": 1.559
+      },
+      {
+        "kelime": "öyle",
+        "baslangic": 1.559,
+        "bitis": 1.847
+      },
+      {
+        "kelime": "dedi.",
+        "baslangic": 1.847,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/11-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Annem öyle bir şey demedi.",
+    "ton": null,
+    "sure": 1.32,
+    "kelimeler": [
+      {
+        "kelime": "Annem",
+        "baslangic": 0.0,
+        "bitis": 0.305
+      },
+      {
+        "kelime": "öyle",
+        "baslangic": 0.305,
+        "bitis": 0.558
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.558,
+        "bitis": 0.762
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.762,
+        "bitis": 0.965
+      },
+      {
+        "kelime": "demedi.",
+        "baslangic": 0.965,
+        "bitis": 1.32
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/12-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Annem şimdi buraya geliyor, sorarız.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "Annem",
+        "baslangic": 0.0,
+        "bitis": 0.354
+      },
+      {
+        "kelime": "şimdi",
+        "baslangic": 0.354,
+        "bitis": 0.708
+      },
+      {
+        "kelime": "buraya",
+        "baslangic": 0.708,
+        "bitis": 1.12
+      },
+      {
+        "kelime": "geliyor,",
+        "baslangic": 1.12,
+        "bitis": 1.592
+      },
+      {
+        "kelime": "sorarız.",
+        "baslangic": 1.592,
+        "bitis": 2.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y65-bulasik-sirasi/13-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Tamam, ben yıkıyorum. Sen de kuruluyorsun.",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.364
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.364,
+        "bitis": 0.606
+      },
+      {
+        "kelime": "yıkıyorum.",
+        "baslangic": 0.606,
+        "bitis": 1.212
+      },
+      {
+        "kelime": "Sen",
+        "baslangic": 1.212,
+        "bitis": 1.454
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.454,
+        "bitis": 1.636
+      },
+      {
+        "kelime": "kuruluyorsun.",
+        "baslangic": 1.636,
+        "bitis": 2.424
+      }
+    ]
+  }
+]

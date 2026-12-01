@@ -1,0 +1,424 @@
+[
+  {
+    "dosya": "voice/y49-doktor-randevusu/01-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Kızım, doktordan randevu aldın mı?",
+    "ton": null,
+    "sure": 2.808,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.511
+      },
+      {
+        "kelime": "doktordan",
+        "baslangic": 0.511,
+        "bitis": 1.361
+      },
+      {
+        "kelime": "randevu",
+        "baslangic": 1.361,
+        "bitis": 2.042
+      },
+      {
+        "kelime": "aldın",
+        "baslangic": 2.042,
+        "bitis": 2.553
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 2.553,
+        "bitis": 2.808
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/02-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Aldım babaanne, yarın saat onda.",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Aldım",
+        "baslangic": 0.0,
+        "bitis": 0.455
+      },
+      {
+        "kelime": "babaanne,",
+        "baslangic": 0.455,
+        "bitis": 1.138
+      },
+      {
+        "kelime": "yarın",
+        "baslangic": 1.138,
+        "bitis": 1.593
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 1.593,
+        "bitis": 1.973
+      },
+      {
+        "kelime": "onda.",
+        "baslangic": 1.973,
+        "bitis": 2.352
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/03-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "İyi. Dizim ağrıyor, bir de belim.",
+    "ton": null,
+    "sure": 2.712,
+    "kelimeler": [
+      {
+        "kelime": "İyi.",
+        "baslangic": 0.0,
+        "bitis": 0.35
+      },
+      {
+        "kelime": "Dizim",
+        "baslangic": 0.35,
+        "bitis": 0.875
+      },
+      {
+        "kelime": "ağrıyor,",
+        "baslangic": 0.875,
+        "bitis": 1.575
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.575,
+        "bitis": 1.925
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.925,
+        "bitis": 2.187
+      },
+      {
+        "kelime": "belim.",
+        "baslangic": 2.187,
+        "bitis": 2.712
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/04-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Doktora anlatırsın.",
+    "ton": null,
+    "sure": 1.248,
+    "kelimeler": [
+      {
+        "kelime": "Doktora",
+        "baslangic": 0.0,
+        "bitis": 0.525
+      },
+      {
+        "kelime": "anlatırsın.",
+        "baslangic": 0.525,
+        "bitis": 1.248
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/05-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Bir de ilaç yazsın, internette gördüm.",
+    "ton": null,
+    "sure": 3.12,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.337
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.337,
+        "bitis": 0.59
+      },
+      {
+        "kelime": "ilaç",
+        "baslangic": 0.59,
+        "bitis": 1.012
+      },
+      {
+        "kelime": "yazsın,",
+        "baslangic": 1.012,
+        "bitis": 1.602
+      },
+      {
+        "kelime": "internette",
+        "baslangic": 1.602,
+        "bitis": 2.53
+      },
+      {
+        "kelime": "gördüm.",
+        "baslangic": 2.53,
+        "bitis": 3.12
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/06-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Babaanne, ilacı doktor seçer.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Babaanne,",
+        "baslangic": 0.0,
+        "bitis": 0.694
+      },
+      {
+        "kelime": "ilacı",
+        "baslangic": 0.694,
+        "bitis": 1.157
+      },
+      {
+        "kelime": "doktor",
+        "baslangic": 1.157,
+        "bitis": 1.697
+      },
+      {
+        "kelime": "seçer.",
+        "baslangic": 1.697,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/07-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Ama komşu da o ilacı kullanıyor, çok memnun.",
+    "ton": null,
+    "sure": 3.408,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.317
+      },
+      {
+        "kelime": "komşu",
+        "baslangic": 0.317,
+        "bitis": 0.793
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.793,
+        "bitis": 1.03
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.03,
+        "bitis": 1.189
+      },
+      {
+        "kelime": "ilacı",
+        "baslangic": 1.189,
+        "bitis": 1.664
+      },
+      {
+        "kelime": "kullanıyor,",
+        "baslangic": 1.664,
+        "bitis": 2.536
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 2.536,
+        "bitis": 2.853
+      },
+      {
+        "kelime": "memnun.",
+        "baslangic": 2.853,
+        "bitis": 3.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/08-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Komşunun neyi var?",
+    "ton": null,
+    "sure": 1.176,
+    "kelimeler": [
+      {
+        "kelime": "Komşunun",
+        "baslangic": 0.0,
+        "bitis": 0.588
+      },
+      {
+        "kelime": "neyi",
+        "baslangic": 0.588,
+        "bitis": 0.915
+      },
+      {
+        "kelime": "var?",
+        "baslangic": 0.915,
+        "bitis": 1.176
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/09-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Bilmiyorum, sormadım.",
+    "ton": null,
+    "sure": 1.512,
+    "kelimeler": [
+      {
+        "kelime": "Bilmiyorum,",
+        "baslangic": 0.0,
+        "bitis": 0.832
+      },
+      {
+        "kelime": "sormadım.",
+        "baslangic": 0.832,
+        "bitis": 1.512
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/10-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "O zaman ilaç sana uymayabilir.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.128
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.128,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "ilaç",
+        "baslangic": 0.512,
+        "bitis": 0.832
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 0.832,
+        "bitis": 1.152
+      },
+      {
+        "kelime": "uymayabilir.",
+        "baslangic": 1.152,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/11-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Neden? Biz aynı gün doğduk.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Neden?",
+        "baslangic": 0.0,
+        "bitis": 0.548
+      },
+      {
+        "kelime": "Biz",
+        "baslangic": 0.548,
+        "bitis": 0.914
+      },
+      {
+        "kelime": "aynı",
+        "baslangic": 0.914,
+        "bitis": 1.371
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 1.371,
+        "bitis": 1.736
+      },
+      {
+        "kelime": "doğduk.",
+        "baslangic": 1.736,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/12-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Bu bir hastalık değil babaanne.",
+    "ton": null,
+    "sure": 1.824,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.177
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.177,
+        "bitis": 0.412
+      },
+      {
+        "kelime": "hastalık",
+        "baslangic": 0.412,
+        "bitis": 0.941
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 0.941,
+        "bitis": 1.294
+      },
+      {
+        "kelime": "babaanne.",
+        "baslangic": 1.294,
+        "bitis": 1.824
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y49-doktor-randevusu/13-sohbet-babaanne.mp3",
+    "kim": "sohbet-babaanne",
+    "metin": "Tamam, doktora yaşımızı da söylerim.",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.436
+      },
+      {
+        "kelime": "doktora",
+        "baslangic": 0.436,
+        "bitis": 1.018
+      },
+      {
+        "kelime": "yaşımızı",
+        "baslangic": 1.018,
+        "bitis": 1.672
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.672,
+        "bitis": 1.89
+      },
+      {
+        "kelime": "söylerim.",
+        "baslangic": 1.89,
+        "bitis": 2.544
+      }
+    ]
+  }
+]

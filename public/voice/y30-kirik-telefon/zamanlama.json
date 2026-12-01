@@ -1,0 +1,413 @@
+[
+  {
+    "dosya": "voice/y30-kirik-telefon/01-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Baba, kızmayacağına söz ver.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.387
+      },
+      {
+        "kelime": "kızmayacağına",
+        "baslangic": 0.387,
+        "bitis": 1.469
+      },
+      {
+        "kelime": "söz",
+        "baslangic": 1.469,
+        "bitis": 1.779
+      },
+      {
+        "kelime": "ver.",
+        "baslangic": 1.779,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/02-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Ne oldu?",
+    "ton": null,
+    "sure": 0.696,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.261
+      },
+      {
+        "kelime": "oldu?",
+        "baslangic": 0.261,
+        "bitis": 0.696
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/03-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Önce söz ver.",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Önce",
+        "baslangic": 0.0,
+        "bitis": 0.397
+      },
+      {
+        "kelime": "söz",
+        "baslangic": 0.397,
+        "bitis": 0.714
+      },
+      {
+        "kelime": "ver.",
+        "baslangic": 0.714,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/04-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Tamam, söz.",
+    "ton": null,
+    "sure": 1.152,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.691
+      },
+      {
+        "kelime": "söz.",
+        "baslangic": 0.691,
+        "bitis": 1.152
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/05-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Telefonum düştü, ekran kırıldı.",
+    "ton": null,
+    "sure": 2.304,
+    "kelimeler": [
+      {
+        "kelime": "Telefonum",
+        "baslangic": 0.0,
+        "bitis": 0.768
+      },
+      {
+        "kelime": "düştü,",
+        "baslangic": 0.768,
+        "bitis": 1.229
+      },
+      {
+        "kelime": "ekran",
+        "baslangic": 1.229,
+        "bitis": 1.69
+      },
+      {
+        "kelime": "kırıldı.",
+        "baslangic": 1.69,
+        "bitis": 2.304
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/06-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Önemli değil kızım, sen iyisin ya.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Önemli",
+        "baslangic": 0.0,
+        "bitis": 0.367
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 0.367,
+        "bitis": 0.681
+      },
+      {
+        "kelime": "kızım,",
+        "baslangic": 0.681,
+        "bitis": 0.995
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.995,
+        "bitis": 1.204
+      },
+      {
+        "kelime": "iyisin",
+        "baslangic": 1.204,
+        "bitis": 1.571
+      },
+      {
+        "kelime": "ya.",
+        "baslangic": 1.571,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/07-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Babacığım, çok iyisin.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Babacığım,",
+        "baslangic": 0.0,
+        "bitis": 0.766
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.766,
+        "bitis": 1.072
+      },
+      {
+        "kelime": "iyisin.",
+        "baslangic": 1.072,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/08-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Nereye düştü?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Nereye",
+        "baslangic": 0.0,
+        "bitis": 0.452
+      },
+      {
+        "kelime": "düştü?",
+        "baslangic": 0.452,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/09-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Senin araban ile duvar arasına.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Senin",
+        "baslangic": 0.0,
+        "bitis": 0.441
+      },
+      {
+        "kelime": "araban",
+        "baslangic": 0.441,
+        "bitis": 0.956
+      },
+      {
+        "kelime": "ile",
+        "baslangic": 0.956,
+        "bitis": 1.25
+      },
+      {
+        "kelime": "duvar",
+        "baslangic": 1.25,
+        "bitis": 1.692
+      },
+      {
+        "kelime": "arasına.",
+        "baslangic": 1.692,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/10-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Ben arabayı geri geri park ederken mi?",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.205
+      },
+      {
+        "kelime": "arabayı",
+        "baslangic": 0.205,
+        "bitis": 0.614
+      },
+      {
+        "kelime": "geri",
+        "baslangic": 0.614,
+        "bitis": 0.87
+      },
+      {
+        "kelime": "geri",
+        "baslangic": 0.87,
+        "bitis": 1.125
+      },
+      {
+        "kelime": "park",
+        "baslangic": 1.125,
+        "bitis": 1.381
+      },
+      {
+        "kelime": "ederken",
+        "baslangic": 1.381,
+        "bitis": 1.791
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.791,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/11-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Evet.",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Evet.",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/12-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "O zaman kırılan telefon değil, benim arabanın farı.",
+    "ton": null,
+    "sure": 3.192,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.128
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.128,
+        "bitis": 0.511
+      },
+      {
+        "kelime": "kırılan",
+        "baslangic": 0.511,
+        "bitis": 1.021
+      },
+      {
+        "kelime": "telefon",
+        "baslangic": 1.021,
+        "bitis": 1.532
+      },
+      {
+        "kelime": "değil,",
+        "baslangic": 1.532,
+        "bitis": 1.915
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 1.915,
+        "bitis": 2.298
+      },
+      {
+        "kelime": "arabanın",
+        "baslangic": 2.298,
+        "bitis": 2.873
+      },
+      {
+        "kelime": "farı.",
+        "baslangic": 2.873,
+        "bitis": 3.192
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/13-sohbet-genc-kiz.mp3",
+    "kim": "sohbet-genc-kiz",
+    "metin": "Ama sen söz verdin.",
+    "ton": null,
+    "sure": 1.392,
+    "kelimeler": [
+      {
+        "kelime": "Ama",
+        "baslangic": 0.0,
+        "bitis": 0.293
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.293,
+        "bitis": 0.586
+      },
+      {
+        "kelime": "söz",
+        "baslangic": 0.586,
+        "bitis": 0.879
+      },
+      {
+        "kelime": "verdin.",
+        "baslangic": 0.879,
+        "bitis": 1.392
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y30-kirik-telefon/14-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Ben sana kızmayacağım. Ben telefona kızacağım.",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.209
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 0.209,
+        "bitis": 0.47
+      },
+      {
+        "kelime": "kızmayacağım.",
+        "baslangic": 0.47,
+        "bitis": 1.15
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 1.15,
+        "bitis": 1.359
+      },
+      {
+        "kelime": "telefona",
+        "baslangic": 1.359,
+        "bitis": 1.829
+      },
+      {
+        "kelime": "kızacağım.",
+        "baslangic": 1.829,
+        "bitis": 2.352
+      }
+    ]
+  }
+]

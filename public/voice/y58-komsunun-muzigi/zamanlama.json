@@ -1,0 +1,379 @@
+[
+  {
+    "dosya": "voice/y58-komsunun-muzigi/01-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Oğlum, müziğin sesi çok yüksek.",
+    "ton": null,
+    "sure": 2.472,
+    "kelimeler": [
+      {
+        "kelime": "Oğlum,",
+        "baslangic": 0.0,
+        "bitis": 0.494
+      },
+      {
+        "kelime": "müziğin",
+        "baslangic": 0.494,
+        "bitis": 1.154
+      },
+      {
+        "kelime": "sesi",
+        "baslangic": 1.154,
+        "bitis": 1.566
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.566,
+        "bitis": 1.895
+      },
+      {
+        "kelime": "yüksek.",
+        "baslangic": 1.895,
+        "bitis": 2.472
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Pardon teyze, hemen kısıyorum.",
+    "ton": null,
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Pardon",
+        "baslangic": 0.0,
+        "bitis": 0.539
+      },
+      {
+        "kelime": "teyze,",
+        "baslangic": 0.539,
+        "bitis": 1.001
+      },
+      {
+        "kelime": "hemen",
+        "baslangic": 1.001,
+        "bitis": 1.462
+      },
+      {
+        "kelime": "kısıyorum.",
+        "baslangic": 1.462,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/03-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Bir dakika, kısma.",
+    "ton": null,
+    "sure": 1.368,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.322
+      },
+      {
+        "kelime": "dakika,",
+        "baslangic": 0.322,
+        "bitis": 0.885
+      },
+      {
+        "kelime": "kısma.",
+        "baslangic": 0.885,
+        "bitis": 1.368
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Kısmayayım mı?",
+    "ton": null,
+    "sure": 0.888,
+    "kelimeler": [
+      {
+        "kelime": "Kısmayayım",
+        "baslangic": 0.0,
+        "bitis": 0.698
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.698,
+        "bitis": 0.888
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/05-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Bu hangi şarkı?",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.221
+      },
+      {
+        "kelime": "hangi",
+        "baslangic": 0.221,
+        "bitis": 0.662
+      },
+      {
+        "kelime": "şarkı?",
+        "baslangic": 0.662,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Eski bir şarkı, babamın listesi.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Eski",
+        "baslangic": 0.0,
+        "bitis": 0.348
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.348,
+        "bitis": 0.627
+      },
+      {
+        "kelime": "şarkı,",
+        "baslangic": 0.627,
+        "bitis": 1.045
+      },
+      {
+        "kelime": "babamın",
+        "baslangic": 1.045,
+        "bitis": 1.603
+      },
+      {
+        "kelime": "listesi.",
+        "baslangic": 1.603,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/07-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Ben bu şarkıyla evlendim.",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.28
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.28,
+        "bitis": 0.491
+      },
+      {
+        "kelime": "şarkıyla",
+        "baslangic": 0.491,
+        "bitis": 1.121
+      },
+      {
+        "kelime": "evlendim.",
+        "baslangic": 1.121,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Gerçekten mi?",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Gerçekten",
+        "baslangic": 0.0,
+        "bitis": 0.702
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.702,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/09-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Sesini aç, balkona çıkıyorum.",
+    "ton": null,
+    "sure": 2.088,
+    "kelimeler": [
+      {
+        "kelime": "Sesini",
+        "baslangic": 0.0,
+        "bitis": 0.522
+      },
+      {
+        "kelime": "aç,",
+        "baslangic": 0.522,
+        "bitis": 0.746
+      },
+      {
+        "kelime": "balkona",
+        "baslangic": 0.746,
+        "bitis": 1.342
+      },
+      {
+        "kelime": "çıkıyorum.",
+        "baslangic": 1.342,
+        "bitis": 2.088
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Teyze saat on bir buçuk.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Teyze",
+        "baslangic": 0.0,
+        "bitis": 0.468
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 0.468,
+        "bitis": 0.858
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.858,
+        "bitis": 1.092
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.092,
+        "bitis": 1.404
+      },
+      {
+        "kelime": "buçuk.",
+        "baslangic": 1.404,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/11-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Biliyorum. Kocam da balkona çıktı.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.756
+      },
+      {
+        "kelime": "Kocam",
+        "baslangic": 0.756,
+        "bitis": 1.21
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.21,
+        "bitis": 1.437
+      },
+      {
+        "kelime": "balkona",
+        "baslangic": 1.437,
+        "bitis": 2.042
+      },
+      {
+        "kelime": "çıktı.",
+        "baslangic": 2.042,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Ne yapıyorsunuz?",
+    "ton": null,
+    "sure": 1.032,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.194
+      },
+      {
+        "kelime": "yapıyorsunuz?",
+        "baslangic": 0.194,
+        "bitis": 1.032
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y58-komsunun-muzigi/13-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Dans ediyoruz. Bir sonraki şarkıyı da sen seç.",
+    "ton": null,
+    "sure": 3.168,
+    "kelimeler": [
+      {
+        "kelime": "Dans",
+        "baslangic": 0.0,
+        "bitis": 0.352
+      },
+      {
+        "kelime": "ediyoruz.",
+        "baslangic": 0.352,
+        "bitis": 0.986
+      },
+      {
+        "kelime": "Bir",
+        "baslangic": 0.986,
+        "bitis": 1.267
+      },
+      {
+        "kelime": "sonraki",
+        "baslangic": 1.267,
+        "bitis": 1.83
+      },
+      {
+        "kelime": "şarkıyı",
+        "baslangic": 1.83,
+        "bitis": 2.394
+      },
+      {
+        "kelime": "da",
+        "baslangic": 2.394,
+        "bitis": 2.605
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 2.605,
+        "bitis": 2.886
+      },
+      {
+        "kelime": "seç.",
+        "baslangic": 2.886,
+        "bitis": 3.168
+      }
+    ]
+  }
+]

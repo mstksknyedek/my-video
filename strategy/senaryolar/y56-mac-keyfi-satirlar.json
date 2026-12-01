@@ -1,0 +1,58 @@
+[
+  {
+    "kim": "sohbet-baba",
+    "metin": "Maçı izliyor musun?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "İzliyorum baba, çok heyecanlı."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Bu hakem ne yapıyor?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Bence doğru karar verdi."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Sen hangi taraftasın?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Senin tarafında baba."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "O zaman bu karar yanlış."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Tamam, yanlış."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Gol oldu mu?"
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Sen izlemiyor musun?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "İzliyorum ama annen kanalı değiştirdi."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Ne izliyor?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Yemek yarışması. Ben de sana soruyorum."
+  },
+  {
+    "kim": "sohbet-genc",
+    "metin": "Baba, tam şu an gol oldu. Hangisine sevinelim?"
+  }
+]

@@ -1,0 +1,383 @@
+[
+  {
+    "dosya": "voice/y22-spor-salonu/01-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kalktın mı? Bugün spora başlıyoruz.",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Kalktın",
+        "baslangic": 0.0,
+        "bitis": 0.52
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.52,
+        "bitis": 0.714
+      },
+      {
+        "kelime": "Bugün",
+        "baslangic": 0.714,
+        "bitis": 1.104
+      },
+      {
+        "kelime": "spora",
+        "baslangic": 1.104,
+        "bitis": 1.494
+      },
+      {
+        "kelime": "başlıyoruz.",
+        "baslangic": 1.494,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/02-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Kalktım. Spor kıyafetlerimi de giydim.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Kalktım.",
+        "baslangic": 0.0,
+        "bitis": 0.545
+      },
+      {
+        "kelime": "Spor",
+        "baslangic": 0.545,
+        "bitis": 0.885
+      },
+      {
+        "kelime": "kıyafetlerimi",
+        "baslangic": 0.885,
+        "bitis": 1.839
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.839,
+        "bitis": 2.043
+      },
+      {
+        "kelime": "giydim.",
+        "baslangic": 2.043,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/03-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Süper. Çıkıyorum, salonda buluşuyoruz.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Süper.",
+        "baslangic": 0.0,
+        "bitis": 0.416
+      },
+      {
+        "kelime": "Çıkıyorum,",
+        "baslangic": 0.416,
+        "bitis": 1.109
+      },
+      {
+        "kelime": "salonda",
+        "baslangic": 1.109,
+        "bitis": 1.664
+      },
+      {
+        "kelime": "buluşuyoruz.",
+        "baslangic": 1.664,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/04-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Bir dakika, ayakkabımı bağlıyorum.",
+    "ton": null,
+    "sure": 2.064,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.25
+      },
+      {
+        "kelime": "dakika,",
+        "baslangic": 0.25,
+        "bitis": 0.688
+      },
+      {
+        "kelime": "ayakkabımı",
+        "baslangic": 0.688,
+        "bitis": 1.376
+      },
+      {
+        "kelime": "bağlıyorum.",
+        "baslangic": 1.376,
+        "bitis": 2.064
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/05-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ben vardım.",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.244
+      },
+      {
+        "kelime": "vardım.",
+        "baslangic": 0.244,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/06-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Ben de az kaldı.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.366
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.366,
+        "bitis": 0.64
+      },
+      {
+        "kelime": "az",
+        "baslangic": 0.64,
+        "bitis": 0.915
+      },
+      {
+        "kelime": "kaldı.",
+        "baslangic": 0.915,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/07-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Neredesin?",
+    "ton": null,
+    "sure": 0.624,
+    "kelimeler": [
+      {
+        "kelime": "Neredesin?",
+        "baslangic": 0.0,
+        "bitis": 0.624
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/08-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Yolda.",
+    "ton": null,
+    "sure": 0.576,
+    "kelimeler": [
+      {
+        "kelime": "Yolda.",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/09-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Hangi yolda?",
+    "ton": null,
+    "sure": 0.72,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.36
+      },
+      {
+        "kelime": "yolda?",
+        "baslangic": 0.36,
+        "bitis": 0.72
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/10-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Mutfaktan salona giden yolda.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Mutfaktan",
+        "baslangic": 0.0,
+        "bitis": 0.662
+      },
+      {
+        "kelime": "salona",
+        "baslangic": 0.662,
+        "bitis": 1.126
+      },
+      {
+        "kelime": "giden",
+        "baslangic": 1.126,
+        "bitis": 1.523
+      },
+      {
+        "kelime": "yolda.",
+        "baslangic": 1.523,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/11-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Daha evden çıkmadın mı?",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Daha",
+        "baslangic": 0.0,
+        "bitis": 0.313
+      },
+      {
+        "kelime": "evden",
+        "baslangic": 0.313,
+        "bitis": 0.689
+      },
+      {
+        "kelime": "çıkmadın",
+        "baslangic": 0.689,
+        "bitis": 1.252
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 1.252,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/12-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Isınıyorum. Salon ile mutfak arası tam bin adım.",
+    "ton": null,
+    "sure": 3.648,
+    "kelimeler": [
+      {
+        "kelime": "Isınıyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.854
+      },
+      {
+        "kelime": "Salon",
+        "baslangic": 0.854,
+        "bitis": 1.319
+      },
+      {
+        "kelime": "ile",
+        "baslangic": 1.319,
+        "bitis": 1.63
+      },
+      {
+        "kelime": "mutfak",
+        "baslangic": 1.63,
+        "bitis": 2.173
+      },
+      {
+        "kelime": "arası",
+        "baslangic": 2.173,
+        "bitis": 2.639
+      },
+      {
+        "kelime": "tam",
+        "baslangic": 2.639,
+        "bitis": 2.949
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 2.949,
+        "bitis": 3.26
+      },
+      {
+        "kelime": "adım.",
+        "baslangic": 3.26,
+        "bitis": 3.648
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/13-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ve?",
+    "ton": null,
+    "sure": 0.408,
+    "kelimeler": [
+      {
+        "kelime": "Ve?",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y22-spor-salonu/14-sohbet-arkadas.mp3",
+    "kim": "sohbet-arkadas",
+    "metin": "Ve kahvaltı mutfakta. Isınmak açlık yapıyor.",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Ve",
+        "baslangic": 0.0,
+        "bitis": 0.179
+      },
+      {
+        "kelime": "kahvaltı",
+        "baslangic": 0.179,
+        "bitis": 0.717
+      },
+      {
+        "kelime": "mutfakta.",
+        "baslangic": 0.717,
+        "bitis": 1.254
+      },
+      {
+        "kelime": "Isınmak",
+        "baslangic": 1.254,
+        "bitis": 1.732
+      },
+      {
+        "kelime": "açlık",
+        "baslangic": 1.732,
+        "bitis": 2.09
+      },
+      {
+        "kelime": "yapıyor.",
+        "baslangic": 2.09,
+        "bitis": 2.568
+      }
+    ]
+  }
+]

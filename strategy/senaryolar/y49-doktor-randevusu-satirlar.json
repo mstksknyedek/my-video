@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Kızım, doktordan randevu aldın mı?"
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Aldım babaanne, yarın saat onda."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "İyi. Dizim ağrıyor, bir de belim."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Doktora anlatırsın."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Bir de ilaç yazsın, internette gördüm."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Babaanne, ilacı doktor seçer."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Ama komşu da o ilacı kullanıyor, çok memnun."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Komşunun neyi var?"
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Bilmiyorum, sormadım."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "O zaman ilaç sana uymayabilir."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Neden? Biz aynı gün doğduk."
+  },
+  {
+    "kim": "sohbet-genc-kiz",
+    "metin": "Bu bir hastalık değil babaanne."
+  },
+  {
+    "kim": "sohbet-babaanne",
+    "metin": "Tamam, doktora yaşımızı da söylerim."
+  }
+]

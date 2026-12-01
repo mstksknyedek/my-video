@@ -1,0 +1,54 @@
+[
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Elektrikler kesildi, mum nerede?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Mutfak çekmecesinde."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Hangi çekmece?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Soldan üçüncü."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Karanlıkta hangisi üçüncü?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Telefonun fenerini aç."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Telefonun şarjı bitti."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Neden?"
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Elektrik kesik, şarj edemedim."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Elektrik beş dakika önce kesildi."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Ondan önce de oyun oynuyordum."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, ben geliyorum, oyunu da ben bitireceğim."
+  },
+  {
+    "kim": "sohbet-erkek",
+    "metin": "Elektrik geldi. Mum da senin elinde değil mi?"
+  }
+]

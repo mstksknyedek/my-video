@@ -1,0 +1,393 @@
+[
+  {
+    "dosya": "voice/y52-yeni-komsu/01-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Yeni taşındın değil mi evladım?",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Yeni",
+        "baslangic": 0.0,
+        "bitis": 0.302
+      },
+      {
+        "kelime": "taşındın",
+        "baslangic": 0.302,
+        "bitis": 0.845
+      },
+      {
+        "kelime": "değil",
+        "baslangic": 0.845,
+        "bitis": 1.208
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.208,
+        "bitis": 1.389
+      },
+      {
+        "kelime": "evladım?",
+        "baslangic": 1.389,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/02-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Evet teyzeciğim, dün taşındık.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "Evet",
+        "baslangic": 0.0,
+        "bitis": 0.269
+      },
+      {
+        "kelime": "teyzeciğim,",
+        "baslangic": 0.269,
+        "bitis": 0.861
+      },
+      {
+        "kelime": "dün",
+        "baslangic": 0.861,
+        "bitis": 1.076
+      },
+      {
+        "kelime": "taşındık.",
+        "baslangic": 1.076,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/03-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Hoş geldiniz. Üç kişisiniz.",
+    "ton": null,
+    "sure": 2.208,
+    "kelimeler": [
+      {
+        "kelime": "Hoş",
+        "baslangic": 0.0,
+        "bitis": 0.34
+      },
+      {
+        "kelime": "geldiniz.",
+        "baslangic": 0.34,
+        "bitis": 1.104
+      },
+      {
+        "kelime": "Üç",
+        "baslangic": 1.104,
+        "bitis": 1.359
+      },
+      {
+        "kelime": "kişisiniz.",
+        "baslangic": 1.359,
+        "bitis": 2.208
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/04-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Evet, nereden bildiniz?",
+    "ton": null,
+    "sure": 1.416,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.322
+      },
+      {
+        "kelime": "nereden",
+        "baslangic": 0.322,
+        "bitis": 0.837
+      },
+      {
+        "kelime": "bildiniz?",
+        "baslangic": 0.837,
+        "bitis": 1.416
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/05-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Kamyondan üç yatak indi.",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Kamyondan",
+        "baslangic": 0.0,
+        "bitis": 0.73
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 0.73,
+        "bitis": 0.949
+      },
+      {
+        "kelime": "yatak",
+        "baslangic": 0.949,
+        "bitis": 1.387
+      },
+      {
+        "kelime": "indi.",
+        "baslangic": 1.387,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/06-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Ha, doğru.",
+    "ton": null,
+    "sure": 0.672,
+    "kelimeler": [
+      {
+        "kelime": "Ha,",
+        "baslangic": 0.0,
+        "bitis": 0.224
+      },
+      {
+        "kelime": "doğru.",
+        "baslangic": 0.224,
+        "bitis": 0.672
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/07-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Bir de kediniz var.",
+    "ton": null,
+    "sure": 1.968,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.414
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.414,
+        "bitis": 0.725
+      },
+      {
+        "kelime": "kediniz",
+        "baslangic": 0.725,
+        "bitis": 1.554
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.554,
+        "bitis": 1.968
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/08-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Kediyi de mi gördünüz?",
+    "ton": null,
+    "sure": 1.224,
+    "kelimeler": [
+      {
+        "kelime": "Kediyi",
+        "baslangic": 0.0,
+        "bitis": 0.389
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.389,
+        "bitis": 0.556
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 0.556,
+        "bitis": 0.723
+      },
+      {
+        "kelime": "gördünüz?",
+        "baslangic": 0.723,
+        "bitis": 1.224
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/09-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Mama torbasını gördüm.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Mama",
+        "baslangic": 0.0,
+        "bitis": 0.333
+      },
+      {
+        "kelime": "torbasını",
+        "baslangic": 0.333,
+        "bitis": 0.998
+      },
+      {
+        "kelime": "gördüm.",
+        "baslangic": 0.998,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/10-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Teyze siz dedektif misiniz?",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Teyze",
+        "baslangic": 0.0,
+        "bitis": 0.368
+      },
+      {
+        "kelime": "siz",
+        "baslangic": 0.368,
+        "bitis": 0.613
+      },
+      {
+        "kelime": "dedektif",
+        "baslangic": 0.613,
+        "bitis": 1.165
+      },
+      {
+        "kelime": "misiniz?",
+        "baslangic": 1.165,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/11-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Hayır evladım, emekli öğretmenim.",
+    "ton": null,
+    "sure": 2.424,
+    "kelimeler": [
+      {
+        "kelime": "Hayır",
+        "baslangic": 0.0,
+        "bitis": 0.455
+      },
+      {
+        "kelime": "evladım,",
+        "baslangic": 0.455,
+        "bitis": 1.06
+      },
+      {
+        "kelime": "emekli",
+        "baslangic": 1.06,
+        "bitis": 1.591
+      },
+      {
+        "kelime": "öğretmenim.",
+        "baslangic": 1.591,
+        "bitis": 2.424
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/12-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Anladım.",
+    "ton": null,
+    "sure": 0.552,
+    "kelimeler": [
+      {
+        "kelime": "Anladım.",
+        "baslangic": 0.0,
+        "bitis": 0.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/13-sohbet-komsu.mp3",
+    "kim": "sohbet-komsu",
+    "metin": "Bir de buzdolabınız yeni. Hayırlı olsun.",
+    "ton": null,
+    "sure": 2.64,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.271
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.271,
+        "bitis": 0.474
+      },
+      {
+        "kelime": "buzdolabınız",
+        "baslangic": 0.474,
+        "bitis": 1.354
+      },
+      {
+        "kelime": "yeni.",
+        "baslangic": 1.354,
+        "bitis": 1.692
+      },
+      {
+        "kelime": "Hayırlı",
+        "baslangic": 1.692,
+        "bitis": 2.234
+      },
+      {
+        "kelime": "olsun.",
+        "baslangic": 2.234,
+        "bitis": 2.64
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y52-yeni-komsu/14-sohbet-erkek.mp3",
+    "kim": "sohbet-erkek",
+    "metin": "Teyze, garantisi de sizde mi?",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Teyze,",
+        "baslangic": 0.0,
+        "bitis": 0.453
+      },
+      {
+        "kelime": "garantisi",
+        "baslangic": 0.453,
+        "bitis": 1.207
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.207,
+        "bitis": 1.433
+      },
+      {
+        "kelime": "sizde",
+        "baslangic": 1.433,
+        "bitis": 1.886
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.886,
+        "bitis": 2.112
+      }
+    ]
+  }
+]

@@ -1,0 +1,420 @@
+[
+  {
+    "dosya": "voice/y28-odev-kopya/01-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Emre, ödevini okudum.",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Emre,",
+        "baslangic": 0.0,
+        "bitis": 0.384
+      },
+      {
+        "kelime": "ödevini",
+        "baslangic": 0.384,
+        "bitis": 0.998
+      },
+      {
+        "kelime": "okudum.",
+        "baslangic": 0.998,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/02-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Teşekkürler hocam, çok emek verdim.",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Teşekkürler",
+        "baslangic": 0.0,
+        "bitis": 0.661
+      },
+      {
+        "kelime": "hocam,",
+        "baslangic": 0.661,
+        "bitis": 0.991
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.991,
+        "bitis": 1.211
+      },
+      {
+        "kelime": "emek",
+        "baslangic": 1.211,
+        "bitis": 1.487
+      },
+      {
+        "kelime": "verdim.",
+        "baslangic": 1.487,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/03-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Belli. Ece'nin ödevine de çok emek vermişsin.",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Belli.",
+        "baslangic": 0.0,
+        "bitis": 0.363
+      },
+      {
+        "kelime": "Ece'nin",
+        "baslangic": 0.363,
+        "bitis": 0.848
+      },
+      {
+        "kelime": "ödevine",
+        "baslangic": 0.848,
+        "bitis": 1.332
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.332,
+        "bitis": 1.514
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.514,
+        "bitis": 1.756
+      },
+      {
+        "kelime": "emek",
+        "baslangic": 1.756,
+        "bitis": 2.059
+      },
+      {
+        "kelime": "vermişsin.",
+        "baslangic": 2.059,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/04-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Anlamadım hocam?",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "Anlamadım",
+        "baslangic": 0.0,
+        "bitis": 0.54
+      },
+      {
+        "kelime": "hocam?",
+        "baslangic": 0.54,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/05-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "İki ödev kelimesi kelimesine aynı.",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "İki",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "ödev",
+        "baslangic": 0.288,
+        "bitis": 0.648
+      },
+      {
+        "kelime": "kelimesi",
+        "baslangic": 0.648,
+        "bitis": 1.296
+      },
+      {
+        "kelime": "kelimesine",
+        "baslangic": 1.296,
+        "bitis": 2.088
+      },
+      {
+        "kelime": "aynı.",
+        "baslangic": 2.088,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/06-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Büyük düşünceler aynı yerde buluşur hocam.",
+    "ton": null,
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Büyük",
+        "baslangic": 0.0,
+        "bitis": 0.398
+      },
+      {
+        "kelime": "düşünceler",
+        "baslangic": 0.398,
+        "bitis": 1.127
+      },
+      {
+        "kelime": "aynı",
+        "baslangic": 1.127,
+        "bitis": 1.458
+      },
+      {
+        "kelime": "yerde",
+        "baslangic": 1.458,
+        "bitis": 1.856
+      },
+      {
+        "kelime": "buluşur",
+        "baslangic": 1.856,
+        "bitis": 2.386
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 2.386,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/07-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Yazım hataları da buluşmuş.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Yazım",
+        "baslangic": 0.0,
+        "bitis": 0.384
+      },
+      {
+        "kelime": "hataları",
+        "baslangic": 0.384,
+        "bitis": 0.96
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.96,
+        "bitis": 1.152
+      },
+      {
+        "kelime": "buluşmuş.",
+        "baslangic": 1.152,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/08-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Biz ikizler gibiyiz, aynı hatayı yaparız.",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Biz",
+        "baslangic": 0.0,
+        "bitis": 0.266
+      },
+      {
+        "kelime": "ikizler",
+        "baslangic": 0.266,
+        "bitis": 0.799
+      },
+      {
+        "kelime": "gibiyiz,",
+        "baslangic": 0.799,
+        "bitis": 1.332
+      },
+      {
+        "kelime": "aynı",
+        "baslangic": 1.332,
+        "bitis": 1.665
+      },
+      {
+        "kelime": "hatayı",
+        "baslangic": 1.665,
+        "bitis": 2.131
+      },
+      {
+        "kelime": "yaparız.",
+        "baslangic": 2.131,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/09-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Ece'nin adı da senin ödevinde yazıyor.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Ece'nin",
+        "baslangic": 0.0,
+        "bitis": 0.455
+      },
+      {
+        "kelime": "adı",
+        "baslangic": 0.455,
+        "bitis": 0.682
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.682,
+        "bitis": 0.853
+      },
+      {
+        "kelime": "senin",
+        "baslangic": 0.853,
+        "bitis": 1.194
+      },
+      {
+        "kelime": "ödevinde",
+        "baslangic": 1.194,
+        "bitis": 1.705
+      },
+      {
+        "kelime": "yazıyor.",
+        "baslangic": 1.705,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/10-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "O benim takma adım hocam.",
+    "ton": null,
+    "sure": 1.56,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.125
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 0.125,
+        "bitis": 0.499
+      },
+      {
+        "kelime": "takma",
+        "baslangic": 0.499,
+        "bitis": 0.874
+      },
+      {
+        "kelime": "adım",
+        "baslangic": 0.874,
+        "bitis": 1.186
+      },
+      {
+        "kelime": "hocam.",
+        "baslangic": 1.186,
+        "bitis": 1.56
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/11-sohbet-hoca.mp3",
+    "kim": "sohbet-hoca",
+    "metin": "Peki. Ece Hanım, yarın velinizle gelin.",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Peki.",
+        "baslangic": 0.0,
+        "bitis": 0.324
+      },
+      {
+        "kelime": "Ece",
+        "baslangic": 0.324,
+        "bitis": 0.584
+      },
+      {
+        "kelime": "Hanım,",
+        "baslangic": 0.584,
+        "bitis": 0.973
+      },
+      {
+        "kelime": "yarın",
+        "baslangic": 0.973,
+        "bitis": 1.362
+      },
+      {
+        "kelime": "velinizle",
+        "baslangic": 1.362,
+        "bitis": 2.011
+      },
+      {
+        "kelime": "gelin.",
+        "baslangic": 2.011,
+        "bitis": 2.4
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y28-odev-kopya/12-sohbet-genc.mp3",
+    "kim": "sohbet-genc",
+    "metin": "Hangi velimle hocam? Emre'ninkiyle mi, Ece'ninkiyle mi?",
+    "ton": null,
+    "sure": 3.312,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.375
+      },
+      {
+        "kelime": "velimle",
+        "baslangic": 0.375,
+        "bitis": 0.875
+      },
+      {
+        "kelime": "hocam?",
+        "baslangic": 0.875,
+        "bitis": 1.25
+      },
+      {
+        "kelime": "Emre'ninkiyle",
+        "baslangic": 1.25,
+        "bitis": 2.125
+      },
+      {
+        "kelime": "mi,",
+        "baslangic": 2.125,
+        "bitis": 2.312
+      },
+      {
+        "kelime": "Ece'ninkiyle",
+        "baslangic": 2.312,
+        "bitis": 3.125
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 3.125,
+        "bitis": 3.312
+      }
+    ]
+  }
+]

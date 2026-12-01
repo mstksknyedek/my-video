@@ -1,0 +1,349 @@
+[
+  {
+    "dosya": "voice/y74-okul-toplantisi/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Veli toplantısından çıktım.",
+    "ton": null,
+    "sure": 1.464,
+    "kelimeler": [
+      {
+        "kelime": "Veli",
+        "baslangic": 0.0,
+        "bitis": 0.271
+      },
+      {
+        "kelime": "toplantısından",
+        "baslangic": 0.271,
+        "bitis": 1.084
+      },
+      {
+        "kelime": "çıktım.",
+        "baslangic": 1.084,
+        "bitis": 1.464
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/02-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Nasıl geçti baba?",
+    "ton": null,
+    "sure": 0.864,
+    "kelimeler": [
+      {
+        "kelime": "Nasıl",
+        "baslangic": 0.0,
+        "bitis": 0.305
+      },
+      {
+        "kelime": "geçti",
+        "baslangic": 0.305,
+        "bitis": 0.61
+      },
+      {
+        "kelime": "baba?",
+        "baslangic": 0.61,
+        "bitis": 0.864
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/03-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Öğretmenin seni çok övdü.",
+    "ton": null,
+    "sure": 1.584,
+    "kelimeler": [
+      {
+        "kelime": "Öğretmenin",
+        "baslangic": 0.0,
+        "bitis": 0.697
+      },
+      {
+        "kelime": "seni",
+        "baslangic": 0.697,
+        "bitis": 1.014
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.014,
+        "bitis": 1.267
+      },
+      {
+        "kelime": "övdü.",
+        "baslangic": 1.267,
+        "bitis": 1.584
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/04-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Gerçekten mi?",
+    "ton": null,
+    "sure": 0.84,
+    "kelimeler": [
+      {
+        "kelime": "Gerçekten",
+        "baslangic": 0.0,
+        "bitis": 0.646
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 0.646,
+        "bitis": 0.84
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/05-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Evet. Çok sosyalmişsin.",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Evet.",
+        "baslangic": 0.0,
+        "bitis": 0.409
+      },
+      {
+        "kelime": "Çok",
+        "baslangic": 0.409,
+        "bitis": 0.736
+      },
+      {
+        "kelime": "sosyalmişsin.",
+        "baslangic": 0.736,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/06-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Teşekkürler.",
+    "ton": null,
+    "sure": 0.768,
+    "kelimeler": [
+      {
+        "kelime": "Teşekkürler.",
+        "baslangic": 0.0,
+        "bitis": 0.768
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/07-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Derste herkesle konuşuyormuşsun.",
+    "ton": null,
+    "sure": 1.824,
+    "kelimeler": [
+      {
+        "kelime": "Derste",
+        "baslangic": 0.0,
+        "bitis": 0.399
+      },
+      {
+        "kelime": "herkesle",
+        "baslangic": 0.399,
+        "bitis": 0.912
+      },
+      {
+        "kelime": "konuşuyormuşsun.",
+        "baslangic": 0.912,
+        "bitis": 1.824
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/08-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Arkadaşlık önemli baba.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Arkadaşlık",
+        "baslangic": 0.0,
+        "bitis": 0.608
+      },
+      {
+        "kelime": "önemli",
+        "baslangic": 0.608,
+        "bitis": 0.995
+      },
+      {
+        "kelime": "baba.",
+        "baslangic": 0.995,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/09-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Çok yaratıcıymışsın.",
+    "ton": null,
+    "sure": 1.272,
+    "kelimeler": [
+      {
+        "kelime": "Çok",
+        "baslangic": 0.0,
+        "bitis": 0.254
+      },
+      {
+        "kelime": "yaratıcıymışsın.",
+        "baslangic": 0.254,
+        "bitis": 1.272
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/10-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Evet, öyleyim.",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Evet,",
+        "baslangic": 0.0,
+        "bitis": 0.351
+      },
+      {
+        "kelime": "öyleyim.",
+        "baslangic": 0.351,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Ödev yapmamak için her gün yeni bir bahane buluyormuşsun.",
+    "ton": null,
+    "sure": 3.072,
+    "kelimeler": [
+      {
+        "kelime": "Ödev",
+        "baslangic": 0.0,
+        "bitis": 0.269
+      },
+      {
+        "kelime": "yapmamak",
+        "baslangic": 0.269,
+        "bitis": 0.755
+      },
+      {
+        "kelime": "için",
+        "baslangic": 0.755,
+        "bitis": 1.024
+      },
+      {
+        "kelime": "her",
+        "baslangic": 1.024,
+        "bitis": 1.24
+      },
+      {
+        "kelime": "gün",
+        "baslangic": 1.24,
+        "bitis": 1.455
+      },
+      {
+        "kelime": "yeni",
+        "baslangic": 1.455,
+        "bitis": 1.725
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.725,
+        "bitis": 1.94
+      },
+      {
+        "kelime": "bahane",
+        "baslangic": 1.94,
+        "bitis": 2.317
+      },
+      {
+        "kelime": "buluyormuşsun.",
+        "baslangic": 2.317,
+        "bitis": 3.072
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/12-sohbet-kardes.mp3",
+    "kim": "sohbet-kardes",
+    "metin": "Baba, bu da bir yetenek.",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.35
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.35,
+        "bitis": 0.559
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.559,
+        "bitis": 0.769
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.769,
+        "bitis": 1.049
+      },
+      {
+        "kelime": "yetenek.",
+        "baslangic": 1.049,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y74-okul-toplantisi/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Evet. Eve gelince o yeteneği sınayacağız.",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Evet.",
+        "baslangic": 0.0,
+        "bitis": 0.321
+      },
+      {
+        "kelime": "Eve",
+        "baslangic": 0.321,
+        "bitis": 0.578
+      },
+      {
+        "kelime": "gelince",
+        "baslangic": 0.578,
+        "bitis": 1.091
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.091,
+        "bitis": 1.22
+      },
+      {
+        "kelime": "yeteneği",
+        "baslangic": 1.22,
+        "bitis": 1.798
+      },
+      {
+        "kelime": "sınayacağız.",
+        "baslangic": 1.798,
+        "bitis": 2.568
+      }
+    ]
+  }
+]
