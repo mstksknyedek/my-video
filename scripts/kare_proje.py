@@ -47,16 +47,45 @@ def ts_ad(proje):
     return re.sub(r"[^A-Za-z0-9]", "_", proje)
 
 
+# room the line is heard in (voice reverb); "telefon" = the other end of a phone call
+ODA = {
+    "dis": "aecho=0.8:0.4:50:0.08",
+    "kucuk": "aecho=0.8:0.5:14|27:0.16|0.09",
+    "ofis": "aecho=0.8:0.6:35|70:0.13|0.07",
+    "ev": "aecho=0.8:0.5:22|41:0.12|0.07",
+    "telefon": "highpass=f=320,lowpass=f=3400,acompressor=threshold=-20dB:ratio=3,volume=1.4",
+}
+
+
+def synth_markup(metin, ses, hiz):
+    """Chirp 3 HD with [pause short] / [pause] / [pause long] tags (sent as markup)."""
+    import base64
+    import urllib.request
+    girdi = {"markup": metin} if "[pause" in metin else {"text": metin}
+    body = {"input": girdi, "voice": {"languageCode": "tr-TR", "name": ses},
+            "audioConfig": {"audioEncoding": "MP3", "speakingRate": hiz}}
+    req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize",
+                                 data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return base64.b64decode(json.load(r)["audioContent"])
+
+
+def temiz(metin):
+    return re.sub(r"\s*\[pause[^\]]*\]\s*", " ", metin).strip()
+
+
 def ses_uret(satir, kimler, hedef):
     cfg = kimler[satir["kim"]]
     cfg = cfg if isinstance(cfg, dict) else {"ses": cfg}
     raw = hedef.with_suffix(".raw.mp3")
-    raw.write_bytes(synth(satir["metin"], cfg["ses"], satir.get("hiz", 1.0)))
+    raw.write_bytes(synth_markup(satir["metin"], cfg["ses"], satir.get("hiz", 1.0)))
     af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
-    if "perde" in cfg or "tempo" in cfg:
-        af = f"rubberband=pitch={cfg.get('perde', 1.0)}:tempo={cfg.get('tempo', 1.0)}:formant=preserved,{af}"
-    if satir.get("telefon"):
-        af += ",highpass=f=320,lowpass=f=3400,acompressor=threshold=-20dB:ratio=3,volume=1.4"
+    perde = cfg.get("perde", 1.0) * satir.get("perde", 1.0)
+    if perde != 1.0 or "tempo" in cfg:
+        af = f"rubberband=pitch={perde}:tempo={cfg.get('tempo', 1.0)}:formant=preserved,{af}"
+    oda = "telefon" if satir.get("telefon") else satir.get("oda")
+    if oda:
+        af += "," + ODA[oda]
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", af, str(hedef)], check=True)
     raw.unlink()
 
@@ -102,12 +131,24 @@ def main():
             print(f"ses: {f.name}  {s['metin']}")
         d = duration(f)
         satirlar[s["id"]] = {**s, "dosya": f"voice/{proje}/{f.name}", "sure": d,
-                             "kelimeler": word_times(s["metin"], d), "zarf": zarf(f)}
+                             "kelimeler": word_times(temiz(s["metin"]), d), "zarf": zarf(f)}
 
     t = 0.0
-    cekimler, sesler, altyazi = [], [], []
+    cekimler, sesler, altyazi, ortamlar = [], [], [], []
+    ortam = None
     for c in k["cekimler"]:
         bas = t
+        if "ortam" in c:
+            ortam = c["ortam"]
+        bf = round(bas * FPS)
+        if ortamlar and ortamlar[-1]["ad"] == ortam:
+            pass
+        else:
+            if ortamlar:
+                ortamlar[-1]["son"] = bf
+            if ortam:
+                ortamlar.append({"ad": ortam, "dosya": f"sfx/ortam/{ortam}.wav", "bas": bf, "son": None,
+                                 "ses": c.get("ortamSes", 1.0)})
         satir = satirlar.get(c.get("satir")) if c.get("satir") else None
         if c.get("satir") and not satir:
             sys.exit(f"unknown line id {c['satir']}")
@@ -133,6 +174,10 @@ def main():
         })
         t += sure
 
+    if ortamlar and ortamlar[-1]["son"] is None:
+        ortamlar[-1]["son"] = round(t * FPS) + 15
+    ortamlar = [o for o in ortamlar if o["son"] and o["son"] > o["bas"]]
+
     # a shot without its own line keeps the mouth of the line still playing (several frames on one line)
     son_konusma = None
     for c in cekimler:
@@ -150,6 +195,7 @@ def main():
     cikti = {
         "proje": proje, "fps": FPS, "sure": round(t * FPS) + 15, "cekimler": cekimler, "sesler": sesler,
         "altyazi": altyazi, "sfx": sfx, "muzik": k.get("muzik"),
+        "ortamlar": [{key: o[key] for key in ("dosya", "bas", "son", "ses")} for o in ortamlar],
         "zarflar": {s["dosya"]: s["zarf"] for s in satirlar.values()},
     }
     hedef = ROOT / "src" / "kare" / "projeler" / f"{ts_ad(proje)}.ts"

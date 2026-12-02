@@ -173,6 +173,26 @@ const Altyazi: React.FC<{ proje: KareProje }> = ({ proje }) => {
   );
 };
 
+/* ---------- scene ambience ---------- */
+
+const Ortam: React.FC<{ o: NonNullable<KareProje["ortamlar"]>[number]; proje: KareProje }> = ({ o, proje }) => {
+  const sure = o.son - o.bas;
+  return (
+    <Sequence from={o.bas} durationInFrames={sure} name={`Ortam ${o.dosya.split("/").pop()}`}>
+      <Audio
+        src={staticFile(o.dosya)}
+        loop
+        volume={(f) => {
+          const abs = o.bas + f;
+          const konusma = proje.sesler.some((s) => abs >= s.bas - 4 && abs < s.bas + (proje.zarflar[s.dosya]?.length ?? 0) + 4);
+          const kenar = interpolate(f, [0, 10, sure - 10, sure], [0, 1, 1, 0], KL);
+          return o.ses * kenar * (konusma ? 0.5 : 1) * 1.4;
+        }}
+      />
+    </Sequence>
+  );
+};
+
 /* ---------- the film ---------- */
 
 export const KareVideo: React.FC<{ proje: KareProje }> = ({ proje }) => (
@@ -193,6 +213,9 @@ export const KareVideo: React.FC<{ proje: KareProje }> = ({ proje }) => (
     ))}
     {proje.sfx.map((s, i) => (
       <Audio key={`s${i}`} name={`Efekt ${i + 1}`} src={staticFile(s.dosya)} from={s.bas} volume={s.ses} />
+    ))}
+    {(proje.ortamlar ?? []).map((o, i) => (
+      <Ortam key={`o${i}`} o={o} proje={proje} />
     ))}
     {proje.muzik ? <Audio name="Müzik" src={staticFile(proje.muzik.dosya)} volume={proje.muzik.ses} loop /> : null}
   </AbsoluteFill>

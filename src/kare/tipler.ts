@@ -40,6 +40,8 @@ export type KareProje = {
   altyazi: { kim: string; bas: number; son: number; kelimeler: [string, number, number][] }[];
   sfx: { dosya: string; bas: number; ses: number }[];
   muzik: { dosya: string; ses: number } | null;
+  /** Scene ambiences: looped from bas to son, faded in and out, ducked under the dialogue. */
+  ortamlar?: { dosya: string; bas: number; son: number; ses: number }[];
   /** Loudness per video frame (0-1) of every voice file. */
   zarflar: Record<string, number[]>;
 };

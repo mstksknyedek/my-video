@@ -4,113 +4,163 @@
     {
       "id": "a1",
       "kim": "anne-defne",
-      "metin": "Al kızım. Malatya kayısısı. İstanbul'da bunun gibisi yok."
+      "metin": "Al kızım... [pause short] Malatya kayısısı. [pause short] İstanbul'da bunun gibisi yok.",
+      "hiz": 0.9,
+      "oda": "dis"
     },
     {
       "id": "d1",
       "kim": "defne",
-      "metin": "Anne, staja gidiyorum, askere değil!"
+      "metin": "Anne ya! [pause short] Staja gidiyorum, askere değil!",
+      "hiz": 1.08,
+      "perde": 1.03,
+      "oda": "dis"
     },
     {
       "id": "a2",
       "kim": "anne-defne",
-      "metin": "Kim seni üzerse, bana söyle."
+      "metin": "Kim seni üzerse... [pause short] bana söyle.",
+      "hiz": 0.85,
+      "perde": 0.98,
+      "oda": "dis"
     },
     {
       "id": "d2",
       "kim": "defne",
-      "metin": "Yirmi yedinci kat..."
+      "metin": "Vay... [pause short] yirmi yedinci kat...",
+      "hiz": 0.88,
+      "oda": "dis"
     },
     {
       "id": "g1",
       "kim": "guvenlik",
-      "metin": "Kartınız?"
+      "metin": "Kartınız?",
+      "hiz": 0.95,
+      "oda": "ofis"
     },
     {
       "id": "d3",
       "kim": "defne",
-      "metin": "Bugün başlıyorum. Stajyerim."
+      "metin": "Ben... [pause short] bugün başlıyorum! Stajyerim.",
+      "hiz": 1.08,
+      "perde": 1.03,
+      "oda": "ofis"
     },
     {
       "id": "g2",
       "kim": "guvenlik",
-      "metin": "Stajyer girişi arkadan."
+      "metin": "Stajyer girişi arkadan, hanımefendi.",
+      "hiz": 0.92,
+      "oda": "ofis"
     },
     {
       "id": "d4",
       "kim": "defne",
-      "metin": "Buyurun amca."
+      "metin": "Aa, durun durun... [pause short] Buyurun amca.",
+      "hiz": 1.02,
+      "oda": "kucuk"
     },
     {
       "id": "n1",
       "kim": "nurettin",
-      "metin": "Sağ ol kızım. Kaçıncı kat?"
+      "metin": "Sağ ol kızım... [pause short] Kaçıncı kat?",
+      "hiz": 0.88,
+      "oda": "kucuk"
     },
     {
       "id": "d5",
       "kim": "defne",
-      "metin": "Yirmi yedi. Bugün ilk günüm!"
+      "metin": "Yirmi yedi! [pause short] Bugün ilk günüm.",
+      "hiz": 1.1,
+      "perde": 1.04,
+      "oda": "kucuk"
     },
     {
       "id": "n2",
       "kim": "nurettin",
-      "metin": "Yirmi yedi... İyi kattır."
+      "metin": "Yirmi yedi... [pause] İyi kattır.",
+      "hiz": 0.82,
+      "oda": "kucuk"
     },
     {
       "id": "d6",
       "kim": "defne",
-      "metin": "Merhaba! Ben Defne, yeni stajyerim. Çok heyecanlıyım!"
+      "metin": "Merhaba! [pause short] Ben Defne, yeni stajyerim... Çok heyecanlıyım!",
+      "hiz": 1.1,
+      "perde": 1.04,
+      "oda": "ofis"
     },
     {
       "id": "k1",
       "kim": "kaan",
-      "metin": "Kahve makinesi orada. Benimki şekersiz."
+      "metin": "Hı hı. [pause short] Kahve makinesi orada. Benimki şekersiz.",
+      "hiz": 0.95,
+      "oda": "ofis"
     },
     {
       "id": "s1",
       "kim": "selin",
-      "metin": "Hoş geldin. Heyecan burada ilk gün biter."
+      "metin": "Hoş geldin. [pause short] Heyecan burada ilk gün biter.",
+      "hiz": 0.9,
+      "oda": "ofis"
     },
     {
       "id": "y1",
       "kim": "yusuf",
-      "metin": "O makine kimseyi sevmez kızım. Gel, sana çay koyayım."
+      "metin": "O makine kimseyi sevmez kızım. [pause short] Gel, sana bir çay koyayım.",
+      "hiz": 0.92,
+      "oda": "ofis"
     },
     {
       "id": "d7",
       "kim": "defne",
-      "metin": "Malatya'dan. Annem gönderdi."
+      "metin": "Şey... [pause short] Malatya'dan. Annem gönderdi.",
+      "hiz": 0.95,
+      "oda": "kucuk"
     },
     {
       "id": "y2",
       "kim": "yusuf",
-      "metin": "Kayısı getiren stajyer... Yirmi yılda ilk kez görüyorum."
+      "metin": "Kayısı getiren stajyer ha? [pause short] Yirmi yılda ilk kez görüyorum!",
+      "hiz": 0.95,
+      "oda": "kucuk"
     },
     {
       "id": "y3",
       "kim": "yusuf",
-      "metin": "Bu katta herkesin ne yaptığını birileri görür. Unutma."
+      "metin": "Ama bak kızım... [pause] Bu katta, herkesin ne yaptığını birileri görür. [pause short] Unutma.",
+      "hiz": 0.85,
+      "perde": 0.98,
+      "oda": "kucuk"
     },
     {
       "id": "k2",
       "kim": "kaan",
-      "metin": "Geç kaldı bu kahve."
+      "metin": "Geç kaldı bu kahve.",
+      "hiz": 0.9,
+      "oda": "ofis"
     },
     {
       "id": "a3",
       "kim": "anne-defne",
-      "metin": "Nasıldı ilk gün kızım?",
-      "telefon": true
+      "metin": "Kızım? [pause short] Nasıldı ilk gün?",
+      "telefon": true,
+      "hiz": 0.92
     },
     {
       "id": "d8",
       "kim": "defne",
-      "metin": "Harika anne. Herkes çok iyi."
+      "metin": "Harika anne... [pause short] Herkes çok iyi.",
+      "hiz": 0.85,
+      "perde": 0.98,
+      "oda": "ofis"
     },
     {
       "id": "y4",
       "kim": "yusuf",
-      "metin": "Sizin ilk iş gününüz nasıldı? Yorumlara yazın."
+      "metin": "Sizin ilk iş gününüz nasıldı? [pause short] Yorumlara yazın.",
+      "hiz": 0.95,
+      "oda": "ofis"
     }
   ],
   "cekimler": [
@@ -119,7 +169,8 @@
       "aciklama": "1. Gece, Malatya otogarı; otobüs bekliyor, Defne ve annesi",
       "sure": 2.2,
       "kamera": "yaklas",
-      "gecis": "karartma"
+      "gecis": "karartma",
+      "ortam": "otogar"
     },
     {
       "kare": {
@@ -156,7 +207,8 @@
       "aciklama": "5. Otobüs camında Defne, geceleyin yol",
       "sure": 2.0,
       "kamera": "saga",
-      "gecis": "erime"
+      "gecis": "erime",
+      "ortam": "otobus"
     },
     {
       "kare": "012",
@@ -166,13 +218,15 @@
       "efekt": [
         "sarsinti"
       ],
-      "gecis": "savurma"
+      "gecis": "savurma",
+      "ortam": "metrobus"
     },
     {
       "kare": "013",
       "aciklama": "7. Levent'te gökdelenler, alttan",
       "sure": 1.4,
-      "kamera": "yukari"
+      "kamera": "yukari",
+      "ortam": "sehir"
     },
     {
       "kare": {
@@ -192,7 +246,8 @@
       },
       "aciklama": "9. Lobi turnikesi, güvenlik görevlisi",
       "satir": "g1",
-      "kamera": "sabit"
+      "kamera": "sabit",
+      "ortam": "lobi"
     },
     {
       "kare": {
@@ -218,7 +273,8 @@
       "kare": "026",
       "aciklama": "12. Kalabalık asansör; köşede Nurettin Bey",
       "sure": 1.6,
-      "kamera": "yaklas"
+      "kamera": "yaklas",
+      "ortam": "asansor"
     },
     {
       "kare": "027",
@@ -280,7 +336,8 @@
       "aciklama": "19. 27. kat: kalabalık açık ofis",
       "sure": 1.6,
       "kamera": "sola",
-      "gecis": "erime"
+      "gecis": "erime",
+      "ortam": "ofis"
     },
     {
       "kare": {
@@ -342,7 +399,8 @@
       "aciklama": "26. Çay ocağı: Yusuf çay dolduruyor",
       "sure": 1.6,
       "kamera": "yaklas",
-      "gecis": "erime"
+      "gecis": "erime",
+      "ortam": "cay-ocagi"
     },
     {
       "kare": {
@@ -382,14 +440,16 @@
       },
       "aciklama": "30. Kaan kahveyi teşekkür etmeden alıyor",
       "satir": "k2",
-      "kamera": "sabit"
+      "kamera": "sabit",
+      "ortam": "ofis"
     },
     {
       "kare": "069",
       "aciklama": "31. Akşam: ofis boşalmış, Defne yalnız",
       "sure": 1.8,
       "kamera": "yaklas",
-      "gecis": "erime"
+      "gecis": "erime",
+      "ortam": "ofis-gece"
     },
     {
       "kare": {
@@ -399,7 +459,8 @@
       },
       "aciklama": "32. Annesi Malatya'da telefonda",
       "satir": "a3",
-      "kamera": "sabit"
+      "kamera": "sabit",
+      "ortam": "mutfak-gece"
     },
     {
       "kare": {
@@ -409,7 +470,8 @@
       },
       "aciklama": "33. Defne yorgun ama gülümsüyor",
       "satir": "d8",
-      "kamera": "sabit"
+      "kamera": "sabit",
+      "ortam": "ofis-gece"
     },
     {
       "kare": "076",
@@ -444,8 +506,106 @@
       "aciklama": "37. Gece, sadece 27. kat yanıyor (dizi kartı)",
       "sure": 2.4,
       "kamera": "yaklas",
-      "gecis": "erime"
+      "gecis": "erime",
+      "ortam": "sehir-gece"
     }
   ],
-  "sfx": []
+  "sfx": [
+    {
+      "dosya": "sfx/foley/kavanoz.wav",
+      "cekim": 2,
+      "kaydir": 0.3,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/soft-whoosh.wav",
+      "cekim": 5,
+      "kaydir": 0.0,
+      "ses": 0.3
+    },
+    {
+      "dosya": "sfx/whoosh.mp3",
+      "cekim": 6,
+      "kaydir": 0.0,
+      "ses": 0.35
+    },
+    {
+      "dosya": "sfx/soft-whoosh.wav",
+      "cekim": 7,
+      "kaydir": 0.0,
+      "ses": 0.35
+    },
+    {
+      "dosya": "sfx/foley/turnike-red.wav",
+      "cekim": 9,
+      "kaydir": 0.1,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/foley/asansor-ding.wav",
+      "cekim": 12,
+      "kaydir": 0.0,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/foley/carpisma.wav",
+      "cekim": 13,
+      "kaydir": 0.05,
+      "ses": 0.9
+    },
+    {
+      "dosya": "sfx/foley/kagit-toplama.wav",
+      "cekim": 14,
+      "kaydir": 0.0,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/foley/dugme.wav",
+      "cekim": 18,
+      "kaydir": 0.3,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/foley/asansor-ding.wav",
+      "cekim": 19,
+      "kaydir": 0.0,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/foley/kahve-makinesi.wav",
+      "cekim": 24,
+      "kaydir": 0.0,
+      "ses": 0.8
+    },
+    {
+      "dosya": "sfx/foley/cay-dokme.wav",
+      "cekim": 26,
+      "kaydir": 0.1,
+      "ses": 0.7
+    },
+    {
+      "dosya": "sfx/foley/kavanoz.wav",
+      "cekim": 27,
+      "kaydir": 0.2,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/foley/eposta.wav",
+      "cekim": 34,
+      "kaydir": 0.1,
+      "ses": 0.7
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 35,
+      "kaydir": 0.0,
+      "ses": 0.8
+    },
+    {
+      "dosya": "sfx/soft-whoosh.wav",
+      "cekim": 37,
+      "kaydir": 0.0,
+      "ses": 0.3
+    }
+  ]
 }

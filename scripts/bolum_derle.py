@@ -50,7 +50,7 @@ def main():
         else:
             kare = yeni()
             chat.append(f"KARE {kare} — {c['aciklama']}{replik}\n{ekle}{c['istem']}")
-        kc = {key: c[key] for key in ("sure", "satir", "kamera", "efekt", "gecis") if key in c}
+        kc = {key: c[key] for key in ("sure", "satir", "kamera", "efekt", "gecis", "ortam", "ortamSes") if key in c}
         kurgu_cekim.append({"kare": kare, "aciklama": f"{i}. {c['aciklama']}", **kc})
 
     kurgu = {"proje": k["proje"], "satirlar": k["satirlar"], "cekimler": kurgu_cekim, "sfx": k.get("sfx", []),

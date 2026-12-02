@@ -27,21 +27,21 @@ KARELER:
 KARE 001 — Gece, Malatya otogarı; otobüs bekliyor, Defne ve annesi
 Ekte karakter sayfası: DEFNE, ANNE. Night, wide shot of a small-town bus station in Malatya, a long-distance coach with its lights on, DEFNE with her backpack and her mother ANNE standing beside it, warm orange station lamps.
 
-KARE 002 — Annesi Defne'ye kayısı kavanozu uzatıyor (Bu sırada söylenen: "Al kızım. Malatya kayısısı. İstanbul'da bunun gibisi yok.")
+KARE 002 — Annesi Defne'ye kayısı kavanozu uzatıyor (Bu sırada söylenen: "Al kızım... [pause short] Malatya kayısısı. [pause short] İstanbul'da bunun gibisi yok.")
 Ekte karakter sayfası: DEFNE, ANNE. Medium shot: ANNE pressing a glass jar full of dried apricots into DEFNE's hands, the coach behind them. ANNE's mouth closed.
 
 KARE 003 — KARE 002 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ANNE ağzını yarı açsın (konuşurken).
 
 KARE 004 — KARE 002 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ANNE ağzını tam açsın (konuşurken).
 
-KARE 005 — Defne gülerek itiraz ediyor (Bu sırada söylenen: "Anne, staja gidiyorum, askere değil!")
+KARE 005 — Defne gülerek itiraz ediyor (Bu sırada söylenen: "Anne ya! [pause short] Staja gidiyorum, askere değil!")
 Ekte karakter sayfası: DEFNE. Close-up of DEFNE laughing and rolling her eyes affectionately, holding the apricot jar. DEFNE's mouth closed.
 
 KARE 006 — KARE 005 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını yarı açsın (konuşurken).
 
 KARE 007 — KARE 005 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını tam açsın (konuşurken).
 
-KARE 008 — Annesi ciddi, Defne'nin yüzünü avuçlarına alıyor (Bu sırada söylenen: "Kim seni üzerse, bana söyle.")
+KARE 008 — Annesi ciddi, Defne'nin yüzünü avuçlarına alıyor (Bu sırada söylenen: "Kim seni üzerse... [pause short] bana söyle.")
 Ekte karakter sayfası: DEFNE, ANNE. Close-up of ANNE holding DEFNE's face in her hands, serious and loving. ANNE's mouth closed.
 
 KARE 009 — KARE 008 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ANNE ağzını yarı açsın (konuşurken).
@@ -57,7 +57,7 @@ Ekte karakter sayfası: DEFNE. Morning, inside a packed Istanbul metrobus, DEFNE
 KARE 013 — Levent'te gökdelenler, alttan
 Ekte karakter sayfası: DEFNE. Low-angle shot of glass skyscrapers in Levent, Istanbul, morning sun reflecting, DEFNE small at the bottom looking up.
 
-KARE 014 — Defne başını kaldırmış bakıyor (Bu sırada söylenen: "Yirmi yedinci kat...")
+KARE 014 — Defne başını kaldırmış bakıyor (Bu sırada söylenen: "Vay... [pause short] yirmi yedinci kat...")
 Ekte karakter sayfası: DEFNE. Close-up of DEFNE looking up at the tower, mouth open in awe, sunlight on her face. DEFNE's mouth closed.
 
 KARE 015 — KARE 014 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını yarı açsın (konuşurken).
@@ -71,14 +71,14 @@ KARE 018 — KARE 017 ile birebir aynı görsel; hiçbir şeyi değiştirme, sad
 
 KARE 019 — KARE 017 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece GUVENLIK ağzını tam açsın (konuşurken).
 
-KARE 020 — Defne heyecanla açıklıyor (Bu sırada söylenen: "Bugün başlıyorum. Stajyerim.")
+KARE 020 — Defne heyecanla açıklıyor (Bu sırada söylenen: "Ben... [pause short] bugün başlıyorum! Stajyerim.")
 Ekte karakter sayfası: DEFNE. Close-up of DEFNE at the turnstile, eager smile, holding up her blue lanyard badge. DEFNE's mouth closed.
 
 KARE 021 — KARE 020 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını yarı açsın (konuşurken).
 
 KARE 022 — KARE 020 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını tam açsın (konuşurken).
 
-KARE 023 — Güvenlik arka kapıyı gösteriyor (Bu sırada söylenen: "Stajyer girişi arkadan.")
+KARE 023 — Güvenlik arka kapıyı gösteriyor (Bu sırada söylenen: "Stajyer girişi arkadan, hanımefendi.")
 Close-up of the bored security guard pointing his thumb towards a side door. GUVENLIK's mouth closed.
 
 KARE 024 — KARE 023 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece GUVENLIK ağzını yarı açsın (konuşurken).
@@ -91,28 +91,28 @@ Ekte karakter sayfası: DEFNE, NURETTIN. Crowded office elevator, people in suit
 KARE 027 — Biri çarpıyor, çanta düşüyor, kağıtlar saçılıyor
 Ekte karakter sayfası: NURETTIN. Medium shot: a man in a suit bumps NURETTIN, his briefcase falls and papers spill on the elevator floor, nobody looks up from their phone.
 
-KARE 028 — Defne diz çöküp kağıtları topluyor (Bu sırada söylenen: "Buyurun amca.")
+KARE 028 — Defne diz çöküp kağıtları topluyor (Bu sırada söylenen: "Aa, durun durun... [pause short] Buyurun amca.")
 Ekte karakter sayfası: DEFNE, NURETTIN. Medium shot: DEFNE kneeling in the elevator, gathering the papers and handing them to NURETTIN with a kind smile. DEFNE's mouth closed.
 
 KARE 029 — KARE 028 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını yarı açsın (konuşurken).
 
 KARE 030 — KARE 028 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını tam açsın (konuşurken).
 
-KARE 031 — Nurettin Bey teşekkür ediyor (Bu sırada söylenen: "Sağ ol kızım. Kaçıncı kat?")
+KARE 031 — Nurettin Bey teşekkür ediyor (Bu sırada söylenen: "Sağ ol kızım... [pause short] Kaçıncı kat?")
 Ekte karakter sayfası: NURETTIN. Close-up of NURETTIN taking the papers, warm eyes behind thick glasses. NURETTIN's mouth closed.
 
 KARE 032 — KARE 031 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece NURETTIN ağzını yarı açsın (konuşurken).
 
 KARE 033 — KARE 031 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece NURETTIN ağzını tam açsın (konuşurken).
 
-KARE 034 — Defne heyecanla (Bu sırada söylenen: "Yirmi yedi. Bugün ilk günüm!")
+KARE 034 — Defne heyecanla (Bu sırada söylenen: "Yirmi yedi! [pause short] Bugün ilk günüm.")
 Ekte karakter sayfası: DEFNE. Close-up of DEFNE in the elevator, beaming with excitement. DEFNE's mouth closed.
 
 KARE 035 — KARE 034 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını yarı açsın (konuşurken).
 
 KARE 036 — KARE 034 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını tam açsın (konuşurken).
 
-KARE 037 — Nurettin Bey gülümsüyor (Bu sırada söylenen: "Yirmi yedi... İyi kattır.")
+KARE 037 — Nurettin Bey gülümsüyor (Bu sırada söylenen: "Yirmi yedi... [pause] İyi kattır.")
 Ekte karakter sayfası: NURETTIN. Close-up of NURETTIN smiling mysteriously. NURETTIN's mouth closed.
 
 KARE 038 — KARE 037 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece NURETTIN ağzını yarı açsın (konuşurken).
@@ -125,14 +125,14 @@ Extreme close-up of an elevator button panel, button 27 lit, an old wrinkled han
 KARE 041 — 27. kat: kalabalık açık ofis
 Ekte karakter sayfası: DEFNE. Wide shot of a busy modern open-plan advertising agency office on a high floor, glass walls, city view, people rushing, DEFNE entering with her backpack.
 
-KARE 042 — Defne kendini tanıtıyor (Bu sırada söylenen: "Merhaba! Ben Defne, yeni stajyerim. Çok heyecanlıyım!")
+KARE 042 — Defne kendini tanıtıyor (Bu sırada söylenen: "Merhaba! [pause short] Ben Defne, yeni stajyerim... Çok heyecanlıyım!")
 Ekte karakter sayfası: DEFNE, KAAN. Medium shot: DEFNE holding out her hand eagerly towards KAAN who is looking at his phone. DEFNE's mouth closed.
 
 KARE 043 — KARE 042 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını yarı açsın (konuşurken).
 
 KARE 044 — KARE 042 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını tam açsın (konuşurken).
 
-KARE 045 — Kaan başını kaldırmadan kahve makinesini gösteriyor (Bu sırada söylenen: "Kahve makinesi orada. Benimki şekersiz.")
+KARE 045 — Kaan başını kaldırmadan kahve makinesini gösteriyor (Bu sırada söylenen: "Hı hı. [pause short] Kahve makinesi orada. Benimki şekersiz.")
 Ekte karakter sayfası: KAAN. Close-up of KAAN not looking up from his phone, pointing lazily towards a coffee machine. KAAN's mouth closed.
 
 KARE 046 — KARE 045 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece KAAN ağzını yarı açsın (konuşurken).
@@ -142,7 +142,7 @@ KARE 047 — KARE 045 ile birebir aynı görsel; hiçbir şeyi değiştirme, sad
 KARE 048 — Defne'nin uzattığı eli havada kalıyor
 Ekte karakter sayfası: DEFNE. Detail shot of DEFNE's outstretched hand left hanging in the air.
 
-KARE 049 — Selin masasından kulaklığını indirip konuşuyor (Bu sırada söylenen: "Hoş geldin. Heyecan burada ilk gün biter.")
+KARE 049 — Selin masasından kulaklığını indirip konuşuyor (Bu sırada söylenen: "Hoş geldin. [pause short] Heyecan burada ilk gün biter.")
 Ekte karakter sayfası: SELIN. Close-up of SELIN at her desk lowering her headphones, dry sarcastic look over her glasses. SELIN's mouth closed.
 
 KARE 050 — KARE 049 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece SELIN ağzını yarı açsın (konuşurken).
@@ -152,7 +152,7 @@ KARE 051 — KARE 049 ile birebir aynı görsel; hiçbir şeyi değiştirme, sad
 KARE 052 — Kahve makinesi bozuluyor, köpük taşıyor
 Ekte karakter sayfası: DEFNE. Medium shot: DEFNE at an office coffee machine, coffee and foam overflowing everywhere, she panics.
 
-KARE 053 — Yusuf Abi tepsisiyle beliriyor (Bu sırada söylenen: "O makine kimseyi sevmez kızım. Gel, sana çay koyayım.")
+KARE 053 — Yusuf Abi tepsisiyle beliriyor (Bu sırada söylenen: "O makine kimseyi sevmez kızım. [pause short] Gel, sana bir çay koyayım.")
 Ekte karakter sayfası: DEFNE, YUSUF. Medium shot: YUSUF appearing beside DEFNE with his silver tray, amused, kind. YUSUF's mouth closed.
 
 KARE 054 — KARE 053 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece YUSUF ağzını yarı açsın (konuşurken).
@@ -162,21 +162,21 @@ KARE 055 — KARE 053 ile birebir aynı görsel; hiçbir şeyi değiştirme, sad
 KARE 056 — Çay ocağı: Yusuf çay dolduruyor
 Ekte karakter sayfası: DEFNE, YUSUF. A small cosy tea kitchen in the office, a double Turkish teapot steaming, YUSUF pouring tea into a tulip glass for DEFNE.
 
-KARE 057 — Defne kayısı kavanozunu uzatıyor (Bu sırada söylenen: "Malatya'dan. Annem gönderdi.")
+KARE 057 — Defne kayısı kavanozunu uzatıyor (Bu sırada söylenen: "Şey... [pause short] Malatya'dan. Annem gönderdi.")
 Ekte karakter sayfası: DEFNE. Close-up of DEFNE shyly offering the jar of dried apricots. DEFNE's mouth closed.
 
 KARE 058 — KARE 057 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını yarı açsın (konuşurken).
 
 KARE 059 — KARE 057 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını tam açsın (konuşurken).
 
-KARE 060 — Yusuf kayısıya bakıp gülüyor (Bu sırada söylenen: "Kayısı getiren stajyer... Yirmi yılda ilk kez görüyorum.")
+KARE 060 — Yusuf kayısıya bakıp gülüyor (Bu sırada söylenen: "Kayısı getiren stajyer ha? [pause short] Yirmi yılda ilk kez görüyorum!")
 Ekte karakter sayfası: YUSUF. Close-up of YUSUF holding a dried apricot, laughing warmly under his mustache. YUSUF's mouth closed.
 
 KARE 061 — KARE 060 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece YUSUF ağzını yarı açsın (konuşurken).
 
 KARE 062 — KARE 060 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece YUSUF ağzını tam açsın (konuşurken).
 
-KARE 063 — Yusuf ciddileşip yukarı bakıyor (Bu sırada söylenen: "Bu katta herkesin ne yaptığını birileri görür. Unutma.")
+KARE 063 — Yusuf ciddileşip yukarı bakıyor (Bu sırada söylenen: "Ama bak kızım... [pause] Bu katta, herkesin ne yaptığını birileri görür. [pause short] Unutma.")
 Ekte karakter sayfası: YUSUF. Close-up of YUSUF suddenly serious, glancing up at the ceiling with knowing eyes. YUSUF's mouth closed.
 
 KARE 064 — KARE 063 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece YUSUF ağzını yarı açsın (konuşurken).
@@ -193,14 +193,14 @@ KARE 068 — KARE 066 ile birebir aynı görsel; hiçbir şeyi değiştirme, sad
 KARE 069 — Akşam: ofis boşalmış, Defne yalnız
 Ekte karakter sayfası: DEFNE. Evening, wide high-angle shot of the empty office, sunset over Istanbul through the glass, DEFNE alone at her desk.
 
-KARE 070 — Annesi Malatya'da telefonda (Bu sırada söylenen: "Nasıldı ilk gün kızım?")
+KARE 070 — Annesi Malatya'da telefonda (Bu sırada söylenen: "Kızım? [pause short] Nasıldı ilk gün?")
 Ekte karakter sayfası: ANNE. Warm small kitchen in Malatya at night, ANNE talking on the phone, a teapot steaming. ANNE's mouth closed.
 
 KARE 071 — KARE 070 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ANNE ağzını yarı açsın (konuşurken).
 
 KARE 072 — KARE 070 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ANNE ağzını tam açsın (konuşurken).
 
-KARE 073 — Defne yorgun ama gülümsüyor (Bu sırada söylenen: "Harika anne. Herkes çok iyi.")
+KARE 073 — Defne yorgun ama gülümsüyor (Bu sırada söylenen: "Harika anne... [pause short] Herkes çok iyi.")
 Ekte karakter sayfası: DEFNE. Close-up of DEFNE on the phone, tired, forcing a smile. DEFNE's mouth closed.
 
 KARE 074 — KARE 073 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece DEFNE ağzını yarı açsın (konuşurken).
@@ -213,7 +213,7 @@ Ekte karakter sayfası: KAAN. Close-up of a computer screen in the dark showing 
 KARE 077 — Defne'nin şokta yüzü, ekran ışığında
 Ekte karakter sayfası: DEFNE. Extreme close-up of DEFNE's shocked face lit by the screen, the apricot jar beside the keyboard.
 
-KARE 078 — Yusuf Abi kameraya dönüp seyirciye soruyor (Bu sırada söylenen: "Sizin ilk iş gününüz nasıldı? Yorumlara yazın.")
+KARE 078 — Yusuf Abi kameraya dönüp seyirciye soruyor (Bu sırada söylenen: "Sizin ilk iş gününüz nasıldı? [pause short] Yorumlara yazın.")
 Ekte karakter sayfası: YUSUF. Close-up of YUSUF in the dark office corridor with his tray, turning to the camera and talking to the viewer with a grin, one eyebrow raised. YUSUF's mouth closed.
 
 KARE 079 — KARE 078 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece YUSUF ağzını yarı açsın (konuşurken).
