@@ -4,74 +4,414 @@
   "ozet": "Defne Malatya'dan İstanbul'a, Levent'teki bir reklam ajansının 27. katına staja gelir. Annesinin kayısı kavanozu, metrobüs, turnike, asansördeki hırkalı adam, Kaan'ın kahve emri ve çaycı Yusuf Abi. Gece yarısı gelen e-postayla biter.",
   "karakterler": {
     "DEFNE": "23-year-old Turkish woman, wavy dark brown hair in a loose ponytail, big brown eyes, mustard knitted cardigan over a white shirt, dark trousers, a blue lanyard badge, an old grey backpack",
-    "KAAN": "32-year-old Turkish man, slick gelled hair combed back, thin trimmed beard, tight navy slim-fit suit, white shirt with no tie, smartwatch, always a takeaway coffee cup",
+    "KAAN": "32-year-old Turkish man, slick dark hair combed back, light stubble, tight navy slim-fit suit, white open-collar shirt with no tie, black shoes, smartwatch, always a takeaway coffee cup; smug",
     "YUSUF": "55-year-old Turkish tea server called Yusuf Abi, grey hair, thick grey mustache, white tea-server jacket, silver tray with tulip-shaped Turkish tea glasses",
     "NURETTIN": "70-year-old Turkish man, white hair, short grey beard, thick-rimmed glasses, patched brown wool cardigan over a checked shirt, old worn leather briefcase",
-    "SELIN": "28-year-old Turkish woman, short black bob haircut, round glasses, black turtleneck, silver earrings, headphones around her neck",
-    "ANNE": "50-year-old Turkish mother from Malatya, light floral headscarf, long beige coat, kind tired eyes"
+    "SELIN": "28-year-old Turkish woman, black bob haircut, round thin-rimmed glasses, silver hoop earrings, black turtleneck under an oversized rust-orange jacket, wide grey jeans, white sneakers, big headphones around her neck; dry and sarcastic",
+    "ANNE": "50-year-old Turkish mother from Malatya, cream floral headscarf with lace edge, long beige coat over a maroon cardigan and a long floral skirt, kind tired eyes"
   },
   "satirlar": [
-    {"id": "a1", "kim": "anne-defne", "metin": "Al kızım. Malatya kayısısı. İstanbul'da bunun gibisi yok."},
-    {"id": "d1", "kim": "defne", "metin": "Anne, staja gidiyorum, askere değil!"},
-    {"id": "a2", "kim": "anne-defne", "metin": "Kim seni üzerse, bana söyle."},
-    {"id": "d2", "kim": "defne", "metin": "Yirmi yedinci kat..."},
-    {"id": "g1", "kim": "guvenlik", "metin": "Kartınız?"},
-    {"id": "d3", "kim": "defne", "metin": "Bugün başlıyorum. Stajyerim."},
-    {"id": "g2", "kim": "guvenlik", "metin": "Stajyer girişi arkadan."},
-    {"id": "d4", "kim": "defne", "metin": "Buyurun amca."},
-    {"id": "n1", "kim": "nurettin", "metin": "Sağ ol kızım. Kaçıncı kat?"},
-    {"id": "d5", "kim": "defne", "metin": "Yirmi yedi. Bugün ilk günüm!"},
-    {"id": "n2", "kim": "nurettin", "metin": "Yirmi yedi... İyi kattır."},
-    {"id": "d6", "kim": "defne", "metin": "Merhaba! Ben Defne, yeni stajyerim. Çok heyecanlıyım!"},
-    {"id": "k1", "kim": "kaan", "metin": "Kahve makinesi orada. Benimki şekersiz."},
-    {"id": "s1", "kim": "selin", "metin": "Hoş geldin. Heyecan burada ilk gün biter."},
-    {"id": "y1", "kim": "yusuf", "metin": "O makine kimseyi sevmez kızım. Gel, sana çay koyayım."},
-    {"id": "d7", "kim": "defne", "metin": "Malatya'dan. Annem gönderdi."},
-    {"id": "y2", "kim": "yusuf", "metin": "Kayısı getiren stajyer... Yirmi yılda ilk kez görüyorum."},
-    {"id": "y3", "kim": "yusuf", "metin": "Bu katta herkesin ne yaptığını birileri görür. Unutma."},
-    {"id": "k2", "kim": "kaan", "metin": "Geç kaldı bu kahve."},
-    {"id": "a3", "kim": "anne-defne", "metin": "Nasıldı ilk gün kızım?", "telefon": true},
-    {"id": "d8", "kim": "defne", "metin": "Harika anne. Herkes çok iyi."},
-    {"id": "y4", "kim": "yusuf", "metin": "Sizin ilk iş gününüz nasıldı? Yorumlara yazın."}
+    {
+      "id": "a1",
+      "kim": "anne-defne",
+      "metin": "Al kızım. Malatya kayısısı. İstanbul'da bunun gibisi yok."
+    },
+    {
+      "id": "d1",
+      "kim": "defne",
+      "metin": "Anne, staja gidiyorum, askere değil!"
+    },
+    {
+      "id": "a2",
+      "kim": "anne-defne",
+      "metin": "Kim seni üzerse, bana söyle."
+    },
+    {
+      "id": "d2",
+      "kim": "defne",
+      "metin": "Yirmi yedinci kat..."
+    },
+    {
+      "id": "g1",
+      "kim": "guvenlik",
+      "metin": "Kartınız?"
+    },
+    {
+      "id": "d3",
+      "kim": "defne",
+      "metin": "Bugün başlıyorum. Stajyerim."
+    },
+    {
+      "id": "g2",
+      "kim": "guvenlik",
+      "metin": "Stajyer girişi arkadan."
+    },
+    {
+      "id": "d4",
+      "kim": "defne",
+      "metin": "Buyurun amca."
+    },
+    {
+      "id": "n1",
+      "kim": "nurettin",
+      "metin": "Sağ ol kızım. Kaçıncı kat?"
+    },
+    {
+      "id": "d5",
+      "kim": "defne",
+      "metin": "Yirmi yedi. Bugün ilk günüm!"
+    },
+    {
+      "id": "n2",
+      "kim": "nurettin",
+      "metin": "Yirmi yedi... İyi kattır."
+    },
+    {
+      "id": "d6",
+      "kim": "defne",
+      "metin": "Merhaba! Ben Defne, yeni stajyerim. Çok heyecanlıyım!"
+    },
+    {
+      "id": "k1",
+      "kim": "kaan",
+      "metin": "Kahve makinesi orada. Benimki şekersiz."
+    },
+    {
+      "id": "s1",
+      "kim": "selin",
+      "metin": "Hoş geldin. Heyecan burada ilk gün biter."
+    },
+    {
+      "id": "y1",
+      "kim": "yusuf",
+      "metin": "O makine kimseyi sevmez kızım. Gel, sana çay koyayım."
+    },
+    {
+      "id": "d7",
+      "kim": "defne",
+      "metin": "Malatya'dan. Annem gönderdi."
+    },
+    {
+      "id": "y2",
+      "kim": "yusuf",
+      "metin": "Kayısı getiren stajyer... Yirmi yılda ilk kez görüyorum."
+    },
+    {
+      "id": "y3",
+      "kim": "yusuf",
+      "metin": "Bu katta herkesin ne yaptığını birileri görür. Unutma."
+    },
+    {
+      "id": "k2",
+      "kim": "kaan",
+      "metin": "Geç kaldı bu kahve."
+    },
+    {
+      "id": "a3",
+      "kim": "anne-defne",
+      "metin": "Nasıldı ilk gün kızım?",
+      "telefon": true
+    },
+    {
+      "id": "d8",
+      "kim": "defne",
+      "metin": "Harika anne. Herkes çok iyi."
+    },
+    {
+      "id": "y4",
+      "kim": "yusuf",
+      "metin": "Sizin ilk iş gününüz nasıldı? Yorumlara yazın."
+    }
   ],
   "cekimler": [
-    {"aciklama": "Gece, Malatya otogarı; otobüs bekliyor, Defne ve annesi", "istem": "Night, wide shot of a small-town bus station in Malatya, a long-distance coach with its lights on, DEFNE with her backpack and her mother ANNE standing beside it, warm orange station lamps.", "sure": 2.2, "kamera": "yaklas", "gecis": "karartma"},
-    {"aciklama": "Annesi Defne'ye kayısı kavanozu uzatıyor", "istem": "Medium shot: ANNE pressing a glass jar full of dried apricots into DEFNE's hands, the coach behind them.", "agiz": true, "kim": "ANNE", "satir": "a1", "kamera": "sabit"},
-    {"aciklama": "Defne gülerek itiraz ediyor", "istem": "Close-up of DEFNE laughing and rolling her eyes affectionately, holding the apricot jar.", "agiz": true, "kim": "DEFNE", "satir": "d1", "kamera": "sabit"},
-    {"aciklama": "Annesi ciddi, Defne'nin yüzünü avuçlarına alıyor", "istem": "Close-up of ANNE holding DEFNE's face in her hands, serious and loving.", "agiz": true, "kim": "ANNE", "satir": "a2", "kamera": "yaklas"},
-    {"aciklama": "Otobüs camında Defne, geceleyin yol", "istem": "DEFNE's face reflected in a coach window at night, highway lights streaking past, the apricot jar on her lap.", "sure": 2.0, "kamera": "saga", "gecis": "erime"},
-    {"aciklama": "Sabah İstanbul, tıklım tıklım metrobüs", "istem": "Morning, inside a packed Istanbul metrobus, DEFNE squeezed between commuters, clutching her backpack and the apricot jar.", "sure": 1.6, "kamera": "sabit", "efekt": ["sarsinti"], "gecis": "savurma"},
-    {"aciklama": "Levent'te gökdelenler, alttan", "istem": "Low-angle shot of glass skyscrapers in Levent, Istanbul, morning sun reflecting, DEFNE small at the bottom looking up.", "sure": 1.4, "kamera": "yukari"},
-    {"aciklama": "Defne başını kaldırmış bakıyor", "istem": "Close-up of DEFNE looking up at the tower, mouth open in awe, sunlight on her face.", "agiz": true, "kim": "DEFNE", "satir": "d2", "kamera": "yaklas"},
-    {"aciklama": "Lobi turnikesi, güvenlik görevlisi", "istem": "Medium shot of a marble plaza lobby, a stern security guard in a dark uniform blocking DEFNE at the glass turnstiles.", "agiz": true, "kim": "GUVENLIK", "satir": "g1", "kamera": "sabit"},
-    {"aciklama": "Defne heyecanla açıklıyor", "istem": "Close-up of DEFNE at the turnstile, eager smile, holding up her blue lanyard badge.", "agiz": true, "kim": "DEFNE", "satir": "d3", "kamera": "sabit"},
-    {"aciklama": "Güvenlik arka kapıyı gösteriyor", "istem": "Close-up of the bored security guard pointing his thumb towards a side door.", "agiz": true, "kim": "GUVENLIK", "satir": "g2", "kamera": "sabit"},
-    {"aciklama": "Kalabalık asansör; köşede Nurettin Bey", "istem": "Crowded office elevator, people in suits staring at their phones; NURETTIN in the corner with his old briefcase; DEFNE squeezes in.", "sure": 1.6, "kamera": "yaklas"},
-    {"aciklama": "Biri çarpıyor, çanta düşüyor, kağıtlar saçılıyor", "istem": "Medium shot: a man in a suit bumps NURETTIN, his briefcase falls and papers spill on the elevator floor, nobody looks up from their phone.", "sure": 1.2, "kamera": "sabit", "efekt": ["sarsinti"]},
-    {"aciklama": "Defne diz çöküp kağıtları topluyor", "istem": "Medium shot: DEFNE kneeling in the elevator, gathering the papers and handing them to NURETTIN with a kind smile.", "agiz": true, "kim": "DEFNE", "satir": "d4", "kamera": "sabit"},
-    {"aciklama": "Nurettin Bey teşekkür ediyor", "istem": "Close-up of NURETTIN taking the papers, warm eyes behind thick glasses.", "agiz": true, "kim": "NURETTIN", "satir": "n1", "kamera": "sabit"},
-    {"aciklama": "Defne heyecanla", "istem": "Close-up of DEFNE in the elevator, beaming with excitement.", "agiz": true, "kim": "DEFNE", "satir": "d5", "kamera": "sabit"},
-    {"aciklama": "Nurettin Bey gülümsüyor", "istem": "Close-up of NURETTIN smiling mysteriously.", "agiz": true, "kim": "NURETTIN", "satir": "n2", "kamera": "yaklas"},
-    {"aciklama": "Asansör paneli: Defne 27'ye, Nurettin 30'a (ÇATI) basıyor", "istem": "Extreme close-up of an elevator button panel, button 27 lit, an old wrinkled hand pressing the top button marked 30.", "sure": 1.4, "kamera": "hizli-yaklas"},
-    {"aciklama": "27. kat: kalabalık açık ofis", "istem": "Wide shot of a busy modern open-plan advertising agency office on a high floor, glass walls, city view, people rushing, DEFNE entering with her backpack.", "sure": 1.6, "kamera": "sola", "gecis": "erime"},
-    {"aciklama": "Defne kendini tanıtıyor", "istem": "Medium shot: DEFNE holding out her hand eagerly towards KAAN who is looking at his phone.", "agiz": true, "kim": "DEFNE", "satir": "d6", "kamera": "sabit"},
-    {"aciklama": "Kaan başını kaldırmadan kahve makinesini gösteriyor", "istem": "Close-up of KAAN not looking up from his phone, pointing lazily towards a coffee machine.", "agiz": true, "kim": "KAAN", "satir": "k1", "kamera": "yaklas"},
-    {"aciklama": "Defne'nin uzattığı eli havada kalıyor", "istem": "Detail shot of DEFNE's outstretched hand left hanging in the air.", "sure": 1.2, "kamera": "sabit"},
-    {"aciklama": "Selin masasından kulaklığını indirip konuşuyor", "istem": "Close-up of SELIN at her desk lowering her headphones, dry sarcastic look over her glasses.", "agiz": true, "kim": "SELIN", "satir": "s1", "kamera": "sabit"},
-    {"aciklama": "Kahve makinesi bozuluyor, köpük taşıyor", "istem": "Medium shot: DEFNE at an office coffee machine, coffee and foam overflowing everywhere, she panics.", "sure": 1.4, "kamera": "sabit", "efekt": ["sarsinti"]},
-    {"aciklama": "Yusuf Abi tepsisiyle beliriyor", "istem": "Medium shot: YUSUF appearing beside DEFNE with his silver tray, amused, kind.", "agiz": true, "kim": "YUSUF", "satir": "y1", "kamera": "sabit"},
-    {"aciklama": "Çay ocağı: Yusuf çay dolduruyor", "istem": "A small cosy tea kitchen in the office, a double Turkish teapot steaming, YUSUF pouring tea into a tulip glass for DEFNE.", "sure": 1.6, "kamera": "yaklas", "gecis": "erime"},
-    {"aciklama": "Defne kayısı kavanozunu uzatıyor", "istem": "Close-up of DEFNE shyly offering the jar of dried apricots.", "agiz": true, "kim": "DEFNE", "satir": "d7", "kamera": "sabit"},
-    {"aciklama": "Yusuf kayısıya bakıp gülüyor", "istem": "Close-up of YUSUF holding a dried apricot, laughing warmly under his mustache.", "agiz": true, "kim": "YUSUF", "satir": "y2", "kamera": "sabit"},
-    {"aciklama": "Yusuf ciddileşip yukarı bakıyor", "istem": "Close-up of YUSUF suddenly serious, glancing up at the ceiling with knowing eyes.", "agiz": true, "kim": "YUSUF", "satir": "y3", "kamera": "hizli-yaklas"},
-    {"aciklama": "Kaan kahveyi teşekkür etmeden alıyor", "istem": "Medium shot: KAAN taking the coffee cup from DEFNE without looking at her, walking past.", "agiz": true, "kim": "KAAN", "satir": "k2", "kamera": "sabit"},
-    {"aciklama": "Akşam: ofis boşalmış, Defne yalnız", "istem": "Evening, wide high-angle shot of the empty office, sunset over Istanbul through the glass, DEFNE alone at her desk.", "sure": 1.8, "kamera": "yaklas", "gecis": "erime"},
-    {"aciklama": "Annesi Malatya'da telefonda", "istem": "Warm small kitchen in Malatya at night, ANNE talking on the phone, a teapot steaming.", "agiz": true, "kim": "ANNE", "satir": "a3", "kamera": "sabit"},
-    {"aciklama": "Defne yorgun ama gülümsüyor", "istem": "Close-up of DEFNE on the phone, tired, forcing a smile.", "agiz": true, "kim": "DEFNE", "satir": "d8", "kamera": "sabit"},
-    {"aciklama": "Ekranda e-posta bildirimi: 23:47, Kaan", "istem": "Close-up of a computer screen in the dark showing an email notification at 23:47 from KAAN with the Turkish subject 'Yarın 09:00 sunum - konsept senden'.", "sure": 2.0, "kamera": "hizli-yaklas", "efekt": ["yumruk"]},
-    {"aciklama": "Defne'nin şokta yüzü, ekran ışığında", "istem": "Extreme close-up of DEFNE's shocked face lit by the screen, the apricot jar beside the keyboard.", "sure": 1.8, "kamera": "yaklas", "efekt": ["kalp"]},
-    {"aciklama": "Yusuf Abi kameraya dönüp seyirciye soruyor", "istem": "Close-up of YUSUF in the dark office corridor with his tray, turning to the camera and talking to the viewer with a grin, one eyebrow raised.", "agiz": true, "kim": "YUSUF", "satir": "y4", "kamera": "yaklas"},
-    {"aciklama": "Gece, sadece 27. kat yanıyor (dizi kartı)", "istem": "Night, the glass tower in Levent with only one high floor lit, empty dark sky at the top for a title.", "sure": 2.4, "kamera": "yaklas", "gecis": "erime"}
+    {
+      "aciklama": "Gece, Malatya otogarı; otobüs bekliyor, Defne ve annesi",
+      "istem": "Night, wide shot of a small-town bus station in Malatya, a long-distance coach with its lights on, DEFNE with her backpack and her mother ANNE standing beside it, warm orange station lamps.",
+      "sure": 2.2,
+      "kamera": "yaklas",
+      "gecis": "karartma"
+    },
+    {
+      "aciklama": "Annesi Defne'ye kayısı kavanozu uzatıyor",
+      "istem": "Medium shot: ANNE pressing a glass jar full of dried apricots into DEFNE's hands, the coach behind them.",
+      "agiz": true,
+      "kim": "ANNE",
+      "satir": "a1",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Defne gülerek itiraz ediyor",
+      "istem": "Close-up of DEFNE laughing and rolling her eyes affectionately, holding the apricot jar.",
+      "agiz": true,
+      "kim": "DEFNE",
+      "satir": "d1",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Annesi ciddi, Defne'nin yüzünü avuçlarına alıyor",
+      "istem": "Close-up of ANNE holding DEFNE's face in her hands, serious and loving.",
+      "agiz": true,
+      "kim": "ANNE",
+      "satir": "a2",
+      "kamera": "yaklas"
+    },
+    {
+      "aciklama": "Otobüs camında Defne, geceleyin yol",
+      "istem": "DEFNE's face reflected in a coach window at night, highway lights streaking past, the apricot jar on her lap.",
+      "sure": 2.0,
+      "kamera": "saga",
+      "gecis": "erime"
+    },
+    {
+      "aciklama": "Sabah İstanbul, tıklım tıklım metrobüs",
+      "istem": "Morning, inside a packed Istanbul metrobus, DEFNE squeezed between commuters, clutching her backpack and the apricot jar.",
+      "sure": 1.6,
+      "kamera": "sabit",
+      "efekt": [
+        "sarsinti"
+      ],
+      "gecis": "savurma"
+    },
+    {
+      "aciklama": "Levent'te gökdelenler, alttan",
+      "istem": "Low-angle shot of glass skyscrapers in Levent, Istanbul, morning sun reflecting, DEFNE small at the bottom looking up.",
+      "sure": 1.4,
+      "kamera": "yukari"
+    },
+    {
+      "aciklama": "Defne başını kaldırmış bakıyor",
+      "istem": "Close-up of DEFNE looking up at the tower, mouth open in awe, sunlight on her face.",
+      "agiz": true,
+      "kim": "DEFNE",
+      "satir": "d2",
+      "kamera": "yaklas"
+    },
+    {
+      "aciklama": "Lobi turnikesi, güvenlik görevlisi",
+      "istem": "Medium shot of a marble plaza lobby, a stern security guard in a dark uniform blocking DEFNE at the glass turnstiles.",
+      "agiz": true,
+      "kim": "GUVENLIK",
+      "satir": "g1",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Defne heyecanla açıklıyor",
+      "istem": "Close-up of DEFNE at the turnstile, eager smile, holding up her blue lanyard badge.",
+      "agiz": true,
+      "kim": "DEFNE",
+      "satir": "d3",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Güvenlik arka kapıyı gösteriyor",
+      "istem": "Close-up of the bored security guard pointing his thumb towards a side door.",
+      "agiz": true,
+      "kim": "GUVENLIK",
+      "satir": "g2",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Kalabalık asansör; köşede Nurettin Bey",
+      "istem": "Crowded office elevator, people in suits staring at their phones; NURETTIN in the corner with his old briefcase; DEFNE squeezes in.",
+      "sure": 1.6,
+      "kamera": "yaklas"
+    },
+    {
+      "aciklama": "Biri çarpıyor, çanta düşüyor, kağıtlar saçılıyor",
+      "istem": "Medium shot: a man in a suit bumps NURETTIN, his briefcase falls and papers spill on the elevator floor, nobody looks up from their phone.",
+      "sure": 1.2,
+      "kamera": "sabit",
+      "efekt": [
+        "sarsinti"
+      ]
+    },
+    {
+      "aciklama": "Defne diz çöküp kağıtları topluyor",
+      "istem": "Medium shot: DEFNE kneeling in the elevator, gathering the papers and handing them to NURETTIN with a kind smile.",
+      "agiz": true,
+      "kim": "DEFNE",
+      "satir": "d4",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Nurettin Bey teşekkür ediyor",
+      "istem": "Close-up of NURETTIN taking the papers, warm eyes behind thick glasses.",
+      "agiz": true,
+      "kim": "NURETTIN",
+      "satir": "n1",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Defne heyecanla",
+      "istem": "Close-up of DEFNE in the elevator, beaming with excitement.",
+      "agiz": true,
+      "kim": "DEFNE",
+      "satir": "d5",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Nurettin Bey gülümsüyor",
+      "istem": "Close-up of NURETTIN smiling mysteriously.",
+      "agiz": true,
+      "kim": "NURETTIN",
+      "satir": "n2",
+      "kamera": "yaklas"
+    },
+    {
+      "aciklama": "Asansör paneli: Defne 27'ye, Nurettin 30'a (ÇATI) basıyor",
+      "istem": "Extreme close-up of an elevator button panel, button 27 lit, an old wrinkled hand pressing the top button marked 30.",
+      "sure": 1.4,
+      "kamera": "hizli-yaklas"
+    },
+    {
+      "aciklama": "27. kat: kalabalık açık ofis",
+      "istem": "Wide shot of a busy modern open-plan advertising agency office on a high floor, glass walls, city view, people rushing, DEFNE entering with her backpack.",
+      "sure": 1.6,
+      "kamera": "sola",
+      "gecis": "erime"
+    },
+    {
+      "aciklama": "Defne kendini tanıtıyor",
+      "istem": "Medium shot: DEFNE holding out her hand eagerly towards KAAN who is looking at his phone.",
+      "agiz": true,
+      "kim": "DEFNE",
+      "satir": "d6",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Kaan başını kaldırmadan kahve makinesini gösteriyor",
+      "istem": "Close-up of KAAN not looking up from his phone, pointing lazily towards a coffee machine.",
+      "agiz": true,
+      "kim": "KAAN",
+      "satir": "k1",
+      "kamera": "yaklas"
+    },
+    {
+      "aciklama": "Defne'nin uzattığı eli havada kalıyor",
+      "istem": "Detail shot of DEFNE's outstretched hand left hanging in the air.",
+      "sure": 1.2,
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Selin masasından kulaklığını indirip konuşuyor",
+      "istem": "Close-up of SELIN at her desk lowering her headphones, dry sarcastic look over her glasses.",
+      "agiz": true,
+      "kim": "SELIN",
+      "satir": "s1",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Kahve makinesi bozuluyor, köpük taşıyor",
+      "istem": "Medium shot: DEFNE at an office coffee machine, coffee and foam overflowing everywhere, she panics.",
+      "sure": 1.4,
+      "kamera": "sabit",
+      "efekt": [
+        "sarsinti"
+      ]
+    },
+    {
+      "aciklama": "Yusuf Abi tepsisiyle beliriyor",
+      "istem": "Medium shot: YUSUF appearing beside DEFNE with his silver tray, amused, kind.",
+      "agiz": true,
+      "kim": "YUSUF",
+      "satir": "y1",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Çay ocağı: Yusuf çay dolduruyor",
+      "istem": "A small cosy tea kitchen in the office, a double Turkish teapot steaming, YUSUF pouring tea into a tulip glass for DEFNE.",
+      "sure": 1.6,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    },
+    {
+      "aciklama": "Defne kayısı kavanozunu uzatıyor",
+      "istem": "Close-up of DEFNE shyly offering the jar of dried apricots.",
+      "agiz": true,
+      "kim": "DEFNE",
+      "satir": "d7",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Yusuf kayısıya bakıp gülüyor",
+      "istem": "Close-up of YUSUF holding a dried apricot, laughing warmly under his mustache.",
+      "agiz": true,
+      "kim": "YUSUF",
+      "satir": "y2",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Yusuf ciddileşip yukarı bakıyor",
+      "istem": "Close-up of YUSUF suddenly serious, glancing up at the ceiling with knowing eyes.",
+      "agiz": true,
+      "kim": "YUSUF",
+      "satir": "y3",
+      "kamera": "hizli-yaklas"
+    },
+    {
+      "aciklama": "Kaan kahveyi teşekkür etmeden alıyor",
+      "istem": "Medium shot: KAAN taking the coffee cup from DEFNE without looking at her, walking past.",
+      "agiz": true,
+      "kim": "KAAN",
+      "satir": "k2",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Akşam: ofis boşalmış, Defne yalnız",
+      "istem": "Evening, wide high-angle shot of the empty office, sunset over Istanbul through the glass, DEFNE alone at her desk.",
+      "sure": 1.8,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    },
+    {
+      "aciklama": "Annesi Malatya'da telefonda",
+      "istem": "Warm small kitchen in Malatya at night, ANNE talking on the phone, a teapot steaming.",
+      "agiz": true,
+      "kim": "ANNE",
+      "satir": "a3",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Defne yorgun ama gülümsüyor",
+      "istem": "Close-up of DEFNE on the phone, tired, forcing a smile.",
+      "agiz": true,
+      "kim": "DEFNE",
+      "satir": "d8",
+      "kamera": "sabit"
+    },
+    {
+      "aciklama": "Ekranda e-posta bildirimi: 23:47, Kaan",
+      "istem": "Close-up of a computer screen in the dark showing an email notification at 23:47 from KAAN with the Turkish subject 'Yarın 09:00 sunum - konsept senden'.",
+      "sure": 2.0,
+      "kamera": "hizli-yaklas",
+      "efekt": [
+        "yumruk"
+      ]
+    },
+    {
+      "aciklama": "Defne'nin şokta yüzü, ekran ışığında",
+      "istem": "Extreme close-up of DEFNE's shocked face lit by the screen, the apricot jar beside the keyboard.",
+      "sure": 1.8,
+      "kamera": "yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "aciklama": "Yusuf Abi kameraya dönüp seyirciye soruyor",
+      "istem": "Close-up of YUSUF in the dark office corridor with his tray, turning to the camera and talking to the viewer with a grin, one eyebrow raised.",
+      "agiz": true,
+      "kim": "YUSUF",
+      "satir": "y4",
+      "kamera": "yaklas"
+    },
+    {
+      "aciklama": "Gece, sadece 27. kat yanıyor (dizi kartı)",
+      "istem": "Night, the glass tower in Levent with only one high floor lit, empty dark sky at the top for a title.",
+      "sure": 2.4,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    }
   ],
   "sfx": []
 }

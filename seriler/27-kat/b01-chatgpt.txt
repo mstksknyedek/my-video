@@ -16,11 +16,11 @@ Merhaba! Bir anime dizisinin bölümü için kareleri birlikte çizeceğiz. Kura
 
 KARAKTERLER:
 - DEFNE: 23-year-old Turkish woman, wavy dark brown hair in a loose ponytail, big brown eyes, mustard knitted cardigan over a white shirt, dark trousers, a blue lanyard badge, an old grey backpack
-- KAAN: 32-year-old Turkish man, slick gelled hair combed back, thin trimmed beard, tight navy slim-fit suit, white shirt with no tie, smartwatch, always a takeaway coffee cup
+- KAAN: 32-year-old Turkish man, slick dark hair combed back, light stubble, tight navy slim-fit suit, white open-collar shirt with no tie, black shoes, smartwatch, always a takeaway coffee cup; smug
 - YUSUF: 55-year-old Turkish tea server called Yusuf Abi, grey hair, thick grey mustache, white tea-server jacket, silver tray with tulip-shaped Turkish tea glasses
 - NURETTIN: 70-year-old Turkish man, white hair, short grey beard, thick-rimmed glasses, patched brown wool cardigan over a checked shirt, old worn leather briefcase
-- SELIN: 28-year-old Turkish woman, short black bob haircut, round glasses, black turtleneck, silver earrings, headphones around her neck
-- ANNE: 50-year-old Turkish mother from Malatya, light floral headscarf, long beige coat, kind tired eyes
+- SELIN: 28-year-old Turkish woman, black bob haircut, round thin-rimmed glasses, silver hoop earrings, black turtleneck under an oversized rust-orange jacket, wide grey jeans, white sneakers, big headphones around her neck; dry and sarcastic
+- ANNE: 50-year-old Turkish mother from Malatya, cream floral headscarf with lace edge, long beige coat over a maroon cardigan and a long floral skirt, kind tired eyes
 
 KARELER:
 
