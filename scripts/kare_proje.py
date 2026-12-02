@@ -39,6 +39,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from tts import duration, synth, word_times  # noqa: E402
 
 FPS = 30
+MOTOR = "chirp"  # "el" = ElevenLabs for characters that have an "el" voice in voice/sesler.json
 SES_GECIKME = 0.12
 UZANTILAR = (".png", ".jpg", ".jpeg", ".webp")
 
@@ -70,6 +71,20 @@ def synth_markup(metin, ses, hiz):
         return base64.b64decode(json.load(r)["audioContent"])
 
 
+def synth_el(metin, voice_id, duygu=""):
+    """ElevenLabs eleven_v3 (Turkish, audio tags like [excited] [sighs] [whispers]); key comes from the proxy."""
+    import urllib.request
+    metin = re.sub(r"\s*\[pause long\]\s*", "... ", metin)
+    metin = re.sub(r"\s*\[pause[^\]]*\]\s*", "... ", metin).replace("......", "...")
+    body = {"text": (duygu + " " + metin).strip(), "model_id": "eleven_v3", "language_code": "tr",
+            "voice_settings": {"stability": 0.5, "similarity_boost": 0.8}}
+    req = urllib.request.Request(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}?output_format=mp3_44100_128",
+        data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": "proxy"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return r.read()
+
+
 def temiz(metin):
     return re.sub(r"\s*\[pause[^\]]*\]\s*", " ", metin).strip()
 
@@ -78,10 +93,14 @@ def ses_uret(satir, kimler, hedef):
     cfg = kimler[satir["kim"]]
     cfg = cfg if isinstance(cfg, dict) else {"ses": cfg}
     raw = hedef.with_suffix(".raw.mp3")
-    raw.write_bytes(synth_markup(satir["metin"], cfg["ses"], satir.get("hiz", 1.0)))
+    el = cfg.get("el") if MOTOR == "el" else None
+    if el:
+        raw.write_bytes(synth_el(satir["metin"], el["voice_id"], satir.get("duygu", "")))
+    else:
+        raw.write_bytes(synth_markup(satir["metin"], cfg["ses"], satir.get("hiz", 1.0)))
     af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
-    perde = cfg.get("perde", 1.0) * satir.get("perde", 1.0)
-    if perde != 1.0 or "tempo" in cfg:
+    perde = 1.0 if el else cfg.get("perde", 1.0) * satir.get("perde", 1.0)
+    if perde != 1.0 or ("tempo" in cfg and not el):
         af = f"rubberband=pitch={perde}:tempo={cfg.get('tempo', 1.0)}:formant=preserved,{af}"
     oda = "telefon" if satir.get("telefon") else satir.get("oda")
     if oda:
@@ -114,7 +133,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("kurgu")
     ap.add_argument("--yeniden-ses", action="store_true")
+    ap.add_argument("--motor", choices=["chirp", "el"], default="el",
+                    help="voice engine: el = ElevenLabs v3 where a character has an el voice (default), chirp = Google")
     a = ap.parse_args()
+    global MOTOR
+    MOTOR = a.motor
     k = json.loads(Path(a.kurgu).read_text(encoding="utf-8"))
     proje = k["proje"]
     kimler = json.loads((ROOT / "voice" / "sesler.json").read_text(encoding="utf-8"))

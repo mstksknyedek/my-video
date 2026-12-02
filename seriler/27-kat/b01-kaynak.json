@@ -16,7 +16,8 @@
       "kim": "anne-defne",
       "metin": "Al kızım... [pause short] Malatya kayısısı. [pause short] İstanbul'da bunun gibisi yok.",
       "hiz": 0.9,
-      "oda": "dis"
+      "oda": "dis",
+      "duygu": "[warmly] [softly]"
     },
     {
       "id": "d1",
@@ -24,7 +25,8 @@
       "metin": "Anne ya! [pause short] Staja gidiyorum, askere değil!",
       "hiz": 1.08,
       "perde": 1.03,
-      "oda": "dis"
+      "oda": "dis",
+      "duygu": "[laughs] [playfully]"
     },
     {
       "id": "a2",
@@ -32,21 +34,24 @@
       "metin": "Kim seni üzerse... [pause short] bana söyle.",
       "hiz": 0.85,
       "perde": 0.98,
-      "oda": "dis"
+      "oda": "dis",
+      "duygu": "[serious] [tenderly]"
     },
     {
       "id": "d2",
       "kim": "defne",
       "metin": "Vay... [pause short] yirmi yedinci kat...",
       "hiz": 0.88,
-      "oda": "dis"
+      "oda": "dis",
+      "duygu": "[in awe] [whispers]"
     },
     {
       "id": "g1",
       "kim": "guvenlik",
       "metin": "Kartınız?",
       "hiz": 0.95,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[bored]"
     },
     {
       "id": "d3",
@@ -54,28 +59,32 @@
       "metin": "Ben... [pause short] bugün başlıyorum! Stajyerim.",
       "hiz": 1.08,
       "perde": 1.03,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[excited] [nervous]"
     },
     {
       "id": "g2",
       "kim": "guvenlik",
       "metin": "Stajyer girişi arkadan, hanımefendi.",
       "hiz": 0.92,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[dismissive]"
     },
     {
       "id": "d4",
       "kim": "defne",
       "metin": "Aa, durun durun... [pause short] Buyurun amca.",
       "hiz": 1.02,
-      "oda": "kucuk"
+      "oda": "kucuk",
+      "duygu": "[kindly]"
     },
     {
       "id": "n1",
       "kim": "nurettin",
       "metin": "Sağ ol kızım... [pause short] Kaçıncı kat?",
       "hiz": 0.88,
-      "oda": "kucuk"
+      "oda": "kucuk",
+      "duygu": "[warmly] [curious]"
     },
     {
       "id": "d5",
@@ -83,14 +92,16 @@
       "metin": "Yirmi yedi! [pause short] Bugün ilk günüm.",
       "hiz": 1.1,
       "perde": 1.04,
-      "oda": "kucuk"
+      "oda": "kucuk",
+      "duygu": "[excited]"
     },
     {
       "id": "n2",
       "kim": "nurettin",
       "metin": "Yirmi yedi... [pause] İyi kattır.",
       "hiz": 0.82,
-      "oda": "kucuk"
+      "oda": "kucuk",
+      "duygu": "[thoughtful] [mysterious]"
     },
     {
       "id": "d6",
@@ -98,42 +109,48 @@
       "metin": "Merhaba! [pause short] Ben Defne, yeni stajyerim... Çok heyecanlıyım!",
       "hiz": 1.1,
       "perde": 1.04,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[excited] [nervous laugh]"
     },
     {
       "id": "k1",
       "kim": "kaan",
       "metin": "Hı hı. [pause short] Kahve makinesi orada. Benimki şekersiz.",
       "hiz": 0.95,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[dismissive] [bored]"
     },
     {
       "id": "s1",
       "kim": "selin",
       "metin": "Hoş geldin. [pause short] Heyecan burada ilk gün biter.",
       "hiz": 0.9,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[sarcastic] [dry]"
     },
     {
       "id": "y1",
       "kim": "yusuf",
       "metin": "O makine kimseyi sevmez kızım. [pause short] Gel, sana bir çay koyayım.",
       "hiz": 0.92,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[amused] [warmly]"
     },
     {
       "id": "d7",
       "kim": "defne",
       "metin": "Şey... [pause short] Malatya'dan. Annem gönderdi.",
       "hiz": 0.95,
-      "oda": "kucuk"
+      "oda": "kucuk",
+      "duygu": "[shy]"
     },
     {
       "id": "y2",
       "kim": "yusuf",
       "metin": "Kayısı getiren stajyer ha? [pause short] Yirmi yılda ilk kez görüyorum!",
       "hiz": 0.95,
-      "oda": "kucuk"
+      "oda": "kucuk",
+      "duygu": "[laughs] [delighted]"
     },
     {
       "id": "y3",
@@ -141,21 +158,24 @@
       "metin": "Ama bak kızım... [pause] Bu katta, herkesin ne yaptığını birileri görür. [pause short] Unutma.",
       "hiz": 0.85,
       "perde": 0.98,
-      "oda": "kucuk"
+      "oda": "kucuk",
+      "duygu": "[serious] [quietly]"
     },
     {
       "id": "k2",
       "kim": "kaan",
       "metin": "Geç kaldı bu kahve.",
       "hiz": 0.9,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[annoyed]"
     },
     {
       "id": "a3",
       "kim": "anne-defne",
       "metin": "Kızım? [pause short] Nasıldı ilk gün?",
       "telefon": true,
-      "hiz": 0.92
+      "hiz": 0.92,
+      "duygu": "[warmly] [hopeful]"
     },
     {
       "id": "d8",
@@ -163,14 +183,16 @@
       "metin": "Harika anne... [pause short] Herkes çok iyi.",
       "hiz": 0.85,
       "perde": 0.98,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[tired] [forcing a smile]"
     },
     {
       "id": "y4",
       "kim": "yusuf",
       "metin": "Sizin ilk iş gününüz nasıldı? [pause short] Yorumlara yazın.",
       "hiz": 0.95,
-      "oda": "ofis"
+      "oda": "ofis",
+      "duygu": "[cheerful] [playfully]"
     }
   ],
   "cekimler": [

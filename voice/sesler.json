@@ -36,27 +36,47 @@
   },
   "defne": {
     "ses": "tr-TR-Chirp3-HD-Aoede",
-    "_not": "27. KAT - Defne, 23, stajyer (geçici rehber ses)."
+    "_not": "27. KAT - Defne, 23, stajyer (geçici rehber ses).",
+    "el": {
+      "voice_id": "cgSgspJ2msm6clMCkdW9",
+      "ad": "Jessica - genç, sıcak, canlı"
+    }
   },
   "kaan": {
     "ses": "tr-TR-Chirp3-HD-Fenrir",
-    "_not": "27. KAT - Kaan, takım lideri."
+    "_not": "27. KAT - Kaan, takım lideri.",
+    "el": {
+      "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+      "ad": "Callum - boğuk, kurnaz"
+    }
   },
   "yusuf": {
     "ses": "tr-TR-Chirp3-HD-Rasalgethi",
     "perde": 0.94,
     "tempo": 0.96,
-    "_not": "27. KAT - Yusuf Abi, çaycı."
+    "_not": "27. KAT - Yusuf Abi, çaycı.",
+    "el": {
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "ad": "George - sıcak anlatıcı"
+    }
   },
   "nurettin": {
     "ses": "tr-TR-Chirp3-HD-Umbriel",
     "perde": 0.88,
     "tempo": 0.93,
-    "_not": "27. KAT - Nurettin Bey, kurucu."
+    "_not": "27. KAT - Nurettin Bey, kurucu.",
+    "el": {
+      "voice_id": "pqHfZKP75CvOlQylNhV4",
+      "ad": "Bill - bilge, yaşlı"
+    }
   },
   "anne-defne": {
     "ses": "tr-TR-Chirp3-HD-Sulafat",
-    "_not": "27. KAT - Defne'nin annesi (telefonda)."
+    "_not": "27. KAT - Defne'nin annesi (telefonda).",
+    "el": {
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "ad": "Sarah - olgun, güven veren"
+    }
   },
   "musteri": {
     "ses": "tr-TR-Chirp3-HD-Erinome",
@@ -64,10 +84,18 @@
   },
   "selin": {
     "ses": "tr-TR-Chirp3-HD-Kore",
-    "_not": "27. KAT - Selin, kıdemli tasarımcı."
+    "_not": "27. KAT - Selin, kıdemli tasarımcı.",
+    "el": {
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+      "ad": "Lily - kadife, oyuncu"
+    }
   },
   "guvenlik": {
     "ses": "tr-TR-Chirp3-HD-Alnilam",
-    "_not": "27. KAT - lobi güvenliği."
+    "_not": "27. KAT - lobi güvenliği.",
+    "el": {
+      "voice_id": "pNInz6obpgDQGcFmaJgB",
+      "ad": "Adam - sert"
+    }
   }
 }
