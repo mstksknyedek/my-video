@@ -158,13 +158,13 @@ const Altyazi: React.FC<{ proje: KareProje }> = ({ proje }) => {
         fontSize: 58,
         lineHeight: 1.2,
         color: "#FFD84A",
-        WebkitTextStroke: "9px #111",
+        WebkitTextStroke: "11px #111",
         paintOrder: "stroke fill",
         textShadow: "0 5px 0 rgba(0,0,0,0.35)",
       }}
     >
       {a.kelimeler.map(([k, bas], i) => (
-        <span key={i} style={{ opacity: t >= bas - 0.05 ? 1 : 0.35 }}>
+        <span key={i} style={{ color: t >= bas - 0.05 && t < (a.kelimeler[i + 1]?.[1] ?? 99) ? "#FFFFFF" : "#FFD84A" }}>
           {k}
           {i < a.kelimeler.length - 1 ? " " : ""}
         </span>
