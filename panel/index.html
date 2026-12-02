@@ -81,7 +81,9 @@ textarea {
   width: 100%; min-height: 64px; resize: vertical; font: inherit; color: var(--ink); background: var(--bg);
   border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
 }
-textarea:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+select { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; max-width: 100%; }
+#kareDosya { position: absolute; opacity: 0; width: 1px; height: 1px; }
+select:focus-visible, textarea:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
 .hint { font-size: 14px; color: var(--muted); }
 .msg { font-size: 14px; padding: 10px 12px; border-radius: 10px; }
 .msg.err { background: var(--tea-soft); color: var(--tea); }
@@ -166,6 +168,23 @@ button:disabled { opacity: .55; cursor: not-allowed; }
         <span class="hint" id="yukleDurum"></span>
       </div>
       <div id="yukleMesaj" hidden></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="kareBaslik">
+    <div class="sec-head"><h2 id="kareBaslik">Bölüm karelerini yükle</h2><span class="hint">ChatGPT'den indirdiğin görseller (PNG, JPG, WebP); birden çok seçebilirsin</span></div>
+    <div class="drop" id="kareDrop">
+      <div class="drop-row">
+        <label class="hint" for="kareBolum">Bölüm</label>
+        <select id="kareBolum"><option value="27-kat-b01">27. KAT · Bölüm 1</option><option value="27-kat-seri">27. KAT · karakter ve mekân sayfaları</option><option value="27-kat-b02">27. KAT · Bölüm 2</option><option value="27-kat-b03">27. KAT · Bölüm 3</option></select>
+        <label class="pick" for="kareDosya">Görselleri seç<input id="kareDosya" type="file" accept="image/png,image/jpeg,image/webp" multiple></label>
+        <span class="hint" id="kareSecilen">ya da buraya sürükle; dosya adları kare numarası olsun (001.png, 002.png…)</span>
+      </div>
+      <div class="drop-row">
+        <button class="primary" id="kareGonder" type="button" disabled>Kareleri yükle</button>
+        <span class="hint" id="kareDurum"></span>
+      </div>
+      <div class="docs" id="kareOzet"></div>
     </div>
   </section>
 
@@ -300,6 +319,55 @@ button:disabled { opacity: .55; cursor: not-allowed; }
       $("gonder").disabled = false;
     }
   });
+
+  /* ---------- frames (ChatGPT images) ---------- */
+  let kareSecim = [];
+  let kareDocs = [];
+  const kareSec = (liste) => {
+    kareSecim = Array.from(liste || []).filter((f) => /^image\/(png|jpeg|webp)$/.test(f.type) && f.size <= MAX);
+    const atlanan = (liste ? liste.length : 0) - kareSecim.length;
+    $("kareSecilen").textContent = kareSecim.length
+      ? `${kareSecim.length} görsel seçildi` + (atlanan ? ` (${atlanan} dosya görsel değil ya da 20 MB'tan büyük, atlandı)` : "")
+      : "Uygun görsel yok. PNG, JPG ya da WebP seç.";
+    $("kareGonder").disabled = !(kareSecim.length && assets && db);
+  };
+  $("kareDosya").addEventListener("change", (e) => kareSec(e.target.files));
+  const kd = $("kareDrop");
+  ["dragenter", "dragover"].forEach((t) => kd.addEventListener(t, (e) => { e.preventDefault(); kd.classList.add("over"); }));
+  ["dragleave", "drop"].forEach((t) => kd.addEventListener(t, (e) => { e.preventDefault(); kd.classList.remove("over"); }));
+  kd.addEventListener("drop", (e) => kareSec(e.dataTransfer && e.dataTransfer.files));
+  $("kareGonder").addEventListener("click", async () => {
+    if (!kareSecim.length || !assets || !db) return;
+    const bolum = $("kareBolum").value;
+    const liste = kareSecim.slice().sort((a, b) => a.name.localeCompare(b.name, "tr", { numeric: true }));
+    $("kareGonder").disabled = true;
+    let tamam = 0, hata = 0;
+    for (const f of liste) {
+      $("kareDurum").textContent = `Yükleniyor ${tamam + hata + 1}/${liste.length}…`;
+      try {
+        const r = await assets.upload(f, { type: f.type });
+        const ad = f.name.slice(0, 120);
+        const id = (bolum + "__" + ad).replace(/[^A-Za-z0-9_\-.]/g, "_").slice(0, 190);
+        await db.collection("kareler").doc(id).set({ bolum, ad, assetId: r.id, boyut: r.sizeBytes, eklendi: new Date().toISOString() });
+        tamam++;
+      } catch (e) {
+        hata++;
+        if (e && e.code === "rate_limited") await new Promise((ok) => setTimeout(ok, 4000));
+      }
+    }
+    kareSecim = [];
+    $("kareDosya").value = "";
+    $("kareSecilen").textContent = "ya da buraya sürükle; dosya adları kare numarası olsun (001.png, 002.png…)";
+    $("kareDurum").textContent = hata
+      ? `${tamam} kare yüklendi, ${hata} kare yüklenemedi; onları tekrar seçip yükle.`
+      : `${tamam} kare yüklendi. Claude Code'a "kareleri yükledim" yaz.`;
+  });
+  const kareOzetCiz = () => {
+    const sayim = {};
+    kareDocs.forEach((d) => { const b = String(veri(d).bolum || "?"); sayim[b] = (sayim[b] || 0) + 1; });
+    const kutu = $("kareOzet");
+    kutu.replaceChildren(...Object.entries(sayim).map(([b, n]) => { const p = el("span", "pill", `${b}: ${n} kare`); p.dataset.d = "hazir"; return p; }));
+  };
 
   /* ---------- download ---------- */
   const indir = async (btn, id, dosyaAdi) => {
@@ -494,6 +562,8 @@ button:disabled { opacity: .55; cursor: not-allowed; }
       if (!s.metadata.fromCache) { ilk.is = true; hazirMi(); }
       ciz();
     }, hata);
+    db.collection("kareler").limit(1000).onSnapshot((s) => { kareDocs = s.docs; kareOzetCiz(); }, () => {});
+    if (assets && kareSecim.length) $("kareGonder").disabled = false;
     db.collection("referanslar").orderBy("eklendi", "desc").limit(200).onSnapshot((s) => {
       refDocs = s.docs;
       if (!s.metadata.fromCache) { ilk.ref = true; hazirMi(); }

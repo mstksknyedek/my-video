@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Build a "limited animation" project: numbered still frames (made in ChatGPT) laid out on the voice track.
+
+Input: a kurgu (edit) JSON, e.g. seriler/27-kat/b01-kurgu.json:
+  {
+    "proje": "27-kat-b01",                 # frames live in public/kareler/<proje>/NNN.png|jpg|webp
+    "satirlar": [{"id": "k1", "kim": "kaan", "metin": "Stajyer! ..."}],   # voices from voice/sesler.json
+    "cekimler": [                           # shots, in order
+      {"kare": "001", "sure": 2.0, "aciklama": "...", "kamera": "yaklas", "gecis": "erime"},
+      {"kare": {"kapali": "004", "yari": "005", "acik": "006"}, "satir": "k1", "kamera": "sabit",
+       "efekt": ["yumruk"], "aciklama": "..."}
+    ],
+    "sfx": [{"dosya": "sfx/whoosh.mp3", "cekim": 3, "kaydir": 0.0, "ses": 0.4}],
+    "muzik": {"dosya": "muzik/x.mp3", "ses": 0.25}          # optional
+  }
+A shot with "satir" starts that line at the shot's start (+0.12 s) and lasts the line plus "ara" (default 0.3 s)
+unless "sure" is given; a shot without one lasts "sure" seconds. Several frames on one line: give the first
+shot the "satir" and the next ones "sure" only (they play while the line continues).
+
+What it does: synthesizes missing lines with scripts/tts.py's voices (public/voice/<proje>/), measures each line's
+loudness envelope per video frame (for mouth flaps), lays everything out, and writes src/kare/projeler/<id>.ts,
+which the KareVideo composition plays. Missing frame files are fine: the video shows a numbered placeholder card
+with the shot description, so the timing can be checked before any image exists.
+
+  python3 scripts/kare_proje.py seriler/27-kat/b01-kurgu.json            # build
+  python3 scripts/kare_proje.py seriler/27-kat/b01-kurgu.json --yeniden-ses   # re-voice every line
+"""
+import argparse
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from tts import duration, synth, word_times  # noqa: E402
+
+FPS = 30
+SES_GECIKME = 0.12
+UZANTILAR = (".png", ".jpg", ".jpeg", ".webp")
+
+
+def ts_ad(proje):
+    return re.sub(r"[^A-Za-z0-9]", "_", proje)
+
+
+def ses_uret(satir, kimler, hedef):
+    cfg = kimler[satir["kim"]]
+    cfg = cfg if isinstance(cfg, dict) else {"ses": cfg}
+    raw = hedef.with_suffix(".raw.mp3")
+    raw.write_bytes(synth(satir["metin"], cfg["ses"], satir.get("hiz", 1.0)))
+    af = "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05"
+    if "perde" in cfg or "tempo" in cfg:
+        af = f"rubberband=pitch={cfg.get('perde', 1.0)}:tempo={cfg.get('tempo', 1.0)}:formant=preserved,{af}"
+    if satir.get("telefon"):
+        af += ",highpass=f=320,lowpass=f=3400,acompressor=threshold=-20dB:ratio=3,volume=1.4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", af, str(hedef)], check=True)
+    raw.unlink()
+
+
+def zarf(dosya):
+    """Loudness per video frame, 0-1 (95th percentile = 1)."""
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(dosya), "-ac", "1", "-ar", "16000",
+                          "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    x = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768
+    n = 16000 // FPS
+    kare = len(x) // n + 1
+    x = np.pad(x, (0, kare * n - len(x)))
+    rms = np.sqrt((x.reshape(kare, n) ** 2).mean(axis=1))
+    tepe = np.percentile(rms, 95) or 1
+    return [round(float(min(1, v / tepe)), 3) for v in rms]
+
+
+def kare_dosyasi(proje, ad):
+    for u in UZANTILAR:
+        if (ROOT / "public" / "kareler" / proje / f"{ad}{u}").exists():
+            return f"kareler/{proje}/{ad}{u}"
+    return None
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("kurgu")
+    ap.add_argument("--yeniden-ses", action="store_true")
+    a = ap.parse_args()
+    k = json.loads(Path(a.kurgu).read_text(encoding="utf-8"))
+    proje = k["proje"]
+    kimler = json.loads((ROOT / "voice" / "sesler.json").read_text(encoding="utf-8"))
+    ses_klasor = ROOT / "public" / "voice" / proje
+    ses_klasor.mkdir(parents=True, exist_ok=True)
+
+    satirlar = {}
+    for i, s in enumerate(k.get("satirlar", []), 1):
+        f = ses_klasor / f"{i:02d}-{s['id']}-{s['kim']}.mp3"
+        if a.yeniden_ses or not f.exists():
+            if s["kim"] not in kimler:
+                sys.exit(f"no voice for '{s['kim']}' in voice/sesler.json")
+            ses_uret(s, kimler, f)
+            print(f"ses: {f.name}  {s['metin']}")
+        d = duration(f)
+        satirlar[s["id"]] = {**s, "dosya": f"voice/{proje}/{f.name}", "sure": d,
+                             "kelimeler": word_times(s["metin"], d), "zarf": zarf(f)}
+
+    t = 0.0
+    cekimler, sesler, altyazi = [], [], []
+    for c in k["cekimler"]:
+        bas = t
+        satir = satirlar.get(c.get("satir")) if c.get("satir") else None
+        if c.get("satir") and not satir:
+            sys.exit(f"unknown line id {c['satir']}")
+        sure = c.get("sure") or (satir["sure"] + SES_GECIKME + c.get("ara", 0.3) if satir else 2.0)
+        kare = c["kare"]
+        if isinstance(kare, dict):
+            dosyalar = {ag: kare_dosyasi(proje, ad) for ag, ad in kare.items()}
+            etiket = "/".join(kare.values())
+        else:
+            dosyalar = {"kapali": kare_dosyasi(proje, kare)}
+            etiket = kare
+        konusma = None
+        if satir:
+            sb = bas + SES_GECIKME
+            sesler.append({"dosya": satir["dosya"], "bas": round(sb * FPS), "ses": satir.get("ses", 0.95)})
+            altyazi.append({"kim": satir["kim"], "bas": round(sb * FPS), "son": round((sb + satir["sure"]) * FPS),
+                            "kelimeler": [[w["kelime"], w["baslangic"], w["bitis"]] for w in satir["kelimeler"]]})
+            konusma = {"dosya": satir["dosya"], "bas": round(sb * FPS)}
+        cekimler.append({
+            "bas": round(bas * FPS), "son": round((bas + sure) * FPS), "etiket": etiket, "dosyalar": dosyalar,
+            "aciklama": c.get("aciklama", ""), "kamera": c.get("kamera", "sabit"), "efekt": c.get("efekt", []),
+            "gecis": c.get("gecis", "kesme"), "konusma": konusma,
+        })
+        t += sure
+
+    # a shot without its own line keeps the mouth of the line still playing (several frames on one line)
+    son_konusma = None
+    for c in cekimler:
+        if c["konusma"]:
+            son_konusma = c["konusma"]
+        elif son_konusma and c["bas"] < son_konusma["bas"] + len(
+                next(s["zarf"] for s in satirlar.values() if s["dosya"] == son_konusma["dosya"])):
+            c["konusma"] = son_konusma
+
+    sfx = []
+    for s in k.get("sfx", []):
+        c = cekimler[s["cekim"] - 1]
+        sfx.append({"dosya": s["dosya"], "bas": c["bas"] + round(s.get("kaydir", 0) * FPS), "ses": s.get("ses", 0.4)})
+
+    cikti = {
+        "proje": proje, "fps": FPS, "sure": round(t * FPS) + 15, "cekimler": cekimler, "sesler": sesler,
+        "altyazi": altyazi, "sfx": sfx, "muzik": k.get("muzik"),
+        "zarflar": {s["dosya"]: s["zarf"] for s in satirlar.values()},
+    }
+    hedef = ROOT / "src" / "kare" / "projeler" / f"{ts_ad(proje)}.ts"
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    hedef.write_text(
+        f"// Generated by scripts/kare_proje.py from {Path(a.kurgu).as_posix()}. Do not edit by hand.\n"
+        "import type { KareProje } from \"../tipler\";\n\n"
+        f"export const PROJE: KareProje = {json.dumps(cikti, ensure_ascii=False)};\n", encoding="utf-8")
+    eksik = [c["etiket"] for c in cekimler if None in c["dosyalar"].values()]
+    print(f"{hedef.relative_to(ROOT)}: {len(cekimler)} çekim, {len(sesler)} replik, {t:.1f} sn")
+    if eksik:
+        print(f"görseli henüz olmayan çekim: {len(eksik)} (yer tutucu kartla gösterilir)")
+
+
+if __name__ == "__main__":
+    main()

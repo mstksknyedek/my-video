@@ -33,5 +33,41 @@
   "ilyas": {
     "ses": "tr-TR-Chirp3-HD-Enceladus",
     "_not": "Son Bir El - İlyas, ocakçı."
+  },
+  "defne": {
+    "ses": "tr-TR-Chirp3-HD-Aoede",
+    "_not": "27. KAT - Defne, 23, stajyer (geçici rehber ses)."
+  },
+  "kaan": {
+    "ses": "tr-TR-Chirp3-HD-Fenrir",
+    "_not": "27. KAT - Kaan, takım lideri."
+  },
+  "yusuf": {
+    "ses": "tr-TR-Chirp3-HD-Rasalgethi",
+    "perde": 0.94,
+    "tempo": 0.96,
+    "_not": "27. KAT - Yusuf Abi, çaycı."
+  },
+  "nurettin": {
+    "ses": "tr-TR-Chirp3-HD-Umbriel",
+    "perde": 0.88,
+    "tempo": 0.93,
+    "_not": "27. KAT - Nurettin Bey, kurucu."
+  },
+  "anne-defne": {
+    "ses": "tr-TR-Chirp3-HD-Sulafat",
+    "_not": "27. KAT - Defne'nin annesi (telefonda)."
+  },
+  "musteri": {
+    "ses": "tr-TR-Chirp3-HD-Erinome",
+    "_not": "27. KAT - müşteri."
+  },
+  "selin": {
+    "ses": "tr-TR-Chirp3-HD-Kore",
+    "_not": "27. KAT - Selin, kıdemli tasarımcı."
+  },
+  "guvenlik": {
+    "ses": "tr-TR-Chirp3-HD-Alnilam",
+    "_not": "27. KAT - lobi güvenliği."
   }
 }

@@ -13,6 +13,8 @@ import { Video05AnneninKaplari } from "./kisacasi/videolar/Video05AnneninKaplari
 import { Video06KarincaDogdun } from "./kisacasi/videolar/Video06KarincaDogdun";
 import { SON_BIR_EL_PILOT_SURE, SonBirElPilot } from "./sonbirel/SonBirElPilot";
 import { KIRAATHANE_3D_SURE, Kiraathane3D } from "./sonbirel/set3d/Kiraathane3D";
+import { KareVideo } from "./kare/KareVideo";
+import { PROJE as KAT27_B01 } from "./kare/projeler/27_kat_b01";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -91,6 +93,17 @@ export const RemotionRoot: React.FC = () => {
           fps={30}
           width={1080}
           height={1920}
+        />
+      </Folder>
+      <Folder name="Kat27">
+        <Composition
+          id="Kat27-B01"
+          component={KareVideo}
+          durationInFrames={KAT27_B01.sure}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ proje: KAT27_B01 }}
         />
       </Folder>
       <Folder name="SonBirEl">

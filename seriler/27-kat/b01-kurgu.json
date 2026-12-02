@@ -1,0 +1,451 @@
+{
+  "proje": "27-kat-b01",
+  "satirlar": [
+    {
+      "id": "a1",
+      "kim": "anne-defne",
+      "metin": "Al kızım. Malatya kayısısı. İstanbul'da bunun gibisi yok."
+    },
+    {
+      "id": "d1",
+      "kim": "defne",
+      "metin": "Anne, staja gidiyorum, askere değil!"
+    },
+    {
+      "id": "a2",
+      "kim": "anne-defne",
+      "metin": "Kim seni üzerse, bana söyle."
+    },
+    {
+      "id": "d2",
+      "kim": "defne",
+      "metin": "Yirmi yedinci kat..."
+    },
+    {
+      "id": "g1",
+      "kim": "guvenlik",
+      "metin": "Kartınız?"
+    },
+    {
+      "id": "d3",
+      "kim": "defne",
+      "metin": "Bugün başlıyorum. Stajyerim."
+    },
+    {
+      "id": "g2",
+      "kim": "guvenlik",
+      "metin": "Stajyer girişi arkadan."
+    },
+    {
+      "id": "d4",
+      "kim": "defne",
+      "metin": "Buyurun amca."
+    },
+    {
+      "id": "n1",
+      "kim": "nurettin",
+      "metin": "Sağ ol kızım. Kaçıncı kat?"
+    },
+    {
+      "id": "d5",
+      "kim": "defne",
+      "metin": "Yirmi yedi. Bugün ilk günüm!"
+    },
+    {
+      "id": "n2",
+      "kim": "nurettin",
+      "metin": "Yirmi yedi... İyi kattır."
+    },
+    {
+      "id": "d6",
+      "kim": "defne",
+      "metin": "Merhaba! Ben Defne, yeni stajyerim. Çok heyecanlıyım!"
+    },
+    {
+      "id": "k1",
+      "kim": "kaan",
+      "metin": "Kahve makinesi orada. Benimki şekersiz."
+    },
+    {
+      "id": "s1",
+      "kim": "selin",
+      "metin": "Hoş geldin. Heyecan burada ilk gün biter."
+    },
+    {
+      "id": "y1",
+      "kim": "yusuf",
+      "metin": "O makine kimseyi sevmez kızım. Gel, sana çay koyayım."
+    },
+    {
+      "id": "d7",
+      "kim": "defne",
+      "metin": "Malatya'dan. Annem gönderdi."
+    },
+    {
+      "id": "y2",
+      "kim": "yusuf",
+      "metin": "Kayısı getiren stajyer... Yirmi yılda ilk kez görüyorum."
+    },
+    {
+      "id": "y3",
+      "kim": "yusuf",
+      "metin": "Bu katta herkesin ne yaptığını birileri görür. Unutma."
+    },
+    {
+      "id": "k2",
+      "kim": "kaan",
+      "metin": "Geç kaldı bu kahve."
+    },
+    {
+      "id": "a3",
+      "kim": "anne-defne",
+      "metin": "Nasıldı ilk gün kızım?",
+      "telefon": true
+    },
+    {
+      "id": "d8",
+      "kim": "defne",
+      "metin": "Harika anne. Herkes çok iyi."
+    },
+    {
+      "id": "y4",
+      "kim": "yusuf",
+      "metin": "Sizin ilk iş gününüz nasıldı? Yorumlara yazın."
+    }
+  ],
+  "cekimler": [
+    {
+      "kare": "001",
+      "aciklama": "1. Gece, Malatya otogarı; otobüs bekliyor, Defne ve annesi",
+      "sure": 2.2,
+      "kamera": "yaklas",
+      "gecis": "karartma"
+    },
+    {
+      "kare": {
+        "kapali": "002",
+        "yari": "003",
+        "acik": "004"
+      },
+      "aciklama": "2. Annesi Defne'ye kayısı kavanozu uzatıyor",
+      "satir": "a1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "005",
+        "yari": "006",
+        "acik": "007"
+      },
+      "aciklama": "3. Defne gülerek itiraz ediyor",
+      "satir": "d1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "008",
+        "yari": "009",
+        "acik": "010"
+      },
+      "aciklama": "4. Annesi ciddi, Defne'nin yüzünü avuçlarına alıyor",
+      "satir": "a2",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "011",
+      "aciklama": "5. Otobüs camında Defne, geceleyin yol",
+      "sure": 2.0,
+      "kamera": "saga",
+      "gecis": "erime"
+    },
+    {
+      "kare": "012",
+      "aciklama": "6. Sabah İstanbul, tıklım tıklım metrobüs",
+      "sure": 1.6,
+      "kamera": "sabit",
+      "efekt": [
+        "sarsinti"
+      ],
+      "gecis": "savurma"
+    },
+    {
+      "kare": "013",
+      "aciklama": "7. Levent'te gökdelenler, alttan",
+      "sure": 1.4,
+      "kamera": "yukari"
+    },
+    {
+      "kare": {
+        "kapali": "014",
+        "yari": "015",
+        "acik": "016"
+      },
+      "aciklama": "8. Defne başını kaldırmış bakıyor",
+      "satir": "d2",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "017",
+        "yari": "018",
+        "acik": "019"
+      },
+      "aciklama": "9. Lobi turnikesi, güvenlik görevlisi",
+      "satir": "g1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "020",
+        "yari": "021",
+        "acik": "022"
+      },
+      "aciklama": "10. Defne heyecanla açıklıyor",
+      "satir": "d3",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "023",
+        "yari": "024",
+        "acik": "025"
+      },
+      "aciklama": "11. Güvenlik arka kapıyı gösteriyor",
+      "satir": "g2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "026",
+      "aciklama": "12. Kalabalık asansör; köşede Nurettin Bey",
+      "sure": 1.6,
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "027",
+      "aciklama": "13. Biri çarpıyor, çanta düşüyor, kağıtlar saçılıyor",
+      "sure": 1.2,
+      "kamera": "sabit",
+      "efekt": [
+        "sarsinti"
+      ]
+    },
+    {
+      "kare": {
+        "kapali": "028",
+        "yari": "029",
+        "acik": "030"
+      },
+      "aciklama": "14. Defne diz çöküp kağıtları topluyor",
+      "satir": "d4",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "031",
+        "yari": "032",
+        "acik": "033"
+      },
+      "aciklama": "15. Nurettin Bey teşekkür ediyor",
+      "satir": "n1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "034",
+        "yari": "035",
+        "acik": "036"
+      },
+      "aciklama": "16. Defne heyecanla",
+      "satir": "d5",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "037",
+        "yari": "038",
+        "acik": "039"
+      },
+      "aciklama": "17. Nurettin Bey gülümsüyor",
+      "satir": "n2",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "040",
+      "aciklama": "18. Asansör paneli: Defne 27'ye, Nurettin 30'a (ÇATI) basıyor",
+      "sure": 1.4,
+      "kamera": "hizli-yaklas"
+    },
+    {
+      "kare": "041",
+      "aciklama": "19. 27. kat: kalabalık açık ofis",
+      "sure": 1.6,
+      "kamera": "sola",
+      "gecis": "erime"
+    },
+    {
+      "kare": {
+        "kapali": "042",
+        "yari": "043",
+        "acik": "044"
+      },
+      "aciklama": "20. Defne kendini tanıtıyor",
+      "satir": "d6",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "045",
+        "yari": "046",
+        "acik": "047"
+      },
+      "aciklama": "21. Kaan başını kaldırmadan kahve makinesini gösteriyor",
+      "satir": "k1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "048",
+      "aciklama": "22. Defne'nin uzattığı eli havada kalıyor",
+      "sure": 1.2,
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "049",
+        "yari": "050",
+        "acik": "051"
+      },
+      "aciklama": "23. Selin masasından kulaklığını indirip konuşuyor",
+      "satir": "s1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "052",
+      "aciklama": "24. Kahve makinesi bozuluyor, köpük taşıyor",
+      "sure": 1.4,
+      "kamera": "sabit",
+      "efekt": [
+        "sarsinti"
+      ]
+    },
+    {
+      "kare": {
+        "kapali": "053",
+        "yari": "054",
+        "acik": "055"
+      },
+      "aciklama": "25. Yusuf Abi tepsisiyle beliriyor",
+      "satir": "y1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "056",
+      "aciklama": "26. Çay ocağı: Yusuf çay dolduruyor",
+      "sure": 1.6,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    },
+    {
+      "kare": {
+        "kapali": "057",
+        "yari": "058",
+        "acik": "059"
+      },
+      "aciklama": "27. Defne kayısı kavanozunu uzatıyor",
+      "satir": "d7",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "060",
+        "yari": "061",
+        "acik": "062"
+      },
+      "aciklama": "28. Yusuf kayısıya bakıp gülüyor",
+      "satir": "y2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "063",
+        "yari": "064",
+        "acik": "065"
+      },
+      "aciklama": "29. Yusuf ciddileşip yukarı bakıyor",
+      "satir": "y3",
+      "kamera": "hizli-yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "066",
+        "yari": "067",
+        "acik": "068"
+      },
+      "aciklama": "30. Kaan kahveyi teşekkür etmeden alıyor",
+      "satir": "k2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "069",
+      "aciklama": "31. Akşam: ofis boşalmış, Defne yalnız",
+      "sure": 1.8,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    },
+    {
+      "kare": {
+        "kapali": "070",
+        "yari": "071",
+        "acik": "072"
+      },
+      "aciklama": "32. Annesi Malatya'da telefonda",
+      "satir": "a3",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "073",
+        "yari": "074",
+        "acik": "075"
+      },
+      "aciklama": "33. Defne yorgun ama gülümsüyor",
+      "satir": "d8",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "076",
+      "aciklama": "34. Ekranda e-posta bildirimi: 23:47, Kaan",
+      "sure": 2.0,
+      "kamera": "hizli-yaklas",
+      "efekt": [
+        "yumruk"
+      ]
+    },
+    {
+      "kare": "077",
+      "aciklama": "35. Defne'nin şokta yüzü, ekran ışığında",
+      "sure": 1.8,
+      "kamera": "yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": {
+        "kapali": "078",
+        "yari": "079",
+        "acik": "080"
+      },
+      "aciklama": "36. Yusuf Abi kameraya dönüp seyirciye soruyor",
+      "satir": "y4",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "081",
+      "aciklama": "37. Gece, sadece 27. kat yanıyor (dizi kartı)",
+      "sure": 2.4,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    }
+  ],
+  "sfx": []
+}

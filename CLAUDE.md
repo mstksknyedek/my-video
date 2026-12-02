@@ -47,3 +47,12 @@ Vertical okey-table sketches in Şenler Kıraathanesi. The `son-bir-el` skill (`
 holds the series bible: characters and voices, the master table layout, okey tile continuity, camera rules and the
 production steps. The owner's reference pack is in `seriler/son-bir-el/referans/` (do not edit); stills are made with
 `scripts/gorsel.py` (Gemini image model, reference images for consistency). Pilot: `src/sonbirel/SonBirElPilot.tsx`.
+
+## Kare kare animasyon (27. KAT and later series)
+
+Frames are drawn in ChatGPT by the owner; Claude lays them on the voice track. Flow:
+`seriler/<seri>/bNN-kaynak.json` (episode source, written by Claude) → `python3 scripts/bolum_derle.py <kaynak>`
+(writes `bNN-chatgpt.txt`, the numbered frame list to paste into ChatGPT, and `bNN-kurgu.json`) →
+`python3 scripts/kare_proje.py <kurgu>` (voices, mouth envelopes, `src/kare/projeler/<proje>.ts`) → composition
+`KareVideo`. Incoming frames: `python3 scripts/kare_hazirla.py <zip|folder> <proje> --kurgu <kurgu>`. Missing frames
+render as numbered placeholder cards. Season plan: `seriler/27-kat/SEZON-1.md`.

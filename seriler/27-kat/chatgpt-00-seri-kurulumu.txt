@@ -1,0 +1,42 @@
+=== 27. KAT · SERİ KURULUMU (bir kez yapılır) ===
+Bu mesajla ChatGPT dizinin bütün karakterlerini ve mekânlarını çizer. Çıkan görselleri kaydet; her bölümün
+mesajını gönderirken bunları sohbete ekleyeceksin. Aşağıdaki çizginin altındaki her şeyi TEK mesaj olarak
+gönder; her görsel gelince indir (adı aşağıdaki gibi olsun) ve "devam" yaz.
+------------------------------------------------------------------------
+
+Merhaba! "27. KAT" adında, İstanbul'da bir plazada geçen bir anime dizisi hazırlıyorum. Önce karakter ve mekân
+sayfalarını çizmeni istiyorum; dizinin bütün bölümlerinde bunları referans alacağız, o yüzden detaylar net ve
+tutarlı olsun. Her cevabında yalnızca BİR görsel çiz ve dur; ben "devam" yazınca sıradakine geç.
+
+ÇİZİM TARZI (hepsinde aynı): Hand-drawn 2D anime / Japanese manga film style, clean ink lines, soft cel shading,
+cinematic lighting, warm orange sunset tones against cool blue-grey glass office tones. No text, no logos.
+
+KARAKTER SAYFALARI (beyaz arka plan; tam boy önden ve yandan, yanında yüzünün yakın planı: normal, gülerken,
+üzgün):
+1) karakter-defne: DEFNE, 23-year-old Turkish woman, wavy dark brown hair in a loose ponytail, big brown eyes,
+   mustard knitted cardigan over a white shirt, dark trousers, a blue lanyard badge, an old grey backpack.
+   Gentle but stubborn.
+2) karakter-kaan: KAAN, 32-year-old Turkish man, slick gelled hair combed back, thin trimmed beard, tight navy
+   slim-fit suit, white shirt with no tie, smartwatch, always a takeaway coffee cup. Smug half-smile.
+3) karakter-yusuf: YUSUF ABI, 55-year-old Turkish tea server, grey hair, thick grey mustache, white tea-server
+   jacket, dark trousers, silver tray with tulip-shaped Turkish tea glasses. Warm, knowing eyes.
+4) karakter-nurettin: NURETTIN BEY, 70-year-old Turkish man, white hair, short grey beard, thick-rimmed glasses,
+   patched brown wool cardigan over a checked shirt, old worn leather briefcase. Quiet, dignified.
+5) karakter-selin: SELIN, 28-year-old Turkish woman, short black bob haircut, round glasses, black turtleneck,
+   silver earrings, headphones around her neck. Dry and sarcastic.
+6) karakter-anne: ANNE (Hatice), 50-year-old Turkish mother from Malatya, light floral headscarf, long beige coat,
+   kind tired eyes.
+
+MEKÂN SAYFALARI (dikey 9:16, insansız, geniş plan):
+7) mekan-ofis: a modern open-plan advertising agency office on the 27th floor of a glass tower in Levent,
+   Istanbul; long white desks, monitors, plants, glass walls, city and Bosphorus view.
+8) mekan-cay-ocagi: a small cosy tea kitchen inside the office; a double Turkish teapot on a burner, tulip
+   glasses on a tray, a small window.
+9) mekan-toplanti: a glass meeting room with a long table and a big screen, the Bosphorus behind.
+10) mekan-asansor-lobi: a marble plaza lobby with glass turnstiles and a mirrored elevator.
+11) mekan-malatya: a warm small kitchen in Malatya at night, apricots drying on a tray, a teapot on the stove.
+
+Şimdi 1 numaradan başla: Defne'nin karakter sayfası.
+------------------------------------------------------------------------
+Karakter beğenmediğin gibi çıkarsa: "Bunu şöyle değiştir: ..." diye yaz, sonra "devam".
+Bütün sayfalar bitince bölüm mesajına geç (b01-chatgpt.txt).
