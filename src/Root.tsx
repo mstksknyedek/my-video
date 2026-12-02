@@ -12,6 +12,7 @@ import { Video07DugunTakiDefteri } from "./kisacasi/videolar/Video07DugunTakiDef
 import { Video05AnneninKaplari } from "./kisacasi/videolar/Video05AnneninKaplari";
 import { Video06KarincaDogdun } from "./kisacasi/videolar/Video06KarincaDogdun";
 import { SON_BIR_EL_PILOT_SURE, SonBirElPilot } from "./sonbirel/SonBirElPilot";
+import { KIRAATHANE_3D_SURE, Kiraathane3D } from "./sonbirel/set3d/Kiraathane3D";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -93,6 +94,14 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="SonBirEl">
+        <Composition
+          id="Kiraathane3D"
+          component={Kiraathane3D}
+          durationInFrames={KIRAATHANE_3D_SURE}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
         <Composition
           id="SonBirElPilot"
           component={SonBirElPilot}
