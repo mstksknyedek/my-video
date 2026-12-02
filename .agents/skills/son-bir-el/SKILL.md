@@ -140,6 +140,13 @@ Gemini-TTS (`modelName: gemini-2.5-pro-tts`), bütün sahne tek istekte `multiSp
 üslup tarifiyle (`input.prompt`). Google Cloud projesinde Vertex AI API açık olmalı; kapalıyken
 `aiplatform.endpoints.predict denied` (403) döner.
 
+## Denenip beğenilmeyenler
+
+- **Three.js 3D set** (`src/sonbirel/set3d/Kiraathane3D.tsx`, 02.12.2026): gerçek sanal kamera ve okunaklı
+  taşlar verdi ama kullanıcı "yeterli değil" dedi; oyun sahnesi gibi duruyor. Bu yolu tekrar önerme.
+- **Hareketsiz görsel + kamera kaydırma** (pilot): kullanıcı film gibi hareket eden karakter istiyor.
+- **Chirp 3 HD tek tek replik seslendirme**: yapay duyuldu.
+
 ## Pilotta bilinen eksikler
 
 - Görseller hareketsiz; kamera hareketi, replik başına kadraj kesmesi ve ufak "konuşma nefesi" ile
