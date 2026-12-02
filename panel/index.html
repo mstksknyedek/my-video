@@ -1,0 +1,470 @@
+<title>Kısacası Stüdyo</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Outfit:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one column production desk. Reference drop on top, live jobs with a 7-step stage track, finished films as a reel. */
+:root {
+  --bg: #F3EFE6;        /* çay ocağı krem */
+  --surface: #FFFDF8;
+  --ink: #1D2321;
+  --muted: #5F6B66;
+  --line: #DCD5C6;
+  --teal: #1F6E6A;      /* kıraathane duvarı */
+  --teal-soft: #D5E8E5;
+  --tea: #B3262B;       /* ince belli bardak */
+  --tea-soft: #F6DCD8;
+  --ok: #2E7A48;
+  --ok-soft: #DDEFE2;
+  --wait: #A86A06;
+  --wait-soft: #F7E8C9;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Outfit", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141917; --surface: #1C2320; --ink: #EDE8DC; --muted: #9AA7A1; --line: #2F3934;
+    --teal: #5FBDB5; --teal-soft: #19312E; --tea: #F0736B; --tea-soft: #3A1C1B;
+    --ok: #6CCB8A; --ok-soft: #173023; --wait: #E9B44C; --wait-soft: #33280F;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141917; --surface: #1C2320; --ink: #EDE8DC; --muted: #9AA7A1; --line: #2F3934;
+  --teal: #5FBDB5; --teal-soft: #19312E; --tea: #F0736B; --tea-soft: #3A1C1B;
+  --ok: #6CCB8A; --ok-soft: #173023; --wait: #E9B44C; --wait-soft: #33280F;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 64px;
+}
+.wrap { max-width: 980px; margin: 0 auto; display: grid; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(30px, 5vw, 44px); font-weight: 800; letter-spacing: -0.02em; }
+h2 { font-size: 22px; font-weight: 700; }
+h3 { font-size: 18px; font-weight: 600; }
+p { margin: 0; }
+.eyebrow { font-size: 12px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); font-weight: 500; }
+.muted { color: var(--muted); }
+.mono { font-family: var(--mono); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+
+header.top { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; }
+header.top .lede { max-width: 56ch; margin-top: 8px; color: var(--muted); }
+.live { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+.live[data-s="ok"] .dot { background: var(--ok); box-shadow: 0 0 0 4px var(--ok-soft); }
+.live[data-s="bad"] .dot { background: var(--tea); }
+
+section { display: grid; gap: 16px; }
+.sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
+
+/* upload */
+.drop {
+  border: 2px dashed var(--line); border-radius: 14px; background: var(--surface);
+  padding: 22px; display: grid; gap: 14px; transition: border-color .15s, background .15s;
+}
+.drop.over { border-color: var(--teal); background: var(--teal-soft); }
+.drop-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.drop-row > * { min-width: 0; }
+label.pick {
+  display: inline-flex; align-items: center; gap: 8px; cursor: pointer;
+  background: var(--teal); color: var(--surface); font-weight: 700; padding: 11px 18px; border-radius: 10px;
+}
+label.pick:focus-within { outline: 3px solid var(--teal-soft); outline-offset: 2px; }
+#dosya { position: absolute; opacity: 0; width: 1px; height: 1px; }
+textarea {
+  width: 100%; min-height: 64px; resize: vertical; font: inherit; color: var(--ink); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px;
+}
+textarea:focus-visible, button:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.hint { font-size: 14px; color: var(--muted); }
+.msg { font-size: 14px; padding: 10px 12px; border-radius: 10px; }
+.msg.err { background: var(--tea-soft); color: var(--tea); }
+.msg.ok { background: var(--ok-soft); color: var(--ok); }
+button {
+  font: inherit; font-weight: 700; cursor: pointer; border: 1px solid var(--line); background: var(--surface);
+  color: var(--ink); padding: 9px 16px; border-radius: 10px;
+}
+button.primary { background: var(--tea); border-color: var(--tea); color: #fff; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+
+/* jobs */
+.jobs { display: grid; gap: 14px; }
+.job { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: grid; gap: 14px; }
+.job-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; align-items: start; }
+.job-top > div { min-width: 0; }
+.pill { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.pill[data-d="calisiyor"] { background: var(--teal-soft); color: var(--teal); }
+.pill[data-d="bekliyor"] { background: var(--wait-soft); color: var(--wait); }
+.pill[data-d="hazir"] { background: var(--ok-soft); color: var(--ok); }
+.pill[data-d="hata"] { background: var(--tea-soft); color: var(--tea); }
+.track { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.step { display: grid; gap: 6px; }
+.bar { height: 7px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--teal); }
+.step[data-s="bitti"] .bar > i { width: 100%; background: var(--teal); }
+.step[data-s="simdi"] .bar > i { background: var(--tea); }
+.step span { font-size: 12px; color: var(--muted); line-height: 1.25; overflow-wrap: anywhere; }
+.step[data-s="simdi"] span { color: var(--ink); font-weight: 700; }
+.waiting { font-size: 14px; background: var(--wait-soft); color: var(--wait); padding: 8px 12px; border-radius: 10px; }
+.log { display: grid; gap: 6px; font-size: 14px; }
+.log li { display: grid; grid-template-columns: auto 1fr; gap: 10px; }
+.log ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.log .mono { color: var(--muted); padding-top: 2px; }
+
+/* reel */
+.reel { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.film { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: grid; }
+.film video { width: 100%; aspect-ratio: 9 / 16; max-width: 100%; background: #000; display: block; object-fit: contain; }
+.film .meta { padding: 12px 14px 14px; display: grid; gap: 8px; }
+.film .meta > * { min-width: 0; }
+
+/* references */
+.refs { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+.ref { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; display: grid; }
+.ref video { width: 100%; aspect-ratio: 9 / 16; max-width: 100%; background: #000; object-fit: cover; display: block; }
+.ref .meta { padding: 10px 12px; display: grid; gap: 6px; font-size: 14px; }
+.ref .meta p { overflow-wrap: anywhere; }
+
+.empty { border: 1px dashed var(--line); border-radius: 14px; padding: 20px; color: var(--muted); font-size: 15px; }
+.how { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 18px; display: grid; gap: 6px; max-width: 70ch; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media (max-width: 560px) {
+  .track { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .step span { font-size: 10.5px; }
+}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <p class="eyebrow">Kısacası · üretim masası</p>
+      <h1>Kısacası Stüdyo</h1>
+      <p class="lede">Beğendiğin videoları buraya yükle. Claude onları izleyip aynı mantıkta özgün videolar üretir; her işin hangi aşamada olduğunu burada canlı görürsün, biten videoları izleyip indirirsin.</p>
+    </div>
+    <div class="live" id="canli" data-s=""><span class="dot"></span><span id="canliYazi">Bağlanıyor…</span></div>
+  </header>
+
+  <section aria-labelledby="yukleBaslik">
+    <div class="sec-head"><h2 id="yukleBaslik">Referans video yükle</h2><span class="hint">MP4 veya WebM, en fazla 20 MB</span></div>
+    <div class="drop" id="drop">
+      <div class="drop-row">
+        <label class="pick" for="dosya">Video seç<input id="dosya" type="file" accept="video/mp4,video/webm,.mp4,.webm,.mov"></label>
+        <span class="hint" id="secilen">ya da dosyayı buraya sürükle</span>
+      </div>
+      <textarea id="not" placeholder="Bu videoda neyi beğendin? (ör. ilk saniyedeki kanca, karakterlerin atışması, sondaki ters köşe)"></textarea>
+      <div class="drop-row">
+        <button class="primary" id="gonder" type="button" disabled>Claude'a gönder</button>
+        <span class="hint" id="yukleDurum"></span>
+      </div>
+      <div id="yukleMesaj" hidden></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="islerBaslik">
+    <div class="sec-head"><h2 id="islerBaslik">Üzerinde çalışılanlar</h2><span class="hint" id="islerSayi"></span></div>
+    <div class="jobs" id="isler">
+      <div class="empty">İşler yükleniyor. Claude bir videoya başladığında burada aşama aşama görünür: referans inceleme, senaryo, görseller, seslendirme, kurgu, render.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="hazirBaslik">
+    <div class="sec-head"><h2 id="hazirBaslik">Hazır videolar</h2><span class="hint" id="hazirSayi"></span></div>
+    <div class="reel" id="hazir">
+      <div class="empty">Biten videolar burada oynatılır ve indirilir.</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="refBaslik">
+    <div class="sec-head"><h2 id="refBaslik">Yüklediğin referanslar</h2><span class="hint" id="refSayi"></span></div>
+    <div class="refs" id="refler">
+      <div class="empty">Henüz referans yok. Yukarıdan ilk videonu yükle.</div>
+    </div>
+  </section>
+
+  <div class="how">
+    <p><strong>Nasıl işler:</strong> Panel claude.ai'de duruyor; yalnızca sen giriş yapınca açılır, kimseyle paylaşmadıkça başkası göremez. Sunucuya bağlı olmadığı için her zaman açıktır.</p>
+    <p>Video yükledikten sonra Claude Code oturumuna "panele yeni video yükledim" yazman yeter. Claude izler, notunu okur, işi buraya ekler ve her aşamada durumu günceller.</p>
+  </div>
+</div>
+
+<script>
+(() => {
+  const ASAMALAR = [
+    ["inceleme", "Referans inceleme"],
+    ["senaryo", "Fikir ve senaryo"],
+    ["gorsel", "Görseller"],
+    ["ses", "Seslendirme"],
+    ["kurgu", "Kurgu"],
+    ["render", "Render"],
+    ["hazir", "Hazır"],
+  ];
+  const DURUM_YAZI = { calisiyor: "Claude çalışıyor", bekliyor: "Senden bir şey bekliyor", hazir: "Hazır", hata: "Sorun var" };
+  const MAX = 20 * 1024 * 1024;
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const mb = (b) => (b / 1048576).toFixed(1).replace(".", ",") + " MB";
+  const zaman = (iso) => {
+    if (!iso) return "";
+    const d = new Date(iso);
+    if (isNaN(d)) return "";
+    return d.toLocaleString("tr-TR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+  };
+  const blobUrl = (id) => (typeof id === "string" && /^[A-Za-z0-9_-]{8,64}$/.test(id)) ? "/_blob/" + id : null;
+
+  let db = null, assets = null, downloads = null, secilen = null;
+  let refDocs = [], isDocs = [];
+
+  /* ---------- connection ---------- */
+  const canliYap = (s, t) => { $("canli").dataset.s = s; $("canliYazi").textContent = t; };
+
+  /* ---------- upload ---------- */
+  const mesaj = (t, tur) => { const m = $("yukleMesaj"); m.hidden = !t; m.className = "msg " + (tur || ""); m.textContent = t || ""; };
+  const dosyaSec = (f) => {
+    mesaj("");
+    secilen = null;
+    $("gonder").disabled = true;
+    if (!f) { $("secilen").textContent = "ya da dosyayı buraya sürükle"; return; }
+    const ad = f.name || "video";
+    const tip = (f.type || "").toLowerCase();
+    const uzanti = ad.toLowerCase().split(".").pop();
+    if (tip === "video/quicktime" || uzanti === "mov") {
+      mesaj("MOV dosyaları kabul edilmiyor. Telefonda paylaşırken \"En uyumlu\" (MP4) seç ya da videoyu MP4'e çevirip tekrar dene.", "err");
+      $("secilen").textContent = ad;
+      return;
+    }
+    if (!(tip === "video/mp4" || tip === "video/webm" || uzanti === "mp4" || uzanti === "webm")) {
+      mesaj("Bu dosya bir MP4 ya da WebM videosu değil.", "err");
+      return;
+    }
+    if (f.size > MAX) {
+      mesaj(`Dosya ${mb(f.size)}; sınır 20 MB. Videoyu kısalt ya da daha düşük kalitede dışa aktar.`, "err");
+      $("secilen").textContent = ad;
+      return;
+    }
+    secilen = f;
+    $("secilen").textContent = `${ad} · ${mb(f.size)}`;
+    $("gonder").disabled = !(assets && db);
+  };
+  $("dosya").addEventListener("change", (e) => dosyaSec(e.target.files && e.target.files[0]));
+  const drop = $("drop");
+  ["dragenter", "dragover"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.add("over"); }));
+  ["dragleave", "drop"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.remove("over"); }));
+  drop.addEventListener("drop", (e) => dosyaSec(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]));
+
+  $("gonder").addEventListener("click", async () => {
+    if (!secilen || !assets || !db) return;
+    const f = secilen;
+    const ad = f.name || "video.mp4";
+    const tip = (f.type === "video/webm" || ad.toLowerCase().endsWith(".webm")) ? "video/webm" : "video/mp4";
+    $("gonder").disabled = true;
+    $("yukleDurum").textContent = `Yükleniyor (${mb(f.size)})…`;
+    mesaj("");
+    try {
+      const r = await assets.upload(f, { type: tip });
+      $("yukleDurum").textContent = "Kaydediliyor…";
+      await db.collection("referanslar").add({
+        assetId: r.id,
+        ad: ad.slice(0, 200),
+        boyut: r.sizeBytes,
+        not: $("not").value.trim().slice(0, 2000),
+        durum: "yeni",
+        eklendi: new Date().toISOString(),
+      });
+      $("not").value = "";
+      $("dosya").value = "";
+      secilen = null;
+      $("secilen").textContent = "ya da dosyayı buraya sürükle";
+      $("yukleDurum").textContent = "";
+      mesaj("Yüklendi. Claude Code oturumuna \"panele yeni video yükledim\" yaz, hemen başlasın.", "ok");
+    } catch (e) {
+      $("yukleDurum").textContent = "";
+      const kod = e && e.code;
+      const yazi = {
+        too_large: "Dosya 20 MB sınırını aşıyor.",
+        unsupported_type: "Bu video biçimi kabul edilmedi; MP4 ya da WebM yükle.",
+        quota_or_state: "Panelin depolama alanı doldu. Eski referanslardan bazılarını silmesi için Claude'a yaz.",
+        rate_limited: "Çok hızlı denendi; biraz bekleyip tekrar gönder.",
+        store_unavailable: "Depo şu an yanıt vermiyor; birkaç saniye sonra tekrar gönder.",
+        upstream_auth: "Oturum düşmüş görünüyor; sayfayı yenileyip tekrar dene.",
+      }[kod] || "Yükleme olmadı. Sayfayı yenileyip tekrar dene.";
+      mesaj(yazi, "err");
+      $("gonder").disabled = false;
+    }
+  });
+
+  /* ---------- download ---------- */
+  const indir = async (btn, id, dosyaAdi) => {
+    const url = blobUrl(id);
+    if (!url || !downloads) return;
+    const eski = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = "Hazırlanıyor…";
+    try {
+      const res = await fetch(url);
+      if (!res.ok) throw { code: "fetch" };
+      const blob = await res.blob();
+      btn.textContent = "Kaydet onayı…";
+      await downloads.save({ filename: dosyaAdi, data: blob });
+      btn.textContent = "İndirildi";
+    } catch (e) {
+      btn.textContent = e && e.code === "declined" ? eski : "İndirilemedi";
+    } finally {
+      setTimeout(() => { btn.textContent = eski; btn.disabled = false; }, 2500);
+    }
+  };
+
+  /* ---------- render ---------- */
+  const veri = (d) => d.data() || {};
+
+  const isKarti = (d) => {
+    const v = veri(d);
+    const kart = el("article", "job");
+    const ust = el("div", "job-top");
+    const sol = el("div");
+    sol.append(el("h3", null, String(v.baslik || "Adsız iş")));
+    if (v.aciklama) sol.append(el("p", "muted", String(v.aciklama)));
+    const durum = DURUM_YAZI[v.durum] ? v.durum : "calisiyor";
+    const pill = el("span", "pill", DURUM_YAZI[durum]);
+    pill.dataset.d = durum;
+    ust.append(sol, pill);
+    kart.append(ust);
+
+    const iz = el("div", "track");
+    iz.setAttribute("role", "list");
+    const simdi = Math.max(0, ASAMALAR.findIndex(([k]) => k === v.asama));
+    const yuzde = Math.min(100, Math.max(0, Number(v.ilerleme) || 0));
+    ASAMALAR.forEach(([k, ad], i) => {
+      const s = el("div", "step");
+      s.setAttribute("role", "listitem");
+      s.dataset.s = durum === "hazir" || i < simdi ? "bitti" : i === simdi ? "simdi" : "sonra";
+      const bar = el("div", "bar");
+      const dolu = el("i");
+      if (s.dataset.s === "simdi") dolu.style.width = yuzde + "%";
+      bar.append(dolu);
+      s.append(bar, el("span", null, ad));
+      iz.append(s);
+    });
+    kart.append(iz);
+
+    if (v.bekleyen && durum !== "hazir") kart.append(el("p", "waiting", "Senden bekleniyor: " + String(v.bekleyen)));
+
+    const notlar = Array.isArray(v.notlar) ? v.notlar.slice(-5).reverse() : [];
+    if (notlar.length) {
+      const log = el("div", "log");
+      const ul = el("ul");
+      notlar.forEach((n) => {
+        const li = el("li");
+        li.append(el("span", "mono", zaman(n && n.t)), el("span", null, String((n && n.metin) || "")));
+        ul.append(li);
+      });
+      log.append(ul);
+      kart.append(log);
+    }
+    const alt = el("p", "hint", "Son güncelleme: " + (zaman(v.guncellendi) || "—"));
+    kart.append(alt);
+    return kart;
+  };
+
+  const filmKarti = (d) => {
+    const v = veri(d);
+    const c = v.cikti || {};
+    const url = blobUrl(c.assetId);
+    const kart = el("article", "film");
+    if (url) {
+      const vid = el("video");
+      vid.controls = true;
+      vid.preload = "metadata";
+      vid.playsInline = true;
+      vid.src = url;
+      kart.append(vid);
+    }
+    const m = el("div", "meta");
+    m.append(el("h3", null, String(v.baslik || "Video")));
+    const bilgi = [c.sureSn ? `${Math.round(c.sureSn)} sn` : "", c.boyut ? mb(c.boyut) : "", zaman(v.guncellendi)].filter(Boolean).join(" · ");
+    if (bilgi) m.append(el("p", "mono muted", bilgi));
+    if (c.not) m.append(el("p", "muted", String(c.not)));
+    if (url && downloads) {
+      const b = el("button", null, "İndir");
+      b.type = "button";
+      const ad = String(c.dosyaAdi || "video.mp4").replace(/[^\p{L}\p{N}._ -]/gu, "").slice(0, 120) || "video.mp4";
+      b.addEventListener("click", () => indir(b, c.assetId, /\.(mp4|webm)$/i.test(ad) ? ad : ad + ".mp4"));
+      m.append(b);
+    }
+    kart.append(m);
+    return kart;
+  };
+
+  const refKarti = (d) => {
+    const v = veri(d);
+    const kart = el("article", "ref");
+    const url = blobUrl(v.assetId);
+    if (url) {
+      const vid = el("video");
+      vid.controls = true;
+      vid.preload = "metadata";
+      vid.playsInline = true;
+      vid.muted = true;
+      vid.src = url;
+      kart.append(vid);
+    }
+    const m = el("div", "meta");
+    const pill = el("span", "pill", v.durum === "izlendi" ? "Claude izledi" : "Yeni");
+    pill.dataset.d = v.durum === "izlendi" ? "hazir" : "bekliyor";
+    m.append(pill);
+    m.append(el("p", "mono muted", [zaman(v.eklendi), v.boyut ? mb(v.boyut) : ""].filter(Boolean).join(" · ")));
+    if (v.not) m.append(el("p", null, "Notun: " + String(v.not)));
+    if (v.analiz) m.append(el("p", "muted", "Claude: " + String(v.analiz)));
+    kart.append(m);
+    return kart;
+  };
+
+  const ciz = () => {
+    const aktif = isDocs.filter((d) => veri(d).durum !== "hazir");
+    const biten = isDocs.filter((d) => veri(d).durum === "hazir");
+    const isler = $("isler");
+    isler.replaceChildren(...(aktif.length ? aktif.map(isKarti) : [el("div", "empty", "Şu an üzerinde çalışılan bir video yok. Referans yükleyip Claude'a haber ver; iş burada aşama aşama görünür.")]));
+    $("islerSayi").textContent = aktif.length ? `${aktif.length} iş` : "";
+    const hazir = $("hazir");
+    hazir.replaceChildren(...(biten.length ? biten.map(filmKarti) : [el("div", "empty", "Henüz biten video yok. Claude bir videoyu bitirdiğinde burada izleyip indirebilirsin.")]));
+    $("hazirSayi").textContent = biten.length ? `${biten.length} video` : "";
+    const refler = $("refler");
+    refler.replaceChildren(...(refDocs.length ? refDocs.map(refKarti) : [el("div", "empty", "Henüz referans yok. Yukarıdan ilk videonu yükle.")]));
+    $("refSayi").textContent = refDocs.length ? `${refDocs.length} video` : "";
+  };
+
+  /* ---------- start ---------- */
+  (async () => {
+    if (!window.claude || !window.claude.use) { canliYap("bad", "Panel yalnızca claude.ai içinde çalışır"); return; }
+    [db, assets, downloads] = await Promise.all([
+      window.claude.use("db"), window.claude.use("assets"), window.claude.use("downloads"),
+    ]);
+    if (!db) { canliYap("bad", "Giriş yapılmamış ya da bağlantı yok"); return; }
+    if (!assets) {
+      $("gonder").disabled = true;
+      mesaj("Bu görünümde yükleme yapılamıyor. Paneli kendi hesabınla, claude.ai'de aç.", "err");
+    } else if (secilen) {
+      $("gonder").disabled = false;
+    }
+    let ilk = { is: false, ref: false };
+    const zamanlayici = setTimeout(() => canliYap("bad", "Veriye ulaşılamıyor, bağlantını kontrol et"), 10000);
+    const hazirMi = () => { if (ilk.is && ilk.ref) { clearTimeout(zamanlayici); canliYap("ok", "Canlı"); } };
+    const hata = () => { clearTimeout(zamanlayici); canliYap("bad", "Bağlantı koptu; sayfayı yenile"); };
+    db.collection("isler").orderBy("guncellendi", "desc").limit(100).onSnapshot((s) => {
+      isDocs = s.docs;
+      if (!s.metadata.fromCache) { ilk.is = true; hazirMi(); }
+      ciz();
+    }, hata);
+    db.collection("referanslar").orderBy("eklendi", "desc").limit(200).onSnapshot((s) => {
+      refDocs = s.docs;
+      if (!s.metadata.fromCache) { ilk.ref = true; hazirMi(); }
+      ciz();
+    }, hata);
+  })();
+})();
+</script>

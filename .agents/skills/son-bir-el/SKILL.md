@@ -154,3 +154,17 @@ Gemini-TTS (`modelName: gemini-2.5-pro-tts`), bütün sahne tek istekte `multiSp
 - 04 görselinde masadaki yüz Cengiz'e benzemiyor; plan yalnızca elleri ve taşları gösterecek kadar sıkı
   kadrajlandı. Yeni görsel üretilince düzelt.
 - Openverse'in anonim günlük limiti (1000 istek) dolabiliyor; gerçek kayıt aramak gerekirse ertesi gün dene.
+
+## Üretim paneli (Kısacası Stüdyo)
+
+https://claude.ai/artifact/3o4XEXw4iUSJRi6K34Lvwx (kaynak: `panel/index.html`). Kullanıcı referans videoları
+buraya yükler; Claude ilerlemeyi buraya yazar.
+- `referanslar` koleksiyonu: `{assetId, ad, boyut, not, durum: "yeni"|"izlendi", eklendi, analiz?}`. Videoyu
+  Artifact `read` + `path: <assetId>` ile indir, ffmpeg ile kareler çıkarıp izle, sonra `durum: "izlendi"` ve
+  kısa `analiz` yaz.
+- `isler` koleksiyonu (yalnızca editörler yazar): `{baslik, aciklama, asama: inceleme|senaryo|gorsel|ses|kurgu|render|hazir,
+  ilerleme 0-100, durum: calisiyor|bekliyor|hazir|hata, bekleyen?, notlar: [{t, metin}] (son 5 görünür),
+  cikti?: {assetId, dosyaAdi, sureSn, boyut, not}, olusturuldu, guncellendi}`. Her aşama değişiminde `update`
+  ile `asama`, `ilerleme`, `guncellendi` ve bir not yaz (if_version ile).
+- Biten video: 15 MB altına sıkıştır (`-b:v 1700k`), Artifact `asset: true` ile yükle, `cikti.assetId`'ye yaz.
+- Yüklemede sınır 20 MB ve yalnızca MP4/WebM (MOV kabul edilmez).
