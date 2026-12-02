@@ -186,7 +186,8 @@ const Ortam: React.FC<{ o: NonNullable<KareProje["ortamlar"]>[number]; proje: Ka
           const abs = o.bas + f;
           const konusma = proje.sesler.some((s) => abs >= s.bas - 4 && abs < s.bas + (proje.zarflar[s.dosya]?.length ?? 0) + 4);
           const kenar = interpolate(f, [0, 10, sure - 10, sure], [0, 1, 1, 0], KL);
-          return o.ses * kenar * (konusma ? 0.5 : 1) * 1.4;
+          // RULE: ambience never masks speech: quiet under the scene, much quieter while someone talks
+          return o.ses * kenar * (konusma ? 0.22 : 0.6);
         }}
       />
     </Sequence>

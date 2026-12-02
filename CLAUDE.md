@@ -56,3 +56,12 @@ Frames are drawn in ChatGPT by the owner; Claude lays them on the voice track. F
 `python3 scripts/kare_proje.py <kurgu>` (voices, mouth envelopes, `src/kare/projeler/<proje>.ts`) → composition
 `KareVideo`. Incoming frames: `python3 scripts/kare_hazirla.py <zip|folder> <proje> --kurgu <kurgu>`. Missing frames
 render as numbered placeholder cards. Season plan: `seriler/27-kat/SEZON-1.md`.
+
+### Ses kuralları (kanal sahibinin kararı, 02.12.2026)
+
+1. **Diyalog sahne sahne tek parça seslendirilir.** Replikler tek tek üretilmez: ses ve duygu kopar. Kaynakta
+   her repliğe `sahne` yazılır; `kare_proje.py` sahneyi ElevenLabs text-to-dialogue ile tek seferde üretir ve
+   replikleri gerçek sınırlarından keser (kelime zamanları da oradan gelir).
+2. **Ortam sesi konuşmayı bastırmaz.** Ortam konuşma yokken düşük (0.6), konuşma sırasında çok düşük (0.22).
+3. **Sahne, içindeki efekt bitmeden kapanmaz.** Çekim, efektin süresi kadar otomatik uzar (en fazla +2,5 sn);
+   uzun efektlerin kuyruğu `ortam.py`'de `maks` ile kısaltılır.

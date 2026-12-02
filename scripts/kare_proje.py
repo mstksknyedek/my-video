@@ -85,6 +85,78 @@ def synth_el(metin, voice_id, duygu=""):
         return r.read()
 
 
+def el_metin(metin, duygu=""):
+    metin = re.sub(r"\s*\[pause[^\]]*\]\s*", "... ", metin).replace("......", "...")
+    return (duygu + " " + metin).strip()
+
+
+def sahne_uret(sid, grup, kimler, klasor, proje, sira, yeniden):
+    """Voice a whole scene in one ElevenLabs dialogue take; cut it into per-line files with real word timings.
+    The take and its timestamps are cached (sahne-<id>.mp3/.json), so a rebuild costs no credits."""
+    import base64
+    import urllib.request
+    ham = klasor / f"sahne-{sid}.mp3"
+    js = klasor / f"sahne-{sid}.json"
+    girdi = [{"text": el_metin(s["metin"], s.get("duygu", "")), "voice_id": kimler[s["kim"]]["el"]["voice_id"]}
+             for s in grup]
+    if yeniden or not (ham.exists() and js.exists()) or json.loads(js.read_text()).get("girdi") != girdi:
+        body = {"inputs": girdi, "model_id": "eleven_v3", "language_code": "tr"}
+        req = urllib.request.Request(
+            "https://api.elevenlabs.io/v1/text-to-dialogue/with-timestamps?output_format=mp3_44100_128",
+            data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "xi-api-key": "proxy"})
+        with urllib.request.urlopen(req, timeout=300) as r:
+            d = json.load(r)
+        ham.write_bytes(base64.b64decode(d["audio_base64"]))
+        js.write_text(json.dumps({"girdi": girdi, "segmentler": d["voice_segments"], "hiza": d["alignment"]},
+                                 ensure_ascii=False))
+        print(f"sahne {sid}: {len(grup)} replik tek parça seslendirildi")
+    veri = json.loads(js.read_text())
+    seg = {g["dialogue_input_index"]: g for g in veri["segmentler"]}
+    hiza = veri["hiza"]
+    karakter, bas_t, son_t = hiza["characters"], hiza["character_start_times_seconds"], hiza["character_end_times_seconds"]
+    sonuc = {}
+    for j, s in enumerate(grup):
+        g = seg[j]
+        a0 = max(0.0, g["start_time_seconds"] - 0.03)
+        a1 = (seg[j + 1]["start_time_seconds"] if j + 1 in seg else g["end_time_seconds"] + 0.4)
+        a1 = min(a1, g["end_time_seconds"] + 0.35)
+        f = klasor / f"{sira[s['id']]:02d}-{s['id']}-{s['kim']}.mp3"
+        af = "afade=t=out:st={:.3f}:d=0.06".format(max(0.0, a1 - a0 - 0.06))
+        oda = "telefon" if s.get("telefon") else s.get("oda")
+        if oda:
+            af += "," + ODA[oda]
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a0:.3f}", "-to", f"{a1:.3f}", "-i", str(ham),
+                        "-af", af, str(f)], check=True)
+        # real word timings from the character alignment, tags in [brackets] dropped
+        kelimeler, kelime, kb, ke, etiket = [], "", None, None, False
+        for ci in range(g["character_start_index"], min(g["character_end_index"], len(karakter))):
+            ch = karakter[ci]
+            if ch == "[":
+                etiket = True
+            if etiket:
+                etiket = ch != "]"
+                continue
+            if ch.isspace():
+                if kelime.strip(". "):
+                    kelimeler.append({"kelime": kelime, "baslangic": round(kb - a0, 3), "bitis": round(ke - a0, 3)})
+                kelime, kb = "", None
+                continue
+            kelime += ch
+            kb = bas_t[ci] if kb is None else kb
+            ke = son_t[ci]
+        if kelime.strip(". "):
+            kelimeler.append({"kelime": kelime, "baslangic": round(kb - a0, 3), "bitis": round(ke - a0, 3)})
+        hedef_kelime = temiz(s["metin"]).split()
+        if len(kelimeler) != len(hedef_kelime):  # fall back to estimated timings if the alignment disagrees
+            kelimeler = word_times(temiz(s["metin"]), a1 - a0)
+        else:
+            for w, h in zip(kelimeler, hedef_kelime):
+                w["kelime"] = h
+        sonuc[s["id"]] = {**s, "dosya": f"voice/{proje}/{f.name}", "sure": duration(f), "kelimeler": kelimeler,
+                          "zarf": zarf(f)}
+    return sonuc
+
+
 def temiz(metin):
     return re.sub(r"\s*\[pause[^\]]*\]\s*", " ", metin).strip()
 
@@ -145,16 +217,41 @@ def main():
     ses_klasor.mkdir(parents=True, exist_ok=True)
 
     satirlar = {}
-    for i, s in enumerate(k.get("satirlar", []), 1):
-        f = ses_klasor / f"{i:02d}-{s['id']}-{s['kim']}.mp3"
-        if a.yeniden_ses or not f.exists():
-            if s["kim"] not in kimler:
-                sys.exit(f"no voice for '{s['kim']}' in voice/sesler.json")
-            ses_uret(s, kimler, f)
-            print(f"ses: {f.name}  {s['metin']}")
-        d = duration(f)
-        satirlar[s["id"]] = {**s, "dosya": f"voice/{proje}/{f.name}", "sure": d,
-                             "kelimeler": word_times(temiz(s["metin"]), d), "zarf": zarf(f)}
+    liste = k.get("satirlar", [])
+    # RULE: a scene's lines are voiced together in one take (ElevenLabs text-to-dialogue), so voices and emotion
+    # stay continuous from line to line; each line is then cut out of the take at its real boundaries.
+    sahneler = []
+    for s in liste:
+        sid = s.get("sahne")
+        if sid and sahneler and sahneler[-1][0] == sid:
+            sahneler[-1][1].append(s)
+        else:
+            sahneler.append((sid, [s]))
+    sira = {s["id"]: i for i, s in enumerate(liste, 1)}
+    for sid, grup in sahneler:
+        el_ok = MOTOR == "el" and all(isinstance(kimler.get(s["kim"]), dict) and kimler[s["kim"]].get("el") for s in grup)
+        if el_ok:
+            satirlar.update(sahne_uret(sid or grup[0]["id"], grup, kimler, ses_klasor, proje, sira, a.yeniden_ses))
+            continue
+        for s in grup:
+            f = ses_klasor / f"{sira[s['id']]:02d}-{s['id']}-{s['kim']}.mp3"
+            if a.yeniden_ses or not f.exists():
+                if s["kim"] not in kimler:
+                    sys.exit(f"no voice for '{s['kim']}' in voice/sesler.json")
+                ses_uret(s, kimler, f)
+                print(f"ses: {f.name}  {s['metin']}")
+            d = duration(f)
+            satirlar[s["id"]] = {**s, "dosya": f"voice/{proje}/{f.name}", "sure": d,
+                                 "kelimeler": word_times(temiz(s["metin"]), d), "zarf": zarf(f)}
+
+    # RULE: a shot never cuts away before its sound effect has played: it lasts at least offset + effect
+    # length (at most 2.5 s longer than written), so a spill, a crash or a ding finishes on its own picture.
+    asgari = {}
+    for e in k.get("sfx", []):
+        if e.get("tasabilir"):
+            continue
+        d = duration(ROOT / "public" / e["dosya"])
+        asgari[e["cekim"]] = max(asgari.get(e["cekim"], 0), e.get("kaydir", 0) + d + 0.1)
 
     t = 0.0
     cekimler, sesler, altyazi, ortamlar = [], [], [], []
@@ -176,6 +273,9 @@ def main():
         if c.get("satir") and not satir:
             sys.exit(f"unknown line id {c['satir']}")
         sure = c.get("sure") or (satir["sure"] + SES_GECIKME + c.get("ara", 0.3) if satir else 2.0)
+        no = len(cekimler) + 1
+        if no in asgari and asgari[no] > sure:
+            sure = min(asgari[no], sure + 2.5)
         kare = c["kare"]
         if isinstance(kare, dict):
             dosyalar = {ag: kare_dosyasi(proje, ad) for ag, ad in kare.items()}

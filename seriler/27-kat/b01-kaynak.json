@@ -17,7 +17,8 @@
       "metin": "Al kızım... [pause short] Malatya kayısısı. [pause short] İstanbul'da bunun gibisi yok.",
       "hiz": 0.9,
       "oda": "dis",
-      "duygu": "[warmly] [softly]"
+      "duygu": "[warmly] [softly]",
+      "sahne": "otogar"
     },
     {
       "id": "d1",
@@ -26,7 +27,8 @@
       "hiz": 1.08,
       "perde": 1.03,
       "oda": "dis",
-      "duygu": "[laughs] [playfully]"
+      "duygu": "[laughs] [playfully]",
+      "sahne": "otogar"
     },
     {
       "id": "a2",
@@ -35,7 +37,8 @@
       "hiz": 0.85,
       "perde": 0.98,
       "oda": "dis",
-      "duygu": "[serious] [tenderly]"
+      "duygu": "[serious] [tenderly]",
+      "sahne": "otogar"
     },
     {
       "id": "d2",
@@ -43,7 +46,8 @@
       "metin": "Vay... [pause short] yirmi yedinci kat...",
       "hiz": 0.88,
       "oda": "dis",
-      "duygu": "[in awe] [whispers]"
+      "duygu": "[in awe] [whispers]",
+      "sahne": "levent"
     },
     {
       "id": "g1",
@@ -51,7 +55,8 @@
       "metin": "Kartınız?",
       "hiz": 0.95,
       "oda": "ofis",
-      "duygu": "[bored]"
+      "duygu": "[bored]",
+      "sahne": "lobi"
     },
     {
       "id": "d3",
@@ -60,7 +65,8 @@
       "hiz": 1.08,
       "perde": 1.03,
       "oda": "ofis",
-      "duygu": "[excited] [nervous]"
+      "duygu": "[excited] [nervous]",
+      "sahne": "lobi"
     },
     {
       "id": "g2",
@@ -68,7 +74,8 @@
       "metin": "Stajyer girişi arkadan, hanımefendi.",
       "hiz": 0.92,
       "oda": "ofis",
-      "duygu": "[dismissive]"
+      "duygu": "[dismissive]",
+      "sahne": "lobi"
     },
     {
       "id": "d4",
@@ -76,7 +83,8 @@
       "metin": "Aa, durun durun... [pause short] Buyurun amca.",
       "hiz": 1.02,
       "oda": "kucuk",
-      "duygu": "[kindly]"
+      "duygu": "[kindly]",
+      "sahne": "asansor"
     },
     {
       "id": "n1",
@@ -84,7 +92,8 @@
       "metin": "Sağ ol kızım... [pause short] Kaçıncı kat?",
       "hiz": 0.88,
       "oda": "kucuk",
-      "duygu": "[warmly] [curious]"
+      "duygu": "[warmly] [curious]",
+      "sahne": "asansor"
     },
     {
       "id": "d5",
@@ -93,7 +102,8 @@
       "hiz": 1.1,
       "perde": 1.04,
       "oda": "kucuk",
-      "duygu": "[excited]"
+      "duygu": "[excited]",
+      "sahne": "asansor"
     },
     {
       "id": "n2",
@@ -101,7 +111,8 @@
       "metin": "Yirmi yedi... [pause] İyi kattır.",
       "hiz": 0.82,
       "oda": "kucuk",
-      "duygu": "[thoughtful] [mysterious]"
+      "duygu": "[thoughtful] [mysterious]",
+      "sahne": "asansor"
     },
     {
       "id": "d6",
@@ -110,7 +121,8 @@
       "hiz": 1.1,
       "perde": 1.04,
       "oda": "ofis",
-      "duygu": "[excited] [nervous laugh]"
+      "duygu": "[excited] [nervous laugh]",
+      "sahne": "ofis"
     },
     {
       "id": "k1",
@@ -118,7 +130,8 @@
       "metin": "Hı hı. [pause short] Kahve makinesi orada. Benimki şekersiz.",
       "hiz": 0.95,
       "oda": "ofis",
-      "duygu": "[dismissive] [bored]"
+      "duygu": "[dismissive] [bored]",
+      "sahne": "ofis"
     },
     {
       "id": "s1",
@@ -126,7 +139,8 @@
       "metin": "Hoş geldin. [pause short] Heyecan burada ilk gün biter.",
       "hiz": 0.9,
       "oda": "ofis",
-      "duygu": "[sarcastic] [dry]"
+      "duygu": "[sarcastic] [dry]",
+      "sahne": "ofis"
     },
     {
       "id": "y1",
@@ -134,7 +148,8 @@
       "metin": "O makine kimseyi sevmez kızım. [pause short] Gel, sana bir çay koyayım.",
       "hiz": 0.92,
       "oda": "ofis",
-      "duygu": "[amused] [warmly]"
+      "duygu": "[amused] [warmly]",
+      "sahne": "cay"
     },
     {
       "id": "d7",
@@ -142,7 +157,8 @@
       "metin": "Şey... [pause short] Malatya'dan. Annem gönderdi.",
       "hiz": 0.95,
       "oda": "kucuk",
-      "duygu": "[shy]"
+      "duygu": "[shy]",
+      "sahne": "cay"
     },
     {
       "id": "y2",
@@ -150,7 +166,8 @@
       "metin": "Kayısı getiren stajyer ha? [pause short] Yirmi yılda ilk kez görüyorum!",
       "hiz": 0.95,
       "oda": "kucuk",
-      "duygu": "[laughs] [delighted]"
+      "duygu": "[laughs] [delighted]",
+      "sahne": "cay"
     },
     {
       "id": "y3",
@@ -159,7 +176,8 @@
       "hiz": 0.85,
       "perde": 0.98,
       "oda": "kucuk",
-      "duygu": "[serious] [quietly]"
+      "duygu": "[serious] [quietly]",
+      "sahne": "cay"
     },
     {
       "id": "k2",
@@ -167,7 +185,8 @@
       "metin": "Geç kaldı bu kahve.",
       "hiz": 0.9,
       "oda": "ofis",
-      "duygu": "[annoyed]"
+      "duygu": "[annoyed]",
+      "sahne": "kahve"
     },
     {
       "id": "a3",
@@ -175,7 +194,8 @@
       "metin": "Kızım? [pause short] Nasıldı ilk gün?",
       "telefon": true,
       "hiz": 0.92,
-      "duygu": "[warmly] [hopeful]"
+      "duygu": "[warmly] [hopeful]",
+      "sahne": "telefon"
     },
     {
       "id": "d8",
@@ -184,7 +204,8 @@
       "hiz": 0.85,
       "perde": 0.98,
       "oda": "ofis",
-      "duygu": "[tired] [forcing a smile]"
+      "duygu": "[tired] [forcing a smile]",
+      "sahne": "telefon"
     },
     {
       "id": "y4",
@@ -192,7 +213,8 @@
       "metin": "Sizin ilk iş gününüz nasıldı? [pause short] Yorumlara yazın.",
       "hiz": 0.95,
       "oda": "ofis",
-      "duygu": "[cheerful] [playfully]"
+      "duygu": "[cheerful] [playfully]",
+      "sahne": "kapanis"
     }
   ],
   "cekimler": [

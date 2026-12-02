@@ -167,8 +167,11 @@ def preset_kur(ad, p, rnd, tmp):
     print(f"ortam/{ad}.wav  {n} olay")
 
 
-def birlesik(ad, parcalar, tmp, son_filtre=""):
-    """Layer one-shots at offsets: parcalar = [(file, start s, volume)]."""
+def birlesik(ad, parcalar, tmp, son_filtre="", maks=None):
+    """Layer one-shots at offsets: parcalar = [(file, start s, volume)]. maks = cut to this many seconds
+    (with a short fade) so the sound fits inside its shot."""
+    if maks:
+        son_filtre += f",atrim=0:{maks},afade=t=out:st={max(0, maks - 0.25)}:d=0.25"
     girdi, filtre = [], []
     for k, (f, bas, vol) in enumerate(parcalar):
         girdi += ["-i", str(f)]
@@ -196,7 +199,7 @@ def foley_kur(tmp):
     # lift: a two-note ding and the doors sliding
     ff("-i", str(F("notify-pair.wav")), "-af", "aecho=0.8:0.7:40:0.3,volume=0.8", str(tmp / "ding.wav"))
     ff("-i", str(F("whoosh-airy.wav")), "-af", "lowpass=f=1200,volume=0.6", str(tmp / "kapi.wav"))
-    birlesik("asansor-ding", [(tmp / "ding.wav", 0.0, 1.0), (tmp / "kapi.wav", 0.35, 0.8)], tmp)
+    birlesik("asansor-ding", [(tmp / "ding.wav", 0.0, 1.0), (tmp / "kapi.wav", 0.35, 0.8)], tmp, maks=1.5)
     # lobby turnstile: a short beep, then the refusing buzzer
     ff("-f", "lavfi", "-i", "sine=frequency=1320:duration=0.12", "-af", "afade=t=out:st=0.08:d=0.04,volume=0.4",
        str(tmp / "bip.wav"))
@@ -205,12 +208,12 @@ def foley_kur(tmp):
     ff("-f", "lavfi", "-i", "anoisesrc=color=brown:duration=1.6:seed=3:amplitude=0.7",
        "-af", "bandpass=f=180:width_type=h:w=120,tremolo=f=28:d=0.7,afade=t=in:d=0.1,afade=t=out:st=1.4:d=0.2",
        str(tmp / "ogut.wav"))
-    birlesik("kahve-makinesi", [(tmp / "ogut.wav", 0.0, 1.0), (F("swell-air.wav"), 1.2, 0.8),
-                                (F("drink-pour.wav"), 1.6, 0.7)], tmp)
-    birlesik("cay-dokme", [(F("drink-pour.wav"), 0.0, 0.8), (F("tick-glass.wav"), 1.2, 0.6)], tmp)
+    birlesik("kahve-makinesi", [(tmp / "ogut.wav", 0.0, 1.0), (F("swell-air.wav"), 1.0, 0.8),
+                                (F("drink-pour.wav"), 1.9, 0.7)], tmp, maks=3.0)
+    birlesik("cay-dokme", [(F("drink-pour.wav"), 0.0, 0.8), (F("tick-glass.wav"), 1.6, 0.6)], tmp, maks=2.2)
     birlesik("kavanoz", [(F("glass-tap.wav"), 0.0, 0.8), (F("bottle-clink.wav"), 0.12, 0.35)], tmp)
     birlesik("eposta", [(F("notify-pair.wav"), 0.0, 1.0)], tmp)
-    birlesik("kalp", [(F("heart-beat.wav"), 0.0, 1.0)], tmp, ",lowpass=f=400")
+    birlesik("kalp", [(F("heart-beat.wav"), 0.0, 1.0)], tmp, ",lowpass=f=400", maks=2.6)
     birlesik("dugme", [(F("stapler-desk.wav"), 0.0, 0.6)], tmp, ",highpass=f=800")
 
 
