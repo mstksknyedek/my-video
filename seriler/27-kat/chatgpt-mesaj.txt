@@ -1,0 +1,91 @@
+=== 1. MESAJ: Aşağıdaki çizginin altındaki her şeyi kopyala ve ChatGPT'ye TEK mesaj olarak gönder ===
+------------------------------------------------------------------------
+
+Merhaba! Benimle birlikte bir anime kısa film için sahne görselleri çizmeni istiyorum. Her cevabında yalnızca BİR görsel çiz. Ben "devam" yazdıkça listedeki bir sonraki görsele geç. Görsellerin üzerine yazı, altyazı, logo koyma.
+
+ÇİZİM TARZI (her görselde aynı):
+- Dikey (9:16, telefon ekranı boyutunda) görsel.
+- Elle çizilmiş 2D anime / Japon manga film tarzı, temiz çizgiler, yumuşak gölgeler, sinematik ışık.
+- Renkler: sıcak turuncu gün batımı tonları ile soğuk mavi-gri plaza camı tonlarının karşıtlığı.
+- Hikâye İstanbul'da, Levent'teki bir cam plazada geçiyor.
+
+KARAKTERLER (her görselde birebir aynı görünsünler):
+- DEFNE: 23 yaşında Türk kadın, dalgalı koyu kahve saçları gevşek at kuyruğu, iri kahverengi gözler, hardal sarısı örgü hırka, beyaz gömlek, koyu pantolon, boynunda mavi askılı kart, eski gri sırt çantası. Nazik ama inatçı.
+- KAAN: 32 yaşında Türk erkek, jöleyle geriye taranmış saç, ince sakal, dar lacivert takım elbise, kravatsız beyaz gömlek, akıllı saat, elinde karton kahve bardağı. Kendini beğenmiş yarım gülümseme.
+- YUSUF ABİ: 55 yaşında plaza çaycısı, kır saç, kalın kır bıyık, beyaz çaycı ceketi, elinde ince belli çay bardakları olan gümüş tepsi. Sıcak, her şeyi bilen bakış.
+- NURETTİN BEY: 70 yaşında, beyaz saç, kısa kır sakal, kalın çerçeveli gözlük, yamalı kahverengi yün hırka, ekose gömlek, eski deri çanta. Sessiz ve ağırbaşlı.
+
+ÇİZİM SIRASI:
+1) Defne karakter sayfası: beyaz arka plan, önden ve yandan tam boy, yan yana.
+2) Kaan karakter sayfası (aynı düzen).
+3) Yusuf Abi karakter sayfası (aynı düzen).
+4) Nurettin Bey karakter sayfası (aynı düzen).
+Sonra sahneler (karakterler karakter sayfalarındaki gibi olsun):
+5) Gece, alttan bakış: Levent'te cam bir gökdelen, sadece bir katın (27. kat) ışığı yanıyor.
+6) Gece açık ofis: Kaan kalın bir dosyayı oturan Defne'nin masasına fırlatıyor, kağıtlar havada.
+7) Defne'nin yüzü yakın: masasından başını kaldırmış, şaşkın ve kırgın, yüzünde ekran ışığı.
+8) Kaan orta plan: kahvesinden yudum alıp sırıtıyor, dönüp gidiyor.
+9) Kaan arkadan yakın: yürürken omzunun üstünden konuşuyor.
+10) Defne'nin gözleri çok yakın: gözleri dolmuş, dudaklarını sıkıyor.
+11) Tepeden geniş: karanlık boş ofiste masasında tek başına Defne, sadece monitör ışığı.
+12) Masada titreyen telefon yakın, ekranda "Annem" yazıyor, Defne'nin eli uzanıyor.
+13) Malatya'da gece küçük sıcak bir mutfak: başörtülü Türk anne telefonla konuşurken çay demliyor.
+14) Defne telefonda yakın: zorla gülümsüyor.
+15) Defne çok yakın: gülümserken yanağından tek bir gözyaşı süzülüyor.
+16) Yusuf Abi Defne'nin arkasında, gümüş tepsiden masasına bir bardak çay bırakıyor, buhar yükseliyor.
+17) Yusuf Abi masaya yaslanmış ekrana bakıyor, yanında Defne.
+18) Defne yakın: başını sallıyor, ellerine bakıyor.
+19) Yusuf Abi yakın: bıyığının altından sıcak bir gülümseme.
+20) Yusuf Abi yakın: elinde tepsi, konuşuyor, arkada ofis ışıkları.
+21) Yusuf Abi'nin gözleri çok yakın: bilmiş bir bakışla kısılmış, yukarı bakıyor.
+22) Geniş: duvar saati 03:12'yi gösteriyor, Defne masasında hızla çizip yazıyor.
+23) Yakın: çizim tabletinde renkli reklam eskizleri.
+24) Detay: masada soğumuş çay bardağı, cam duvardan sabahın ilk ışığı vuruyor.
+25) Sabah, kalabalık ofis asansörü, kapılar açılıyor; köşede eski çantasıyla Nurettin Bey.
+26) Biri Nurettin Bey'e çarpıyor, çantası düşüyor, kağıtlar yere saçılıyor; kimse bakmıyor.
+27) Defne diz çökmüş kağıtları topluyor, Nurettin Bey'e uzatıyor.
+28) Nurettin Bey yakın: kağıtların arasında Defne'nin eskizlerine merakla bakıyor, gözlüğünü düzeltiyor.
+29) Defne yakın: utangaç gülümsüyor, arkasında asansör kapısı açılıyor.
+30) Nurettin Bey yakın: kapanan asansör kapısının ardından düşünceli bakıyor.
+31) Geniş: Boğaz manzaralı cam toplantı odası, masada müşteriler.
+32) Kaan büyük ekranın önünde kendinden emin sunum yapıyor; ekranda Defne'nin renkli konsepti.
+33) Defne yakın: cam duvarın arkasında elinde kahve bardaklarıyla donakalmış.
+34) Etkilenmiş müşteriler yakın: başlarını sallıyorlar.
+35) Kaan çok yakın: cam duvarın ardından Defne'ye göz kırpıyor.
+36) Defne toplantı odasının kapısını açmış, bir şey söylemek üzere.
+37) Kaan yakın: sert bir şekilde sözünü kesiyor, kahve bardaklarını gösteriyor.
+38) Geniş: odadaki herkes gülüyor, Defne kapıda yalnız.
+39) Çok yakın: Defne'nin kapı kolundaki eli titriyor.
+40) Koridorda elinde tepsiyle Yusuf Abi, olanları görmüş, yüzü sertleşmiş.
+41) Yusuf Abi yakın: koridorun sonundaki kapalı köşe ofise bakıyor.
+42) Geniş: toplantı odasının kapısı yavaşça açılıyor, içeri ışık düşüyor.
+43) Hırkalı Nurettin Bey eski çantasıyla içeri giriyor, herkes susmuş.
+44) Kaan yakın: sandalyesinden fırlamış, yüzü bembeyaz.
+45) Şaşkın bir kadın müşteri yakın.
+46) Nurettin Bey çantasından Defne'nin eskizlerini çıkarıp masaya diziyor.
+47) Nurettin Bey yakın: sakin sakin konuşuyor, parmağıyla eskizlere vuruyor.
+48) Nurettin Bey'in gözlüğünün ardındaki gözleri çok yakın: bakışı Kaan'a dönüyor.
+49) Kaan çok yakın: yutkunuyor, alnında ter.
+50) Nurettin Bey kapıdaki Defne'ye dönüp sıcak bir gülümsemeyle ekranı gösteriyor.
+51) Defne yakın: yüzü aydınlanıyor, gözleri dolu, gülümsüyor.
+52) Geniş: Defne ekranın önünde sunum yapıyor, arkada Boğaz, müşteriler dinliyor.
+53) Cam duvarın ardında Yusuf Abi çay tepsisini hafifçe kaldırıp göz kırpıyor.
+54) Kaan çok yakın: yenilmiş yüz, aşağı bakıyor.
+55) Yusuf Abi yakın: kameraya dönmüş, izleyiciye konuşuyor, kaşını kaldırmış, sırıtıyor.
+56) Gece, cam gökdelen, sadece 27. kat yanıyor; üstte başlık için boş alan.
+
+Şimdi 1 numaradan başla: Defne'nin karakter sayfasını çiz.
+
+------------------------------------------------------------------------
+=== SONRAKİ MESAJLAR ===
+Her görsel gelince indir (dosya adını numarasıyla kaydet: 01, 02, 03...), sonra ChatGPT'ye sadece şunu yaz:
+
+devam
+
+=== ChatGPT karakteri farklı çizerse şunu yaz ===
+Karakter, karakter sayfasındakinden farklı olmuş. Saçı, kıyafeti ve yüzü karakter sayfasındaki gibi olacak şekilde aynı sahneyi tekrar çiz.
+
+=== Sohbet çok uzarsa (ChatGPT karakterleri unutmaya başlarsa) ===
+Yeni bir sohbet aç, 1. mesajı tekrar yapıştır, kaydettiğin 4 karakter sayfasını görsel olarak ekle ve en sona şunu yaz:
+Karakter sayfaları ekte. Listede X numaralı görselden devam et.
+(X yerine kaldığın numarayı yaz.)

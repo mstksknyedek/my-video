@@ -394,7 +394,7 @@ button:disabled { opacity: .55; cursor: not-allowed; }
           ind.type = "button";
           ind.setAttribute("aria-label", ad + " indir");
           const dosya = (String(b.dosyaAdi || ad).replace(/[^\p{L}\p{N}._ -]/gu, "").slice(0, 100) || "belge") ;
-          ind.addEventListener("click", () => indir(ind, b.assetId, /\.md$/i.test(dosya) ? dosya : dosya + ".md"));
+          ind.addEventListener("click", () => indir(ind, b.assetId, /\.(md|txt)$/i.test(dosya) ? dosya : dosya + ".md"));
           satir.append(ind);
         }
       });
