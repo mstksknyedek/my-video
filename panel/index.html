@@ -131,6 +131,9 @@ button:disabled { opacity: .55; cursor: not-allowed; }
 .ref .meta { padding: 10px 12px; display: grid; gap: 6px; font-size: 14px; }
 .ref .meta p { overflow-wrap: anywhere; }
 
+.docs { display: flex; flex-wrap: wrap; gap: 8px; }
+.docs button { font-weight: 500; font-size: 14px; padding: 7px 12px; }
+.doc-view { white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--body); font-size: 14px; line-height: 1.55; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 14px; max-height: 420px; overflow: auto; margin: 0; }
 .empty { border: 1px dashed var(--line); border-radius: 14px; padding: 20px; color: var(--muted); font-size: 15px; }
 .how { font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 18px; display: grid; gap: 6px; max-width: 70ch; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
@@ -365,6 +368,37 @@ button:disabled { opacity: .55; cursor: not-allowed; }
       });
       log.append(ul);
       kart.append(log);
+    }
+    const belgeler = Array.isArray(v.belgeler) ? v.belgeler.filter((b) => b && blobUrl(b.assetId)) : [];
+    if (belgeler.length) {
+      const satir = el("div", "docs");
+      const gorunum = el("pre", "doc-view");
+      gorunum.hidden = true;
+      belgeler.forEach((b) => {
+        const ad = String(b.ad || "Belge");
+        const oku = el("button", null, ad);
+        oku.type = "button";
+        oku.addEventListener("click", async () => {
+          if (!gorunum.hidden && gorunum.dataset.id === b.assetId) { gorunum.hidden = true; return; }
+          gorunum.hidden = false;
+          gorunum.dataset.id = b.assetId;
+          gorunum.textContent = "Yükleniyor…";
+          try {
+            const r = await fetch(blobUrl(b.assetId));
+            gorunum.textContent = r.ok ? await r.text() : "Belge açılamadı.";
+          } catch (e) { gorunum.textContent = "Belge açılamadı."; }
+        });
+        satir.append(oku);
+        if (downloads) {
+          const ind = el("button", null, "İndir");
+          ind.type = "button";
+          ind.setAttribute("aria-label", ad + " indir");
+          const dosya = (String(b.dosyaAdi || ad).replace(/[^\p{L}\p{N}._ -]/gu, "").slice(0, 100) || "belge") ;
+          ind.addEventListener("click", () => indir(ind, b.assetId, /\.md$/i.test(dosya) ? dosya : dosya + ".md"));
+          satir.append(ind);
+        }
+      });
+      kart.append(satir, gorunum);
     }
     const alt = el("p", "hint", "Son güncelleme: " + (zaman(v.guncellendi) || "—"));
     kart.append(alt);
