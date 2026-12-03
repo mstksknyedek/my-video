@@ -406,5 +406,11 @@
       "ses": 0.35,
       "tasabilir": true
     }
-  ]
+  ],
+  "muzik": {
+    "dosya": "sfx/muzik/piano-huzunlu.mp3",
+    "ses": 0.32,
+    "bas_cekim": 2,
+    "son_cekim": 27
+  }
 }

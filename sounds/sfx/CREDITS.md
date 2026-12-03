@@ -16,3 +16,8 @@ CC BY / CC BY-SA must be credited wherever the video is published.
 - `whoosh-01.mp3`: "Swosh swoosh whoosh air sound, free, high quality" by qubodup - https://freesound.org/people/qubodup/sounds/60026
 - `pop-01.mp3`: "Pop (made by DuffyBro)" by DuffyBro - https://freesound.org/people/DuffyBro/sounds/319107
 - `pop-02.mp3`: "Pop 2" by greenvwbeetle - https://freesound.org/people/greenvwbeetle/sounds/244654
+- `piano-01.mp3`: "Sad Piano" by jacksonacademyashmore - https://freesound.org/people/jacksonacademyashmore/sounds/433929
+- `piano-02.mp3`: "Sad Piano Chord Progression" by michael_grinnell - https://freesound.org/people/michael_grinnell/sounds/530977
+- `piano-03.mp3`: "sad piano piece .wav" by Nadia4Sound - https://freesound.org/people/Nadia4Sound/sounds/432446
+- `piano-04.mp3`: "Sad Piano with Strings 92 BPM.mp3" by Inespy - https://freesound.org/people/Inespy/sounds/531080
+- `piano-05.mp3`: "Sad Piano Background Music" by guitarman213 - https://freesound.org/people/guitarman213/sounds/707060

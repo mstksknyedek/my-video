@@ -315,9 +315,17 @@ def main():
         c = cekimler[s["cekim"] - 1]
         sfx.append({"dosya": s["dosya"], "bas": c["bas"] + round(s.get("kaydir", 0) * FPS), "ses": s.get("ses", 0.4)})
 
+    # music: from the start of shot bas_cekim to the start of shot son_cekim (1-based), faded, ducked under speech
+    muzik = k.get("muzik")
+    if muzik:
+        b = cekimler[muzik.get("bas_cekim", 1) - 1]["bas"] + round(muzik.get("kaydir", 0) * FPS)
+        e = cekimler[muzik["son_cekim"] - 1]["bas"] if muzik.get("son_cekim") else round(t * FPS) + 15
+        muzik = {"dosya": muzik["dosya"], "ses": muzik.get("ses", 0.3), "bas": b, "son": e,
+                 "baslangic": muzik.get("baslangic", 0)}
+
     cikti = {
         "proje": proje, "fps": FPS, "sure": round(t * FPS) + 15, "cekimler": cekimler, "sesler": sesler,
-        "altyazi": altyazi, "sfx": sfx, "muzik": k.get("muzik"),
+        "altyazi": altyazi, "sfx": sfx, "muzik": muzik,
         "ortamlar": [{key: o[key] for key in ("dosya", "bas", "son", "ses")} for o in ortamlar],
         "zarflar": {s["dosya"]: s["zarf"] for s in satirlar.values()},
     }
