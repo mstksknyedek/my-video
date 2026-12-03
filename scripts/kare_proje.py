@@ -162,6 +162,27 @@ def sahne_uret(sid, grup, kimler, klasor, proje, sira, yeniden):
 DUYGU_TR = {}  # optional Turkish wording of emotion tags for the Gemini director note (tags are passed as-is otherwise)
 
 
+def sozcukler(metin):
+    """Lower-case words of a line, punctuation and digits dropped (Turkish-aware)."""
+    metin = metin.replace("I", "ı").replace("İ", "i").lower()
+    return [w for w in re.findall(r"[a-zçğıöşü]+", metin) if len(w) > 1]
+
+
+def yaziya_dok(dosya):
+    """Transcribe a take with Gemini Flash (to check that no line was skipped)."""
+    import base64
+    import urllib.request
+    body = {"contents": [{"parts": [
+        {"inline_data": {"mime_type": "audio/wav", "data": base64.b64encode(Path(dosya).read_bytes()).decode()}},
+        {"text": "Bu Türkçe ses kaydını kelimesi kelimesine, sayıları yazıyla yaz. Sadece metni yaz."}]}]}
+    req = urllib.request.Request(
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent",
+        data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        d = json.load(r)
+    return "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"])
+
+
 def sahne_gemini(sid, grup, kimler, klasor, proje, sira, yeniden, kurgu_ad):
     """Voice a whole scene in one Gemini TTS take (up to two speakers), then cut it into lines.
     Gemini returns no timestamps: line boundaries are estimated from the text and snapped to the nearest
@@ -192,14 +213,30 @@ def sahne_gemini(sid, grup, kimler, klasor, proje, sira, yeniden, kurgu_ad):
     if yeniden or not (ham.exists() and js.exists()) or json.loads(js.read_text()).get("istek") != istek:
         body = {"contents": [{"parts": [{"text": istek}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": konus}}
-        req = urllib.request.Request(
-            "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro-preview-tts:generateContent",
-            data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=300) as r:
-            d = json.load(r)
-        pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
-                        str(ham)], input=pcm, check=True)
+        # Gemini TTS sometimes answers with no audio, or silently skips a line. Every take is transcribed and
+        # compared with the script; a take that lost words is made again (at most three tries in all).
+        beklenen = sozcukler(" ".join(temiz(s["metin"]) for s in grup))
+        for deneme in range(3):
+            req = urllib.request.Request(
+                "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro-preview-tts:generateContent",
+                data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                d = json.load(r)
+            try:
+                pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+            except (KeyError, IndexError):
+                print(f"sahne {sid}: Gemini ses döndürmedi ({d.get('candidates', [{}])[0].get('finishReason')}), "
+                      "yeniden deneniyor")
+                continue
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
+                            str(ham)], input=pcm, check=True)
+            duyulan = sozcukler(yaziya_dok(ham))
+            kapsam = len([w for w in beklenen if w in duyulan]) / max(1, len(beklenen))
+            if kapsam >= 0.85:
+                break
+            print(f"sahne {sid}: metnin yalnızca %{kapsam * 100:.0f}'i okunmuş, yeniden deneniyor")
+        else:
+            sys.exit(f"scene {sid}: no complete take after three tries")
         js.write_text(json.dumps({"istek": istek}, ensure_ascii=False))
         print(f"sahne {sid}: {len(grup)} replik Gemini ile tek parça seslendirildi")
     toplam = duration(ham)

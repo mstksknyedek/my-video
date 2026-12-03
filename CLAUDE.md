@@ -65,7 +65,7 @@ render as numbered placeholder cards. Season plan: `seriler/27-kat/SEZON-1.md`.
    her repliğe `sahne` yazılır; `kare_proje.py` sahneyi tek seferde üretir ve replikleri keser. Varsayılan motor
    **Gemini TTS** (`--motor gemini`, gemini-2.5-pro-preview-tts, sahne başına en fazla iki konuşmacı, karakterin
    sesi `voice/sesler.json` → `gemini`; replik sınırları metinden tahmin edilip sesteki duraklara oturtulur).
-   ElevenLabs (`--motor el`, text-to-dialogue) yedek. Sahneler önbellekte durur; yeniden çalıştırmak para harcamaz.
+   ElevenLabs (`--motor el`, text-to-dialogue) yedek. Her sahne kaydı Gemini Flash ile yazıya dökülüp metinle karşılaştırılır; satır atlanmışsa ya da ses gelmemişse sahne yeniden üretilir (en fazla 3 deneme). Sahneler önbellekte durur; yeniden çalıştırmak para harcamaz.
    Test için ayrıca istek atma: kanal sahibi kredinin testlere harcanmasını istemiyor.
 2. **Ortam sesi konuşmayı bastırmaz.** Ortam konuşma yokken düşük (0.6), konuşma sırasında çok düşük (0.22).
 3. **Sahne, içindeki efekt bitmeden kapanmaz.** Çekim, efektin süresi kadar otomatik uzar (en fazla +2,5 sn);

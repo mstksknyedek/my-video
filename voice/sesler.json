@@ -157,5 +157,20 @@
     "ses": "tr-TR-Chirp3-HD-Leda",
     "gemini": "Leda",
     "_not": "Gecikmiş Mektuplar B2 - 7 yaş kız (Gemini'de çocuk sesi yok, en genç ses)"
+  },
+  "hasan": {
+    "ses": "tr-TR-Chirp3-HD-Achird",
+    "gemini": "Achird",
+    "_not": "Gecikmiş Mektuplar B3 - 46 yaş köy öğretmeni, sıcak"
+  },
+  "hasan-kucuk": {
+    "ses": "tr-TR-Chirp3-HD-Leda",
+    "gemini": "Leda",
+    "_not": "Gecikmiş Mektuplar B3 - 1987, 9 yaş (Gemini'de çocuk sesi yok)"
+  },
+  "ali": {
+    "ses": "tr-TR-Chirp3-HD-Puck",
+    "gemini": "Puck",
+    "_not": "Gecikmiş Mektuplar B3 - 8 yaş öğrenci (Gemini'de çocuk sesi yok)"
   }
 }
