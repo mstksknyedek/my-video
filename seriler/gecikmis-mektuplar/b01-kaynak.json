@@ -231,13 +231,23 @@
       "satir": "m1",
       "kamera": "yaklas",
       "ortam": "haydarpasa-1987",
-      "gecis": "erime"
+      "gecis": "erime",
+      "kare_tekrar": 18,
+      "zum": 1.9,
+      "odak": [
+        0.52,
+        0.74
+      ]
     },
     {
       "aciklama": "1987 sepya: gar saati beşi geçiyor, kalabalıkta yalnız Selim",
       "istem": "SEPIA-TONED FLASHBACK, 1987: the big clock of Haydarpaşa station showing five past five; below it SELIM alone in the crowd, looking around.",
       "satir": "m2",
-      "kamera": "uzaklas"
+      "kamera": "uzaklas",
+      "odak": [
+        0.5,
+        0.45
+      ]
     },
     {
       "aciklama": "1987 sepya: merdivende bırakılmış menekşeler",

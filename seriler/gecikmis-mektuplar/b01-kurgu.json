@@ -229,18 +229,27 @@
       ]
     },
     {
-      "kare": "027",
+      "kare": "028",
       "aciklama": "17. 1987 sepya: Haydarpaşa merdivenleri, menekşeli Selim saatine bakıyor",
       "satir": "m1",
       "kamera": "yaklas",
       "gecis": "erime",
-      "ortam": "haydarpasa-1987"
+      "ortam": "haydarpasa-1987",
+      "odak": [
+        0.52,
+        0.74
+      ],
+      "zum": 1.9
     },
     {
       "kare": "028",
       "aciklama": "18. 1987 sepya: gar saati beşi geçiyor, kalabalıkta yalnız Selim",
       "satir": "m2",
-      "kamera": "uzaklas"
+      "kamera": "uzaklas",
+      "odak": [
+        0.5,
+        0.45
+      ]
     },
     {
       "kare": "029",

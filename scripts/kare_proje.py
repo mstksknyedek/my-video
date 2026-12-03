@@ -49,11 +49,14 @@ def ts_ad(proje):
 
 
 # room the line is heard in (voice reverb); "telefon" = the other end of a phone call
+# Voice colouring. No reverb: it made the words muddy ("boğuk"). Every line gets a light clarity EQ
+# (less low-mid mud, a little presence); "telefon" = the other end of a phone call.
+NETLIK = "highpass=f=90,equalizer=f=280:t=q:w=1.2:g=-2.5,equalizer=f=3500:t=q:w=1:g=2.5"
 ODA = {
-    "dis": "aecho=0.8:0.4:50:0.08",
-    "kucuk": "aecho=0.8:0.5:14|27:0.16|0.09",
-    "ofis": "aecho=0.8:0.6:35|70:0.13|0.07",
-    "ev": "aecho=0.8:0.5:22|41:0.12|0.07",
+    "dis": NETLIK,
+    "kucuk": NETLIK,
+    "ofis": NETLIK,
+    "ev": NETLIK,
     "telefon": "highpass=f=320,lowpass=f=3400,acompressor=threshold=-20dB:ratio=3,volume=1.4",
 }
 
@@ -123,8 +126,7 @@ def sahne_uret(sid, grup, kimler, klasor, proje, sira, yeniden):
         f = klasor / f"{sira[s['id']]:02d}-{s['id']}-{s['kim']}.mp3"
         af = "afade=t=out:st={:.3f}:d=0.06".format(max(0.0, a1 - a0 - 0.06))
         oda = "telefon" if s.get("telefon") else s.get("oda")
-        if oda:
-            af += "," + ODA[oda]
+        af += "," + (ODA[oda] if oda else NETLIK)
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a0:.3f}", "-to", f"{a1:.3f}", "-i", str(ham),
                         "-af", af, str(f)], check=True)
         # real word timings from the character alignment, tags in [brackets] dropped
@@ -294,6 +296,7 @@ def main():
             "bas": round(bas * FPS), "son": round((bas + sure) * FPS), "etiket": etiket, "dosyalar": dosyalar,
             "aciklama": c.get("aciklama", ""), "kamera": c.get("kamera", "sabit"), "efekt": c.get("efekt", []),
             "gecis": c.get("gecis", "kesme"), "konusma": konusma,
+            **({"odak": c["odak"]} if "odak" in c else {}), **({"zum": c["zum"]} if "zum" in c else {}),
         })
         t += sure
 

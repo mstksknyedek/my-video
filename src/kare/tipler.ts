@@ -29,6 +29,10 @@ export type Cekim = {
   gecis: Gecis;
   /** The voice line that moves this shot's mouth (its file and start frame), if any. */
   konusma: { dosya: string; bas: number } | null;
+  /** Point of the frame the camera zooms into, 0-1 (default centre). */
+  odak?: [number, number];
+  /** Base zoom on top of the camera move (default 1). */
+  zum?: number;
 };
 
 export type KareProje = {

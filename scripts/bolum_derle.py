@@ -50,9 +50,12 @@ def main():
         else:
             kare = yeni()
             chat.append(f"KARE {kare} — {c['aciklama']}{replik}\n{ekle}{c['istem']}")
-        kc = {key: c[key] for key in ("sure", "satir", "kamera", "efekt", "gecis", "ortam", "ortamSes") if key in c}
+        kc = {key: c[key] for key in ("sure", "satir", "kamera", "efekt", "gecis", "ortam", "ortamSes", "odak", "zum") if key in c}
         kurgu_cekim.append({"kare": kare, "aciklama": f"{i}. {c['aciklama']}", **kc})
 
+    for c, kc in zip(k["cekimler"], kurgu_cekim):
+        if c.get("kare_tekrar"):
+            kc["kare"] = kurgu_cekim[c["kare_tekrar"] - 1]["kare"]
     kurgu = {"proje": k["proje"], "satirlar": k["satirlar"], "cekimler": kurgu_cekim, "sfx": k.get("sfx", []),
              **({"muzik": k["muzik"]} if k.get("muzik") else {})}
     (kaynak.parent / f"{on}-kurgu.json").write_text(json.dumps(kurgu, ensure_ascii=False, indent=2), encoding="utf-8")

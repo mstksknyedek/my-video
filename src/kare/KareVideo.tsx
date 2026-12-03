@@ -100,7 +100,8 @@ const Plan: React.FC<{ c: Cekim; proje: KareProje }> = ({ c, proje }) => {
     <AbsoluteFill style={{ opacity: giris, overflow: "hidden" }}>
       <AbsoluteFill
         style={{
-          scale: `${s}`,
+          scale: `${s * (c.zum ?? 1)}`,
+          transformOrigin: c.odak ? `${c.odak[0] * 100}% ${c.odak[1] * 100}%` : "50% 50%",
           translate: `${x + savur}% ${y}%`,
           filter: savur ? `blur(${savur * 0.8}px)` : undefined,
         }}
