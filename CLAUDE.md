@@ -50,9 +50,11 @@ production steps. The owner's reference pack is in `seriler/son-bir-el/referans/
 
 ## Kare kare animasyon (27. KAT and later series)
 
-Frames are drawn in ChatGPT by the owner; Claude lays them on the voice track. Flow:
-`seriler/<seri>/bNN-kaynak.json` (episode source, written by Claude) → `python3 scripts/bolum_derle.py <kaynak>`
-(writes `bNN-chatgpt.txt`, the numbered frame list to paste into ChatGPT, and `bNN-kurgu.json`) →
+Frames are drawn by the owner in the Gemini app (Nano Banana; since 03.12.2026, faster than ChatGPT); Claude lays
+them on the voice track. Flow: `seriler/<seri>/bNN-kaynak.json` (episode source, written by Claude) →
+`python3 scripts/bolum_derle.py <kaynak>` (writes `bNN-gemini.txt`: a first rules message, then one self-contained
+prompt per frame naming the sheets to attach, mouth frames as edits; `--chatgpt` writes the old `bNN-chatgpt.txt`;
+plus `bNN-kurgu.json`) →
 `python3 scripts/kare_proje.py <kurgu>` (voices, mouth envelopes, `src/kare/projeler/<proje>.ts`) → composition
 `KareVideo`. Incoming frames: `python3 scripts/kare_hazirla.py <zip|folder> <proje> --kurgu <kurgu>`. Missing frames
 render as numbered placeholder cards. Season plan: `seriler/27-kat/SEZON-1.md`.

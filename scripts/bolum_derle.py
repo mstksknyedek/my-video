@@ -4,13 +4,19 @@
                       gets three frames: mouth closed, half open, open
   - bNN-kurgu.json  : the edit for scripts/kare_proje.py (frame numbers, lines, camera, effects)
 
-  python3 scripts/bolum_derle.py seriler/27-kat/b01-kaynak.json
+  python3 scripts/bolum_derle.py seriler/27-kat/b01-kaynak.json            # Gemini (Nano Banana), default
+  python3 scripts/bolum_derle.py seriler/27-kat/b01-kaynak.json --chatgpt  # old ChatGPT message
+
+Gemini output (bNN-gemini.txt): one self-contained prompt per frame, each naming the sheets to attach, because
+Gemini keeps characters best when every prompt carries the references and the full description; mouth frames
+are edits of the previous image.
 
 Source format: see seriler/27-kat/b01-kaynak.json. A shot has "istem" (English image prompt, characters named
 in CAPS as in "karakterler"), "aciklama" (Turkish note), and either "sure" (seconds) or "satir" (a line id; the
 shot lasts the line). "agiz": true asks for three mouth frames. "kamera", "efekt", "gecis" pass through.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -20,9 +26,11 @@ STIL = ("Vertical 9:16 frame. Hand-drawn 2D anime / Japanese manga film style, c
 
 
 def main():
-    if len(sys.argv) != 2:
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(args) != 1:
         sys.exit(__doc__)
-    kaynak = Path(sys.argv[1])
+    chatgpt = "--chatgpt" in sys.argv
+    kaynak = Path(args[0])
     k = json.loads(kaynak.read_text(encoding="utf-8"))
     on = kaynak.name.replace("-kaynak.json", "")
     no = 0
@@ -33,7 +41,11 @@ def main():
         return f"{no:03d}"
 
     satir_metni = {s["id"]: s["metin"] for s in k["satirlar"]}
-    kurgu_cekim, chat = [], []
+    kurgu_cekim, chat, gem = [], [], []
+    # character/place name -> sheet file; default: sayfalar/karakter-<name>.png when it exists
+    sayfa = {ad: f"karakter-{ad.lower()}.png" for ad in k["karakterler"]
+             if (kaynak.parent / "sayfalar" / f"karakter-{ad.lower()}.png").exists()}
+    sayfa.update(k.get("sayfalar", {}))
     for i, c in enumerate(k["cekimler"], 1):
         kim = [ad for ad in k["karakterler"] if ad in c["istem"]]
         ekle = ("Ekte karakter sayfası: " + ", ".join(kim) + ". ") if kim else ""
@@ -42,6 +54,13 @@ def main():
             a, b, d = yeni(), yeni(), yeni()
             kare = {"kapali": a, "yari": b, "acik": d}
             konusan = c.get("kim", "the speaking character")
+            gem += [
+                gemini_kare(a, c, kim, sayfa, replik, f"{c['istem']} {konusan}'s mouth closed."),
+                f"KARE {b} — (KARE {a} görseli sohbette açıkken, görsel eklemeden yaz)\n"
+                f"Edit the last image: keep everything exactly the same, only {konusan}'s mouth half open, mid-word.",
+                f"KARE {d} — (KARE {a} görselini yeniden ekle ya da üstüne yaz)\n"
+                f"Edit KARE {a}'s image: keep everything exactly the same, only {konusan}'s mouth fully open, mid-word.",
+            ]
             chat += [
                 f"KARE {a} — {c['aciklama']}{replik}\n{ekle}{c['istem']} {konusan}'s mouth closed.",
                 f"KARE {b} — KARE {a} ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece {konusan} ağzını yarı açsın (konuşurken).",
@@ -50,6 +69,7 @@ def main():
         else:
             kare = yeni()
             chat.append(f"KARE {kare} — {c['aciklama']}{replik}\n{ekle}{c['istem']}")
+            gem.append(gemini_kare(kare, c, kim, sayfa, replik, c["istem"]))
         kc = {key: c[key] for key in ("sure", "satir", "kamera", "efekt", "gecis", "ortam", "ortamSes", "odak", "zum") if key in c}
         kurgu_cekim.append({"kare": kare, "aciklama": f"{i}. {c['aciklama']}", **kc})
 
@@ -90,8 +110,48 @@ Karakter tutmazsa: "Karakter, karakter sayfasındakinden farklı olmuş; sayfada
 Sohbet uzayıp ChatGPT karakterleri unutursa: yeni sohbet aç, sayfaları ekle, bu mesajı tekrar yapıştır ve
 "KARE X'ten devam et" yaz.
 """
-    (kaynak.parent / f"{on}-chatgpt.txt").write_text(metin, encoding="utf-8")
-    print(f"{on}: {len(kurgu_cekim)} çekim, {no} kare -> {on}-chatgpt.txt, {on}-kurgu.json")
+    if chatgpt:
+        (kaynak.parent / f"{on}-chatgpt.txt").write_text(metin, encoding="utf-8")
+        print(f"{on}: {len(kurgu_cekim)} çekim, {no} kare -> {on}-chatgpt.txt, {on}-kurgu.json")
+        return
+    tarifler = " ".join(f"{ad}: {t}." for ad, t in k["karakterler"].items())
+    gmetin = f"""=== {k['baslik']} · Gemini (Nano Banana) istemleri ===
+Toplam {no} kare. Nasıl kullanılır:
+1) Gemini'de yeni bir sohbet aç, model menüsünden görsel üretimi (Nano Banana) seç.
+2) Aşağıdaki İLK MESAJ'ı gönder (görsel istemez, sadece kuralları öğretir).
+3) Sonra her KARE bloğunu sırayla ayrı mesaj olarak gönder. "Ekle:" satırındaki sayfaları o mesaja görsel
+   olarak ekle (seriler/.../sayfalar). Ağız kareleri (yarı/açık) bir önceki görselin düzenlemesidir, görsel ekleme.
+4) Gelen görseli KARE numarasıyla kaydet (001.png, 002.png...). Beğenmezsen aynı bloğu tekrar gönder.
+5) Karakter kayarsa: "Karakter ekteki sayfadakinden farklı; sayfadaki gibi tekrar çiz." yaz. Sohbet 25-30
+   görseli geçince yeni sohbet açıp İLK MESAJ'ı tekrar gönder: tutarlılık korunur.
+------------------------------------------------------------------------
+
+İLK MESAJ:
+We are drawing the frames of an anime short, one image per message. Rules for every image: vertical 9:16;
+same art style in every frame; characters must match the attached character sheets exactly (face, hair,
+clothes, colours); no captions, subtitles or added text unless the prompt asks for a sign or a letter.
+Style: {STIL_GEMINI}
+Characters: {tarifler}
+Reply "OK" and wait for the first frame.
+
+------------------------------------------------------------------------
+
+""" + "\n\n".join(gem) + "\n"
+    (kaynak.parent / f"{on}-gemini.txt").write_text(gmetin, encoding="utf-8")
+    print(f"{on}: {len(kurgu_cekim)} çekim, {no} kare -> {on}-gemini.txt, {on}-kurgu.json")
+
+
+STIL_GEMINI = ("hand-drawn 2D anime film style (Japanese animated feature look), clean ink lines, soft cel shading, "
+               "painterly backgrounds, cinematic lighting, gentle film grain, Istanbul.")
+
+
+def gemini_kare(no, c, kim, sayfa, replik, istem):
+    ekler = [sayfa[ad] for ad in kim if ad in sayfa] + [sayfa[m] for m in c.get("mekan", []) if m in sayfa]
+    ek = ("Ekle: " + ", ".join(ekler) + "\n") if ekler else ""
+    adlar = (" Characters as in the attached sheets: " + ", ".join(kim) + ".") if kim else ""
+    replik = re.sub(r"\s*\[[^\]]*\]", "", replik)
+    return (f"KARE {no} — {c['aciklama']}{replik}\n{ek}"
+            f"Frame {no}, vertical 9:16, same style as before.{adlar} {istem}")
 
 
 if __name__ == "__main__":
