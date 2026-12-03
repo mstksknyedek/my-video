@@ -417,8 +417,8 @@
     }
   ],
   "muzik": {
-    "dosya": "sfx/muzik/piano-huzunlu.mp3",
-    "ses": 0.32,
+    "dosya": "sfx/muzik/gm-piyano-lyria-01.mp3",
+    "ses": 0.2,
     "bas_cekim": 2,
     "son_cekim": 27
   }

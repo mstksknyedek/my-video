@@ -68,3 +68,6 @@ render as numbered placeholder cards. Season plan: `seriler/27-kat/SEZON-1.md`.
 2. **Ortam sesi konuşmayı bastırmaz.** Ortam konuşma yokken düşük (0.6), konuşma sırasında çok düşük (0.22).
 3. **Sahne, içindeki efekt bitmeden kapanmaz.** Çekim, efektin süresi kadar otomatik uzar (en fazla +2,5 sn);
    uzun efektlerin kuyruğu `ortam.py`'de `maks` ile kısaltılır.
+4. **Müzik yalnızca kendi ürettiğimiz müzik olur.** Freesound/Openverse'teki "CC0" müzikler güvenilmez: Gecikmiş
+   Mektuplar 1'deki piyano YouTube Content ID ile başkasının şarkısı ("Crypt Candle – Crooked Spire") olarak hak
+   talebi aldı. Müzik Google Lyria ile üretilir (`lyria-3-pro-preview`, Gemini API) ve `sounds/generated/muzik/`'e konur.
