@@ -17,6 +17,7 @@ import { KareVideo } from "./kare/KareVideo";
 import { PROJE as KAT27_B01 } from "./kare/projeler/27_kat_b01";
 import { PROJE as GM_B01 } from "./kare/projeler/gm_b01";
 import { PROJE as GM_B02 } from "./kare/projeler/gm_b02";
+import { PROJE as GM_B03 } from "./kare/projeler/gm_b03";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -115,6 +116,15 @@ export const RemotionRoot: React.FC = () => {
           width={1080}
           height={1920}
           defaultProps={{ proje: GM_B02 }}
+        />
+        <Composition
+          id="GM-B03"
+          component={KareVideo}
+          durationInFrames={GM_B03.sure}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ proje: GM_B03 }}
         />
       </Folder>
       <Folder name="Kat27">
