@@ -1,0 +1,57 @@
+=== GECİKMİŞ MEKTUPLAR · Bölüm 3 için yeni sayfalar (Gemini / Nano Banana) ===
+Bölüm 3'te yeni 3 karakter, 2 mekân ve 1 nesne var. Bunları bölüm karelerinden ÖNCE çiz.
+(Elif, Nermin, Şefik, sarı motor ve postane sayfaları zaten var; onları yeniden çizme.)
+
+Nasıl kullanılır:
+1) Gemini'de yeni sohbet aç, görsel üretimini (Nano Banana) seç.
+2) İlk mesaja STİL REFERANSI olarak karakter-elif.png ve karakter-mustafa.png'yi ekle, İLK MESAJ'ı gönder.
+3) Sonra her SAYFA bloğunu ayrı mesaj olarak gönder; gelen görseli blokta yazan adla kaydet.
+4) Bitince 6 sayfayı panele "Gecikmiş Mektuplar · karakter ve mekân sayfaları" olarak yükle.
+   Sonra bölüm kareleri için b03-gemini.txt'ye geç.
+------------------------------------------------------------------------
+
+İLK MESAJ (karakter-elif.png ve karakter-mustafa.png ekli):
+I am making an emotional anime series called "Gecikmiş Mektuplar" (Delayed Letters), set in Istanbul. The two
+attached images are existing sheets from the series: match their art style exactly in everything you draw
+(hand-drawn 2D anime film style, clean ink lines, soft cel shading, warm nostalgic lighting, gentle film grain).
+I will ask for one reference sheet per message. No text or logos on the sheets unless I ask for it. Reply "OK"
+and wait.
+
+------------------------------------------------------------------------
+
+SAYFA 1 → karakter-hasan.png
+Character reference sheet on a plain white background, same style as the attached sheets: HASAN, a 46-year-old
+Turkish village schoolteacher, short dark hair greying at the temples, round glasses, warm tired eyes, a short
+beard, a dark green knitted sweater over a white collared shirt, brown trousers, chalk dust on his hands. Full
+body front view and side view, plus three face close-ups: friendly smile, surprised, eyes full of tears.
+
+SAYFA 2 → karakter-hasan_1987.png
+(karakter-hasan.png'yi ekle) Character reference sheet on a plain white background, drawn entirely in warm SEPIA
+tones like an old photograph: HASAN_1987, the same person as the attached HASAN sheet but as a 9-year-old village
+schoolboy in 1987: thin, buzz cut, big ears, round curious eyes, a black school smock with a white collar, worn
+shoes. Full body front and side, plus face close-ups: concentrating with his tongue out, hopeful, shy.
+
+SAYFA 3 → karakter-ali.png
+(karakter-hasan.png'yi ekle) Character reference sheet on a plain white background: ALI, an 8-year-old Turkish
+village boy, one of HASAN's pupils: messy black hair, freckles, a gap-toothed grin, a blue school uniform
+sweater, grey trousers, a backpack too big for him. Full body front and side, plus face close-ups: curious,
+whispering, laughing. Draw him once standing next to HASAN to show their height difference.
+
+SAYFA 4 → mekan-koy-okulu.png
+Vertical 9:16 location sheet, no people: a small one-storey stone village primary school near Şile, Istanbul,
+red tiled roof, a Turkish flag on a pole, a dusty yard with a football goal, green forest hills behind it, an
+old iron gate. Inset at the bottom: the inside of its one classroom — old wooden desks, a green blackboard, a
+long corridor with wooden doors.
+
+SAYFA 5 → mekan-kutuphane.png
+Vertical 9:16 location sheet, no people: a former classroom turned into a cosy village library, wooden shelves
+up to the ceiling packed with mismatched donated books, colourful floor cushions, a big window with afternoon
+sun, children's drawings pinned on the walls. A hand-painted wooden sign over the door reading exactly
+"KAYALI KÖYÜ KÜTÜPHANESİ".
+
+SAYFA 6 → nesne-cocuk-mektubu.png
+Object reference sheet on a plain white background: (a) the front of a yellowed 1987 envelope with a child's big
+wobbly handwriting "Sayın Bakan Amca, ANKARA", a round 1987 postmark and a little bookshelf drawn in coloured
+pencil in the corner; (b) the back of the envelope: "Hasan Yıldız, 3. sınıf, Kayalı Köyü İlkokulu, Şile";
+(c) the unfolded letter on lined notebook paper, child handwriting, and at the very bottom the line
+"Not: Gelmezse ben büyüyünce yaparım." Clear, readable Turkish text exactly as written.

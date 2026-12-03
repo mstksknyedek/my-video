@@ -1,0 +1,190 @@
+=== GECİKMİŞ MEKTUPLAR · Bölüm 3: Kütüphane · Gemini (Nano Banana) istemleri ===
+Toplam 48 kare. Nasıl kullanılır:
+1) Gemini'de yeni bir sohbet aç, model menüsünden görsel üretimi (Nano Banana) seç.
+2) Aşağıdaki İLK MESAJ'ı gönder (görsel istemez, sadece kuralları öğretir).
+3) Sonra her KARE bloğunu sırayla ayrı mesaj olarak gönder. "Ekle:" satırındaki sayfaları o mesaja görsel
+   olarak ekle (seriler/.../sayfalar). Ağız kareleri (yarı/açık) bir önceki görselin düzenlemesidir, görsel ekleme.
+4) Gelen görseli KARE numarasıyla kaydet (001.png, 002.png...). Beğenmezsen aynı bloğu tekrar gönder.
+5) Karakter kayarsa: "Karakter ekteki sayfadakinden farklı; sayfadaki gibi tekrar çiz." yaz. Sohbet 25-30
+   görseli geçince yeni sohbet açıp İLK MESAJ'ı tekrar gönder: tutarlılık korunur.
+------------------------------------------------------------------------
+
+İLK MESAJ:
+We are drawing the frames of an anime short, one image per message. Rules for every image: vertical 9:16;
+same art style in every frame; characters must match the attached character sheets exactly (face, hair,
+clothes, colours); no captions, subtitles or added text unless the prompt asks for a sign or a letter.
+Style: hand-drawn 2D anime film style (Japanese animated feature look), clean ink lines, soft cel shading, painterly backgrounds, cinematic lighting, gentle film grain, Istanbul.
+Characters: ELIF: 38-year-old Turkish woman, dark brown hair in a low messy bun under a navy PTT cap, tired kind eyes, mustard-yellow PTT postal jacket over a grey hoodie, dark jeans, worn brown boots, a canvas postal bag across her body. HASAN: 46-year-old Turkish village schoolteacher, short dark hair greying at the temples, round glasses, warm tired eyes, a short beard, a dark green knitted sweater over a white collared shirt, chalk dust on his hands. HASAN_1987: Hasan at 9 in 1987, a thin village schoolboy with a buzz cut, big ears, round curious eyes, a black school smock with a white collar, always drawn in warm SEPIA tones. ALI: 8-year-old Turkish village boy, messy black hair, freckles, a gap-toothed grin, a blue school uniform sweater, a backpack too big for him. NERMIN: 62-year-old Turkish woman with Alzheimer's, short grey hair, soft lost eyes, a cream nightgown with a knitted cardigan over it. SEFIK: 61-year-old Turkish man, grey receding hair, thick grey mustache, reading glasses hanging on a cord, brown corduroy jacket over a beige cardigan vest and a dark shirt, an unlit cigarette between his lips.
+Reply "OK" and wait for the first frame.
+
+------------------------------------------------------------------------
+
+KARE 001 — Kanca: 'Sayın Bakan Amca, ANKARA' yazılı çocuk zarfı
+Ekle: nesne-cocuk-mektubu.png
+Frame 001, vertical 9:16, same style as before. Extreme close-up of an old yellowed envelope with a child's big wobbly handwriting: 'Sayın Bakan Amca, ANKARA', a little bookshelf drawn in coloured pencil in the corner, a round 1987 postmark, morning light through trees.
+
+KARE 002 — Elif yol kenarında zarfın arkasını okuyor (Bu sırada söylenen: "Bakanlığa yazmış... Cevap hiç gelmemiş.")
+Ekle: karakter-elif.png, nesne-motor-ve-cuval.png
+Frame 002, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Morning, a narrow forest road near Şile: ELIF standing beside her yellow PTT motorbike, reading the back of the old envelope, sunlight through green trees. ELIF's mouth closed.
+
+KARE 003 — (KARE 002 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 004 — (KARE 002 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 002's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 005 — Gönderen satırı yakın
+Ekle: karakter-elif.png, nesne-cocuk-mektubu.png
+Frame 005, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Close-up of the back of the envelope in ELIF's hand: child handwriting 'Hasan Yıldız, 3. sınıf, Kayalı Köyü İlkokulu, Şile'.
+
+KARE 006 — Elif kaskını takıp kararını veriyor (Bu sırada söylenen: "O zaman cevabı ben götürürüm.")
+Ekle: karakter-elif.png, nesne-motor-ve-cuval.png
+Frame 006, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. ELIF on her yellow PTT motorbike, putting on her helmet, a determined small smile, the forest road ahead. ELIF's mouth closed.
+
+KARE 007 — (KARE 006 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 008 — (KARE 006 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 006's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 009 — Sarı motor ormanın içinde uzaklaşıyor
+Ekle: karakter-elif.png, nesne-motor-ve-cuval.png
+Frame 009, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Wide shot from behind: the small yellow PTT motorbike with ELIF riding away down a winding road through a lush green forest, sunbeams.
+
+KARE 010 — Kayalı Köyü İlkokulu, bahçede çocuklar
+Ekle: karakter-elif.png, mekan-koy-okulu.png
+Frame 010, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Midday: a small one-storey stone village primary school with a red tiled roof, a Turkish flag on a pole, children playing football in the dusty yard, ELIF stopping her yellow motorbike at the gate.
+
+KARE 011 — Elif sınıf kapısında (Bu sırada söylenen: "Hasan Yıldız?")
+Ekle: karakter-elif.png, mekan-koy-okulu.png
+Frame 011, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. ELIF at an old wooden classroom door holding the envelope, asking politely. ELIF's mouth closed.
+
+KARE 012 — (KARE 011 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 013 — (KARE 011 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 011's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 014 — Hasan kapıyı açıyor (Bu sırada söylenen: "Benim. Hayırdır?")
+Ekle: karakter-hasan.png, mekan-koy-okulu.png
+Frame 014, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN. HASAN in the classroom doorway, chalk in his hand, a friendly surprised look, a blackboard and children's desks behind him. HASAN's mouth closed.
+
+KARE 015 — (KARE 014 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only HASAN's mouth half open, mid-word.
+
+KARE 016 — (KARE 014 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 014's image: keep everything exactly the same, only HASAN's mouth fully open, mid-word.
+
+KARE 017 — Ali kafasını uzatıyor (Bu sırada söylenen: "Öğretmenim, o ne?")
+Ekle: karakter-elif.png, karakter-hasan.png, karakter-ali.png, mekan-koy-okulu.png
+Frame 017, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, HASAN, ALI. ALI peeking out from behind HASAN's leg in the classroom doorway, staring curiously at the envelope in ELIF's hand. ALI's mouth closed.
+
+KARE 018 — (KARE 017 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ALI's mouth half open, mid-word.
+
+KARE 019 — (KARE 017 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 017's image: keep everything exactly the same, only ALI's mouth fully open, mid-word.
+
+KARE 020 — Hasan Ali'ye cevap veriyor, vazgeçiyor (Bu sırada söylenen: "Mektup, oğlum. Eskiden insanlar... Neyse.")
+Ekle: karakter-hasan.png, karakter-ali.png, mekan-koy-okulu.png
+Frame 020, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN, ALI. HASAN looking down at ALI with an amused smile, one hand raised as if starting to explain, then giving up. HASAN's mouth closed.
+
+KARE 021 — (KARE 020 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only HASAN's mouth half open, mid-word.
+
+KARE 022 — (KARE 020 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 020's image: keep everything exactly the same, only HASAN's mouth fully open, mid-word.
+
+KARE 023 — Hasan zarftaki çocuk yazısını tanıyor
+Ekle: karakter-hasan.png, nesne-cocuk-mektubu.png
+Frame 023, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN. Close-up of HASAN's chalk-dusty fingers on the old envelope, resting on the child handwriting 'Hasan Yıldız'; his glasses reflected faintly.
+
+KARE 024 — 1987: tek kitaplı boş sınıf, küçük Hasan yazıyor (dış ses) (Bu sırada söylenen: "Sayın Bakan Amca. Okulumuzda bir tane kitap var. Hepimiz onu okuduk.")
+Ekle: karakter-hasan_1987.png, mekan-koy-okulu.png
+Frame 024, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN_1987. SEPIA-TONED, 1987: a bare village classroom, an empty wooden shelf on the wall holding a single torn book, HASAN_1987 alone at an old wooden desk, tongue out in concentration, writing on a notebook page with a pencil.
+
+KARE 025 — Küçük el kâğıda kitaplık çiziyor (Bu sırada söylenen: "Bize bir kütüphane gönderir misiniz? Küçük olsa da olur.")
+Ekle: nesne-cocuk-mektubu.png
+Frame 025, vertical 9:16, same style as before. SEPIA-TONED close-up: a small child's hand drawing a little bookshelf with a coloured pencil in the corner of a handwritten letter, the only colours are the pencil's soft colours.
+
+KARE 026 — Hasan mektubu okurken gülümsüyor
+Ekle: karakter-elif.png, karakter-hasan.png, mekan-koy-okulu.png
+Frame 026, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, HASAN. Present day: HASAN standing in the school corridor reading the unfolded child's letter, smiling softly, ELIF beside him.
+
+KARE 027 — Not: 'Gelmezse ben büyüyünce yaparım.'
+Ekle: nesne-cocuk-mektubu.png
+Frame 027, vertical 9:16, same style as before. Extreme close-up of the bottom of the old child's letter: wobbly child handwriting reading 'Not: Gelmezse ben büyüyünce yaparım.'
+
+KARE 028 — Hasan'ın gözleri doluyor
+Ekle: karakter-hasan.png
+Frame 028, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN. Extreme close-up of HASAN's face, eyes filling with tears behind his round glasses, lips pressed together.
+
+KARE 029 — Kütüphane kapısı açılıyor
+Ekle: karakter-elif.png, karakter-hasan.png, mekan-kutuphane.png
+Frame 029, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, HASAN. HASAN opening a wooden door at the end of the corridor, revealing a warm sunlit room full of shelves up to the ceiling packed with donated books, children reading on cushions on the floor; a hand-painted sign on the door: 'KAYALI KÖYÜ KÜTÜPHANESİ'. ELIF behind him, amazed.
+
+KARE 030 — Hasan kütüphanede, sesi titriyor (Bu sırada söylenen: "Yirmi yıldır topluyorum. Kimin için başladığımı... unutmuşum.")
+Ekle: karakter-hasan.png, mekan-kutuphane.png
+Frame 030, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN. HASAN standing among the bookshelves, looking around at the books and the reading children, glasses in his hand, wiping his eyes, a small embarrassed laugh. HASAN's mouth closed.
+
+KARE 031 — (KARE 030 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only HASAN's mouth half open, mid-word.
+
+KARE 032 — (KARE 030 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 030's image: keep everything exactly the same, only HASAN's mouth fully open, mid-word.
+
+KARE 033 — Mektup en üst rafa
+Ekle: karakter-hasan.png, karakter-ali.png, mekan-kutuphane.png, nesne-cocuk-mektubu.png
+Frame 033, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN, ALI. HASAN on his toes placing the old child's letter on the top shelf between the books, its front with the little drawn bookshelf facing out; ALI looking up at it.
+
+KARE 034 — Ali soruyor (Bu sırada söylenen: "Öğretmenim, bu da kitap mı?")
+Ekle: karakter-hasan.png, karakter-ali.png, mekan-kutuphane.png
+Frame 034, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN, ALI. ALI looking up at HASAN among the bookshelves, whispering a question, big curious eyes. ALI's mouth closed.
+
+KARE 035 — (KARE 034 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ALI's mouth half open, mid-word.
+
+KARE 036 — (KARE 034 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 034's image: keep everything exactly the same, only ALI's mouth fully open, mid-word.
+
+KARE 037 — Hasan: 'En önemlisi.' (Bu sırada söylenen: "En önemlisi.")
+Ekle: karakter-hasan.png, karakter-ali.png, mekan-kutuphane.png
+Frame 037, vertical 9:16, same style as before. Characters as in the attached sheets: HASAN, ALI. HASAN crouching to ALI's height, his hand on the boy's head, smiling through tears, the letter visible on the top shelf behind them. HASAN's mouth closed.
+
+KARE 038 — (KARE 037 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only HASAN's mouth half open, mid-word.
+
+KARE 039 — (KARE 037 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 037's image: keep everything exactly the same, only HASAN's mouth fully open, mid-word.
+
+KARE 040 — İkindi, Elif motorun yanında; telefon: 'Annem' (Bu sırada söylenen: "Elif? Mektup geldi mi kızım?")
+Ekle: karakter-elif.png, nesne-motor-ve-cuval.png
+Frame 040, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Late afternoon on the forest road: ELIF beside her yellow motorbike looking at her ringing phone, the screen shows 'Annem', golden light through the trees.
+
+KARE 041 — Elif sandıktaki çuvala bakıyor (Bu sırada söylenen: "Bugün... birine geldi anne.")
+Ekle: karakter-elif.png, nesne-motor-ve-cuval.png
+Frame 041, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. ELIF holding the phone to her ear, glancing at the open rear box of her motorbike where the old canvas mail sack full of yellowed envelopes sits, a gentle sad smile. ELIF's mouth closed.
+
+KARE 042 — (KARE 041 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 043 — (KARE 041 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 041's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 044 — Depoda Şefik: çuvalın izi var, kendisi yok (Bu sırada söylenen: "Çuval... nerede?")
+Ekle: karakter-sefik.png, mekan-postane.png
+Frame 044, vertical 9:16, same style as before. Characters as in the attached sheets: SEFIK. Evening, a dusty post office storage room lit only by SEFIK's flashlight: SEFIK staring at an empty corner where a clean rectangle in the dust shows a sack used to be there. SEFIK's mouth closed.
+
+KARE 045 — (KARE 044 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only SEFIK's mouth half open, mid-word.
+
+KARE 046 — (KARE 044 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 044's image: keep everything exactly the same, only SEFIK's mouth fully open, mid-word.
+
+KARE 047 — Şefik pencereden sarı motoru izliyor
+Ekle: karakter-sefik.png, nesne-motor-ve-cuval.png
+Frame 047, vertical 9:16, same style as before. Characters as in the attached sheets: SEFIK. SEFIK at a dark window, seen from behind, looking down at a parking lot where a yellow PTT motorbike with a closed rear box is pulling in under a street lamp; his reflection in the glass, narrowed eyes.
+
+KARE 048 — Son kart: motorun kapalı sandığı
+Ekle: nesne-motor-ve-cuval.png
+Frame 048, vertical 9:16, same style as before. The yellow PTT motorbike's closed rear box under a street lamp at night, a corner of an old yellowed envelope sticking out from under its lid; empty dark space at the top for a title.

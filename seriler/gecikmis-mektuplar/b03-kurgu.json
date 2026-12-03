@@ -1,0 +1,406 @@
+{
+  "proje": "gm-b03",
+  "satirlar": [
+    {
+      "id": "e1",
+      "kim": "elif",
+      "sahne": "yol",
+      "metin": "Bakanlığa yazmış... Cevap hiç gelmemiş.",
+      "duygu": "[quietly] [touched]"
+    },
+    {
+      "id": "e2",
+      "kim": "elif",
+      "sahne": "yol",
+      "metin": "O zaman cevabı ben götürürüm.",
+      "duygu": "[determined] [small smile]"
+    },
+    {
+      "id": "e3",
+      "kim": "elif",
+      "sahne": "kapi",
+      "metin": "Hasan Yıldız?",
+      "duygu": "[polite] [curious]"
+    },
+    {
+      "id": "h1",
+      "kim": "hasan",
+      "sahne": "kapi",
+      "metin": "Benim. Hayırdır?",
+      "duygu": "[friendly] [a bit surprised]"
+    },
+    {
+      "id": "a1",
+      "kim": "ali",
+      "sahne": "sinif",
+      "metin": "Öğretmenim, o ne?",
+      "duygu": "[curious little boy] [bright]"
+    },
+    {
+      "id": "h2",
+      "kim": "hasan",
+      "sahne": "sinif",
+      "metin": "Mektup, oğlum. Eskiden insanlar... Neyse.",
+      "duygu": "[amused] [gives up explaining]"
+    },
+    {
+      "id": "k1",
+      "kim": "hasan-kucuk",
+      "sahne": "mektup",
+      "metin": "Sayın Bakan Amca. Okulumuzda bir tane kitap var. Hepimiz onu okuduk.",
+      "duygu": "[a nine-year-old child reading his own letter] [earnest] [careful]"
+    },
+    {
+      "id": "k2",
+      "kim": "hasan-kucuk",
+      "sahne": "mektup",
+      "metin": "Bize bir kütüphane gönderir misiniz? Küçük olsa da olur.",
+      "duygu": "[hopeful] [shy]"
+    },
+    {
+      "id": "h3",
+      "kim": "hasan",
+      "sahne": "kutuphane",
+      "metin": "Yirmi yıldır topluyorum. Kimin için başladığımı... unutmuşum.",
+      "duygu": "[moved] [voice cracking] [soft laugh at himself]"
+    },
+    {
+      "id": "a2",
+      "kim": "ali",
+      "sahne": "kutuphane",
+      "metin": "Öğretmenim, bu da kitap mı?",
+      "duygu": "[curious little boy] [whisper]"
+    },
+    {
+      "id": "h4",
+      "kim": "hasan",
+      "sahne": "kutuphane",
+      "metin": "En önemlisi.",
+      "duygu": "[warm] [quiet] [smiling through tears]"
+    },
+    {
+      "id": "n1",
+      "kim": "nermin",
+      "sahne": "telefon",
+      "metin": "Elif? Mektup geldi mi kızım?",
+      "duygu": "[sleepy] [hopeful] [softly]",
+      "telefon": true
+    },
+    {
+      "id": "e4",
+      "kim": "elif",
+      "sahne": "telefon",
+      "metin": "Bugün... birine geldi anne.",
+      "duygu": "[gentle] [smiling] [a little sad]"
+    },
+    {
+      "id": "s1",
+      "kim": "sefik",
+      "sahne": "depo",
+      "metin": "Çuval... nerede?",
+      "duygu": "[low] [alarmed] [whisper]"
+    }
+  ],
+  "cekimler": [
+    {
+      "kare": "001",
+      "aciklama": "1. Kanca: 'Sayın Bakan Amca, ANKARA' yazılı çocuk zarfı",
+      "sure": 2.0,
+      "kamera": "hizli-yaklas",
+      "gecis": "karartma",
+      "ortam": "orman-yolu"
+    },
+    {
+      "kare": {
+        "kapali": "002",
+        "yari": "003",
+        "acik": "004"
+      },
+      "aciklama": "2. Elif yol kenarında zarfın arkasını okuyor",
+      "satir": "e1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "005",
+      "aciklama": "3. Gönderen satırı yakın",
+      "sure": 2.0,
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "006",
+        "yari": "007",
+        "acik": "008"
+      },
+      "aciklama": "4. Elif kaskını takıp kararını veriyor",
+      "satir": "e2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "009",
+      "aciklama": "5. Sarı motor ormanın içinde uzaklaşıyor",
+      "sure": 2.2,
+      "kamera": "uzaklas"
+    },
+    {
+      "kare": "010",
+      "aciklama": "6. Kayalı Köyü İlkokulu, bahçede çocuklar",
+      "sure": 2.4,
+      "kamera": "saga",
+      "gecis": "erime",
+      "ortam": "koy-okulu"
+    },
+    {
+      "kare": {
+        "kapali": "011",
+        "yari": "012",
+        "acik": "013"
+      },
+      "aciklama": "7. Elif sınıf kapısında",
+      "satir": "e3",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "014",
+        "yari": "015",
+        "acik": "016"
+      },
+      "aciklama": "8. Hasan kapıyı açıyor",
+      "satir": "h1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "017",
+        "yari": "018",
+        "acik": "019"
+      },
+      "aciklama": "9. Ali kafasını uzatıyor",
+      "satir": "a1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "020",
+        "yari": "021",
+        "acik": "022"
+      },
+      "aciklama": "10. Hasan Ali'ye cevap veriyor, vazgeçiyor",
+      "satir": "h2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "023",
+      "aciklama": "11. Hasan zarftaki çocuk yazısını tanıyor",
+      "sure": 2.2,
+      "kamera": "yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": "024",
+      "aciklama": "12. 1987: tek kitaplı boş sınıf, küçük Hasan yazıyor (dış ses)",
+      "satir": "k1",
+      "kamera": "yaklas",
+      "gecis": "erime",
+      "ortam": "sinif-1987"
+    },
+    {
+      "kare": "025",
+      "aciklama": "13. Küçük el kâğıda kitaplık çiziyor",
+      "satir": "k2",
+      "kamera": "asagi"
+    },
+    {
+      "kare": "026",
+      "aciklama": "14. Hasan mektubu okurken gülümsüyor",
+      "sure": 2.0,
+      "kamera": "yaklas",
+      "gecis": "erime",
+      "ortam": "koy-okulu"
+    },
+    {
+      "kare": "027",
+      "aciklama": "15. Not: 'Gelmezse ben büyüyünce yaparım.'",
+      "sure": 2.6,
+      "kamera": "yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": "028",
+      "aciklama": "16. Hasan'ın gözleri doluyor",
+      "sure": 2.2,
+      "kamera": "hizli-yaklas"
+    },
+    {
+      "kare": "029",
+      "aciklama": "17. Kütüphane kapısı açılıyor",
+      "sure": 2.6,
+      "kamera": "uzaklas"
+    },
+    {
+      "kare": {
+        "kapali": "030",
+        "yari": "031",
+        "acik": "032"
+      },
+      "aciklama": "18. Hasan kütüphanede, sesi titriyor",
+      "satir": "h3",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "033",
+      "aciklama": "19. Mektup en üst rafa",
+      "sure": 2.2,
+      "kamera": "yukari"
+    },
+    {
+      "kare": {
+        "kapali": "034",
+        "yari": "035",
+        "acik": "036"
+      },
+      "aciklama": "20. Ali soruyor",
+      "satir": "a2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "037",
+        "yari": "038",
+        "acik": "039"
+      },
+      "aciklama": "21. Hasan: 'En önemlisi.'",
+      "satir": "h4",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "040",
+      "aciklama": "22. İkindi, Elif motorun yanında; telefon: 'Annem'",
+      "satir": "n1",
+      "kamera": "yaklas",
+      "gecis": "karartma",
+      "ortam": "orman-aksam"
+    },
+    {
+      "kare": {
+        "kapali": "041",
+        "yari": "042",
+        "acik": "043"
+      },
+      "aciklama": "23. Elif sandıktaki çuvala bakıyor",
+      "satir": "e4",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "044",
+        "yari": "045",
+        "acik": "046"
+      },
+      "aciklama": "24. Depoda Şefik: çuvalın izi var, kendisi yok",
+      "satir": "s1",
+      "kamera": "hizli-yaklas",
+      "gecis": "karartma",
+      "ortam": "depo"
+    },
+    {
+      "kare": "047",
+      "aciklama": "25. Şefik pencereden sarı motoru izliyor",
+      "sure": 2.6,
+      "kamera": "yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": "048",
+      "aciklama": "26. Son kart: motorun kapalı sandığı",
+      "sure": 3.2,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    }
+  ],
+  "sfx": [
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 1,
+      "kaydir": 0.3,
+      "ses": 0.4,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kagit-toplama.wav",
+      "cekim": 3,
+      "kaydir": 0.1,
+      "ses": 0.35,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/motor-kalkis.wav",
+      "cekim": 5,
+      "kaydir": 0.0,
+      "ses": 0.55,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kapi-vurma.wav",
+      "cekim": 7,
+      "kaydir": 0.0,
+      "ses": 0.5,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 11,
+      "kaydir": 0.2,
+      "ses": 0.45
+    },
+    {
+      "dosya": "sfx/foley/kalem.wav",
+      "cekim": 12,
+      "kaydir": 0.3,
+      "ses": 0.3,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 15,
+      "kaydir": 0.4,
+      "ses": 0.55
+    },
+    {
+      "dosya": "sfx/foley/ahsap-kapi.wav",
+      "cekim": 17,
+      "kaydir": 0.0,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/telefon-titresim.wav",
+      "cekim": 22,
+      "kaydir": 0.0,
+      "ses": 0.45,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 25,
+      "kaydir": 0.3,
+      "ses": 0.5
+    }
+  ],
+  "muzik": {
+    "dosya": "sfx/muzik/gm-b03-lyria.mp3",
+    "ses": 0.2,
+    "bas_cekim": 11,
+    "son_cekim": 22
+  },
+  "son_kart": {
+    "baslik": "GECİKMİŞ MEKTUPLAR · Bölüm 3",
+    "soru": "Sizce Şefik Bey çuvalı neden arıyor? 👇"
+  }
+}
