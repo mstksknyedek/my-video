@@ -1,0 +1,408 @@
+{
+  "proje": "gm-b02",
+  "satirlar": [
+    {
+      "id": "e1",
+      "kim": "elif",
+      "sahne": "kapi",
+      "metin": "İyi günler. Hatice Tunç'a bir mektup var.",
+      "duygu": "[warm] [polite]"
+    },
+    {
+      "id": "m1",
+      "kim": "mustafa",
+      "sahne": "kapi",
+      "metin": "Annem... otuz yedi yıl önce öldü.",
+      "duygu": "[cold] [hurt] [flat]"
+    },
+    {
+      "id": "e2",
+      "kim": "elif",
+      "sahne": "kapi",
+      "metin": "Durun! Mektup... sizden.",
+      "duygu": "[urgent, then softly]"
+    },
+    {
+      "id": "g1",
+      "kim": "mustafa-genc",
+      "sahne": "sarikamis",
+      "metin": "Anne... Giderken sana sarılmadım. Kızgındım.",
+      "duygu": "[quiet] [ashamed] [cold breath]"
+    },
+    {
+      "id": "g2",
+      "kim": "mustafa-genc",
+      "sahne": "sarikamis",
+      "metin": "Buralar çok soğuk. Ama ördüğün çoraplar ayağımda.",
+      "duygu": "[a small smile in the voice] [tender]"
+    },
+    {
+      "id": "g3",
+      "kim": "mustafa-genc",
+      "sahne": "sarikamis",
+      "metin": "Döndüğümde... ilk sana sarılacağım.",
+      "duygu": "[hopeful] [promise]"
+    },
+    {
+      "id": "m2",
+      "kim": "mustafa",
+      "sahne": "okuma",
+      "metin": "Ben döndüğümde... o yoktu.",
+      "duygu": "[barely a whisper] [shaking]"
+    },
+    {
+      "id": "m3",
+      "kim": "mustafa",
+      "sahne": "okuma",
+      "metin": "Otuz yedi yıl... bana küs gitti sandım.",
+      "duygu": "[voice breaking] [crying]"
+    },
+    {
+      "id": "z1",
+      "kim": "zeynep",
+      "sahne": "okuma",
+      "metin": "Dede... ağlıyor musun?",
+      "duygu": "[small child] [worried] [softly]"
+    },
+    {
+      "id": "m4",
+      "kim": "mustafa",
+      "sahne": "mezar",
+      "metin": "Döndüm anne... Sana sarılamadım.",
+      "duygu": "[crying] [soft] [finally letting go]"
+    },
+    {
+      "id": "n1",
+      "kim": "nermin",
+      "sahne": "ev",
+      "metin": "Elif? Mektup geldi mi kızım?",
+      "duygu": "[sleepy] [hopeful] [softly]",
+      "oda": "ev"
+    },
+    {
+      "id": "e3",
+      "kim": "elif",
+      "sahne": "ev",
+      "metin": "...Gelecek anne. Gelecek.",
+      "duygu": "[holding back tears] [gentle]"
+    }
+  ],
+  "cekimler": [
+    {
+      "kare": "001",
+      "aciklama": "1. Kanca: ASKERİ POSTA · SARIKAMIŞ · 1987 damgalı zarf",
+      "sure": 2.0,
+      "kamera": "hizli-yaklas",
+      "gecis": "karartma",
+      "ortam": "kuzguncuk"
+    },
+    {
+      "kare": "002",
+      "aciklama": "2. Boyası dökülmüş ahşap kapı, Elif kapıyı çalıyor",
+      "sure": 2.2,
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "003",
+      "aciklama": "3. Kapıyı Mustafa açıyor, bacağına Zeynep yapışmış",
+      "sure": 1.8,
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "004",
+        "yari": "005",
+        "acik": "006"
+      },
+      "aciklama": "4. Elif zarfı gösteriyor",
+      "satir": "e1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "007",
+        "yari": "008",
+        "acik": "009"
+      },
+      "aciklama": "5. Mustafa'nın yüzü kararıyor",
+      "satir": "m1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "010",
+        "yari": "011",
+        "acik": "012"
+      },
+      "aciklama": "6. Kapı kapanıyor, Elif zarfı aralığa uzatıyor",
+      "satir": "e2",
+      "kamera": "hizli-yaklas",
+      "efekt": [
+        "sarsinti"
+      ]
+    },
+    {
+      "kare": "013",
+      "aciklama": "7. Gönderen satırı: 'Er Mustafa Tunç'",
+      "sure": 2.3,
+      "kamera": "yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": "014",
+      "aciklama": "8. Mustafa donup kalıyor, kapı yarıda",
+      "sure": 1.6,
+      "kamera": "sabit"
+    },
+    {
+      "kare": "015",
+      "aciklama": "9. 1987 Sarıkamış: karlı dağlarda nöbet kulübesi",
+      "sure": 2.6,
+      "kamera": "yaklas",
+      "gecis": "erime",
+      "ortam": "sarikamis"
+    },
+    {
+      "kare": "016",
+      "aciklama": "10. Genç Mustafa gaz lambası ışığında yazıyor (dış ses)",
+      "satir": "g1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "017",
+      "aciklama": "11. Postalın içinde kırmızı yün çoraplar",
+      "satir": "g2",
+      "kamera": "asagi"
+    },
+    {
+      "kare": "018",
+      "aciklama": "12. Genç Mustafa defteri kapatıp pencereden bakıyor",
+      "satir": "g3",
+      "kamera": "uzaklas"
+    },
+    {
+      "kare": "019",
+      "aciklama": "13. Bugün: Mustafa eşiğe çökmüş, mektubu okuyor",
+      "sure": 2.2,
+      "kamera": "yaklas",
+      "efekt": [
+        "titreme"
+      ],
+      "gecis": "erime",
+      "ortam": "kuzguncuk"
+    },
+    {
+      "kare": {
+        "kapali": "020",
+        "yari": "021",
+        "acik": "022"
+      },
+      "aciklama": "14. Mustafa yakın",
+      "satir": "m2",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "023",
+        "yari": "024",
+        "acik": "025"
+      },
+      "aciklama": "15. Mustafa çok yakın, sesi kırılıyor",
+      "satir": "m3",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "026",
+        "yari": "027",
+        "acik": "028"
+      },
+      "aciklama": "16. Zeynep dedesinin gözyaşını siliyor",
+      "satir": "z1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "029",
+      "aciklama": "17. Mustafa Zeynep'e sarılıyor",
+      "sure": 2.2,
+      "kamera": "uzaklas"
+    },
+    {
+      "kare": "030",
+      "aciklama": "18. Karacaahmet: selviler arasında yürüyorlar",
+      "sure": 2.6,
+      "kamera": "saga",
+      "gecis": "karartma",
+      "ortam": "mezarlik"
+    },
+    {
+      "kare": "031",
+      "aciklama": "19. Mezar taşı: HATİCE TUNÇ · 1934-1987",
+      "sure": 2.0,
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "032",
+      "aciklama": "20. Mustafa diz çöküp kırmızı çorapları taşa bırakıyor",
+      "sure": 2.6,
+      "kamera": "yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "033",
+        "yari": "034",
+        "acik": "035"
+      },
+      "aciklama": "21. Mustafa mektubun son satırını okuyor",
+      "satir": "m4",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "036",
+      "aciklama": "22. Mezarlık kapısında Elif; çantasında 'Nermin Tuna' zarfı",
+      "sure": 2.6,
+      "kamera": "yaklas",
+      "efekt": [
+        "kalp"
+      ],
+      "odak": [
+        0.55,
+        0.65
+      ]
+    },
+    {
+      "kare": "037",
+      "aciklama": "23. Elif'in evi: Nermin kırmızı yün örüyor",
+      "sure": 2.4,
+      "kamera": "yaklas",
+      "gecis": "karartma",
+      "ortam": "ev-gece"
+    },
+    {
+      "kare": {
+        "kapali": "038",
+        "yari": "039",
+        "acik": "040"
+      },
+      "aciklama": "24. Nermin başını kaldırıp gülümsüyor",
+      "satir": "n1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "041",
+      "aciklama": "25. Elif'in eli çantadaki zarfa dokunuyor, sonra çekiliyor",
+      "sure": 2.0,
+      "kamera": "sabit",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": {
+        "kapali": "042",
+        "yari": "043",
+        "acik": "044"
+      },
+      "aciklama": "26. Elif gözleri dolu, annesine bakıyor",
+      "satir": "e3",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "045",
+      "aciklama": "27. Son kart: kırmızı örgü ve zarf",
+      "sure": 3.2,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    }
+  ],
+  "sfx": [
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 1,
+      "kaydir": 0.2,
+      "ses": 0.45,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kapi-vurma.wav",
+      "cekim": 2,
+      "kaydir": 0.5,
+      "ses": 0.7
+    },
+    {
+      "dosya": "sfx/foley/ahsap-kapi.wav",
+      "cekim": 3,
+      "kaydir": 0.0,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/foley/ahsap-kapi.wav",
+      "cekim": 6,
+      "kaydir": 0.0,
+      "ses": 0.5,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 7,
+      "kaydir": 0.0,
+      "ses": 0.55
+    },
+    {
+      "dosya": "sfx/foley/kalem.wav",
+      "cekim": 10,
+      "kaydir": 0.2,
+      "ses": 0.35,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/defter-kapanma.wav",
+      "cekim": 12,
+      "kaydir": 0.1,
+      "ses": 0.4,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kagit-toplama.wav",
+      "cekim": 13,
+      "kaydir": 0.2,
+      "ses": 0.35
+    },
+    {
+      "dosya": "sfx/foley/kumas.wav",
+      "cekim": 20,
+      "kaydir": 0.4,
+      "ses": 0.4
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 22,
+      "kaydir": 0.3,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/foley/terlik-kilit.wav",
+      "cekim": 23,
+      "kaydir": 0.0,
+      "ses": 0.45
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 25,
+      "kaydir": 0.0,
+      "ses": 0.5
+    }
+  ],
+  "muzik": {
+    "dosya": "sfx/muzik/gm-b02-lyria.mp3",
+    "ses": 0.2,
+    "bas_cekim": 7,
+    "son_cekim": 27
+  },
+  "son_kart": {
+    "baslik": "GECİKMİŞ MEKTUPLAR · Bölüm 2",
+    "soru": "Sizce Elif annesinin mektubunu açmalı mı? 👇"
+  }
+}

@@ -1,0 +1,63 @@
+=== GECİKMİŞ MEKTUPLAR · Bölüm 2 için yeni sayfalar (Gemini / Nano Banana) ===
+Bölüm 2'de yeni 3 karakter, 3 mekân ve 1 nesne var. Bunları bölüm karelerinden ÖNCE çiz; bölüm kareleri bu
+sayfaları referans alacak.
+
+Nasıl kullanılır:
+1) Gemini'de yeni sohbet aç, görsel üretimini (Nano Banana) seç.
+2) İlk mesaja STİL REFERANSI olarak karakter-elif.png ve mekan-ev.png'yi ekle, aşağıdaki İLK MESAJ'ı gönder.
+3) Sonra her SAYFA bloğunu ayrı mesaj olarak gönder. Gelen görseli blokta yazan adla kaydet
+   (ör. karakter-mustafa.png).
+4) Bitince 7 sayfayı panele "Gecikmiş Mektuplar · karakter ve mekân sayfaları" olarak yükle.
+   Sonra bölüm kareleri için b02-gemini.txt'ye geç.
+------------------------------------------------------------------------
+
+İLK MESAJ (karakter-elif.png ve mekan-ev.png ekli):
+I am making an emotional anime series called "Gecikmiş Mektuplar" (Delayed Letters), set in Istanbul. The two
+attached images are existing sheets from the series: match their art style exactly in everything you draw
+(hand-drawn 2D anime film style, clean ink lines, soft cel shading, warm nostalgic lighting, gentle film grain).
+I will ask for one reference sheet per message. No text or logos on the sheets. Reply "OK" and wait.
+
+------------------------------------------------------------------------
+
+SAYFA 1 → karakter-mustafa.png
+Character reference sheet on a plain white background, same style as the attached sheets: MUSTAFA, a 57-year-old
+Turkish man, short grey hair, thick grey-black mustache, deep lines around sad dark eyes, broad shoulders, an old
+brown hand-knitted wool cardigan over a checked flannel shirt, grey trousers. Full body front view and side view,
+plus three face close-ups: neutral, cold and hurt, crying.
+
+SAYFA 2 → karakter-mustafa_1987.png
+(karakter-mustafa.png'yi ekle) Character reference sheet on a plain white background, drawn entirely in warm
+SEPIA tones like an old photograph: MUSTAFA_1987, the same man as the attached MUSTAFA sheet but 37 years younger,
+a 20-year-old Turkish army private in 1987: very short military haircut, clean-shaven thin face, the same dark
+eyes and eyebrows, olive army parka with a fur-lined hood, wool scarf, army boots. Full body front and side, plus
+face close-ups: neutral, writing with a quiet smile, homesick.
+
+SAYFA 3 → karakter-zeynep.png
+(karakter-mustafa.png'yi ekle) Character reference sheet on a plain white background: ZEYNEP, a 7-year-old Turkish
+girl, granddaughter of the attached MUSTAFA, two short dark pigtails, big curious eyes, a yellow knitted sweater
+with a small red heart, denim pinafore, white socks, red shoes. Full body front and side, plus face close-ups:
+curious, worried, smiling. Draw her standing next to MUSTAFA's leg once to show their height difference.
+
+SAYFA 4 → mekan-kuzguncuk.png
+Vertical 9:16 location sheet, no people: afternoon in Kuzguncuk, Istanbul, a narrow sloping cobblestone street of
+old two-storey wooden Ottoman houses with peeling pastel paint (faded blue, ochre, pink), bay windows, a
+weathered dark wooden front door with a brass knocker and two stone steps, a fig tree, the Bosphorus glinting at
+the end of the street, seagulls.
+
+SAYFA 5 → mekan-sarikamis-1987.png
+Vertical 9:16 location sheet, no people, warm SEPIA tones: 1987, night, a tiny wooden army guard hut on a snowy
+mountainside near Sarıkamış, pine forest heavy with snow, a blizzard, the warm glow of a kerosene lamp in its
+small frosted window. Inset on the right: the cramped inside of the hut — a wooden bunk, a grey army blanket, a
+kerosene lamp on a crate, a small notebook and a pencil.
+
+SAYFA 6 → mekan-mezarlik.png
+Vertical 9:16 location sheet, no people: sunset in Karacaahmet Cemetery, Istanbul, very tall dark cypress trees,
+a mix of old Ottoman gravestones and simple white marble ones, a narrow stone path, long golden shadows, an old
+stone arched gate in the distance.
+
+SAYFA 7 → nesne-corap-ve-zarf.png
+Object reference sheet on a plain white background: (a) a pair of hand-knitted bright RED wool socks, new; (b) the
+same socks old and faded, folded; (c) a yellowed 1987 Turkish military envelope with a red rubber stamp reading
+"ASKERİ POSTA · SARIKAMIŞ · 1987", handwritten address "Hatice Tunç, Kuzguncuk"; (d) the back of the same envelope
+with "Er Mustafa Tunç" in the sender corner; (e) a half-finished red wool knitting on two needles. Clear, readable
+Turkish text exactly as written.

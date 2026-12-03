@@ -42,12 +42,11 @@ def main():
 
     satir_metni = {s["id"]: s["metin"] for s in k["satirlar"]}
     kurgu_cekim, chat, gem = [], [], []
-    # character/place name -> sheet file; default: sayfalar/karakter-<name>.png when it exists
-    sayfa = {ad: f"karakter-{ad.lower()}.png" for ad in k["karakterler"]
-             if (kaynak.parent / "sayfalar" / f"karakter-{ad.lower()}.png").exists()}
+    # character/place name -> sheet file; default: sayfalar/karakter-<name>.png
+    sayfa = {ad: f"karakter-{ad.lower()}.png" for ad in k["karakterler"]}
     sayfa.update(k.get("sayfalar", {}))
     for i, c in enumerate(k["cekimler"], 1):
-        kim = [ad for ad in k["karakterler"] if ad in c["istem"]]
+        kim = [ad for ad in k["karakterler"] if re.search(rf"\b{ad}\b", c["istem"])]
         ekle = ("Ekte karakter sayfası: " + ", ".join(kim) + ". ") if kim else ""
         replik = f' (Bu sırada söylenen: "{satir_metni[c["satir"]]}")' if c.get("satir") else ""
         if c.get("agiz"):
@@ -77,7 +76,7 @@ def main():
         if c.get("kare_tekrar"):
             kc["kare"] = kurgu_cekim[c["kare_tekrar"] - 1]["kare"]
     kurgu = {"proje": k["proje"], "satirlar": k["satirlar"], "cekimler": kurgu_cekim, "sfx": k.get("sfx", []),
-             **({"muzik": k["muzik"]} if k.get("muzik") else {})}
+             **{key: k[key] for key in ("muzik", "son_kart") if k.get(key)}}
     (kaynak.parent / f"{on}-kurgu.json").write_text(json.dumps(kurgu, ensure_ascii=False, indent=2), encoding="utf-8")
 
     karakter = "\n".join(f"- {ad}: {tarif}" for ad, tarif in k["karakterler"].items())

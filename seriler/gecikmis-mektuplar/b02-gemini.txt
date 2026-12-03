@@ -1,0 +1,181 @@
+=== GECİKMİŞ MEKTUPLAR · Bölüm 2: Asker Mektubu · Gemini (Nano Banana) istemleri ===
+Toplam 45 kare. Nasıl kullanılır:
+1) Gemini'de yeni bir sohbet aç, model menüsünden görsel üretimi (Nano Banana) seç.
+2) Aşağıdaki İLK MESAJ'ı gönder (görsel istemez, sadece kuralları öğretir).
+3) Sonra her KARE bloğunu sırayla ayrı mesaj olarak gönder. "Ekle:" satırındaki sayfaları o mesaja görsel
+   olarak ekle (seriler/.../sayfalar). Ağız kareleri (yarı/açık) bir önceki görselin düzenlemesidir, görsel ekleme.
+4) Gelen görseli KARE numarasıyla kaydet (001.png, 002.png...). Beğenmezsen aynı bloğu tekrar gönder.
+5) Karakter kayarsa: "Karakter ekteki sayfadakinden farklı; sayfadaki gibi tekrar çiz." yaz. Sohbet 25-30
+   görseli geçince yeni sohbet açıp İLK MESAJ'ı tekrar gönder: tutarlılık korunur.
+------------------------------------------------------------------------
+
+İLK MESAJ:
+We are drawing the frames of an anime short, one image per message. Rules for every image: vertical 9:16;
+same art style in every frame; characters must match the attached character sheets exactly (face, hair,
+clothes, colours); no captions, subtitles or added text unless the prompt asks for a sign or a letter.
+Style: hand-drawn 2D anime film style (Japanese animated feature look), clean ink lines, soft cel shading, painterly backgrounds, cinematic lighting, gentle film grain, Istanbul.
+Characters: ELIF: 38-year-old Turkish woman, dark brown hair in a low messy bun under a navy PTT cap, tired kind eyes, mustard-yellow PTT postal jacket over a grey hoodie, dark jeans, worn brown boots, a canvas postal bag across her body. MUSTAFA: 57-year-old Turkish man, short grey hair, thick grey-black mustache, deep lines around sad dark eyes, broad shoulders, an old brown hand-knitted wool cardigan over a checked flannel shirt, grey trousers. MUSTAFA_1987: Mustafa at 20 in 1987, a Turkish army private, very short military haircut, clean-shaven thin face, the same dark eyes, olive-green army parka with a fur-lined hood, wool scarf, always drawn in warm SEPIA tones. ZEYNEP: 7-year-old Turkish girl, Mustafa's granddaughter, two short dark pigtails, big curious eyes, a yellow knitted sweater with a small red heart, denim pinafore. NERMIN: 62-year-old Turkish woman with Alzheimer's, short grey hair, soft lost eyes, a cream nightgown with a knitted cardigan over it.
+Reply "OK" and wait for the first frame.
+
+------------------------------------------------------------------------
+
+KARE 001 — Kanca: ASKERİ POSTA · SARIKAMIŞ · 1987 damgalı zarf
+Ekle: nesne-corap-ve-zarf.png
+Frame 001, vertical 9:16, same style as before. Extreme close-up of a yellowed old military envelope held in a hand, a red rubber stamp reading 'ASKERİ POSTA · SARIKAMIŞ · 1987', handwritten address 'Hatice Tunç, Kuzguncuk', soft afternoon light.
+
+KARE 002 — Boyası dökülmüş ahşap kapı, Elif kapıyı çalıyor
+Ekle: karakter-elif.png, mekan-kuzguncuk.png
+Frame 002, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Afternoon, a narrow cobblestone street in Kuzguncuk, Istanbul: ELIF standing in front of an old two-storey wooden house with peeling pastel paint, knocking on its weathered wooden door, envelope in her other hand, seagulls in the sky.
+
+KARE 003 — Kapıyı Mustafa açıyor, bacağına Zeynep yapışmış
+Ekle: karakter-elif.png, karakter-mustafa.png, karakter-zeynep.png, mekan-kuzguncuk.png
+Frame 003, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, MUSTAFA, ZEYNEP. The wooden door opens: MUSTAFA in the doorway looking down, unsmiling, and little ZEYNEP clinging to his leg, peeking out curiously at the visitor. Seen over ELIF's shoulder.
+
+KARE 004 — Elif zarfı gösteriyor (Bu sırada söylenen: "İyi günler. Hatice Tunç'a bir mektup var.")
+Ekle: karakter-elif.png
+Frame 004, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Medium close-up of ELIF at the door, smiling politely, holding up the old envelope. ELIF's mouth closed.
+
+KARE 005 — (KARE 004 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 006 — (KARE 004 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 004's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 007 — Mustafa'nın yüzü kararıyor (Bu sırada söylenen: "Annem... otuz yedi yıl önce öldü.")
+Ekle: karakter-mustafa.png
+Frame 007, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA. Close-up of MUSTAFA in the doorway, his face darkening, jaw tight, eyes hard and hurt. MUSTAFA's mouth closed.
+
+KARE 008 — (KARE 007 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only MUSTAFA's mouth half open, mid-word.
+
+KARE 009 — (KARE 007 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 007's image: keep everything exactly the same, only MUSTAFA's mouth fully open, mid-word.
+
+KARE 010 — Kapı kapanıyor, Elif zarfı aralığa uzatıyor (Bu sırada söylenen: "Durun! Mektup... sizden.")
+Ekle: karakter-elif.png
+Frame 010, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. The wooden door half closed; ELIF's hand pushing the old envelope through the narrow gap, ELIF's face visible beside the door, pleading. ELIF's mouth closed.
+
+KARE 011 — (KARE 010 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 012 — (KARE 010 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 010's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 013 — Gönderen satırı: 'Er Mustafa Tunç'
+Ekle: karakter-mustafa.png, nesne-corap-ve-zarf.png
+Frame 013, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA. Extreme close-up of the back of the old envelope in MUSTAFA's big hand: faded handwriting in the sender corner reading 'Er Mustafa Tunç'. His thumb trembles.
+
+KARE 014 — Mustafa donup kalıyor, kapı yarıda
+Ekle: karakter-mustafa.png, karakter-zeynep.png
+Frame 014, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA, ZEYNEP. MUSTAFA frozen in the half-open doorway, staring at the envelope in disbelief, ZEYNEP looking up at him.
+
+KARE 015 — 1987 Sarıkamış: karlı dağlarda nöbet kulübesi
+Ekle: mekan-sarikamis-1987.png
+Frame 015, vertical 9:16, same style as before. SEPIA-TONED, 1987, night: a tiny wooden army guard hut on a snowy mountainside near Sarıkamış, a blizzard blowing, the warm glow of a kerosene lamp in its small window, pine trees heavy with snow.
+
+KARE 016 — Genç Mustafa gaz lambası ışığında yazıyor (dış ses) (Bu sırada söylenen: "Anne... Giderken sana sarılmadım. Kızgındım.")
+Ekle: karakter-mustafa_1987.png, mekan-sarikamis-1987.png
+Frame 016, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA_1987. SEPIA-TONED, inside the cramped guard hut: MUSTAFA_1987 sitting on a wooden bunk in his parka, writing a letter in a small notebook on his knee by the light of a kerosene lamp, his breath visible in the cold.
+
+KARE 017 — Postalın içinde kırmızı yün çoraplar (Bu sırada söylenen: "Buralar çok soğuk. Ama ördüğün çoraplar ayağımda.")
+Ekle: nesne-corap-ve-zarf.png
+Frame 017, vertical 9:16, same style as before. SEPIA-TONED close-up, the only strong colour is RED: worn army boots, and peeking out of them hand-knitted bright red wool socks, on the wooden floor of the hut, snow melting beside them.
+
+KARE 018 — Genç Mustafa defteri kapatıp pencereden bakıyor (Bu sırada söylenen: "Döndüğümde... ilk sana sarılacağım.")
+Ekle: karakter-mustafa_1987.png, mekan-sarikamis-1987.png
+Frame 018, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA_1987. SEPIA-TONED: MUSTAFA_1987 closing the notebook and holding it to his chest, looking out of the small frosted window into the snowy dark, a hopeful faint smile.
+
+KARE 019 — Bugün: Mustafa eşiğe çökmüş, mektubu okuyor
+Ekle: karakter-elif.png, karakter-mustafa.png, karakter-zeynep.png, mekan-kuzguncuk.png
+Frame 019, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, MUSTAFA, ZEYNEP. Present day, afternoon: MUSTAFA sitting on the doorstep of the wooden house, the opened yellowed letter in his trembling hands, ZEYNEP standing beside him, ELIF a few steps away in the street.
+
+KARE 020 — Mustafa yakın (Bu sırada söylenen: "Ben döndüğümde... o yoktu.")
+Ekle: karakter-mustafa.png
+Frame 020, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA. Close-up of MUSTAFA reading the letter, eyes wet, lips trembling. MUSTAFA's mouth closed.
+
+KARE 021 — (KARE 020 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only MUSTAFA's mouth half open, mid-word.
+
+KARE 022 — (KARE 020 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 020's image: keep everything exactly the same, only MUSTAFA's mouth fully open, mid-word.
+
+KARE 023 — Mustafa çok yakın, sesi kırılıyor (Bu sırada söylenen: "Otuz yedi yıl... bana küs gitti sandım.")
+Ekle: karakter-mustafa.png
+Frame 023, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA. Extreme close-up of MUSTAFA's face, a tear running down into his mustache, his face crumpling. MUSTAFA's mouth closed.
+
+KARE 024 — (KARE 023 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only MUSTAFA's mouth half open, mid-word.
+
+KARE 025 — (KARE 023 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 023's image: keep everything exactly the same, only MUSTAFA's mouth fully open, mid-word.
+
+KARE 026 — Zeynep dedesinin gözyaşını siliyor (Bu sırada söylenen: "Dede... ağlıyor musun?")
+Ekle: karakter-mustafa.png, karakter-zeynep.png
+Frame 026, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA, ZEYNEP. ZEYNEP gently wiping the tear from MUSTAFA's cheek with her small hand, looking up at him worried. ZEYNEP's mouth closed.
+
+KARE 027 — (KARE 026 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ZEYNEP's mouth half open, mid-word.
+
+KARE 028 — (KARE 026 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 026's image: keep everything exactly the same, only ZEYNEP's mouth fully open, mid-word.
+
+KARE 029 — Mustafa Zeynep'e sarılıyor
+Ekle: karakter-elif.png, karakter-mustafa.png, karakter-zeynep.png
+Frame 029, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, MUSTAFA, ZEYNEP. MUSTAFA pulling ZEYNEP into a tight hug on the doorstep, eyes closed, the letter still in his hand; ELIF in the background, moved.
+
+KARE 030 — Karacaahmet: selviler arasında yürüyorlar
+Ekle: karakter-elif.png, karakter-mustafa.png, karakter-zeynep.png, mekan-mezarlik.png
+Frame 030, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, MUSTAFA, ZEYNEP. Sunset in Karacaahmet Cemetery, Istanbul: tall dark cypress trees, old Ottoman-style and modern gravestones, long golden shadows. MUSTAFA walking between the graves holding ZEYNEP's hand, the letter in his other hand; ELIF small in the distance behind them.
+
+KARE 031 — Mezar taşı: HATİCE TUNÇ · 1934-1987
+Ekle: mekan-mezarlik.png
+Frame 031, vertical 9:16, same style as before. A simple white marble gravestone in golden sunset light, engraved 'HATİCE TUNÇ · 1934 - 1987', cypress shadows across it, a few dry leaves.
+
+KARE 032 — Mustafa diz çöküp kırmızı çorapları taşa bırakıyor
+Ekle: karakter-mustafa.png, karakter-zeynep.png, mekan-mezarlik.png, nesne-corap-ve-zarf.png
+Frame 032, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA, ZEYNEP. MUSTAFA kneeling at the gravestone, gently laying a pair of old, faded hand-knitted RED wool socks on top of the stone; ZEYNEP watching beside him.
+
+KARE 033 — Mustafa mektubun son satırını okuyor (Bu sırada söylenen: "Döndüm anne... Sana sarılamadım.")
+Ekle: karakter-mustafa.png
+Frame 033, vertical 9:16, same style as before. Characters as in the attached sheets: MUSTAFA. Close-up of MUSTAFA kneeling by the grave in sunset light, holding the letter, crying softly but with relief. MUSTAFA's mouth closed.
+
+KARE 034 — (KARE 033 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only MUSTAFA's mouth half open, mid-word.
+
+KARE 035 — (KARE 033 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 033's image: keep everything exactly the same, only MUSTAFA's mouth fully open, mid-word.
+
+KARE 036 — Mezarlık kapısında Elif; çantasında 'Nermin Tuna' zarfı
+Ekle: karakter-elif.png, mekan-mezarlik.png
+Frame 036, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. ELIF standing at the old stone cemetery gate at sunset, watching from afar with tearful eyes; from her postal bag peeks the corner of an old envelope with faded handwriting 'Nermin Tuna'.
+
+KARE 037 — Elif'in evi: Nermin kırmızı yün örüyor
+Ekle: karakter-elif.png, karakter-nermin.png, mekan-ev.png
+Frame 037, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, NERMIN. Night, the small cosy Istanbul living room lit by a single floor lamp: ELIF stepping in the front door, and NERMIN in an armchair with a half-finished bright RED wool knitting in her lap, needles in her hands.
+
+KARE 038 — Nermin başını kaldırıp gülümsüyor (Bu sırada söylenen: "Elif? Mektup geldi mi kızım?")
+Ekle: karakter-nermin.png
+Frame 038, vertical 9:16, same style as before. Characters as in the attached sheets: NERMIN. Close-up of NERMIN looking up from the red knitting with a warm, hopeful, slightly lost smile. NERMIN's mouth closed.
+
+KARE 039 — (KARE 038 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only NERMIN's mouth half open, mid-word.
+
+KARE 040 — (KARE 038 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 038's image: keep everything exactly the same, only NERMIN's mouth fully open, mid-word.
+
+KARE 041 — Elif'in eli çantadaki zarfa dokunuyor, sonra çekiliyor
+Ekle: karakter-elif.png
+Frame 041, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Close-up of ELIF's hand resting on the old 'Nermin Tuna' envelope inside her postal bag, hesitating, about to pull away.
+
+KARE 042 — Elif gözleri dolu, annesine bakıyor (Bu sırada söylenen: "...Gelecek anne. Gelecek.")
+Ekle: karakter-elif.png
+Frame 042, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Close-up of ELIF in the lamplight, eyes full of tears, smiling gently at her mother. ELIF's mouth closed.
+
+KARE 043 — (KARE 042 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 044 — (KARE 042 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 042's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 045 — Son kart: kırmızı örgü ve zarf
+Frame 045, vertical 9:16, same style as before. The half-finished red wool knitting with its needles lying on the armchair in a pool of lamplight, and beside it the old envelope addressed 'Nermin Tuna'; empty dark space at the top for a title.
