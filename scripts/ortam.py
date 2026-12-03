@@ -83,6 +83,25 @@ PRESET = {
     "ofis-gece": dict(oda="ofis", yogunluk=0.0, ses=0.0, satir=[],
         yatak=[("pink", 350, 0.2, 0), ("brown", 200, 0.15, 0)],
         olay=[("keyboard-laptop.wav", 1.2, 0.2), ("whoosh-low.wav", 15.0, 0.08)]),
+    # ---- Gecikmiş Mektuplar ----
+    "yikim": dict(oda="dis", yogunluk=0.35, ses=0.4, satir=["Geri çekil, geri!", "Dikkat, düşüyor!", "Tamam usta, vur!"],
+        yatak=[("brown", 180, 0.7, 1.2), ("pink", 1500, 0.15, 0.4)],
+        olay=[("jackhammer-burst.wav", 9.0, 0.25), ("truck-reverse.wav", 18.0, 0.15), ("hammer-drop.wav", 5.0, 0.25),
+              ("land-concrete.wav", 3.0, 0.3)]),
+    "yikim-uzak": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
+        yatak=[("brown", 160, 0.45, 0.8), ("pink", 900, 0.06, 0)],
+        olay=[("jackhammer-burst.wav", 12.0, 0.1), ("step-concrete.wav", 2.0, 0.2)]),
+    "moda-aksam": dict(oda="dis", yogunluk=0.15, ses=0.18, satir=["Hadi eve, yemek soğudu!", "Simitçi geçti mi?"],
+        yatak=[("pink", 700, 0.08, 0), ("brown", 250, 0.12, 0.2)],
+        olay=[("gull.wav", 11.0, 0.18), ("ship_horn-blast.wav", 30.0, 0.08), ("step-stone.wav", 6.0, 0.15)]),
+    "haydarpasa-1987": dict(oda="buyuk", yogunluk=1.0, ses=0.35, satir=[
+        "Ankara treni hangi perondan?", "Bilet, bilet!", "Hoşça kal anne, yazarım.", "Bavulu ver, ben taşırım.",
+        "Tren rötarlı mı?", "Gazete, gazete!"],
+        yatak=[("brown", 220, 0.3, 0.4), ("pink", 1200, 0.1, 0)],
+        olay=[("steam_engine-chuff.wav", 20.0, 0.15), ("step-stone.wav", 0.8, 0.25)]),
+    "ev-gece": dict(oda="kucuk", yogunluk=0.0, ses=0.0, satir=[],
+        yatak=[("pink", 250, 0.05, 0)],
+        olay=[], dongu=[(FOLEY / "clock-ticktock.wav", 0.35)]),
     "sehir-gece": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
         yatak=[("brown", 250, 0.45, 0.2), ("pink", 1800, 0.08, 0)],
         olay=[("whoosh-low.wav", 7.0, 0.2), ("owl-hoot.wav", 18.0, 0.1)]),
@@ -217,6 +236,28 @@ def foley_kur(tmp):
     birlesik("dugme", [(F("stapler-desk.wav"), 0.0, 0.6)], tmp, ",highpass=f=800")
 
 
+def foley_mektup(tmp):
+    F = lambda a: FOLEY / a  # noqa: E731
+    # excavator bucket into a stone wall: impact, cracking, debris raining
+    birlesik("yikim-carpma", [(F("brake_drum-hit.wav"), 0.0, 0.9), (F("land-concrete.wav"), 0.05, 1.0),
+                              (F("hammer-drop.wav"), 0.3, 0.6), (F("drop-sack.wav"), 0.45, 0.7),
+                              (F("hammer-drop.wav"), 0.7, 0.4), (F("whoosh-heavy.wav"), 0.0, 0.5)], tmp, maks=1.6)
+    # a paper storm: many flips and flutters over two seconds, a gust under it
+    birlesik("kagit-firtinasi", [(F("wind-open.wav"), 0.0, 0.25), (F("cloth-flag.wav"), 0.0, 0.6)] +
+             [(F("page-turn.wav"), t, v) for t, v in [(0.05, .9), (0.2, .7), (0.35, .8), (0.55, .6), (0.75, .7),
+                                                       (0.95, .5), (1.2, .5), (1.5, .4), (1.8, .3)]] +
+             [(F("whoosh-cloth.wav"), 0.3, 0.6), (F("whoosh-cloth.wav"), 0.9, 0.4)], tmp, maks=2.3)
+    birlesik("cuval-surukleme", [(F("cloth-rustle.wav"), 0.0, 0.7), (F("cloth-rustle.wav"), 0.5, 0.6),
+                                 (F("page-turn.wav"), 0.3, 0.3), (F("cloth-rustle.wav"), 1.0, 0.5)], tmp, maks=1.5)
+    birlesik("sandik-kapak", [(F("drop-sack.wav"), 0.0, 0.7), (F("car_trunk-slam.wav"), 0.45, 0.6)], tmp, maks=1.1)
+    birlesik("motor-kalkis", [(F("motorcycle-pass.wav"), 0.0, 0.8)], tmp, ",lowpass=f=3000", maks=3.0)
+    birlesik("kapi-zili", [(F("doorbell-ring.wav"), 0.0, 0.7)], tmp, maks=1.4)
+    birlesik("terlik-kilit", [(F("step-floorboard.wav"), 0.0, 0.4), (F("step-floorboard.wav"), 0.45, 0.35),
+                              (F("lock-key.wav"), 0.9, 0.7)], tmp, maks=1.8)
+    # the 1987 station: a distant horn through the sepia, softened
+    birlesik("tren-duduk", [(F("train-horn.wav"), 0.0, 0.6)], tmp, ",lowpass=f=1800,aecho=0.8:0.8:200:0.3", maks=3.0)
+
+
 def main():
     CIKTI_ORTAM.mkdir(parents=True, exist_ok=True)
     CIKTI_FOLEY.mkdir(parents=True, exist_ok=True)
@@ -224,6 +265,7 @@ def main():
     tmp = Path(tempfile.mkdtemp())
     if not sys.argv[1:]:
         foley_kur(tmp)
+        foley_mektup(tmp)
     for ad in secim:
         preset_kur(ad, PRESET[ad], random.Random(f"{ad}-7"), tmp)
 

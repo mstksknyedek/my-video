@@ -97,5 +97,45 @@
       "voice_id": "pNInz6obpgDQGcFmaJgB",
       "ad": "Adam - sert"
     }
+  },
+  "elif": {
+    "ses": "tr-TR-Chirp3-HD-Aoede",
+    "el": {
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "ad": "Matilda - olgun, sakin"
+    },
+    "_not": "Gecikmiş Mektuplar"
+  },
+  "sefik": {
+    "ses": "tr-TR-Chirp3-HD-Charon",
+    "el": {
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "ad": "Brian - derin, yorgun"
+    },
+    "_not": "Gecikmiş Mektuplar"
+  },
+  "ayten": {
+    "ses": "tr-TR-Chirp3-HD-Vindemiatrix",
+    "el": {
+      "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+      "ad": "Lily - kadife, zarif"
+    },
+    "_not": "Gecikmiş Mektuplar"
+  },
+  "selim": {
+    "ses": "tr-TR-Chirp3-HD-Puck",
+    "el": {
+      "voice_id": "bIHbv24MWmeRgasZH58o",
+      "ad": "Will - genç, umutlu"
+    },
+    "_not": "Gecikmiş Mektuplar"
+  },
+  "nermin": {
+    "ses": "tr-TR-Chirp3-HD-Sulafat",
+    "el": {
+      "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+      "ad": "Alice - yumuşak"
+    },
+    "_not": "Gecikmiş Mektuplar"
   }
 }

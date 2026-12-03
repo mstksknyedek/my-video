@@ -1,0 +1,410 @@
+{
+  "proje": "gm-b01",
+  "satirlar": [
+    {
+      "id": "s1",
+      "kim": "sefik",
+      "sahne": "postane",
+      "metin": "Otuz yedi yıl olmuş. [pause short] Hepsi imhaya.",
+      "duygu": "[tired] [dry]"
+    },
+    {
+      "id": "e1",
+      "kim": "elif",
+      "sahne": "postane",
+      "metin": "Ama... [pause short] bunlar birilerinin.",
+      "duygu": "[quietly] [moved]"
+    },
+    {
+      "id": "s2",
+      "kim": "sefik",
+      "sahne": "postane",
+      "metin": "Otuz yedi yıl kim bekler, Elif?",
+      "duygu": "[dismissive] [tired]"
+    },
+    {
+      "id": "s3",
+      "kim": "sefik",
+      "sahne": "kacis",
+      "metin": "Elif! [pause short] Elif, nereye?",
+      "duygu": "[shouting from afar]",
+      "oda": "dis"
+    },
+    {
+      "id": "a1",
+      "kim": "ayten",
+      "sahne": "kapi",
+      "metin": "Buyurun?",
+      "duygu": "[politely] [curious]"
+    },
+    {
+      "id": "e2",
+      "kim": "elif",
+      "sahne": "kapi",
+      "metin": "Size bir mektup var. [pause short] Biraz... gecikti.",
+      "duygu": "[hesitant] [gently]"
+    },
+    {
+      "id": "m1",
+      "kim": "selim",
+      "sahne": "mektup",
+      "metin": "Ayten. [pause short] Cumartesi saat beşte Haydarpaşa'da olacağım.",
+      "duygu": "[hopeful] [softly]",
+      "oda": "ev"
+    },
+    {
+      "id": "m2",
+      "kim": "selim",
+      "sahne": "mektup",
+      "metin": "Gelmezsen... [pause] anlarım.",
+      "duygu": "[sadly] [whispers]",
+      "oda": "ev"
+    },
+    {
+      "id": "a2",
+      "kim": "ayten",
+      "sahne": "ayten",
+      "metin": "Ben o cumartesi evde oturdum. [pause short] Hiç yazmadı sandım.",
+      "duygu": "[softly] [smiling through tears]"
+    },
+    {
+      "id": "a3",
+      "kim": "ayten",
+      "sahne": "ayten",
+      "metin": "Demek gitmemiş... [pause] Beni beklemiş.",
+      "duygu": "[whispers] [moved]"
+    },
+    {
+      "id": "e3",
+      "kim": "elif",
+      "sahne": "ev",
+      "metin": "İki yüz on iki... [pause short] iki yüz on üç...",
+      "duygu": "[tired] [muttering]",
+      "oda": "ev"
+    },
+    {
+      "id": "n1",
+      "kim": "nermin",
+      "sahne": "ev",
+      "metin": "Elif? [pause short] Mektup geldi mi kızım?",
+      "duygu": "[sleepy] [confused] [softly]",
+      "oda": "ev"
+    }
+  ],
+  "cekimler": [
+    {
+      "kare": "001",
+      "aciklama": "1. Kanca: eski taş postaneye kepçe iniyor",
+      "sure": 1.6,
+      "kamera": "hizli-yaklas",
+      "efekt": [
+        "sarsinti"
+      ],
+      "gecis": "karartma",
+      "ortam": "yikim"
+    },
+    {
+      "kare": "002",
+      "aciklama": "2. Duvar yarılıyor, çuval düşüyor, zarflar kar gibi yağıyor",
+      "sure": 2.4,
+      "kamera": "uzaklas",
+      "efekt": [
+        "sarsinti"
+      ]
+    },
+    {
+      "kare": "003",
+      "aciklama": "3. Zarf yağmurunun ortasında Elif",
+      "sure": 1.8,
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "004",
+      "aciklama": "4. Zarf yakın: 14 ŞUBAT 1987, kenarında kurumuş menekşe",
+      "sure": 2.0,
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "005",
+      "aciklama": "5. Elif'in yüzü, etrafında zarflar",
+      "sure": 1.6,
+      "kamera": "sabit",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": {
+        "kapali": "006",
+        "yari": "007",
+        "acik": "008"
+      },
+      "aciklama": "6. Şefik Bey geliyor",
+      "satir": "s1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "009",
+        "yari": "010",
+        "acik": "011"
+      },
+      "aciklama": "7. Elif zarfı göğsüne bastırıyor",
+      "satir": "e1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "012",
+        "yari": "013",
+        "acik": "014"
+      },
+      "aciklama": "8. Şefik arkasını dönerken",
+      "satir": "s2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "015",
+      "aciklama": "9. Elif etrafına bakıyor, çuvalı sürüklüyor",
+      "sure": 1.8,
+      "kamera": "saga",
+      "ortam": "yikim-uzak"
+    },
+    {
+      "kare": "016",
+      "aciklama": "10. Çuvalı motorun sandığına tıkıyor, kapağı bastırıyor",
+      "sure": 1.6,
+      "kamera": "sabit",
+      "efekt": [
+        "sarsinti"
+      ]
+    },
+    {
+      "kare": "017",
+      "aciklama": "11. Elif motorla uzaklaşıyor, arkada toz",
+      "satir": "s3",
+      "kamera": "uzaklas"
+    },
+    {
+      "kare": "018",
+      "aciklama": "12. Moda: sarmaşıklı eski apartman, kapı no 12",
+      "sure": 2.0,
+      "kamera": "yaklas",
+      "gecis": "erime",
+      "ortam": "moda-aksam"
+    },
+    {
+      "kare": "019",
+      "aciklama": "13. Elif zile basıyor",
+      "sure": 1.6,
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "020",
+        "yari": "021",
+        "acik": "022"
+      },
+      "aciklama": "14. Kapıyı Ayten açıyor",
+      "satir": "a1",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "023",
+        "yari": "024",
+        "acik": "025"
+      },
+      "aciklama": "15. Elif zarfı uzatıyor",
+      "satir": "e2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "026",
+      "aciklama": "16. Ayten el yazısını görüyor, eli titriyor",
+      "sure": 2.0,
+      "kamera": "yaklas",
+      "efekt": [
+        "titreme"
+      ]
+    },
+    {
+      "kare": "027",
+      "aciklama": "17. 1987 sepya: Haydarpaşa merdivenleri, menekşeli Selim saatine bakıyor",
+      "satir": "m1",
+      "kamera": "yaklas",
+      "gecis": "erime",
+      "ortam": "haydarpasa-1987"
+    },
+    {
+      "kare": "028",
+      "aciklama": "18. 1987 sepya: gar saati beşi geçiyor, kalabalıkta yalnız Selim",
+      "satir": "m2",
+      "kamera": "uzaklas"
+    },
+    {
+      "kare": "029",
+      "aciklama": "19. 1987 sepya: merdivende bırakılmış menekşeler",
+      "sure": 2.2,
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "030",
+      "aciklama": "20. Bugün: Ayten'in gözleri, avucuna kurumuş menekşe düşüyor",
+      "sure": 2.2,
+      "kamera": "yaklas",
+      "gecis": "erime",
+      "ortam": "moda-aksam"
+    },
+    {
+      "kare": {
+        "kapali": "031",
+        "yari": "032",
+        "acik": "033"
+      },
+      "aciklama": "21. Ayten zarfı göğsüne bastırmış, gülümsüyor",
+      "satir": "a2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "034",
+        "yari": "035",
+        "acik": "036"
+      },
+      "aciklama": "22. Ayten fısıldıyor",
+      "satir": "a3",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "037",
+      "aciklama": "23. Elif Ayten'in elini tutuyor",
+      "sure": 2.2,
+      "kamera": "uzaklas"
+    },
+    {
+      "kare": {
+        "kapali": "038",
+        "yari": "039",
+        "acik": "040"
+      },
+      "aciklama": "24. Gece, Elif'in salonu: halıda yüzlerce zarf, sayıyor",
+      "satir": "e3",
+      "kamera": "yaklas",
+      "gecis": "karartma",
+      "ortam": "ev-gece"
+    },
+    {
+      "kare": "041",
+      "aciklama": "25. Elif'in elinde bir zarf kalıyor, donuyor",
+      "sure": 1.6,
+      "kamera": "hizli-yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": "042",
+      "aciklama": "26. Zarf çok yakın: 'Nermin Tuna', gönderen 'K.'",
+      "sure": 2.4,
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "043",
+      "aciklama": "27. Elif'in yüzü; içeriden annesinin sesi",
+      "satir": "n1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "044",
+      "aciklama": "28. Son kart: zarf ve dizi adı",
+      "sure": 3.0,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    }
+  ],
+  "sfx": [
+    {
+      "dosya": "sfx/foley/yikim-carpma.wav",
+      "cekim": 1,
+      "kaydir": 0.4,
+      "ses": 0.85
+    },
+    {
+      "dosya": "sfx/foley/kagit-firtinasi.wav",
+      "cekim": 2,
+      "kaydir": 0.0,
+      "ses": 0.8
+    },
+    {
+      "dosya": "sfx/foley/kagit-toplama.wav",
+      "cekim": 4,
+      "kaydir": 1.0,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 5,
+      "kaydir": 0.0,
+      "ses": 0.5,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/cuval-surukleme.wav",
+      "cekim": 9,
+      "kaydir": 0.2,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/foley/sandik-kapak.wav",
+      "cekim": 10,
+      "kaydir": 0.5,
+      "ses": 0.7
+    },
+    {
+      "dosya": "sfx/foley/motor-kalkis.wav",
+      "cekim": 11,
+      "kaydir": 0.0,
+      "ses": 0.6,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kapi-zili.wav",
+      "cekim": 13,
+      "kaydir": 0.5,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/foley/terlik-kilit.wav",
+      "cekim": 14,
+      "kaydir": 0.0,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/foley/tren-duduk.wav",
+      "cekim": 17,
+      "kaydir": 0.2,
+      "ses": 0.35,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kagit-toplama.wav",
+      "cekim": 24,
+      "kaydir": 0.3,
+      "ses": 0.35
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 25,
+      "kaydir": 0.0,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/tik.wav",
+      "cekim": 27,
+      "kaydir": 0.0,
+      "ses": 0.35,
+      "tasabilir": true
+    }
+  ]
+}

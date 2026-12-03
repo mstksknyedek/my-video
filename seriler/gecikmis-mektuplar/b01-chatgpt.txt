@@ -1,0 +1,145 @@
+=== GECİKMİŞ MEKTUPLAR · Bölüm 1: Otuz Yedi Yıl · ChatGPT mesajı ===
+Kullanım: önce seri kurulumunda ürettiğin karakter ve mekân sayfalarını bu sohbete görsel olarak ekle. Sonra
+aşağıdaki çizginin altındaki her şeyi TEK mesaj olarak gönder. Her görsel gelince indir, dosya adını KARE
+numarasıyla kaydet (001.png, 002.png...), ChatGPT'ye sadece "devam" yaz.
+Toplam 44 kare.
+------------------------------------------------------------------------
+
+Merhaba! Bir anime dizisinin bölümü için kareleri birlikte çizeceğiz. Kurallar:
+1) Her cevabında yalnızca BİR görsel çiz, sonra dur. Ben "devam" yazınca listedeki bir sonraki kareye geç.
+2) Her görsel dikey 9:16 olsun.
+3) Karakterler ve mekânlar ekteki sayfalardakiyle birebir aynı görünsün (yüz, saç, kıyafet, renkler).
+4) Bir kare "birebir aynı görsel" diyorsa bir önceki görseli kopyala, sadece söylenen yeri (ağız) değiştir.
+5) Görsellere altyazı ya da yazı ekleme (sahne bir ekran ya da tabela istemiyorsa).
+
+ÇİZİM TARZI: Vertical 9:16 frame. Hand-drawn 2D anime / Japanese manga film style, clean ink lines, soft cel shading, cinematic lighting, warm orange sunset tones against cool blue-grey glass office tones, Istanbul. No text, captions, logos or watermark unless the scene asks for a screen or a sign.
+
+KARAKTERLER:
+- ELIF: 38-year-old Turkish woman, shoulder-length dark brown hair in a low messy bun, tired kind eyes with faint dark circles, mustard-yellow PTT postal jacket with a navy collar over a grey hoodie, dark jeans, worn brown boots, a canvas postal bag across her body
+- SEFIK: 61-year-old Turkish man, grey receding hair, thick grey mustache, reading glasses hanging on a cord, brown corduroy jacket over a beige cardigan, an unlit cigarette between his lips
+- AYTEN: 72-year-old elegant Turkish woman, silver hair in a neat low bun, pearl earrings, a hand-knitted lilac shawl over a navy dress, delicate wrinkled hands
+- SELIM: 22-year-old Turkish young man in 1987, wavy black hair, thin mustache, white shirt with rolled sleeves under a brown leather jacket, holding a small bouquet of violets
+
+KARELER:
+
+KARE 001 — Kanca: eski taş postaneye kepçe iniyor
+Daytime, low-angle wide shot of an old stone post office building in Kadıköy, Istanbul, with a faded red PTT sign; a yellow excavator's bucket swinging into its wall, dust in the air.
+
+KARE 002 — Duvar yarılıyor, çuval düşüyor, zarflar kar gibi yağıyor
+The wall cracks open and an old canvas mail sack with a faded PTT stamp falls out and bursts; hundreds of yellowed envelopes fly into the air and fall like snow in golden sunlight, dust everywhere.
+
+KARE 003 — Zarf yağmurunun ortasında Elif
+Ekte karakter sayfası: ELIF. Medium shot: ELIF standing among workers in orange vests, envelopes falling around her like snow, she looks up in wonder.
+
+KARE 004 — Zarf yakın: 14 ŞUBAT 1987, kenarında kurumuş menekşe
+Extreme close-up of a yellowed envelope lying on rubble, a round postmark reading '14 ŞUBAT 1987', a dried purple violet peeking out from its edge, a hand reaching for it.
+
+KARE 005 — Elif'in yüzü, etrafında zarflar
+Ekte karakter sayfası: ELIF. Close-up of ELIF holding the envelope, eyes wide, envelopes still drifting down behind her.
+
+KARE 006 — Şefik Bey geliyor (Bu sırada söylenen: "Otuz yedi yıl olmuş. [pause short] Hepsi imhaya.")
+Ekte karakter sayfası: ELIF, SEFIK. Medium shot: SEFIK walking up beside ELIF in the rubble, hands in his pockets, unlit cigarette, unimpressed. SEFIK's mouth closed.
+
+KARE 007 — KARE 006 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece SEFIK ağzını yarı açsın (konuşurken).
+
+KARE 008 — KARE 006 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece SEFIK ağzını tam açsın (konuşurken).
+
+KARE 009 — Elif zarfı göğsüne bastırıyor (Bu sırada söylenen: "Ama... [pause short] bunlar birilerinin.")
+Ekte karakter sayfası: ELIF, SEFIK. Close-up of ELIF pressing the envelope to her chest, looking at SEFIK, pleading softly. ELIF's mouth closed.
+
+KARE 010 — KARE 009 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ELIF ağzını yarı açsın (konuşurken).
+
+KARE 011 — KARE 009 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ELIF ağzını tam açsın (konuşurken).
+
+KARE 012 — Şefik arkasını dönerken (Bu sırada söylenen: "Otuz yedi yıl kim bekler, Elif?")
+Ekte karakter sayfası: SEFIK. Close-up of SEFIK half turned away, glancing back over his shoulder, tired dry expression. SEFIK's mouth closed.
+
+KARE 013 — KARE 012 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece SEFIK ağzını yarı açsın (konuşurken).
+
+KARE 014 — KARE 012 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece SEFIK ağzını tam açsın (konuşurken).
+
+KARE 015 — Elif etrafına bakıyor, çuvalı sürüklüyor
+Ekte karakter sayfası: ELIF. Late afternoon: ELIF glancing around, then dragging the torn mail sack across the rubble towards a yellow PTT delivery motorbike with a rear box.
+
+KARE 016 — Çuvalı motorun sandığına tıkıyor, kapağı bastırıyor
+Ekte karakter sayfası: ELIF. Close-up: ELIF stuffing the bulging mail sack into the rear box of the yellow motorbike and pressing the lid shut with both hands, envelopes poking out.
+
+KARE 017 — Elif motorla uzaklaşıyor, arkada toz (Bu sırada söylenen: "Elif! [pause short] Elif, nereye?")
+Ekte karakter sayfası: ELIF, SEFIK. Wide shot: ELIF riding away on the yellow PTT motorbike down a sunset street, the half-demolished post office and dust behind her, a small figure of SEFIK shouting in the distance.
+
+KARE 018 — Moda: sarmaşıklı eski apartman, kapı no 12
+Ekte karakter sayfası: ELIF. Dusk, an old ivy-covered apartment building in Moda, Istanbul, with a wooden door numbered 12 and a warm lamp above it; ELIF standing in front with the envelope, checking the address.
+
+KARE 019 — Elif zile basıyor
+Ekte karakter sayfası: ELIF. Close-up of ELIF's finger pressing an old brass doorbell button next to a name plate.
+
+KARE 020 — Kapıyı Ayten açıyor (Bu sırada söylenen: "Buyurun?")
+Ekte karakter sayfası: ELIF, AYTEN. Medium shot: the door opens and AYTEN appears in the doorway, warm light behind her, looking at ELIF curiously. AYTEN's mouth closed.
+
+KARE 021 — KARE 020 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece AYTEN ağzını yarı açsın (konuşurken).
+
+KARE 022 — KARE 020 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece AYTEN ağzını tam açsın (konuşurken).
+
+KARE 023 — Elif zarfı uzatıyor (Bu sırada söylenen: "Size bir mektup var. [pause short] Biraz... gecikti.")
+Ekte karakter sayfası: ELIF. Close-up of ELIF holding out the yellowed envelope with both hands, an awkward gentle smile. ELIF's mouth closed.
+
+KARE 024 — KARE 023 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ELIF ağzını yarı açsın (konuşurken).
+
+KARE 025 — KARE 023 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ELIF ağzını tam açsın (konuşurken).
+
+KARE 026 — Ayten el yazısını görüyor, eli titriyor
+Ekte karakter sayfası: AYTEN. Extreme close-up of AYTEN's wrinkled trembling hands holding the envelope, looking at the handwriting 'Ayten Hanım, Moda Cad. No:12'.
+
+KARE 027 — 1987 sepya: Haydarpaşa merdivenleri, menekşeli Selim saatine bakıyor (Bu sırada söylenen: "Ayten. [pause short] Cumartesi saat beşte Haydarpaşa'da olacağım.")
+Ekte karakter sayfası: SELIM. SEPIA-TONED FLASHBACK, 1987: SELIM on the stone steps of Haydarpaşa train station, holding violets, looking at his wristwatch, hopeful.
+
+KARE 028 — 1987 sepya: gar saati beşi geçiyor, kalabalıkta yalnız Selim (Bu sırada söylenen: "Gelmezsen... [pause] anlarım.")
+Ekte karakter sayfası: SELIM. SEPIA-TONED FLASHBACK, 1987: the big clock of Haydarpaşa station showing five past five; below it SELIM alone in the crowd, looking around.
+
+KARE 029 — 1987 sepya: merdivende bırakılmış menekşeler
+SEPIA-TONED FLASHBACK, 1987, evening: a small bouquet of violets left alone on the empty station steps.
+
+KARE 030 — Bugün: Ayten'in gözleri, avucuna kurumuş menekşe düşüyor
+Ekte karakter sayfası: AYTEN. Present day, close-up of AYTEN's moist eyes looking down as a dried purple violet falls from the envelope into her open palm.
+
+KARE 031 — Ayten zarfı göğsüne bastırmış, gülümsüyor (Bu sırada söylenen: "Ben o cumartesi evde oturdum. [pause short] Hiç yazmadı sandım.")
+Ekte karakter sayfası: AYTEN. Close-up of AYTEN pressing the letter to her chest, smiling through tears, not crying. AYTEN's mouth closed.
+
+KARE 032 — KARE 031 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece AYTEN ağzını yarı açsın (konuşurken).
+
+KARE 033 — KARE 031 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece AYTEN ağzını tam açsın (konuşurken).
+
+KARE 034 — Ayten fısıldıyor (Bu sırada söylenen: "Demek gitmemiş... [pause] Beni beklemiş.")
+Ekte karakter sayfası: AYTEN. Extreme close-up of AYTEN whispering, eyes closed, a single tear on her cheek, gentle smile. AYTEN's mouth closed.
+
+KARE 035 — KARE 034 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece AYTEN ağzını yarı açsın (konuşurken).
+
+KARE 036 — KARE 034 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece AYTEN ağzını tam açsın (konuşurken).
+
+KARE 037 — Elif Ayten'in elini tutuyor
+Ekte karakter sayfası: ELIF, AYTEN. Medium shot at the doorway: ELIF, eyes wet, holding AYTEN's hand in both of hers; neither speaks.
+
+KARE 038 — Gece, Elif'in salonu: halıda yüzlerce zarf, sayıyor (Bu sırada söylenen: "İki yüz on iki... [pause short] iki yüz on üç...")
+Ekte karakter sayfası: ELIF. Night, a small cosy Istanbul living room lit by a single lamp; ELIF sitting on the rug surrounded by hundreds of old envelopes, counting them, a wall clock showing midnight. ELIF's mouth closed.
+
+KARE 039 — KARE 038 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ELIF ağzını yarı açsın (konuşurken).
+
+KARE 040 — KARE 038 ile birebir aynı görsel; hiçbir şeyi değiştirme, sadece ELIF ağzını tam açsın (konuşurken).
+
+KARE 041 — Elif'in elinde bir zarf kalıyor, donuyor
+Ekte karakter sayfası: ELIF. Close-up of ELIF freezing with one envelope in her hand, the others scattered around her.
+
+KARE 042 — Zarf çok yakın: 'Nermin Tuna', gönderen 'K.'
+Extreme close-up of an old envelope with faded handwriting: 'Nermin Tuna', and in the sender corner just the single letter 'K.'
+
+KARE 043 — Elif'in yüzü; içeriden annesinin sesi (Bu sırada söylenen: "Elif? [pause short] Mektup geldi mi kızım?")
+Ekte karakter sayfası: ELIF. Close-up of ELIF's stunned face in the lamplight, a dark doorway to a bedroom behind her.
+
+KARE 044 — Son kart: zarf ve dizi adı
+The envelope addressed to 'Nermin Tuna' lying alone on the rug in a pool of lamplight, empty dark space at the top for a title.
+
+Şimdi KARE 001'den başla.
+------------------------------------------------------------------------
+Karakter tutmazsa: "Karakter, karakter sayfasındakinden farklı olmuş; sayfadaki gibi tekrar çiz." yaz.
+Sohbet uzayıp ChatGPT karakterleri unutursa: yeni sohbet aç, sayfaları ekle, bu mesajı tekrar yapıştır ve
+"KARE X'ten devam et" yaz.
