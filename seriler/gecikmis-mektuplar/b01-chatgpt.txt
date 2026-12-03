@@ -15,8 +15,8 @@ Merhaba! Bir anime dizisinin bölümü için kareleri birlikte çizeceğiz. Kura
 ÇİZİM TARZI: Vertical 9:16 frame. Hand-drawn 2D anime / Japanese manga film style, clean ink lines, soft cel shading, cinematic lighting, warm orange sunset tones against cool blue-grey glass office tones, Istanbul. No text, captions, logos or watermark unless the scene asks for a screen or a sign.
 
 KARAKTERLER:
-- ELIF: 38-year-old Turkish woman, shoulder-length dark brown hair in a low messy bun, tired kind eyes with faint dark circles, mustard-yellow PTT postal jacket with a navy collar over a grey hoodie, dark jeans, worn brown boots, a canvas postal bag across her body
-- SEFIK: 61-year-old Turkish man, grey receding hair, thick grey mustache, reading glasses hanging on a cord, brown corduroy jacket over a beige cardigan, an unlit cigarette between his lips
+- ELIF: 38-year-old Turkish woman, dark brown hair in a low messy bun under a navy PTT cap, tired kind eyes, mustard-yellow PTT postal jacket over a grey hoodie, dark jeans, worn brown boots, a canvas postal bag across her body
+- SEFIK: 61-year-old Turkish man, grey receding hair, thick grey mustache, reading glasses hanging on a cord, brown corduroy jacket over a beige cardigan vest and a dark shirt, an unlit cigarette between his lips
 - AYTEN: 72-year-old elegant Turkish woman, silver hair in a neat low bun, pearl earrings, a hand-knitted lilac shawl over a navy dress, delicate wrinkled hands
 - SELIM: 22-year-old Turkish young man in 1987, wavy black hair, thin mustache, white shirt with rolled sleeves under a brown leather jacket, holding a small bouquet of violets
 
