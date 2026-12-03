@@ -16,6 +16,7 @@ import { KIRAATHANE_3D_SURE, Kiraathane3D } from "./sonbirel/set3d/Kiraathane3D"
 import { KareVideo } from "./kare/KareVideo";
 import { PROJE as KAT27_B01 } from "./kare/projeler/27_kat_b01";
 import { PROJE as GM_B01 } from "./kare/projeler/gm_b01";
+import { PROJE as GM_B02 } from "./kare/projeler/gm_b02";
 
 // Each <Composition> is an entry in the sidebar!
 
@@ -105,6 +106,15 @@ export const RemotionRoot: React.FC = () => {
           width={1080}
           height={1920}
           defaultProps={{ proje: GM_B01 }}
+        />
+        <Composition
+          id="GM-B02"
+          component={KareVideo}
+          durationInFrames={GM_B02.sure}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ proje: GM_B02 }}
         />
       </Folder>
       <Folder name="Kat27">

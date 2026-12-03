@@ -47,6 +47,8 @@ export type KareProje = {
   muzik: { dosya: string; ses: number; bas?: number; son?: number; baslangic?: number } | null;
   /** Scene ambiences: looped from bas to son, faded in and out, ducked under the dialogue. */
   ortamlar?: { dosya: string; bas: number; son: number; ses: number }[];
+  /** Closing card over the last shot: series title and the question for the comments. */
+  sonKart?: { baslik: string; soru: string; bas: number } | null;
   /** Loudness per video frame (0-1) of every voice file. */
   zarflar: Record<string, number[]>;
 };

@@ -142,5 +142,20 @@
     },
     "_not": "Gecikmiş Mektuplar",
     "gemini": "Achernar"
+  },
+  "mustafa": {
+    "ses": "tr-TR-Chirp3-HD-Charon",
+    "gemini": "Charon",
+    "_not": "Gecikmiş Mektuplar B2 - 57 yaş, kırgın, kalın"
+  },
+  "mustafa-genc": {
+    "ses": "tr-TR-Chirp3-HD-Umbriel",
+    "gemini": "Umbriel",
+    "_not": "Gecikmiş Mektuplar B2 - 1987, 20 yaş asker, mektup dış sesi"
+  },
+  "zeynep": {
+    "ses": "tr-TR-Chirp3-HD-Leda",
+    "gemini": "Leda",
+    "_not": "Gecikmiş Mektuplar B2 - 7 yaş kız (Gemini'de çocuk sesi yok, en genç ses)"
   }
 }

@@ -209,18 +209,26 @@ def sahne_gemini(sid, grup, kimler, klasor, proje, sira, yeniden, kurgu_ad):
     bas_l = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", out)]
     son_l = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", out)]
     sessiz = [(a, b) for a, b in zip(bas_l, son_l)]
-    # estimated boundaries from text length, snapped to the nearest pause (the longest within reach)
+    # Boundaries: a line's share of the text is its share of the SPOKEN time (pauses left out), so a long
+    # dramatic pause inside a line ("Ben döndüğümde... o yoktu.") is not mistaken for the gap between lines.
+    # Each boundary goes into the pause whose spoken-time position is nearest the estimate.
+    sessiz = [g for g in sessiz if g[0] > 0.05 and g[1] < toplam - 0.05]
+    konusma = toplam - sum(b - a for a, b in sessiz)
+    once = []  # spoken seconds before each pause
+    for a, b in sessiz:
+        once.append(a - sum(min(y, a) - x for x, y in sessiz if x < a))
     uz = [len(temiz(s["metin"])) for s in grup]
-    sinir, birikim = [], 0
+    sinir, birikim, son_i = [], 0, -1
     for L in uz[:-1]:
         birikim += L
-        tahmin = toplam * birikim / sum(uz)
-        aday = [g for g in sessiz if abs((g[0] + g[1]) / 2 - tahmin) < 1.6 and g[1] - g[0] >= 0.25]
+        hedef_t = konusma * birikim / sum(uz)
+        aday = [i for i in range(son_i + 1, len(sessiz))]
         if aday:
-            g = max(aday, key=lambda g: (g[1] - g[0]) - abs((g[0] + g[1]) / 2 - tahmin) * 0.3)
-            sinir.append((g[0] + g[1]) / 2)
+            i = min(aday, key=lambda i: abs(once[i] - hedef_t))
+            son_i = i
+            sinir.append((sessiz[i][0] + sessiz[i][1]) / 2)
         else:
-            sinir.append(tahmin)
+            sinir.append(toplam * birikim / sum(uz))
     kesim = [0.0] + sinir + [toplam]
     sonuc = {}
     for j, s in enumerate(grup):
@@ -417,6 +425,9 @@ def main():
         "ortamlar": [{key: o[key] for key in ("dosya", "bas", "son", "ses")} for o in ortamlar],
         "zarflar": {s["dosya"]: s["zarf"] for s in satirlar.values()},
     }
+    if k.get("son_kart"):
+        sk = k["son_kart"]
+        cikti["sonKart"] = {"baslik": sk["baslik"], "soru": sk["soru"], "bas": cekimler[-1]["bas"] + round(0.4 * FPS)}
     hedef = ROOT / "src" / "kare" / "projeler" / f"{ts_ad(proje)}.ts"
     hedef.parent.mkdir(parents=True, exist_ok=True)
     hedef.write_text(

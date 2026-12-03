@@ -217,6 +217,31 @@ const Muzik: React.FC<{ m: NonNullable<KareProje["muzik"]>; proje: KareProje }> 
   );
 };
 
+/* ---------- closing card: the question for the comments, inside the central safe zone ---------- */
+
+const SonKart: React.FC<{ k: NonNullable<KareProje["sonKart"]> }> = ({ k }) => {
+  const f = useCurrentFrame();
+  const gir = (gecikme: number) =>
+    interpolate(f - gecikme, [0, 14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const yazi: React.CSSProperties = {
+    fontFamily: BODY_FONT,
+    color: "white",
+    textAlign: "center",
+    WebkitTextStroke: "10px black",
+    paintOrder: "stroke fill",
+    textShadow: "0 6px 24px rgba(0,0,0,0.7)",
+  };
+  return (
+    <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", padding: "0 90px" }}>
+      <AbsoluteFill style={{ background: "linear-gradient(transparent 25%, rgba(0,0,0,0.55) 45%, rgba(0,0,0,0.55) 62%, transparent 80%)", opacity: gir(0) }} />
+      <div style={{ ...yazi, fontSize: 44, letterSpacing: 4, opacity: gir(0), marginBottom: 36, color: "#f3d98b" }}>{k.baslik}</div>
+      <div style={{ ...yazi, fontSize: 82, lineHeight: 1.15, opacity: gir(12), transform: `translateY(${(1 - gir(12)) * 30}px)` }}>
+        {k.soru}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 /* ---------- the film ---------- */
 
 export const KareVideo: React.FC<{ proje: KareProje }> = ({ proje }) => (
@@ -232,6 +257,11 @@ export const KareVideo: React.FC<{ proje: KareProje }> = ({ proje }) => (
     })}
     <Doku />
     <Altyazi proje={proje} />
+    {proje.sonKart ? (
+      <Sequence name="Son kart" from={proje.sonKart.bas}>
+        <SonKart k={proje.sonKart} />
+      </Sequence>
+    ) : null}
     {proje.sesler.map((s, i) => (
       <Audio key={`v${i}`} name={`Ses ${i + 1}`} src={staticFile(s.dosya)} from={s.bas} volume={s.ses} />
     ))}

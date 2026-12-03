@@ -72,4 +72,4 @@ render as numbered placeholder cards. Season plan: `seriler/27-kat/SEZON-1.md`.
    uzun efektlerin kuyruğu `ortam.py`'de `maks` ile kısaltılır.
 4. **Müzik yalnızca kendi ürettiğimiz müzik olur.** Freesound/Openverse'teki "CC0" müzikler güvenilmez: Gecikmiş
    Mektuplar 1'deki piyano YouTube Content ID ile başkasının şarkısı ("Crypt Candle – Crooked Spire") olarak hak
-   talebi aldı. Müzik Google Lyria ile üretilir (`lyria-3-pro-preview`, Gemini API) ve `sounds/generated/muzik/`'e konur.
+   talebi aldı. Müzik Google Lyria ile üretilir (`python3 scripts/muzik.py <ad> "<istem>"`, `lyria-3-pro-preview`) ve `sounds/generated/muzik/` ile `public/sfx/muzik/`'e konur.

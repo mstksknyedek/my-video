@@ -102,6 +102,18 @@ PRESET = {
     "ev-gece": dict(oda="kucuk", yogunluk=0.0, ses=0.0, satir=[],
         yatak=[("pink", 250, 0.05, 0)],
         olay=[], dongu=[(FOLEY / "clock-ticktock.wav", 0.35)]),
+    "kuzguncuk": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
+        yatak=[("pink", 600, 0.06, 0), ("brown", 220, 0.1, 0.15)],
+        olay=[("gull.wav", 7.0, 0.2), ("chirp-robin.wav", 9.0, 0.12), ("ship_horn-blast.wav", 34.0, 0.06),
+              ("crow-caw.wav", 21.0, 0.06)]),
+    # 1987 Sarıkamış: a blizzard around a wooden hut, heard from inside, a dog far away
+    "sarikamis": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
+        yatak=[("brown", 500, 0.75, 1.6), ("pink", 2200, 0.16, 1.2), ("white", 5000, 0.03, 1.0)],
+        olay=[("dog-bark.wav", 13.0, 0.05), ("wind-open.wav", 8.0, 0.18), ("door-creak.wav", 25.0, 0.05)]),
+    "mezarlik": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
+        yatak=[("brown", 350, 0.3, 0.9), ("pink", 1500, 0.06, 0.4)],
+        olay=[("chirp-robin.wav", 6.0, 0.14), ("crow-caw.wav", 14.0, 0.08), ("wings-flap.wav", 19.0, 0.1),
+              ("step-stone.wav", 9.0, 0.08)]),
     "sehir-gece": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
         yatak=[("brown", 250, 0.45, 0.2), ("pink", 1800, 0.08, 0)],
         olay=[("whoosh-low.wav", 7.0, 0.2), ("owl-hoot.wav", 18.0, 0.1)]),
@@ -255,6 +267,14 @@ def foley_mektup(tmp):
     birlesik("terlik-kilit", [(F("step-floorboard.wav"), 0.0, 0.4), (F("step-floorboard.wav"), 0.45, 0.35),
                               (F("lock-key.wav"), 0.9, 0.7)], tmp, maks=1.8)
     # the 1987 station: a distant horn through the sepia, softened
+    # episode 2
+    birlesik("kapi-vurma", [(F("door-knock.wav"), 0.0, 0.8), (F("door-knock.wav"), 0.28, 0.75),
+                            (F("door-knock.wav"), 0.55, 0.85)], tmp, maks=1.2)
+    birlesik("ahsap-kapi", [(F("door-creak.wav"), 0.0, 0.6)], tmp, maks=1.6)
+    birlesik("kalem", [(F("pencil-write.wav"), 0.0, 0.7)], tmp, ",lowpass=f=6000", maks=2.6)
+    birlesik("defter-kapanma", [(F("cloth-rustle.wav"), 0.0, 0.3), (F("book-shut.wav"), 0.25, 0.4)], tmp,
+             ",lowpass=f=3500", maks=1.0)
+    birlesik("kumas", [(F("cloth-rustle.wav"), 0.0, 0.6), (F("cloth-rustle.wav"), 0.5, 0.4)], tmp, maks=1.3)
     birlesik("tren-duduk", [(F("train-horn.wav"), 0.0, 0.6)], tmp, ",lowpass=f=1800,aecho=0.8:0.8:200:0.3", maks=3.0)
 
 
