@@ -159,6 +159,85 @@ def sahne_uret(sid, grup, kimler, klasor, proje, sira, yeniden):
     return sonuc
 
 
+DUYGU_TR = {}  # optional Turkish wording of emotion tags for the Gemini director note (tags are passed as-is otherwise)
+
+
+def sahne_gemini(sid, grup, kimler, klasor, proje, sira, yeniden, kurgu_ad):
+    """Voice a whole scene in one Gemini TTS take (up to two speakers), then cut it into lines.
+    Gemini returns no timestamps: line boundaries are estimated from the text and snapped to the nearest
+    pause in the audio. The take is cached (sahne-<id>-gem.wav/.json); a rebuild costs nothing."""
+    import base64
+    import urllib.request
+    ham = klasor / f"sahne-{sid}-gem.wav"
+    js = klasor / f"sahne-{sid}-gem.json"
+    adlar = {}
+    for s in grup:
+        adlar.setdefault(s["kim"], s["kim"].capitalize())
+    notlar = "\n".join(f"- {adlar[s['kim']]}: {s.get('duygu', '').replace('[', '').replace(']', '').strip() or 'doğal'}"
+                       for s in grup)
+    yonerge = ("Aşağıdaki Türkçe sahneyi bir anime dizisinin dublajı gibi, doğal, sinematik ve duygulu seslendir. "
+               "Repliklerin arasında doğal bir nefes payı bırak, üç nokta gördüğün yerde dur. Satırların duyguları:\n"
+               + notlar + "\n\n")
+    metin = "\n".join(f"{adlar[s['kim']]}: {temiz(s['metin'])}" for s in grup)
+    istek = yonerge + metin
+    konusmacilar = list(dict.fromkeys(s["kim"] for s in grup))
+    if len(konusmacilar) > 2:
+        sys.exit(f"scene {sid}: Gemini takes at most two speakers per scene")
+    if len(konusmacilar) == 1:
+        konus = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": kimler[konusmacilar[0]]["gemini"]}}}
+    else:
+        konus = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+            {"speaker": adlar[k], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": kimler[k]["gemini"]}}}
+            for k in konusmacilar]}}
+    if yeniden or not (ham.exists() and js.exists()) or json.loads(js.read_text()).get("istek") != istek:
+        body = {"contents": [{"parts": [{"text": istek}]}],
+                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": konus}}
+        req = urllib.request.Request(
+            "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-pro-preview-tts:generateContent",
+            data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=300) as r:
+            d = json.load(r)
+        pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-",
+                        str(ham)], input=pcm, check=True)
+        js.write_text(json.dumps({"istek": istek}, ensure_ascii=False))
+        print(f"sahne {sid}: {len(grup)} replik Gemini ile tek parça seslendirildi")
+    toplam = duration(ham)
+    # pauses in the take (start, end) of at least 0.25 s
+    out = subprocess.run(["ffmpeg", "-i", str(ham), "-af", "silencedetect=n=-38dB:d=0.25", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    bas_l = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", out)]
+    son_l = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", out)]
+    sessiz = [(a, b) for a, b in zip(bas_l, son_l)]
+    # estimated boundaries from text length, snapped to the nearest pause (the longest within reach)
+    uz = [len(temiz(s["metin"])) for s in grup]
+    sinir, birikim = [], 0
+    for L in uz[:-1]:
+        birikim += L
+        tahmin = toplam * birikim / sum(uz)
+        aday = [g for g in sessiz if abs((g[0] + g[1]) / 2 - tahmin) < 1.6 and g[1] - g[0] >= 0.25]
+        if aday:
+            g = max(aday, key=lambda g: (g[1] - g[0]) - abs((g[0] + g[1]) / 2 - tahmin) * 0.3)
+            sinir.append((g[0] + g[1]) / 2)
+        else:
+            sinir.append(tahmin)
+    kesim = [0.0] + sinir + [toplam]
+    sonuc = {}
+    for j, s in enumerate(grup):
+        a0, a1 = kesim[j], kesim[j + 1]
+        f = klasor / f"{sira[s['id']]:02d}-{s['id']}-{s['kim']}.mp3"
+        oda = "telefon" if s.get("telefon") else s.get("oda")
+        af = ("silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.04,"
+              "areverse,silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.12,areverse,"
+              + (ODA[oda] if oda else NETLIK))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{a0:.3f}", "-to", f"{a1:.3f}", "-i", str(ham),
+                        "-af", af, "-ar", "44100", str(f)], check=True)
+        d = duration(f)
+        sonuc[s["id"]] = {**s, "dosya": f"voice/{proje}/{f.name}", "sure": d,
+                          "kelimeler": word_times(temiz(s["metin"]), d), "zarf": zarf(f)}
+    return sonuc
+
+
 def temiz(metin):
     return re.sub(r"\s*\[pause[^\]]*\]\s*", " ", metin).strip()
 
@@ -207,7 +286,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("kurgu")
     ap.add_argument("--yeniden-ses", action="store_true")
-    ap.add_argument("--motor", choices=["chirp", "el"], default="el",
+    ap.add_argument("--motor", choices=["chirp", "el", "gemini"], default="gemini",
                     help="voice engine: el = ElevenLabs v3 where a character has an el voice (default), chirp = Google")
     a = ap.parse_args()
     global MOTOR
@@ -231,6 +310,12 @@ def main():
             sahneler.append((sid, [s]))
     sira = {s["id"]: i for i, s in enumerate(liste, 1)}
     for sid, grup in sahneler:
+        gem_ok = MOTOR == "gemini" and all(isinstance(kimler.get(s["kim"]), dict) and kimler[s["kim"]].get("gemini")
+                                           for s in grup)
+        if gem_ok:
+            satirlar.update(sahne_gemini(sid or grup[0]["id"], grup, kimler, ses_klasor, proje, sira, a.yeniden_ses,
+                                         a.kurgu))
+            continue
         el_ok = MOTOR == "el" and all(isinstance(kimler.get(s["kim"]), dict) and kimler[s["kim"]].get("el") for s in grup)
         if el_ok:
             satirlar.update(sahne_uret(sid or grup[0]["id"], grup, kimler, ses_klasor, proje, sira, a.yeniden_ses))

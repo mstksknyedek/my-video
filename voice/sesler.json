@@ -104,7 +104,8 @@
       "voice_id": "XrExE9yKIg1WjnnlVkGX",
       "ad": "Matilda - olgun, sakin"
     },
-    "_not": "Gecikmiş Mektuplar"
+    "_not": "Gecikmiş Mektuplar",
+    "gemini": "Sulafat"
   },
   "sefik": {
     "ses": "tr-TR-Chirp3-HD-Charon",
@@ -112,7 +113,8 @@
       "voice_id": "nPczCjzI2devNBz1zQrb",
       "ad": "Brian - derin, yorgun"
     },
-    "_not": "Gecikmiş Mektuplar"
+    "_not": "Gecikmiş Mektuplar",
+    "gemini": "Algenib"
   },
   "ayten": {
     "ses": "tr-TR-Chirp3-HD-Vindemiatrix",
@@ -120,7 +122,8 @@
       "voice_id": "pFZP5JQG7iQjIQuC4Bku",
       "ad": "Lily - kadife, zarif"
     },
-    "_not": "Gecikmiş Mektuplar"
+    "_not": "Gecikmiş Mektuplar",
+    "gemini": "Vindemiatrix"
   },
   "selim": {
     "ses": "tr-TR-Chirp3-HD-Puck",
@@ -128,7 +131,8 @@
       "voice_id": "bIHbv24MWmeRgasZH58o",
       "ad": "Will - genç, umutlu"
     },
-    "_not": "Gecikmiş Mektuplar"
+    "_not": "Gecikmiş Mektuplar",
+    "gemini": "Iapetus"
   },
   "nermin": {
     "ses": "tr-TR-Chirp3-HD-Sulafat",
@@ -136,6 +140,7 @@
       "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
       "ad": "Alice - yumuşak"
     },
-    "_not": "Gecikmiş Mektuplar"
+    "_not": "Gecikmiş Mektuplar",
+    "gemini": "Achernar"
   }
 }
