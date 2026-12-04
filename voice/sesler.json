@@ -172,5 +172,20 @@
     "ses": "tr-TR-Chirp3-HD-Puck",
     "gemini": "Puck",
     "_not": "Gecikmiş Mektuplar B3 - 8 yaş öğrenci (Gemini'de çocuk sesi yok)"
+  },
+  "gulten": {
+    "ses": "tr-TR-Chirp3-HD-Kore",
+    "gemini": "Kore",
+    "_not": "Gecikmiş Mektuplar B4 - 64 yaş, keskin, kırgın"
+  },
+  "sevim": {
+    "ses": "tr-TR-Chirp3-HD-Gacrux",
+    "gemini": "Gacrux",
+    "_not": "Gecikmiş Mektuplar B4 - 67 yaş abla, yumuşak, olgun"
+  },
+  "sevim-genc": {
+    "ses": "tr-TR-Chirp3-HD-Despina",
+    "gemini": "Despina",
+    "_not": "Gecikmiş Mektuplar B4 - Sevim 1987'de 30 yaşında, mektup sesi"
   }
 }

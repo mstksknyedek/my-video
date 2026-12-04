@@ -1,0 +1,190 @@
+=== GECİKMİŞ MEKTUPLAR · Bölüm 4: Özür · Gemini (Nano Banana) istemleri ===
+Toplam 48 kare. Nasıl kullanılır:
+1) Gemini'de yeni bir sohbet aç, model menüsünden görsel üretimi (Nano Banana) seç.
+2) Aşağıdaki İLK MESAJ'ı gönder (görsel istemez, sadece kuralları öğretir).
+3) Sonra her KARE bloğunu sırayla ayrı mesaj olarak gönder. "Ekle:" satırındaki sayfaları o mesaja görsel
+   olarak ekle (seriler/.../sayfalar). Ağız kareleri (yarı/açık) bir önceki görselin düzenlemesidir, görsel ekleme.
+4) Gelen görseli KARE numarasıyla kaydet (001.png, 002.png...). Beğenmezsen aynı bloğu tekrar gönder.
+5) Karakter kayarsa: "Karakter ekteki sayfadakinden farklı; sayfadaki gibi tekrar çiz." yaz. Sohbet 25-30
+   görseli geçince yeni sohbet açıp İLK MESAJ'ı tekrar gönder: tutarlılık korunur.
+------------------------------------------------------------------------
+
+İLK MESAJ:
+We are drawing the frames of an anime short, one image per message. Rules for every image: vertical 9:16;
+same art style in every frame; characters must match the attached character sheets exactly (face, hair,
+clothes, colours); no captions, subtitles or added text unless the prompt asks for a sign or a letter.
+Style: hand-drawn 2D anime film style (Japanese animated feature look), clean ink lines, soft cel shading, painterly backgrounds, cinematic lighting, gentle film grain, Istanbul.
+Characters: ELIF: 38-year-old Turkish woman, dark brown hair in a low messy bun under a navy PTT cap, tired kind eyes, mustard-yellow PTT postal jacket over a grey hoodie, dark jeans, worn brown boots, a canvas postal bag across her body. GULTEN: 64-year-old Turkish woman, the younger sister, sharp proud face, dark eyes, grey hair dyed dark auburn and pinned up, a floral house dress with a flour-dusted apron, flour on her hands. SEVIM: 67-year-old Turkish woman, the elder sister, soft round face, gentle sad eyes, short white hair, a lilac knitted cardigan over a dark skirt, reading glasses on a chain. SEVIM_1987: Sevim at 30 in 1987, long dark hair in a low ponytail, gentle eyes red from crying, a simple 1980s blouse with a cardigan, always drawn in warm SEPIA tones. PAMUK: a fluffy all-white street cat with green eyes and a little pink nose, plump, calm and curious. NERMIN: 62-year-old Turkish woman with Alzheimer's, short grey hair, soft lost eyes, a cream nightgown with a knitted cardigan over it.
+Reply "OK" and wait for the first frame.
+
+------------------------------------------------------------------------
+
+KARE 001 — Kanca: 'Kardeşim Gülten'e' / 'Ablan Sevim' zarfı
+Ekle: nesne-ozur-mektubu.png
+Frame 001, vertical 9:16, same style as before. Extreme close-up of an old yellowed 1987 envelope in a woman's neat handwriting: 'Kardeşim Gülten'e', and the sender line 'Ablan Sevim', a round 1987 postmark, soft morning light on old cobblestones behind.
+
+KARE 002 — Elif kapı numaralarına bakıyor: 14 ve karşıda 15 (Bu sırada söylenen: "Gönderen karşı ev. Otuz yedi yılda... beş metre.")
+Ekle: karakter-elif.png, mekan-balat.png, nesne-motor-ve-cuval.png
+Frame 002, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Morning in a narrow sloping Balat street with colourful old houses: ELIF standing beside her yellow PTT motorbike, holding the envelope, looking from door number 14 on one side to door number 15 right across the street, an amused disbelieving half smile. ELIF's mouth closed.
+
+KARE 003 — (KARE 002 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 004 — (KARE 002 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 002's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 005 — Pamuk sokağın bir yanından öbürüne geçiyor
+Ekle: karakter-pamuk.png, mekan-balat.png
+Frame 005, vertical 9:16, same style as before. Characters as in the attached sheets: PAMUK. Wide shot of the narrow Balat street from above: the two old houses facing each other, a green door marked 14 and a blue door marked 15, PAMUK the white cat calmly walking across the cobblestones from one door to the other.
+
+KARE 006 — Gülten kapıyı açıyor, Elif soruyor (Bu sırada söylenen: "Gülten Hanım? Ablanızdan bir mektup var.")
+Ekle: karakter-elif.png, karakter-gulten.png, mekan-balat.png
+Frame 006, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, GULTEN. GULTEN opening the green door number 14, flour on her hands and apron, frowning at ELIF, who stands on the step holding out the old envelope politely. ELIF's mouth closed.
+
+KARE 007 — (KARE 006 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 008 — (KARE 006 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 006's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 009 — Gülten: 'Benim ablam yok.' (Bu sırada söylenen: "Benim ablam yok.")
+Ekle: karakter-gulten.png, mekan-balat.png
+Frame 009, vertical 9:16, same style as before. Characters as in the attached sheets: GULTEN. Close-up of GULTEN in her doorway, her face turned to stone, eyes cold and hurt, glancing at the envelope. GULTEN's mouth closed.
+
+KARE 010 — (KARE 009 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only GULTEN's mouth half open, mid-word.
+
+KARE 011 — (KARE 009 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 009's image: keep everything exactly the same, only GULTEN's mouth fully open, mid-word.
+
+KARE 012 — Kapı Elif'in yüzüne kapanıyor, Pamuk kaçıyor
+Ekle: karakter-elif.png, karakter-pamuk.png, mekan-balat.png
+Frame 012, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, PAMUK. The green door number 14 slamming shut in ELIF's face, ELIF blinking, PAMUK the white cat slipping out between her boots at the last second.
+
+KARE 013 — Karşı pencerede Sevim (Bu sırada söylenen: "Otuz yedi yıldır o kapı bana açılmadı.")
+Ekle: karakter-elif.png, karakter-sevim.png, mekan-balat.png
+Frame 013, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, SEVIM. SEVIM at the open window of house number 15 across the street, a watering can in her hand over pots of red geraniums, looking down at ELIF with sad tired eyes. SEVIM's mouth closed.
+
+KARE 014 — (KARE 013 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only SEVIM's mouth half open, mid-word.
+
+KARE 015 — (KARE 013 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 013's image: keep everything exactly the same, only SEVIM's mouth fully open, mid-word.
+
+KARE 016 — Sevim kendi yazısını tanıyor (Bu sırada söylenen: "Bu benim yazım... Hiç gitmemiş mi?")
+Ekle: karakter-sevim.png, nesne-ozur-mektubu.png
+Frame 016, vertical 9:16, same style as before. Characters as in the attached sheets: SEVIM. Close-up of SEVIM at her window holding the old envelope with trembling hands, recognising her own handwriting, her glasses pushed up, eyes wide and wet. SEVIM's mouth closed.
+
+KARE 017 — (KARE 016 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only SEVIM's mouth half open, mid-word.
+
+KARE 018 — (KARE 016 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 016's image: keep everything exactly the same, only SEVIM's mouth fully open, mid-word.
+
+KARE 019 — 1987: düğün arabası gidiyor, genç Sevim pencerede (dış ses) (Bu sırada söylenen: "Gülten. Düğününe gelmedim. Babamdan korktum.")
+Ekle: karakter-sevim_1987.png, mekan-balat.png
+Frame 019, vertical 9:16, same style as before. Characters as in the attached sheets: SEVIM_1987. SEPIA-TONED, 1987, night: an old car decorated with ribbons and flowers for a wedding driving away down the same narrow Balat street; SEVIM_1987 alone at the window of house 15, crying, a hand on the glass.
+
+KARE 020 — 1987: genç Sevim mutfak masasında yazıyor (Bu sırada söylenen: "Sana kızgın değilim. Kapını çalsam... açar mısın?")
+Ekle: karakter-sevim_1987.png, nesne-ozur-mektubu.png
+Frame 020, vertical 9:16, same style as before. Characters as in the attached sheets: SEVIM_1987. SEPIA-TONED close-up, 1987: SEVIM_1987 writing a letter at a small kitchen table under a lamp, a tear falling on the paper, the words 'Kardeşim Gülten' at the top of the page.
+
+KARE 021 — Elif ve Sevim sokağı birlikte geçiyor
+Ekle: karakter-elif.png, karakter-sevim.png, karakter-pamuk.png, mekan-balat.png
+Frame 021, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, SEVIM, PAMUK. Present day, morning: ELIF arm in arm with SEVIM, slowly crossing the narrow cobbled street from door 15 to door 14, SEVIM nervous, PAMUK the white cat trotting after them.
+
+KARE 022 — Gülten kapıyı açıyor, ablasını görüp donuyor
+Ekle: karakter-elif.png, karakter-gulten.png, karakter-sevim.png, mekan-balat.png
+Frame 022, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, GULTEN, SEVIM. GULTEN flinging open door 14 angrily, then freezing: her elder sister SEVIM stands on her step next to ELIF; the two old sisters face to face for the first time in decades.
+
+KARE 023 — Elif mektubu Gülten'in eline koyuyor (Bu sırada söylenen: "Kapınızı çalmak istemiş. Otuz yedi yıl önce.")
+Ekle: karakter-elif.png, karakter-gulten.png, karakter-sevim.png, mekan-balat.png, nesne-ozur-mektubu.png
+Frame 023, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, GULTEN, SEVIM. ELIF placing the old envelope into GULTEN's floury hands, speaking calmly; SEVIM a step behind, eyes lowered. ELIF's mouth closed.
+
+KARE 024 — (KARE 023 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 025 — (KARE 023 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 023's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 026 — Gülten'in mutfağı: iki kardeş masanın iki ucunda
+Ekle: karakter-gulten.png, karakter-sevim.png, mekan-mutfak.png
+Frame 026, vertical 9:16, same style as before. Characters as in the attached sheets: GULTEN, SEVIM. A small old Istanbul kitchen, a teapot steaming on the stove, a rolled-out dough on the counter: GULTEN and SEVIM sitting at opposite ends of a small kitchen table, GULTEN reading the old letter in silence.
+
+KARE 027 — Gülten: 'Her bayram kapına kadar geldim.' (Bu sırada söylenen: "Her bayram kapına kadar geldim. Çalamadım.")
+Ekle: karakter-gulten.png, mekan-mutfak.png
+Frame 027, vertical 9:16, same style as before. Characters as in the attached sheets: GULTEN. GULTEN at the kitchen table holding the letter, eyes still on it, tears running down, lips trembling. GULTEN's mouth closed.
+
+KARE 028 — (KARE 027 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only GULTEN's mouth half open, mid-word.
+
+KARE 029 — (KARE 027 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 027's image: keep everything exactly the same, only GULTEN's mouth fully open, mid-word.
+
+KARE 030 — Sevim: 'Ben de.' (Bu sırada söylenen: "Ben de.")
+Ekle: karakter-sevim.png, mekan-mutfak.png
+Frame 030, vertical 9:16, same style as before. Characters as in the attached sheets: SEVIM. Close-up of SEVIM across the kitchen table, crying quietly, a small nod. SEVIM's mouth closed.
+
+KARE 031 — (KARE 030 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only SEVIM's mouth half open, mid-word.
+
+KARE 032 — (KARE 030 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 030's image: keep everything exactly the same, only SEVIM's mouth fully open, mid-word.
+
+KARE 033 — Pamuk masaya zıplıyor
+Ekle: karakter-gulten.png, karakter-sevim.png, karakter-pamuk.png, mekan-mutfak.png
+Frame 033, vertical 9:16, same style as before. Characters as in the attached sheets: GULTEN, SEVIM, PAMUK. PAMUK the white cat jumping onto the kitchen table and sitting down right between GULTEN's and SEVIM's hands, looking from one sister to the other.
+
+KARE 034 — Gülten kediye bakıp gülümsüyor (Bu sırada söylenen: "Bu kedi de hep sana kaçıyordu.")
+Ekle: karakter-gulten.png, karakter-pamuk.png, mekan-mutfak.png
+Frame 034, vertical 9:16, same style as before. Characters as in the attached sheets: GULTEN, PAMUK. GULTEN looking at PAMUK on the table, sniffling, a small reluctant smile breaking through her tears. GULTEN's mouth closed.
+
+KARE 035 — (KARE 034 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only GULTEN's mouth half open, mid-word.
+
+KARE 036 — (KARE 034 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 034's image: keep everything exactly the same, only GULTEN's mouth fully open, mid-word.
+
+KARE 037 — Sevim gözyaşları içinde gülüyor (Bu sırada söylenen: "Ben de hep sana geri yolluyordum.")
+Ekle: karakter-gulten.png, karakter-sevim.png, karakter-pamuk.png, mekan-mutfak.png
+Frame 037, vertical 9:16, same style as before. Characters as in the attached sheets: GULTEN, SEVIM, PAMUK. SEVIM laughing through her tears, one hand stroking PAMUK, the other reaching across the table toward GULTEN's hand. SEVIM's mouth closed.
+
+KARE 038 — (KARE 037 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only SEVIM's mouth half open, mid-word.
+
+KARE 039 — (KARE 037 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 037's image: keep everything exactly the same, only SEVIM's mouth fully open, mid-word.
+
+KARE 040 — Elif'in telefonu: 'Şefik Bey · 6 cevapsız arama'
+Ekle: karakter-elif.png, mekan-mutfak.png
+Frame 040, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Close-up of ELIF's phone buzzing in her hand at the kitchen doorway, the screen reads 'Şefik Bey · 6 cevapsız arama'; the two sisters blurred in the background.
+
+KARE 041 — Elif telefonu ters çevirip kapıyı sessizce kapatıyor
+Ekle: karakter-elif.png, karakter-pamuk.png, mekan-mutfak.png
+Frame 041, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, PAMUK. ELIF in the doorway turning her phone face down and quietly pulling the kitchen door closed; through the closing gap the two sisters hold hands across the table, PAMUK between them.
+
+KARE 042 — Gece, Elif'in evi: Nermin uyuyor, Elif mektupları diziyor
+Ekle: karakter-elif.png, karakter-nermin.png, mekan-ev.png, nesne-motor-ve-cuval.png
+Frame 042, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, NERMIN. Night in ELIF's living room, a single warm lamp: NERMIN asleep in her armchair under a blanket, ELIF sitting on the floor laying out dozens of old yellowed envelopes from the canvas mail sack in neat rows.
+
+KARE 043 — Damgalar: hepsi Mart 1987'nin aynı haftası (Bu sırada söylenen: "Hepsi aynı hafta...")
+Ekle: karakter-elif.png, nesne-ozur-mektubu.png
+Frame 043, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Extreme close-up of a row of old envelopes on the floor, their round postmarks clearly dated '16.03.1987', '17.03.1987', '18.03.1987', '19.03.1987', ELIF's finger moving along them.
+
+KARE 044 — Elif: 'Saklanmış.' (Bu sırada söylenen: "Bu çuval kaybolmamış. Saklanmış.")
+Ekle: karakter-elif.png, mekan-ev.png
+Frame 044, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF. Close-up of ELIF's face lit from below by the lamp, envelopes around her, a cold realisation in her eyes. ELIF's mouth closed.
+
+KARE 045 — (KARE 044 görseli sohbette açıkken, görsel eklemeden yaz)
+Edit the last image: keep everything exactly the same, only ELIF's mouth half open, mid-word.
+
+KARE 046 — (KARE 044 görselini yeniden ekle ya da üstüne yaz)
+Edit KARE 044's image: keep everything exactly the same, only ELIF's mouth fully open, mid-word.
+
+KARE 047 — Nermin uykusunda mırıldanıyor (Bu sırada söylenen: "Mektup geldi mi?")
+Ekle: karakter-elif.png, karakter-nermin.png, mekan-ev.png
+Frame 047, vertical 9:16, same style as before. Characters as in the attached sheets: ELIF, NERMIN. NERMIN asleep in her armchair, head tilted, lips slightly parted as if murmuring in her sleep, ELIF in the foreground turning to look at her.
+
+KARE 048 — Son kart: yerde açık çuval
+Ekle: nesne-motor-ve-cuval.png, mekan-ev.png
+Frame 048, vertical 9:16, same style as before. The old canvas mail sack open on the dark living-room floor, envelopes spilling out in the lamp light, one envelope addressed to 'Nermin Tuna' on top; empty dark space at the top for a title.

@@ -1,0 +1,64 @@
+=== GECİKMİŞ MEKTUPLAR · Bölüm 4 için yeni sayfalar (Gemini / Nano Banana) ===
+Bölüm 4'te yeni 4 karakter (biri kedi), 2 mekân ve 1 nesne var. Bunları bölüm karelerinden ÖNCE çiz.
+(Elif, Nermin, sarı motor ve çuval, Elif'in evi sayfaları zaten var; onları yeniden çizme.)
+
+Nasıl kullanılır:
+1) Gemini'de yeni sohbet aç, görsel üretimini (Nano Banana) seç.
+2) İlk mesaja STİL REFERANSI olarak karakter-elif.png ve karakter-hasan.png'yi ekle, İLK MESAJ'ı gönder.
+3) Sonra her SAYFA bloğunu ayrı mesaj olarak gönder; gelen görseli blokta yazan adla kaydet.
+4) Bitince 7 sayfayı panele "Gecikmiş Mektuplar · karakter ve mekân sayfaları" olarak yükle.
+   Sonra bölüm kareleri için b04-gemini.txt'ye geç.
+------------------------------------------------------------------------
+
+İLK MESAJ (karakter-elif.png ve karakter-hasan.png ekli):
+I am making an emotional anime series called "Gecikmiş Mektuplar" (Delayed Letters), set in Istanbul. The two
+attached images are existing sheets from the series: match their art style exactly in everything you draw
+(hand-drawn 2D anime film style, clean ink lines, soft cel shading, warm nostalgic lighting, gentle film grain).
+I will ask for one reference sheet per message. No text or logos on the sheets unless I ask for it. Reply "OK"
+and wait.
+
+------------------------------------------------------------------------
+
+SAYFA 1 → karakter-gulten.png
+Character reference sheet on a plain white background, same style as the attached sheets: GULTEN, a 64-year-old
+Turkish woman, the younger of two sisters: sharp proud face, dark eyes, grey hair dyed dark auburn and pinned up,
+a floral house dress with a flour-dusted apron, flour on her hands, house slippers. Full body front view and side
+view, plus three face close-ups: cold and hurt, crying, a small reluctant smile.
+
+SAYFA 2 → karakter-sevim.png
+(karakter-gulten.png'yi ekle) Character reference sheet on a plain white background: SEVIM, a 67-year-old Turkish
+woman, GULTEN's elder sister (a family resemblance in the eyes, but a softer face): soft round face, gentle sad
+eyes, short white hair, a lilac knitted cardigan over a dark skirt, reading glasses on a chain. Full body front
+and side, plus face close-ups: sad and tired, shocked, laughing through tears. Draw her once standing next to
+GULTEN to show their height difference (SEVIM is a little shorter and rounder).
+
+SAYFA 3 → karakter-sevim_1987.png
+(karakter-sevim.png'yi ekle) Character reference sheet on a plain white background, drawn entirely in warm SEPIA
+tones like an old photograph: SEVIM_1987, the same person as the attached SEVIM sheet but at 30 in 1987: long
+dark hair in a low ponytail, gentle eyes, a simple 1980s blouse with a cardigan. Full body front and side, plus
+face close-ups: crying at a window, writing a letter, ashamed.
+
+SAYFA 4 → karakter-pamuk.png
+Character reference sheet on a plain white background: PAMUK, a fluffy all-white street cat with green eyes and
+a little pink nose, plump, calm and curious. Views: walking (side), sitting (front), jumping, curled up asleep,
+plus a face close-up. The same cat in every pose.
+
+SAYFA 5 → mekan-balat.png
+Vertical 9:16 location sheet, no people: a narrow sloping cobbled street in Balat, Istanbul, in morning light,
+old colourful wooden and stone houses with bay windows. Two old houses face each other very closely across the
+street: on the left a house with a GREEN front door numbered "14", on the right a house with a BLUE front door
+numbered "15" and a first-floor window with pots of red geraniums. Inset at the bottom: the same street at night
+with a single street lamp.
+
+SAYFA 6 → mekan-mutfak.png
+Vertical 9:16 location sheet, no people: GULTEN's small old Istanbul kitchen, a small wooden table with two
+chairs at opposite ends, a lace tablecloth, a double Turkish teapot steaming on a gas stove, rolled-out dough
+and a flour jar on the counter, a window over the sink looking onto the narrow street, a wooden door to the
+hallway.
+
+SAYFA 7 → nesne-ozur-mektubu.png
+Object reference sheet on a plain white background: (a) the front of a yellowed 1987 envelope in a woman's neat
+handwriting "Kardeşim Gülten'e", with the sender line "Ablan Sevim" and a round 1987 postmark; (b) the unfolded
+letter on plain paper, a woman's neat handwriting, starting with "Gülten." and with a small faded tear stain;
+(c) a row of five old envelopes with round postmarks clearly dated "16.03.1987", "17.03.1987", "18.03.1987",
+"19.03.1987", "20.03.1987". Clear, readable Turkish text exactly as written.

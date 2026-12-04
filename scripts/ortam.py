@@ -131,6 +131,19 @@ PRESET = {
     "depo": dict(oda="buyuk", yogunluk=0.0, ses=0.0, satir=[],
         yatak=[("brown", 180, 0.2, 0.2), ("sine60", 0, 0.03, 0)],
         olay=[("step-concrete.wav", 5.0, 0.12), ("car_door-slam.wav", 24.0, 0.05)]),
+    # episode 4: a narrow Balat street in the morning, two old houses facing each other
+    "balat": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
+        yatak=[("pink", 650, 0.06, 0), ("brown", 230, 0.1, 0.15)],
+        olay=[("gull.wav", 8.0, 0.16), ("chirp-robin.wav", 6.0, 0.1), ("step-stone.wav", 7.0, 0.1),
+              ("ship_horn-blast.wav", 33.0, 0.05), ("dog-bark.wav", 27.0, 0.04)]),
+    # the same street in 1987 at night, after the wedding car has gone
+    "balat-1987": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
+        yatak=[("brown", 260, 0.14, 0.5), ("pink", 900, 0.03, 0)],
+        olay=[("dog-bark.wav", 16.0, 0.04), ("owl-hoot.wav", 22.0, 0.05)], dongu=[(FOLEY / "clock-ticktock.wav", 0.2)]),
+    # Gülten's small kitchen: a kettle on low, a clock, the street faintly outside
+    "mutfak-gunduz": dict(oda="kucuk", yogunluk=0.0, ses=0.0, satir=[],
+        yatak=[("pink", 300, 0.05, 0)],
+        olay=[("kettle-boil.wav", 15.0, 0.12), ("gull.wav", 19.0, 0.06)], dongu=[(FOLEY / "clock-ticktock.wav", 0.22)]),
     "sehir-gece": dict(oda="dis", yogunluk=0.0, ses=0.0, satir=[],
         yatak=[("brown", 250, 0.45, 0.2), ("pink", 1800, 0.08, 0)],
         olay=[("whoosh-low.wav", 7.0, 0.2), ("owl-hoot.wav", 18.0, 0.1)]),
@@ -292,15 +305,21 @@ def foley_mektup(tmp):
     birlesik("defter-kapanma", [(F("cloth-rustle.wav"), 0.0, 0.3), (F("book-shut.wav"), 0.25, 0.4)], tmp,
              ",lowpass=f=3500", maks=1.0)
     birlesik("kumas", [(F("cloth-rustle.wav"), 0.0, 0.6), (F("cloth-rustle.wav"), 0.5, 0.4)], tmp, maks=1.3)
+    # episode 4
+    birlesik("kedi", [(F("cat-meow.wav"), 0.0, 0.7)], tmp, maks=1.4)
+    birlesik("kapi-carpma", [(F("door-slam.wav"), 0.0, 0.9)], tmp, maks=1.5)
+    birlesik("sulama", [(F("water-pour.wav"), 0.0, 0.5)], tmp, ",lowpass=f=5000", maks=2.5)
     birlesik("tren-duduk", [(F("train-horn.wav"), 0.0, 0.6)], tmp, ",lowpass=f=1800,aecho=0.8:0.8:200:0.3", maks=3.0)
 
 
 def main():
     CIKTI_ORTAM.mkdir(parents=True, exist_ok=True)
     CIKTI_FOLEY.mkdir(parents=True, exist_ok=True)
-    secim = sys.argv[1:] or list(PRESET)
+    # "--foley" rebuilds the one-shots alone; preset names rebuild only those presets
+    args = [a for a in sys.argv[1:] if a != "--foley"]
+    secim = args if sys.argv[1:] else list(PRESET)
     tmp = Path(tempfile.mkdtemp())
-    if not sys.argv[1:]:
+    if not sys.argv[1:] or "--foley" in sys.argv[1:]:
         foley_kur(tmp)
         foley_mektup(tmp)
     for ad in secim:

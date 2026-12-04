@@ -1,0 +1,451 @@
+{
+  "proje": "gm-b04",
+  "satirlar": [
+    {
+      "id": "e1",
+      "kim": "elif",
+      "sahne": "sokak",
+      "metin": "Gönderen karşı ev. Otuz yedi yılda... beş metre.",
+      "duygu": "[amused] [quietly] [disbelief]"
+    },
+    {
+      "id": "e2",
+      "kim": "elif",
+      "sahne": "sokak",
+      "metin": "Gülten Hanım? Ablanızdan bir mektup var.",
+      "duygu": "[polite] [gentle]"
+    },
+    {
+      "id": "g1",
+      "kim": "gulten",
+      "sahne": "sokak",
+      "metin": "Benim ablam yok.",
+      "duygu": "[cold] [hurt] [flat]"
+    },
+    {
+      "id": "s1",
+      "kim": "sevim",
+      "sahne": "pencere",
+      "metin": "Otuz yedi yıldır o kapı bana açılmadı.",
+      "duygu": "[sad] [tired] [softly]"
+    },
+    {
+      "id": "s2",
+      "kim": "sevim",
+      "sahne": "pencere",
+      "metin": "Bu benim yazım... Hiç gitmemiş mi?",
+      "duygu": "[shocked] [trembling] [whisper]"
+    },
+    {
+      "id": "y1",
+      "kim": "sevim-genc",
+      "sahne": "mektup",
+      "metin": "Gülten. Düğününe gelmedim. Babamdan korktum.",
+      "duygu": "[a young woman reading her own letter] [ashamed] [holding back tears]"
+    },
+    {
+      "id": "y2",
+      "kim": "sevim-genc",
+      "sahne": "mektup",
+      "metin": "Sana kızgın değilim. Kapını çalsam... açar mısın?",
+      "duygu": "[pleading] [hopeful] [soft]"
+    },
+    {
+      "id": "e3",
+      "kim": "elif",
+      "sahne": "kapi",
+      "metin": "Kapınızı çalmak istemiş. Otuz yedi yıl önce.",
+      "duygu": "[calm] [kind] [firm]"
+    },
+    {
+      "id": "g2",
+      "kim": "gulten",
+      "sahne": "mutfak",
+      "metin": "Her bayram kapına kadar geldim. Çalamadım.",
+      "duygu": "[voice breaking] [not looking up]"
+    },
+    {
+      "id": "s3",
+      "kim": "sevim",
+      "sahne": "mutfak",
+      "metin": "Ben de.",
+      "duygu": "[barely audible] [tears]"
+    },
+    {
+      "id": "g3",
+      "kim": "gulten",
+      "sahne": "mutfak",
+      "metin": "Bu kedi de hep sana kaçıyordu.",
+      "duygu": "[sniffling] [a small reluctant smile]"
+    },
+    {
+      "id": "s4",
+      "kim": "sevim",
+      "sahne": "mutfak",
+      "metin": "Ben de hep sana geri yolluyordum.",
+      "duygu": "[laughing through tears] [warm]"
+    },
+    {
+      "id": "e4",
+      "kim": "elif",
+      "sahne": "ev",
+      "metin": "Hepsi aynı hafta...",
+      "duygu": "[whisper] [slowly realising]"
+    },
+    {
+      "id": "e5",
+      "kim": "elif",
+      "sahne": "ev",
+      "metin": "Bu çuval kaybolmamış. Saklanmış.",
+      "duygu": "[low] [certain] [uneasy]"
+    },
+    {
+      "id": "n1",
+      "kim": "nermin",
+      "sahne": "ev",
+      "metin": "Mektup geldi mi?",
+      "duygu": "[asleep] [murmuring] [faint]"
+    }
+  ],
+  "cekimler": [
+    {
+      "kare": "001",
+      "aciklama": "1. Kanca: 'Kardeşim Gülten'e' / 'Ablan Sevim' zarfı",
+      "sure": 2.0,
+      "kamera": "hizli-yaklas",
+      "efekt": [
+        "kalp"
+      ],
+      "gecis": "karartma",
+      "ortam": "balat"
+    },
+    {
+      "kare": {
+        "kapali": "002",
+        "yari": "003",
+        "acik": "004"
+      },
+      "aciklama": "2. Elif kapı numaralarına bakıyor: 14 ve karşıda 15",
+      "satir": "e1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "005",
+      "aciklama": "3. Pamuk sokağın bir yanından öbürüne geçiyor",
+      "sure": 2.2,
+      "kamera": "saga"
+    },
+    {
+      "kare": {
+        "kapali": "006",
+        "yari": "007",
+        "acik": "008"
+      },
+      "aciklama": "4. Gülten kapıyı açıyor, Elif soruyor",
+      "satir": "e2",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "009",
+        "yari": "010",
+        "acik": "011"
+      },
+      "aciklama": "5. Gülten: 'Benim ablam yok.'",
+      "satir": "g1",
+      "kamera": "hizli-yaklas"
+    },
+    {
+      "kare": "012",
+      "aciklama": "6. Kapı Elif'in yüzüne kapanıyor, Pamuk kaçıyor",
+      "sure": 1.8,
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "013",
+        "yari": "014",
+        "acik": "015"
+      },
+      "aciklama": "7. Karşı pencerede Sevim",
+      "satir": "s1",
+      "kamera": "yukari"
+    },
+    {
+      "kare": {
+        "kapali": "016",
+        "yari": "017",
+        "acik": "018"
+      },
+      "aciklama": "8. Sevim kendi yazısını tanıyor",
+      "satir": "s2",
+      "kamera": "yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": "019",
+      "aciklama": "9. 1987: düğün arabası gidiyor, genç Sevim pencerede (dış ses)",
+      "satir": "y1",
+      "kamera": "uzaklas",
+      "gecis": "erime",
+      "ortam": "balat-1987"
+    },
+    {
+      "kare": "020",
+      "aciklama": "10. 1987: genç Sevim mutfak masasında yazıyor",
+      "satir": "y2",
+      "kamera": "asagi"
+    },
+    {
+      "kare": "021",
+      "aciklama": "11. Elif ve Sevim sokağı birlikte geçiyor",
+      "sure": 2.4,
+      "kamera": "sola",
+      "gecis": "erime",
+      "ortam": "balat"
+    },
+    {
+      "kare": "022",
+      "aciklama": "12. Gülten kapıyı açıyor, ablasını görüp donuyor",
+      "sure": 2.4,
+      "kamera": "hizli-yaklas",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": {
+        "kapali": "023",
+        "yari": "024",
+        "acik": "025"
+      },
+      "aciklama": "13. Elif mektubu Gülten'in eline koyuyor",
+      "satir": "e3",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "026",
+      "aciklama": "14. Gülten'in mutfağı: iki kardeş masanın iki ucunda",
+      "sure": 2.6,
+      "kamera": "yaklas",
+      "gecis": "erime",
+      "ortam": "mutfak-gunduz"
+    },
+    {
+      "kare": {
+        "kapali": "027",
+        "yari": "028",
+        "acik": "029"
+      },
+      "aciklama": "15. Gülten: 'Her bayram kapına kadar geldim.'",
+      "satir": "g2",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": {
+        "kapali": "030",
+        "yari": "031",
+        "acik": "032"
+      },
+      "aciklama": "16. Sevim: 'Ben de.'",
+      "satir": "s3",
+      "kamera": "sabit"
+    },
+    {
+      "kare": "033",
+      "aciklama": "17. Pamuk masaya zıplıyor",
+      "sure": 1.8,
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "034",
+        "yari": "035",
+        "acik": "036"
+      },
+      "aciklama": "18. Gülten kediye bakıp gülümsüyor",
+      "satir": "g3",
+      "kamera": "sabit"
+    },
+    {
+      "kare": {
+        "kapali": "037",
+        "yari": "038",
+        "acik": "039"
+      },
+      "aciklama": "19. Sevim gözyaşları içinde gülüyor",
+      "satir": "s4",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "040",
+      "aciklama": "20. Elif'in telefonu: 'Şefik Bey · 6 cevapsız arama'",
+      "sure": 2.2,
+      "kamera": "hizli-yaklas"
+    },
+    {
+      "kare": "041",
+      "aciklama": "21. Elif telefonu ters çevirip kapıyı sessizce kapatıyor",
+      "sure": 2.4,
+      "kamera": "uzaklas"
+    },
+    {
+      "kare": "042",
+      "aciklama": "22. Gece, Elif'in evi: Nermin uyuyor, Elif mektupları diziyor",
+      "sure": 2.4,
+      "kamera": "asagi",
+      "gecis": "karartma",
+      "ortam": "ev-gece"
+    },
+    {
+      "kare": "043",
+      "aciklama": "23. Damgalar: hepsi Mart 1987'nin aynı haftası",
+      "satir": "e4",
+      "kamera": "saga",
+      "efekt": [
+        "kalp"
+      ]
+    },
+    {
+      "kare": {
+        "kapali": "044",
+        "yari": "045",
+        "acik": "046"
+      },
+      "aciklama": "24. Elif: 'Saklanmış.'",
+      "satir": "e5",
+      "kamera": "hizli-yaklas"
+    },
+    {
+      "kare": "047",
+      "aciklama": "25. Nermin uykusunda mırıldanıyor",
+      "satir": "n1",
+      "kamera": "yaklas"
+    },
+    {
+      "kare": "048",
+      "aciklama": "26. Son kart: yerde açık çuval",
+      "sure": 3.2,
+      "kamera": "yaklas",
+      "gecis": "erime"
+    }
+  ],
+  "sfx": [
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 1,
+      "kaydir": 0.3,
+      "ses": 0.4,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kedi.wav",
+      "cekim": 3,
+      "kaydir": 0.6,
+      "ses": 0.3,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/ahsap-kapi.wav",
+      "cekim": 4,
+      "kaydir": 0.0,
+      "ses": 0.45,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kapi-carpma.wav",
+      "cekim": 6,
+      "kaydir": 0.1,
+      "ses": 0.6
+    },
+    {
+      "dosya": "sfx/foley/kedi.wav",
+      "cekim": 6,
+      "kaydir": 0.6,
+      "ses": 0.35
+    },
+    {
+      "dosya": "sfx/foley/sulama.wav",
+      "cekim": 7,
+      "kaydir": 0.0,
+      "ses": 0.25,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 8,
+      "kaydir": 0.4,
+      "ses": 0.45
+    },
+    {
+      "dosya": "sfx/foley/kalem.wav",
+      "cekim": 10,
+      "kaydir": 0.3,
+      "ses": 0.3,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kapi-vurma.wav",
+      "cekim": 12,
+      "kaydir": 0.0,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 12,
+      "kaydir": 1.3,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/foley/kagit-toplama.wav",
+      "cekim": 14,
+      "kaydir": 0.3,
+      "ses": 0.3,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kedi.wav",
+      "cekim": 17,
+      "kaydir": 0.2,
+      "ses": 0.4
+    },
+    {
+      "dosya": "sfx/telefon-titresim.wav",
+      "cekim": 20,
+      "kaydir": 0.0,
+      "ses": 0.45,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kagit-toplama.wav",
+      "cekim": 22,
+      "kaydir": 0.2,
+      "ses": 0.35,
+      "tasabilir": true
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 23,
+      "kaydir": 0.3,
+      "ses": 0.5
+    },
+    {
+      "dosya": "sfx/foley/kalp.wav",
+      "cekim": 26,
+      "kaydir": 0.3,
+      "ses": 0.5
+    }
+  ],
+  "muzik": {
+    "dosya": "sfx/muzik/gm-b04-lyria.mp3",
+    "ses": 0.2,
+    "bas_cekim": 9,
+    "son_cekim": 22
+  },
+  "son_kart": {
+    "baslik": "GECİKMİŞ MEKTUPLAR · Bölüm 4",
+    "soru": "Sizce çuvalı kim sakladı? 👇"
+  }
+}
