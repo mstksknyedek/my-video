@@ -1,0 +1,480 @@
+[
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/01-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Müsait misin kızım? Kısa bir konu var.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Müsait",
+        "baslangic": 0.0,
+        "bitis": 0.404
+      },
+      {
+        "kelime": "misin",
+        "baslangic": 0.404,
+        "bitis": 0.75
+      },
+      {
+        "kelime": "kızım?",
+        "baslangic": 0.75,
+        "bitis": 1.097
+      },
+      {
+        "kelime": "Kısa",
+        "baslangic": 1.097,
+        "bitis": 1.386
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.386,
+        "bitis": 1.616
+      },
+      {
+        "kelime": "konu",
+        "baslangic": 1.616,
+        "bitis": 1.905
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.905,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kemal Bey, üç dakikalık sesli mesaj kısa mı?",
+    "ton": null,
+    "sure": 3.216,
+    "kelimeler": [
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.0,
+        "bitis": 0.449
+      },
+      {
+        "kelime": "Bey,",
+        "baslangic": 0.449,
+        "bitis": 0.748
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 0.748,
+        "bitis": 0.972
+      },
+      {
+        "kelime": "dakikalık",
+        "baslangic": 0.972,
+        "bitis": 1.72
+      },
+      {
+        "kelime": "sesli",
+        "baslangic": 1.72,
+        "bitis": 2.169
+      },
+      {
+        "kelime": "mesaj",
+        "baslangic": 2.169,
+        "bitis": 2.618
+      },
+      {
+        "kelime": "kısa",
+        "baslangic": 2.618,
+        "bitis": 2.992
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 2.992,
+        "bitis": 3.216
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ben de yazacaktım, kombi iki gündür çalışmıyor.",
+    "ton": null,
+    "sure": 3.168,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.275
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.275,
+        "bitis": 0.482
+      },
+      {
+        "kelime": "yazacaktım,",
+        "baslangic": 0.482,
+        "bitis": 1.24
+      },
+      {
+        "kelime": "kombi",
+        "baslangic": 1.24,
+        "bitis": 1.653
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 1.653,
+        "bitis": 1.928
+      },
+      {
+        "kelime": "gündür",
+        "baslangic": 1.928,
+        "bitis": 2.41
+      },
+      {
+        "kelime": "çalışmıyor.",
+        "baslangic": 2.41,
+        "bitis": 3.168
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/04-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Biliyorum kızım, ondan yazdım.",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.497
+      },
+      {
+        "kelime": "kızım,",
+        "baslangic": 0.497,
+        "bitis": 0.794
+      },
+      {
+        "kelime": "ondan",
+        "baslangic": 0.794,
+        "bitis": 1.092
+      },
+      {
+        "kelime": "yazdım.",
+        "baslangic": 1.092,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tamirci mi geliyor?",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Tamirci",
+        "baslangic": 0.0,
+        "bitis": 0.455
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 0.455,
+        "bitis": 0.625
+      },
+      {
+        "kelime": "geliyor?",
+        "baslangic": 0.625,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/06-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Yok. Kombi eskiymiş, yenisini aldım.",
+    "ton": null,
+    "sure": 2.328,
+    "kelimeler": [
+      {
+        "kelime": "Yok.",
+        "baslangic": 0.0,
+        "bitis": 0.274
+      },
+      {
+        "kelime": "Kombi",
+        "baslangic": 0.274,
+        "bitis": 0.685
+      },
+      {
+        "kelime": "eskiymiş,",
+        "baslangic": 0.685,
+        "bitis": 1.301
+      },
+      {
+        "kelime": "yenisini",
+        "baslangic": 1.301,
+        "bitis": 1.917
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 1.917,
+        "bitis": 2.328
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kemal Bey, çok teşekkür ederim!",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.0,
+        "bitis": 0.48
+      },
+      {
+        "kelime": "Bey,",
+        "baslangic": 0.48,
+        "bitis": 0.8
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.8,
+        "bitis": 1.12
+      },
+      {
+        "kelime": "teşekkür",
+        "baslangic": 1.12,
+        "bitis": 1.84
+      },
+      {
+        "kelime": "ederim!",
+        "baslangic": 1.84,
+        "bitis": 2.4
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/08-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Rica ederim. Yeni kombi otuz bin lira.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Rica",
+        "baslangic": 0.0,
+        "bitis": 0.308
+      },
+      {
+        "kelime": "ederim.",
+        "baslangic": 0.308,
+        "bitis": 0.739
+      },
+      {
+        "kelime": "Yeni",
+        "baslangic": 0.739,
+        "bitis": 1.048
+      },
+      {
+        "kelime": "kombi",
+        "baslangic": 1.048,
+        "bitis": 1.417
+      },
+      {
+        "kelime": "otuz",
+        "baslangic": 1.417,
+        "bitis": 1.725
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 1.725,
+        "bitis": 1.972
+      },
+      {
+        "kelime": "lira.",
+        "baslangic": 1.972,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bunu bana neden söylüyorsunuz?",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Bunu",
+        "baslangic": 0.0,
+        "bitis": 0.288
+      },
+      {
+        "kelime": "bana",
+        "baslangic": 0.288,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.576,
+        "bitis": 0.922
+      },
+      {
+        "kelime": "söylüyorsunuz?",
+        "baslangic": 0.922,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/10-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Kiraya ekledim. Ayda bin lira, sonsuza kadar.",
+    "ton": null,
+    "sure": 3.024,
+    "kelimeler": [
+      {
+        "kelime": "Kiraya",
+        "baslangic": 0.0,
+        "bitis": 0.492
+      },
+      {
+        "kelime": "ekledim.",
+        "baslangic": 0.492,
+        "bitis": 1.055
+      },
+      {
+        "kelime": "Ayda",
+        "baslangic": 1.055,
+        "bitis": 1.407
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 1.407,
+        "bitis": 1.688
+      },
+      {
+        "kelime": "lira,",
+        "baslangic": 1.688,
+        "bitis": 2.039
+      },
+      {
+        "kelime": "sonsuza",
+        "baslangic": 2.039,
+        "bitis": 2.602
+      },
+      {
+        "kelime": "kadar.",
+        "baslangic": 2.602,
+        "bitis": 3.024
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Otuz ay sonra kombi benim mi oluyor?",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Otuz",
+        "baslangic": 0.0,
+        "bitis": 0.313
+      },
+      {
+        "kelime": "ay",
+        "baslangic": 0.313,
+        "bitis": 0.501
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 0.501,
+        "bitis": 0.877
+      },
+      {
+        "kelime": "kombi",
+        "baslangic": 0.877,
+        "bitis": 1.253
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 1.253,
+        "bitis": 1.629
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.629,
+        "bitis": 1.817
+      },
+      {
+        "kelime": "oluyor?",
+        "baslangic": 1.817,
+        "bitis": 2.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y103-kemal-bey-kombi/12-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Yok kızım. Bir de kısa bir konu var, müsait misin?",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Yok",
+        "baslangic": 0.0,
+        "bitis": 0.196
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.196,
+        "bitis": 0.49
+      },
+      {
+        "kelime": "Bir",
+        "baslangic": 0.49,
+        "bitis": 0.686
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.686,
+        "bitis": 0.833
+      },
+      {
+        "kelime": "kısa",
+        "baslangic": 0.833,
+        "bitis": 1.078
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.078,
+        "bitis": 1.274
+      },
+      {
+        "kelime": "konu",
+        "baslangic": 1.274,
+        "bitis": 1.519
+      },
+      {
+        "kelime": "var,",
+        "baslangic": 1.519,
+        "bitis": 1.715
+      },
+      {
+        "kelime": "müsait",
+        "baslangic": 1.715,
+        "bitis": 2.058
+      },
+      {
+        "kelime": "misin?",
+        "baslangic": 2.058,
+        "bitis": 2.352
+      }
+    ]
+  }
+]

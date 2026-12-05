@@ -1,0 +1,50 @@
+[
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Müsait misin kızım? Kısa bir konu var."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Kemal Bey, üç dakikalık sesli mesaj kısa mı?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ben de yazacaktım, kombi iki gündür çalışmıyor."
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Biliyorum kızım, ondan yazdım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Tamirci mi geliyor?"
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Yok. Kombi eskiymiş, yenisini aldım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Kemal Bey, çok teşekkür ederim!"
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Rica ederim. Yeni kombi otuz bin lira."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Bunu bana neden söylüyorsunuz?"
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Kiraya ekledim. Ayda bin lira, sonsuza kadar."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Otuz ay sonra kombi benim mi oluyor?"
+  },
+  {
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Yok kızım. Bir de kısa bir konu var, müsait misin?"
+  }
+]

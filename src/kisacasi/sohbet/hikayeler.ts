@@ -360,6 +360,61 @@ export const Y102EnisteNakliyat: Hikaye = {
   ],
 };
 
+// Kemal Bey Dosyaları 1. Opening: a voice message (his habit: "Müsait misin? Kısa bir konu var").
+export const Y103KemalBeyKombi: Hikaye = {
+  kisiAdi: "Ev Sahibi Kemal Bey",
+  kisiFoto: "brand/avatar/ev-sahibi.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y103-kemal-bey-kombi",
+  saat: "08:42",
+  acilis: { tur: "sesli", gonderen: "Ev Sahibi Kemal Bey", sure: "3:12" },
+  satirlar: [
+    { kim: "sohbet-ev-sahibi", metin: "Müsait misin kızım? Kısa bir konu var.", tur: "sesli", sesliSure: "3:12" },
+    { kim: "sohbet-kadin", metin: "Kemal Bey, üç dakikalık sesli mesaj kısa mı?", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Ben de yazacaktım, kombi iki gündür çalışmıyor." },
+    { kim: "sohbet-ev-sahibi", metin: "Biliyorum kızım, ondan yazdım.", yuz: "normal" },
+    { kim: "sohbet-kadin", metin: "Tamirci mi geliyor?" },
+    { kim: "sohbet-ev-sahibi", metin: "Yok. Kombi eskiymiş, yenisini aldım.", yuz: "saskin" },
+    { kim: "sohbet-kadin", metin: "Kemal Bey, çok teşekkür ederim!", yuz: "normal" },
+    { kim: "sohbet-ev-sahibi", metin: "Rica ederim. Yeni kombi otuz bin lira.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Bunu bana neden söylüyorsunuz?", yuz: "panik" },
+    { kim: "sohbet-ev-sahibi", metin: "Kiraya ekledim. Ayda bin lira, sonsuza kadar.", yuz: "panik", sars: true, efekt: HIT },
+    { kim: "sohbet-kadin", metin: "Otuz ay sonra kombi benim mi oluyor?", yuz: "sinsi" },
+    { kim: "sohbet-ev-sahibi", metin: "Yok kızım. Bir de kısa bir konu var, müsait misin?", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
+// Aile Grubu 1. Opening: a group message. Members: Annem, Babam, Enişte (fixed voices) and the phone owner.
+const AILE_GRUBU = {
+  "sohbet-anne": { ad: "Annem ❤️", renk: "#D6336C" },
+  "sohbet-baba": { ad: "Babam", renk: "#1C7ED6" },
+  "sohbet-eniste": { ad: "Enişte", renk: "#E8590C" },
+} as const;
+
+export const Y104AileGrubuCeyrek: Hikaye = {
+  kisiAdi: "Aile Grubu",
+  kisiFoto: "brand/avatar/aile-grubu.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y104-aile-grubu-ceyrek",
+  saat: "21:05",
+  grup: AILE_GRUBU,
+  acilis: { tur: "grup", gonderen: "Aile Grubu" },
+  satirlar: [
+    { kim: "sohbet-anne", metin: "Cumartesi düğüne ne takıyoruz?" },
+    { kim: "sohbet-eniste", metin: "Ne istiyorsun? Benden çeyrek çıkmaz.", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-anne", metin: "Kızım, sen al. Sonra ödeşiriz.", yuz: "saskin" },
+    { kim: "sohbet-kadin", metin: "Anne, geçen bayramdan beri ödeşmedik.", yuz: "bikkin" },
+    { kim: "sohbet-baba", metin: "Çeyrek dört bin lira olmuş.", yuz: "saskin" },
+    { kim: "sohbet-kadin", metin: "Peki dört bini kim gönderiyor?", yuz: "sinsi" },
+    { kim: "sohbet-baba", metin: "Ben gönderirim.", tur: "silindi" },
+    { kim: "sohbet-kadin", metin: "Baba, gördüm. Mesajı sildin!", yuz: "sinsi" },
+    { kim: "sohbet-baba", metin: "Telefon bozuldu. Kapatıp açıyorum.", yuz: "bikkin" },
+    { kim: "sohbet-anne", metin: "Durun! Bizim düğünden kalan çeyrek dolapta duruyor.", yuz: "saskin", sars: true, efekt: HIT },
+    { kim: "sohbet-baba", metin: "O çeyreği bize kuzenin annesi takmıştı.", yuz: "panik" },
+    { kim: "sohbet-anne", metin: "Daha iyi. Çeyrek evine dönüyor.", yuz: "sinsi", sars: true, efekt: HIT },
+  ],
+};
+
 /* Stories Y13-Y100 live in strategy/yaziyor/parti-*.json in a compact form:
  * { id, ad (chat header), foto (public/brand/avatar/<foto>.png), ben, o (the two characters), saat, soru,
  *   s: ["b|text", "o|text", ...] } where b = the phone's owner, o = the other person, and flags before the
@@ -410,4 +465,6 @@ export const HIKAYELER: readonly { id: string; hikaye: Hikaye }[] = [
   ...([...parti1, ...parti2, ...parti3, ...parti4] as KisaHikaye[]).map(ac),
   { id: "Y101AnnemOnDortArama", hikaye: Y101AnnemOnDortArama },
   { id: "Y102EnisteNakliyat", hikaye: Y102EnisteNakliyat },
+  { id: "Y103KemalBeyKombi", hikaye: Y103KemalBeyKombi },
+  { id: "Y104AileGrubuCeyrek", hikaye: Y104AileGrubuCeyrek },
 ];

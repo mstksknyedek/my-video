@@ -1,0 +1,395 @@
+[
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Cumartesi düğüne ne takıyoruz?",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Cumartesi",
+        "baslangic": 0.0,
+        "bitis": 0.816
+      },
+      {
+        "kelime": "düğüne",
+        "baslangic": 0.816,
+        "bitis": 1.387
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.387,
+        "bitis": 1.632
+      },
+      {
+        "kelime": "takıyoruz?",
+        "baslangic": 1.632,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/03-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Ne istiyorsun? Benden çeyrek çıkmaz.",
+    "ton": null,
+    "sure": 3.552,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.304
+      },
+      {
+        "kelime": "istiyorsun?",
+        "baslangic": 0.304,
+        "bitis": 1.421
+      },
+      {
+        "kelime": "Benden",
+        "baslangic": 1.421,
+        "bitis": 2.131
+      },
+      {
+        "kelime": "çeyrek",
+        "baslangic": 2.131,
+        "bitis": 2.842
+      },
+      {
+        "kelime": "çıkmaz.",
+        "baslangic": 2.842,
+        "bitis": 3.552
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/04-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kızım, sen al. Sonra ödeşiriz.",
+    "ton": null,
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.478
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 0.478,
+        "bitis": 0.797
+      },
+      {
+        "kelime": "al.",
+        "baslangic": 0.797,
+        "bitis": 1.036
+      },
+      {
+        "kelime": "Sonra",
+        "baslangic": 1.036,
+        "bitis": 1.515
+      },
+      {
+        "kelime": "ödeşiriz.",
+        "baslangic": 1.515,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne, geçen bayramdan beri ödeşmedik.",
+    "ton": null,
+    "sure": 3.288,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.457
+      },
+      {
+        "kelime": "geçen",
+        "baslangic": 0.457,
+        "bitis": 1.005
+      },
+      {
+        "kelime": "bayramdan",
+        "baslangic": 1.005,
+        "bitis": 1.918
+      },
+      {
+        "kelime": "beri",
+        "baslangic": 1.918,
+        "bitis": 2.375
+      },
+      {
+        "kelime": "ödeşmedik.",
+        "baslangic": 2.375,
+        "bitis": 3.288
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/06-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Çeyrek dört bin lira olmuş.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Çeyrek",
+        "baslangic": 0.0,
+        "bitis": 0.56
+      },
+      {
+        "kelime": "dört",
+        "baslangic": 0.56,
+        "bitis": 0.96
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 0.96,
+        "bitis": 1.28
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 1.28,
+        "bitis": 1.68
+      },
+      {
+        "kelime": "olmuş.",
+        "baslangic": 1.68,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Peki dört bini kim gönderiyor?",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.376
+      },
+      {
+        "kelime": "dört",
+        "baslangic": 0.376,
+        "bitis": 0.752
+      },
+      {
+        "kelime": "bini",
+        "baslangic": 0.752,
+        "bitis": 1.128
+      },
+      {
+        "kelime": "kim",
+        "baslangic": 1.128,
+        "bitis": 1.429
+      },
+      {
+        "kelime": "gönderiyor?",
+        "baslangic": 1.429,
+        "bitis": 2.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/08-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Ben gönderirim.",
+    "ton": null,
+    "sure": 0.912,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.243
+      },
+      {
+        "kelime": "gönderirim.",
+        "baslangic": 0.243,
+        "bitis": 0.912
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Baba, gördüm. Mesajı sildin!",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.489
+      },
+      {
+        "kelime": "gördüm.",
+        "baslangic": 0.489,
+        "bitis": 1.174
+      },
+      {
+        "kelime": "Mesajı",
+        "baslangic": 1.174,
+        "bitis": 1.859
+      },
+      {
+        "kelime": "sildin!",
+        "baslangic": 1.859,
+        "bitis": 2.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/10-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Telefon bozuldu. Kapatıp açıyorum.",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Telefon",
+        "baslangic": 0.0,
+        "bitis": 0.617
+      },
+      {
+        "kelime": "bozuldu.",
+        "baslangic": 0.617,
+        "bitis": 1.233
+      },
+      {
+        "kelime": "Kapatıp",
+        "baslangic": 1.233,
+        "bitis": 1.85
+      },
+      {
+        "kelime": "açıyorum.",
+        "baslangic": 1.85,
+        "bitis": 2.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/11-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Durun! Bizim düğünden kalan çeyrek dolapta duruyor.",
+    "ton": null,
+    "sure": 3.312,
+    "kelimeler": [
+      {
+        "kelime": "Durun!",
+        "baslangic": 0.0,
+        "bitis": 0.397
+      },
+      {
+        "kelime": "Bizim",
+        "baslangic": 0.397,
+        "bitis": 0.795
+      },
+      {
+        "kelime": "düğünden",
+        "baslangic": 0.795,
+        "bitis": 1.391
+      },
+      {
+        "kelime": "kalan",
+        "baslangic": 1.391,
+        "bitis": 1.788
+      },
+      {
+        "kelime": "çeyrek",
+        "baslangic": 1.788,
+        "bitis": 2.252
+      },
+      {
+        "kelime": "dolapta",
+        "baslangic": 2.252,
+        "bitis": 2.782
+      },
+      {
+        "kelime": "duruyor.",
+        "baslangic": 2.782,
+        "bitis": 3.312
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/12-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "O çeyreği bize kuzenin annesi takmıştı.",
+    "ton": null,
+    "sure": 2.808,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.144
+      },
+      {
+        "kelime": "çeyreği",
+        "baslangic": 0.144,
+        "bitis": 0.72
+      },
+      {
+        "kelime": "bize",
+        "baslangic": 0.72,
+        "bitis": 1.08
+      },
+      {
+        "kelime": "kuzenin",
+        "baslangic": 1.08,
+        "bitis": 1.656
+      },
+      {
+        "kelime": "annesi",
+        "baslangic": 1.656,
+        "bitis": 2.16
+      },
+      {
+        "kelime": "takmıştı.",
+        "baslangic": 2.16,
+        "bitis": 2.808
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y104-aile-grubu-ceyrek/13-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Daha iyi. Çeyrek evine dönüyor.",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Daha",
+        "baslangic": 0.0,
+        "bitis": 0.444
+      },
+      {
+        "kelime": "iyi.",
+        "baslangic": 0.444,
+        "bitis": 0.799
+      },
+      {
+        "kelime": "Çeyrek",
+        "baslangic": 0.799,
+        "bitis": 1.421
+      },
+      {
+        "kelime": "evine",
+        "baslangic": 1.421,
+        "bitis": 1.954
+      },
+      {
+        "kelime": "dönüyor.",
+        "baslangic": 1.954,
+        "bitis": 2.664
+      }
+    ]
+  }
+]

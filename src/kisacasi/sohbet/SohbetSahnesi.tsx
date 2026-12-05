@@ -50,7 +50,17 @@ export type Acilis =
   /** The first message arrives as a notification; its voice plays on the lock screen. */
   | { readonly tur: "bildirim"; readonly gonderen: string }
   /** "14 cevapsız arama": the phone buzzes, then the chat opens. */
-  | { readonly tur: "cevapsiz"; readonly gonderen: string; readonly sayi: number };
+  | { readonly tur: "cevapsiz"; readonly gonderen: string; readonly sayi: number }
+  /** The first message is a voice message ("Sesli mesaj · 3:12"); it plays on the lock screen. */
+  | { readonly tur: "sesli"; readonly gonderen: string; readonly sure: string }
+  /** A group message: the group's name, then "<writer>: <text>"; the first message plays on the lock screen. */
+  | { readonly tur: "grup"; readonly gonderen: string };
+
+/** Group chat members other than the phone owner: the name and colour shown above their bubbles. */
+export type GrupUyesi = { readonly ad: string; readonly renk: string };
+
+/** Openings whose first message is already read aloud on the lock screen. */
+const sesliAcilis = (a?: Acilis) => !!a && a.tur !== "cevapsiz";
 
 export type Efekt = {
   readonly dosya: string;
@@ -77,6 +87,8 @@ export type Hikaye = {
   readonly soru?: string;
   /** Lock-screen opening; without it the chat opens directly (old videos). */
   readonly acilis?: Acilis;
+  /** Group chat (Aile Grubu): voice key -> name and colour above that member's bubbles; header lists the names. */
+  readonly grup?: Readonly<Record<string, GrupUyesi>>;
   /** Soft background melody under every video; defaults to VARSAYILAN_MUZIK, `null` turns it off. */
   readonly muzik?: Efekt | null;
 };
@@ -115,7 +127,7 @@ type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
 const zamanla = (h: Hikaye, sesler: SohbetProps["sesler"]): Zaman[] => {
   let t = h.acilis?.tur === "cevapsiz" ? ACILIS_EN_AZ : 0.15;
   return h.satirlar.map((s, i) => {
-    if (i === 0 && h.acilis?.tur === "bildirim") {
+    if (i === 0 && sesliAcilis(h.acilis)) {
       // First message is read aloud on the lock screen, right after the notification sound.
       const sure = sesler?.[0]?.sure ?? tahminiSure(s.metin);
       t = Math.max(ACILIS_EN_AZ, 0.35 + sure + 0.15);
@@ -199,12 +211,14 @@ const satirSayisi = (metin: string) => {
   return n;
 };
 const SESLI_SATIRI = 84;
-const balonYuksekligi = (s: SohbetSatiri) =>
-  satirSayisi(s.metin) * SATIR + DOLGU_Y * 2 + SAAT_SATIRI + (s.tur === "sesli" ? SESLI_SATIRI : 0);
+const AD_SATIRI = 40;
+const balonYuksekligi = (h: Hikaye, s: SohbetSatiri) =>
+  satirSayisi(s.metin) * SATIR + DOLGU_Y * 2 + SAAT_SATIRI + (s.tur === "sesli" ? SESLI_SATIRI : 0) +
+  (h.grup?.[s.kim] ? AD_SATIRI : 0);
 
 /** When the lock screen lifts (0 = no lock screen). */
 const acilisSonu = (h: Hikaye, z: Zaman[]) =>
-  !h.acilis ? 0 : h.acilis.tur === "cevapsiz" ? ACILIS_EN_AZ : Math.max(ACILIS_EN_AZ, z[0].gelir + z[0].sure + 0.15);
+  !h.acilis ? 0 : !sesliAcilis(h.acilis) ? ACILIS_EN_AZ : Math.max(ACILIS_EN_AZ, z[0].gelir + z[0].sure + 0.15);
 
 const saatEkle = (saat: string, dk: number) => {
   const [h, m] = saat.split(":").map(Number);
@@ -237,6 +251,8 @@ const Balon: React.FC<{
   ilerleme: number;
   /** The message has been deleted (tur "silindi"). */
   silindi: boolean;
+  /** Group chat: who wrote it. */
+  uye?: GrupUyesi;
 }> = ({
   metin,
   ben,
@@ -248,6 +264,7 @@ const Balon: React.FC<{
   sesliSure,
   ilerleme,
   silindi,
+  uye,
 }) => (
   <div
     style={{
@@ -264,9 +281,31 @@ const Balon: React.FC<{
       opacity: Math.min(1, giris * 1.5),
     }}
   >
+    {uye ? (
+      <div style={{ height: AD_SATIRI, font: `800 32px "${BODY_FONT}"`, color: uye.renk, whiteSpace: "nowrap" }}>{uye.ad}</div>
+    ) : null}
     {tur === "sesli" ? <SesliMesaj ben={ben} sure={sesliSure ?? "0:12"} ilerleme={ilerleme} /> : null}
-    <div style={{ position: "relative" }}>
-      <div style={{ font: FONT, lineHeight: `${SATIR}px`, color: "#1F1F1F", opacity: silindi ? 0 : 1 }}>
+    {silindi ? (
+      // Replaces the text in place: one line, so the bubble keeps its height and never overlaps the name.
+      <div
+        style={{
+          height: SATIR,
+          display: "flex",
+          alignItems: "center",
+          gap: 12,
+          whiteSpace: "nowrap",
+          font: `italic 600 ${YAZI}px "${BODY_FONT}"`,
+          color: "#8A8F87",
+        }}
+      >
+        <svg width={38} height={38} viewBox="0 0 40 40">
+          <circle cx={20} cy={20} r={16} stroke="#8A8F87" strokeWidth={4} fill="none" />
+          <path d="M9 31 L31 9" stroke="#8A8F87" strokeWidth={4} />
+        </svg>
+        Bu mesaj silindi
+      </div>
+    ) : (
+      <div style={{ font: FONT, lineHeight: `${SATIR}px`, color: "#1F1F1F" }}>
         {metin.split(" ").map((k, i) => (
           <span key={i} style={{ opacity: i < kelime ? 1 : 0 }}>
             {i > 0 ? " " : ""}
@@ -274,26 +313,7 @@ const Balon: React.FC<{
           </span>
         ))}
       </div>
-      {silindi ? (
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            display: "flex",
-            alignItems: "center",
-            gap: 14,
-            font: `italic 600 ${YAZI}px "${BODY_FONT}"`,
-            color: "#8A8F87",
-          }}
-        >
-          <svg width={40} height={40} viewBox="0 0 40 40">
-            <circle cx={20} cy={20} r={16} stroke="#8A8F87" strokeWidth={4} fill="none" />
-            <path d="M9 31 L31 9" stroke="#8A8F87" strokeWidth={4} />
-          </svg>
-          Bu mesaj silindi
-        </div>
-      ) : null}
-    </div>
+    )}
     <div
       style={{
         height: SAAT_SATIRI,
@@ -350,7 +370,7 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
   const muzik = hikaye.muzik === undefined ? VARSAYILAN_MUZIK : hikaye.muzik;
 
   // Bubble positions and the scroll needed to keep the newest one in view.
-  const yukseklik = hikaye.satirlar.map(balonYuksekligi);
+  const yukseklik = hikaye.satirlar.map((s) => balonYuksekligi(hikaye, s));
   const kilitSonu = acilisSonu(hikaye, z);
   const altlar: number[] = [];
   yukseklik.reduce((y, h, i) => ((altlar[i] = y + BOSLUK + h), altlar[i]), 0);
@@ -404,7 +424,8 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
       <div style={{ position: "absolute", left: 370, top: 340, width: 380 }}>
         <div
           style={{
-            font: `700 46px "${BODY_FONT}"`,
+            // Long fixed names ("Ev Sahibi Kemal Bey") shrink to fit instead of being cut off.
+            font: `700 ${Math.min(46, Math.floor(380 / Math.max(1, genislik(hikaye.kisiAdi) / YAZI)))}px "${BODY_FONT}"`,
             color: "#1F1F1F",
             whiteSpace: "nowrap",
             overflow: "hidden",
@@ -414,7 +435,11 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
           {hikaye.kisiAdi}
         </div>
         <div style={{ font: `700 28px "${BODY_FONT}"`, color: karsiYaziyor ? "#1FA855" : "#8A8F87", marginTop: 2 }}>
-          {karsiYaziyor ? `yazıyor${nokta}` : "çevrimiçi"}
+          {karsiYaziyor
+            ? `${hikaye.grup?.[hikaye.satirlar[yazan].kim]?.ad.replace(" ❤️", "").concat(" ") ?? ""}yazıyor${nokta}`
+            : hikaye.grup
+              ? [...new Set(Object.values(hikaye.grup).map((u) => u.ad.replace(" ❤️", "")))].concat("Sen").join(", ")
+              : "çevrimiçi"}
         </div>
       </div>
 
@@ -451,6 +476,7 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
                 sesliSure={s.sesliSure}
                 ilerleme={Math.min(1, Math.max(0, (t - z[i].gelir) / Math.max(0.1, z[i].sure)))}
                 silindi={s.tur === "silindi" && t >= z[i].gelir + z[i].sure + 0.5}
+                uye={hikaye.grup?.[s.kim]}
                 sarsinti={
                   s.sars
                     ? Math.sin((frame - z[i].gelir * fps) * 2.2) *
@@ -538,7 +564,7 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
         const ben = s.kim === hikaye.ben;
         return (
           <React.Fragment key={i}>
-            {i === 0 && hikaye.acilis?.tur === "bildirim" ? null : (
+            {i === 0 && sesliAcilis(hikaye.acilis) ? null : (
             <Sequence from={Math.round(z[i].gelir * fps)} durationInFrames={fps}>
               <Audio
                 name={`${i + 1} ${ben ? "gönder" : "bildirim"}`}
@@ -856,7 +882,21 @@ const KilitEkrani: React.FC<{ hikaye: Hikaye; sonu: number }> = ({ hikaye, sonu 
           </div>
           <div style={{ font: `800 58px/1.15 "${BODY_FONT}"`, color: "#1F1F1F", marginTop: 10 }}>{a.gonderen}</div>
           <div style={{ font: `800 68px/1.15 "${BODY_FONT}"`, color: cevapsiz ? "#E51C0F" : "#1F1F1F", marginTop: 8 }}>
-            {cevapsiz ? `${a.sayi} cevapsız arama` : hikaye.satirlar[0].metin}
+            {a.tur === "cevapsiz" ? (
+              `${a.sayi} cevapsız arama`
+            ) : a.tur === "sesli" ? (
+              <span style={{ display: "inline-flex", alignItems: "center", gap: 16 }}>
+                <svg width={56} height={56} viewBox="0 0 24 24">
+                  <rect x={8} y={2} width={8} height={13} rx={4} fill="#1FA855" />
+                  <path d="M5 11a7 7 0 0 0 14 0M12 18v4" stroke="#1FA855" strokeWidth={2.4} fill="none" strokeLinecap="round" />
+                </svg>
+                Sesli mesaj · {a.sure}
+              </span>
+            ) : a.tur === "grup" ? (
+              `${hikaye.grup?.[hikaye.satirlar[0].kim]?.ad ?? ""}: ${hikaye.satirlar[0].metin}`
+            ) : (
+              hikaye.satirlar[0].metin
+            )}
           </div>
         </div>
       </div>

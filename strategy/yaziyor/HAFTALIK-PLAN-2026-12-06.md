@@ -1,7 +1,7 @@
 # Haftalık paylaşım planı: 6–12 Aralık 2026
 
 Kural kitabına göre hazırlandı (strategy/yaziyor/KURAL-KITABI.md).
-- **Günlük sınır:** Günde en fazla 2 senaryo üretilir. Her gün, ertesi günün 2 videosu üretilir.
+- **Günlük sınır:** Günde en fazla 2 senaryo üretilir; gün Türkiye saatine göre sayılır. Her gün, ertesi günün 2 videosu üretilir.
 - **Paylaşım sayısı:** Günde en fazla 2 paylaşım yapılır, çünkü günde 4–5 yüklenen dönemde videolar boğuldu.
 - **Karakterler:** Yalnızca sabit rehberden seçilir: Annem ❤️, Babam, Enişte, Ev Sahibi Kemal Bey, Aile Grubu.
 - **Açılış türü:** Ardışık iki paylaşımda aynı tür yok. Sırayla bildirim, cevapsız arama, sesli mesaj, grup mesajı ve silinen mesaj kullanılıyor.
@@ -10,10 +10,10 @@ Kural kitabına göre hazırlandı (strategy/yaziyor/KURAL-KITABI.md).
 
 | Gün | Saat | Video | Açılış türü | Tek cümlelik çatışma | Durum |
 |---|---|---|---|---|---|
-| Pazar 6 Ara | 12:30 | Annem Dosyaları 1 | cevapsız arama | Annem 14 kere aradı; açmayınca iş yerimi aradı. | Hazır (Y101) |
+| Pazar 6 Ara | 01:00 | Annem Dosyaları 1 | cevapsız arama | Annem 14 kere aradı; açmayınca iş yerimi aradı. | Hazır (Y101) |
 | Pazar 6 Ara | 20:30 | Enişte Dosyaları 1 | bildirim | Kamyonet istedim; nakliyeci bin, enişte bin dokuz yüz dedi. | Hazır (Y102) |
-| Pazartesi 7 Ara | 12:30 | Ev Sahibi Kemal Bey 1 | sesli mesaj | Kombi bozuldu; Kemal Bey'in 3:12'lik sesli mesajı tamir değil zam haberi. | 6 Ara'da üretilecek |
-| Pazartesi 7 Ara | 20:30 | Aile Grubu 1 | grup mesajı | Düğünde takılacak tek çeyrek altını gruptaki herkes birbirine yıkıyor. | 6 Ara'da üretilecek |
+| Pazartesi 7 Ara | 12:30 | Kemal Bey Dosyaları 1 | sesli mesaj | Kombi bozuldu; Kemal Bey'in 3:12'lik sesli mesajı tamir değil zam haberi. | Hazır (Y103) |
+| Pazartesi 7 Ara | 20:30 | Aile Grubu 1 | grup mesajı | Düğünde takılacak tek çeyrek altını gruptaki herkes birbirine yıkıyor. | Hazır (Y104) |
 | Salı 8 Ara | 12:30 | Babam 1 | bildirim | Babam e-Devlet şifresini bu ay yedinci kez sordu. | 7 Ara'da üretilecek |
 | Salı 8 Ara | 20:30 | Annem Dosyaları 2 | silinen mesaj | "Diyetteyim" dedim; annem kapıya üç tepsi börek bıraktı. | 7 Ara'da üretilecek |
 | Çarşamba 9 Ara | 12:30 | Enişte Dosyaları 2 | cevapsız arama | Enişte bu kez borç istedi, faizini de kendisi belirledi. | 8 Ara'da üretilecek |
