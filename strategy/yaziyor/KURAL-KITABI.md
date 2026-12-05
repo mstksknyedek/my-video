@@ -103,7 +103,8 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
 İncelenen dört videonun hepsinde izleyici son 2–3 saniyede yarıya iniyor (%90'dan %45'e).
 
 1. Video en güçlü cümlenin bittiği karede bitsin. Sonrasına kapanış kartı, logo, "abone ol" yazısı, teşekkür ya da
-   boş bekleme koyma.
+   boş bekleme koyma. (Kanal sahibinin kararı, 05.12.2026: video boyunca altta duran küçük, hareketli
+   beğen / yorum / abone butonları kalır; bu kural yalnızca en güçlü cümleden sonra eklenenleri yasaklar.)
 2. Son cümle ilk kareye bağlansın ki video başa döndüğünde akış doğal görünsün. «e-Devlet soy ağacı» videosunun
    %102 ortalama izlenmesi, izleyicinin videoyu baştan tekrar izlediğini gösteriyor.
 3. Son cümle bir soruyu açık bıraksın ya da izleyicinin kendi hayatından bir cevabı tetiklesin.
