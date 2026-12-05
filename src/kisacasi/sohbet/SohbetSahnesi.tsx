@@ -81,7 +81,7 @@ const FPS = 30;
 // without a gap, so viewers never wait. Gemini voice files are trimmed at both ends, so a small
 // positive gap keeps two voices from overlapping.
 const ARA = 0.04; // gap after a voice line ends
-const SON_BEKLEME = 1.2; // hold on the last message
+const SON_BEKLEME = 0.3; // KURAL-KITABI 6.1: end on the strongest line, only a breath after the voice
 
 // Short "yazıyor..." beat before each bubble; the text itself then fills in word by word with the voice.
 const yazmaSuresi = (_metin: string) => 0.2;

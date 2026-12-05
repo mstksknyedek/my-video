@@ -40,3 +40,12 @@ social-content-engine, data-visualization, canvas-design, algorithmic-art, theme
 - `social-content-engine` hands finished campaigns to a `canva-creator` skill that is not installed.
 - The owner's voice lives in two files: `.agents/shared/voice-profile.md` (marketing skills) and
   `youtube/voice.md` (yt- skills). Keep them consistent when either changes.
+
+## Sesli mesaj / sohbet videoları: KESİN KURAL
+
+Every new script or video in the voice-message / chat-screen format (SohbetSahnesi, `yaziyor` series) must follow
+`strategy/yaziyor/KURAL-KITABI.md`, which the owner set as binding on 05.12.2026: no script or video outside these
+rules. Read it before writing any such script. Key points: 28–35 s (never over 40), fixed character roster only,
+no empty chat opening, first joke by 10 s, the video ends on the strongest line with nothing after it (so leave the
+story's `soru` field empty; the question goes in the description and pinned comment), at most 2 scripts per day,
+and every delivery uses the 10-part template in section 9. If the owner's request conflicts with a rule, say so and ask.
