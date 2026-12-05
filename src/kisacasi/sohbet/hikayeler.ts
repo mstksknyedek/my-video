@@ -307,6 +307,59 @@ export const Y12PerdeRengi: Hikaye = {
   ],
 };
 
+/* ------------------------------------------------------------------------------------------ */
+/* From Y101 on every story follows strategy/yaziyor/KURAL-KITABI.md (owner's binding rules,   */
+/* 05.12.2026): fixed characters, lock-screen opening, 28-35 s, no end card, corner face.      */
+/* The full delivery sheet of each story is in strategy/senaryolar/<sesKlasoru>.md.            */
+/* ------------------------------------------------------------------------------------------ */
+
+// Annem Dosyaları 1. Opening: missed calls.
+export const Y101AnnemOnDortArama: Hikaye = {
+  kisiAdi: "Annem ❤️",
+  kisiFoto: "brand/avatar/anne.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y101-annem-on-dort-arama",
+  saat: "11:47",
+  acilis: { tur: "cevapsiz", gonderen: "Annem ❤️", sayi: 14 },
+  satirlar: [
+    { kim: "sohbet-kadin", metin: "Anne dişçideydim! Ne oldu, kötü bir şey mi var?", yuz: "panik" },
+    { kim: "sohbet-anne", metin: "Yok kızım. Akşam ne yiyorsun?", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "On dört kere bunu sormak için mi aradın?" },
+    { kim: "sohbet-anne", metin: "Açmayınca merak ettim, iş yerini aradım.", yuz: "saskin", sars: true, efekt: HIT },
+    { kim: "sohbet-kadin", metin: "Anne! İş yerimi mi aradın?", yuz: "panik" },
+    { kim: "sohbet-anne", metin: "Müdürün çok tatlı adammış. Yarım saat konuştuk.", tur: "sesli", sesliSure: "4:37", yuz: "bikkin" },
+    { kim: "sohbet-anne", metin: "Bebeklik fotoğraflarını gönderdim, çok beğendi.", yuz: "panik", sars: true, efekt: HIT },
+    { kim: "sohbet-kadin", metin: "Anne, o benim müdürüm!" },
+    { kim: "sohbet-anne", metin: "Biliyorum. Pazar günü yemeğe geliyor.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Ne? Ben onunla ne konuşacağım?" },
+    { kim: "sohbet-anne", metin: "Sen bir şey deme. Müdürün seni arıyor, açsana!", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
+// Enişte Dosyaları 1. Opening: a message notification (his habit: "Ne istiyorsun?").
+export const Y102EnisteNakliyat: Hikaye = {
+  kisiAdi: "Enişte",
+  kisiFoto: "brand/avatar/eniste.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y102-eniste-nakliyat",
+  saat: "20:15",
+  acilis: { tur: "bildirim", gonderen: "Enişte" },
+  satirlar: [
+    { kim: "sohbet-eniste", metin: "Ne istiyorsun? Üç kere aramışsın." },
+    { kim: "sohbet-kadin", metin: "Cumartesi taşınıyorum. Kamyonetini verebilir misin?" },
+    { kim: "sohbet-eniste", metin: "Veririm. Benzini senden.", yuz: "normal" },
+    { kim: "sohbet-eniste", metin: "Köprü parası da senden. Gidiş dönüş.", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Olur enişte." },
+    { kim: "sohbet-eniste", metin: "Şoför de ben olurum. Öğle yemeği senden, Adana kebap.", yuz: "saskin" },
+    { kim: "sohbet-kadin", metin: "Tamam, kebap da benden.", yuz: "bikkin" },
+    { kim: "sohbet-eniste", metin: "Kolileri de taşırım. Kat başı yüz lira.", yuz: "saskin", sars: true, efekt: HIT },
+    { kim: "sohbet-kadin", metin: "Enişte, yeni ev beşinci kat!", yuz: "panik" },
+    { kim: "sohbet-eniste", metin: "O zaman beş yüz. Asansör varsa indirim var." },
+    { kim: "sohbet-kadin", metin: "Nakliyeci her şey dahil bin lira istedi.", yuz: "sinsi", efekt: VURGU },
+    { kim: "sohbet-eniste", metin: "Ben bin dokuz yüz diyorum, akraba indirimiyle. Başka ne istiyorsun?", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
 /* Stories Y13-Y100 live in strategy/yaziyor/parti-*.json in a compact form:
  * { id, ad (chat header), foto (public/brand/avatar/<foto>.png), ben, o (the two characters), saat, soru,
  *   s: ["b|text", "o|text", ...] } where b = the phone's owner, o = the other person, and flags before the
@@ -355,4 +408,6 @@ export const HIKAYELER: readonly { id: string; hikaye: Hikaye }[] = [
   { id: "Y11KapidakiBaba", hikaye: Y11KapidakiBaba },
   { id: "Y12PerdeRengi", hikaye: Y12PerdeRengi },
   ...([...parti1, ...parti2, ...parti3, ...parti4] as KisaHikaye[]).map(ac),
+  { id: "Y101AnnemOnDortArama", hikaye: Y101AnnemOnDortArama },
+  { id: "Y102EnisteNakliyat", hikaye: Y102EnisteNakliyat },
 ];

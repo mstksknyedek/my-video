@@ -1,0 +1,436 @@
+[
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/01-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne dişçideydim! Ne oldu, kötü bir şey mi var?",
+    "ton": null,
+    "sure": 2.856,
+    "kelimeler": [
+      {
+        "kelime": "Anne",
+        "baslangic": 0.0,
+        "bitis": 0.317
+      },
+      {
+        "kelime": "dişçideydim!",
+        "baslangic": 0.317,
+        "bitis": 1.079
+      },
+      {
+        "kelime": "Ne",
+        "baslangic": 1.079,
+        "bitis": 1.269
+      },
+      {
+        "kelime": "oldu,",
+        "baslangic": 1.269,
+        "bitis": 1.587
+      },
+      {
+        "kelime": "kötü",
+        "baslangic": 1.587,
+        "bitis": 1.904
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.904,
+        "bitis": 2.158
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 2.158,
+        "bitis": 2.412
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 2.412,
+        "bitis": 2.602
+      },
+      {
+        "kelime": "var?",
+        "baslangic": 2.602,
+        "bitis": 2.856
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/02-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Yok kızım. Akşam ne yiyorsun?",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Yok",
+        "baslangic": 0.0,
+        "bitis": 0.302
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.302,
+        "bitis": 0.754
+      },
+      {
+        "kelime": "Akşam",
+        "baslangic": 0.754,
+        "bitis": 1.207
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.207,
+        "bitis": 1.433
+      },
+      {
+        "kelime": "yiyorsun?",
+        "baslangic": 1.433,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "On dört kere bunu sormak için mi aradın?",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "On",
+        "baslangic": 0.0,
+        "bitis": 0.176
+      },
+      {
+        "kelime": "dört",
+        "baslangic": 0.176,
+        "bitis": 0.47
+      },
+      {
+        "kelime": "kere",
+        "baslangic": 0.47,
+        "bitis": 0.764
+      },
+      {
+        "kelime": "bunu",
+        "baslangic": 0.764,
+        "bitis": 1.058
+      },
+      {
+        "kelime": "sormak",
+        "baslangic": 1.058,
+        "bitis": 1.47
+      },
+      {
+        "kelime": "için",
+        "baslangic": 1.47,
+        "bitis": 1.764
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.764,
+        "bitis": 1.94
+      },
+      {
+        "kelime": "aradın?",
+        "baslangic": 1.94,
+        "bitis": 2.352
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/04-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Açmayınca merak ettim, iş yerini aradım.",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Açmayınca",
+        "baslangic": 0.0,
+        "bitis": 0.658
+      },
+      {
+        "kelime": "merak",
+        "baslangic": 0.658,
+        "bitis": 1.054
+      },
+      {
+        "kelime": "ettim,",
+        "baslangic": 1.054,
+        "bitis": 1.449
+      },
+      {
+        "kelime": "iş",
+        "baslangic": 1.449,
+        "bitis": 1.646
+      },
+      {
+        "kelime": "yerini",
+        "baslangic": 1.646,
+        "bitis": 2.107
+      },
+      {
+        "kelime": "aradım.",
+        "baslangic": 2.107,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne! İş yerimi mi aradın?",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Anne!",
+        "baslangic": 0.0,
+        "bitis": 0.514
+      },
+      {
+        "kelime": "İş",
+        "baslangic": 0.514,
+        "bitis": 0.822
+      },
+      {
+        "kelime": "yerimi",
+        "baslangic": 0.822,
+        "bitis": 1.541
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.541,
+        "bitis": 1.849
+      },
+      {
+        "kelime": "aradın?",
+        "baslangic": 1.849,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/06-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Müdürün çok tatlı adammış. Yarım saat konuştuk.",
+    "ton": null,
+    "sure": 3.168,
+    "kelimeler": [
+      {
+        "kelime": "Müdürün",
+        "baslangic": 0.0,
+        "bitis": 0.551
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 0.551,
+        "bitis": 0.826
+      },
+      {
+        "kelime": "tatlı",
+        "baslangic": 0.826,
+        "bitis": 1.24
+      },
+      {
+        "kelime": "adammış.",
+        "baslangic": 1.24,
+        "bitis": 1.791
+      },
+      {
+        "kelime": "Yarım",
+        "baslangic": 1.791,
+        "bitis": 2.204
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 2.204,
+        "bitis": 2.548
+      },
+      {
+        "kelime": "konuştuk.",
+        "baslangic": 2.548,
+        "bitis": 3.168
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/08-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Bebeklik fotoğraflarını gönderdim, çok beğendi.",
+    "ton": null,
+    "sure": 2.616,
+    "kelimeler": [
+      {
+        "kelime": "Bebeklik",
+        "baslangic": 0.0,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "fotoğraflarını",
+        "baslangic": 0.512,
+        "bitis": 1.365
+      },
+      {
+        "kelime": "gönderdim,",
+        "baslangic": 1.365,
+        "bitis": 1.934
+      },
+      {
+        "kelime": "çok",
+        "baslangic": 1.934,
+        "bitis": 2.161
+      },
+      {
+        "kelime": "beğendi.",
+        "baslangic": 2.161,
+        "bitis": 2.616
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne, o benim müdürüm!",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.486
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.486,
+        "bitis": 0.68
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 0.68,
+        "bitis": 1.263
+      },
+      {
+        "kelime": "müdürüm!",
+        "baslangic": 1.263,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/10-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Biliyorum. Pazar günü yemeğe geliyor.",
+    "ton": null,
+    "sure": 2.88,
+    "kelimeler": [
+      {
+        "kelime": "Biliyorum.",
+        "baslangic": 0.0,
+        "bitis": 0.8
+      },
+      {
+        "kelime": "Pazar",
+        "baslangic": 0.8,
+        "bitis": 1.28
+      },
+      {
+        "kelime": "günü",
+        "baslangic": 1.28,
+        "bitis": 1.68
+      },
+      {
+        "kelime": "yemeğe",
+        "baslangic": 1.68,
+        "bitis": 2.24
+      },
+      {
+        "kelime": "geliyor.",
+        "baslangic": 2.24,
+        "bitis": 2.88
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/11-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ne? Ben onunla ne konuşacağım?",
+    "ton": null,
+    "sure": 1.872,
+    "kelimeler": [
+      {
+        "kelime": "Ne?",
+        "baslangic": 0.0,
+        "bitis": 0.194
+      },
+      {
+        "kelime": "Ben",
+        "baslangic": 0.194,
+        "bitis": 0.452
+      },
+      {
+        "kelime": "onunla",
+        "baslangic": 0.452,
+        "bitis": 0.904
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.904,
+        "bitis": 1.097
+      },
+      {
+        "kelime": "konuşacağım?",
+        "baslangic": 1.097,
+        "bitis": 1.872
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y101-annem-on-dort-arama/12-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Sen bir şey deme. Müdürün seni arıyor, açsana!",
+    "ton": null,
+    "sure": 2.832,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.257
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.257,
+        "bitis": 0.515
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 0.515,
+        "bitis": 0.772
+      },
+      {
+        "kelime": "deme.",
+        "baslangic": 0.772,
+        "bitis": 1.094
+      },
+      {
+        "kelime": "Müdürün",
+        "baslangic": 1.094,
+        "bitis": 1.609
+      },
+      {
+        "kelime": "seni",
+        "baslangic": 1.609,
+        "bitis": 1.931
+      },
+      {
+        "kelime": "arıyor,",
+        "baslangic": 1.931,
+        "bitis": 2.381
+      },
+      {
+        "kelime": "açsana!",
+        "baslangic": 2.381,
+        "bitis": 2.832
+      }
+    ]
+  }
+]

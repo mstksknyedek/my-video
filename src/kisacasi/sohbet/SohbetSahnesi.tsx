@@ -34,7 +34,23 @@ export type SohbetSatiri = {
   readonly efekt?: Efekt;
   /** Shake the bubble when it lands (shock, anger). */
   readonly sars?: boolean;
+  /** Message type (KURAL-KITABI 5.3-5.4): a voice message with its length label, or a message deleted after it is read. */
+  readonly tur?: "sesli" | "silindi";
+  /** Length shown on a voice message ("4:37"); the joke can be the length, the voice itself stays short. */
+  readonly sesliSure?: string;
+  /** The phone owner's face in the corner from this message on (KURAL-KITABI 5.5). */
+  readonly yuz?: Ifade;
 };
+
+/** The five fixed corner faces, drawn by scripts/ifade_uret.py into public/brand/ifade/. */
+export type Ifade = "normal" | "saskin" | "bikkin" | "panik" | "sinsi";
+
+/** Opening frame (KURAL-KITABI 4): a lock screen with one notification instead of an empty chat. */
+export type Acilis =
+  /** The first message arrives as a notification; its voice plays on the lock screen. */
+  | { readonly tur: "bildirim"; readonly gonderen: string }
+  /** "14 cevapsız arama": the phone buzzes, then the chat opens. */
+  | { readonly tur: "cevapsiz"; readonly gonderen: string; readonly sayi: number };
 
 export type Efekt = {
   readonly dosya: string;
@@ -59,6 +75,8 @@ export type Hikaye = {
   readonly ortam?: Efekt;
   /** Question to the viewer shown at the end, to get comments ("Sizin de böyle bir enişteniz var mı?"). */
   readonly soru?: string;
+  /** Lock-screen opening; without it the chat opens directly (old videos). */
+  readonly acilis?: Acilis;
   /** Soft background melody under every video; defaults to VARSAYILAN_MUZIK, `null` turns it off. */
   readonly muzik?: Efekt | null;
 };
@@ -89,12 +107,20 @@ const yazmaSuresi = (_metin: string) => 0.2;
 const SORU_GECIKME = 0.5;
 const SORU_SURESI = 3.5;
 const tahminiSure = (metin: string) => Math.max(1.1, metin.length / 13);
+// The lock screen covers the whole frame (and the logo) for at least the first 2 s (KURAL-KITABI 4.4).
+const ACILIS_EN_AZ = 2.0;
 
 type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
 
 const zamanla = (h: Hikaye, sesler: SohbetProps["sesler"]): Zaman[] => {
-  let t = 0.15;
+  let t = h.acilis?.tur === "cevapsiz" ? ACILIS_EN_AZ : 0.15;
   return h.satirlar.map((s, i) => {
+    if (i === 0 && h.acilis?.tur === "bildirim") {
+      // First message is read aloud on the lock screen, right after the notification sound.
+      const sure = sesler?.[0]?.sure ?? tahminiSure(s.metin);
+      t = Math.max(ACILIS_EN_AZ, 0.35 + sure + 0.15);
+      return { yazmaBaslar: 0, gelir: 0.35, sure };
+    }
     t += s.bekle ?? 0;
     const yazmaBaslar = t;
     const gelir = t + yazmaSuresi(s.metin);
@@ -172,7 +198,13 @@ const satirSayisi = (metin: string) => {
   }
   return n;
 };
-const balonYuksekligi = (metin: string) => satirSayisi(metin) * SATIR + DOLGU_Y * 2 + SAAT_SATIRI;
+const SESLI_SATIRI = 84;
+const balonYuksekligi = (s: SohbetSatiri) =>
+  satirSayisi(s.metin) * SATIR + DOLGU_Y * 2 + SAAT_SATIRI + (s.tur === "sesli" ? SESLI_SATIRI : 0);
+
+/** When the lock screen lifts (0 = no lock screen). */
+const acilisSonu = (h: Hikaye, z: Zaman[]) =>
+  !h.acilis ? 0 : h.acilis.tur === "cevapsiz" ? ACILIS_EN_AZ : Math.max(ACILIS_EN_AZ, z[0].gelir + z[0].sure + 0.15);
 
 const saatEkle = (saat: string, dk: number) => {
   const [h, m] = saat.split(":").map(Number);
@@ -199,6 +231,12 @@ const Balon: React.FC<{
   sarsinti: number;
   /** How many words are spoken so far; the rest keep their space but stay invisible. */
   kelime: number;
+  tur?: SohbetSatiri["tur"];
+  sesliSure?: string;
+  /** 0..1 how much of the voice message has played. */
+  ilerleme: number;
+  /** The message has been deleted (tur "silindi"). */
+  silindi: boolean;
 }> = ({
   metin,
   ben,
@@ -206,6 +244,10 @@ const Balon: React.FC<{
   giris,
   sarsinti,
   kelime,
+  tur,
+  sesliSure,
+  ilerleme,
+  silindi,
 }) => (
   <div
     style={{
@@ -222,13 +264,35 @@ const Balon: React.FC<{
       opacity: Math.min(1, giris * 1.5),
     }}
   >
-    <div style={{ font: FONT, lineHeight: `${SATIR}px`, color: "#1F1F1F" }}>
-      {metin.split(" ").map((k, i) => (
-        <span key={i} style={{ opacity: i < kelime ? 1 : 0 }}>
-          {i > 0 ? " " : ""}
-          {k}
-        </span>
-      ))}
+    {tur === "sesli" ? <SesliMesaj ben={ben} sure={sesliSure ?? "0:12"} ilerleme={ilerleme} /> : null}
+    <div style={{ position: "relative" }}>
+      <div style={{ font: FONT, lineHeight: `${SATIR}px`, color: "#1F1F1F", opacity: silindi ? 0 : 1 }}>
+        {metin.split(" ").map((k, i) => (
+          <span key={i} style={{ opacity: i < kelime ? 1 : 0 }}>
+            {i > 0 ? " " : ""}
+            {k}
+          </span>
+        ))}
+      </div>
+      {silindi ? (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            display: "flex",
+            alignItems: "center",
+            gap: 14,
+            font: `italic 600 ${YAZI}px "${BODY_FONT}"`,
+            color: "#8A8F87",
+          }}
+        >
+          <svg width={40} height={40} viewBox="0 0 40 40">
+            <circle cx={20} cy={20} r={16} stroke="#8A8F87" strokeWidth={4} fill="none" />
+            <path d="M9 31 L31 9" stroke="#8A8F87" strokeWidth={4} />
+          </svg>
+          Bu mesaj silindi
+        </div>
+      ) : null}
     </div>
     <div
       style={{
@@ -286,7 +350,8 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
   const muzik = hikaye.muzik === undefined ? VARSAYILAN_MUZIK : hikaye.muzik;
 
   // Bubble positions and the scroll needed to keep the newest one in view.
-  const yukseklik = hikaye.satirlar.map((s) => balonYuksekligi(s.metin));
+  const yukseklik = hikaye.satirlar.map(balonYuksekligi);
+  const kilitSonu = acilisSonu(hikaye, z);
   const altlar: number[] = [];
   yukseklik.reduce((y, h, i) => ((altlar[i] = y + BOSLUK + h), altlar[i]), 0);
   const kaydirma = (i: number) => Math.max(0, altlar[i] + BOSLUK - SOHBET.h);
@@ -382,6 +447,10 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
                 saat={saatEkle(hikaye.saat, Math.floor(z[i].gelir / 12))}
                 giris={spring({ frame: frame - z[i].gelir * fps, fps, config: { damping: 14, stiffness: 180 } })}
                 kelime={soylenen(i)}
+                tur={s.tur}
+                sesliSure={s.sesliSure}
+                ilerleme={Math.min(1, Math.max(0, (t - z[i].gelir) / Math.max(0.1, z[i].sure)))}
+                silindi={s.tur === "silindi" && t >= z[i].gelir + z[i].sure + 0.5}
                 sarsinti={
                   s.sars
                     ? Math.sin((frame - z[i].gelir * fps) * 2.2) *
@@ -426,7 +495,22 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
         soruBaslar={hikaye.soru ? z[z.length - 1].gelir + z[z.length - 1].sure + SORU_GECIKME : null}
       />
 
+      {/* Phone owner's reaction in the corner (KURAL-KITABI 5.5) */}
+      {hikaye.acilis ? <KoseYuz hikaye={hikaye} z={z} /> : null}
+
+      {/* Lock-screen opening, over everything for the first seconds (KURAL-KITABI 4) */}
+      {hikaye.acilis && t < kilitSonu + 0.4 ? (
+        <KilitEkrani hikaye={hikaye} sonu={kilitSonu} />
+      ) : null}
+
       {/* Sound */}
+      {hikaye.acilis ? (
+        <Audio
+          name="Açılış"
+          src={staticFile(hikaye.acilis.tur === "cevapsiz" ? "sfx/titresim.wav" : "sfx/bildirim.wav")}
+          volume={hikaye.acilis.tur === "cevapsiz" ? 0.6 : 0.3}
+        />
+      ) : null}
       {hikaye.ortam ? (
         <Audio name="Ortam" src={staticFile(`sfx/${hikaye.ortam.dosya}`)} volume={hikaye.ortam.ses ?? 0.12} loop />
       ) : null}
@@ -454,6 +538,7 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
         const ben = s.kim === hikaye.ben;
         return (
           <React.Fragment key={i}>
+            {i === 0 && hikaye.acilis?.tur === "bildirim" ? null : (
             <Sequence from={Math.round(z[i].gelir * fps)} durationInFrames={fps}>
               <Audio
                 name={`${i + 1} ${ben ? "gönder" : "bildirim"}`}
@@ -461,6 +546,7 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
                 volume={ben ? 0.25 : 0.18}
               />
             </Sequence>
+            )}
             {s.efekt ? (
               <Sequence from={Math.max(0, Math.round((z[i].gelir + (s.efekt.gecikme ?? 0)) * fps))}>
                 <Audio
@@ -621,5 +707,159 @@ const EtkilesimCubugu: React.FC<{ soruBaslar: number | null }> = ({ soruBaslar }
         ABONE OL
       </div>
     </div>
+  );
+};
+
+/* ------------------------------------------------------------------------------------------ */
+/* Rulebook pieces: voice message, corner face, lock screen                                   */
+/* ------------------------------------------------------------------------------------------ */
+
+const SesliMesaj: React.FC<{ ben: boolean; sure: string; ilerleme: number }> = ({ ben, sure, ilerleme }) => {
+  const frame = useCurrentFrame();
+  const cubuklar = 26;
+  const renk = ben ? "#1FA855" : "#3B9BE8";
+  return (
+    <div style={{ height: SESLI_SATIRI, display: "flex", alignItems: "center", gap: 16 }}>
+      <svg width={56} height={56} viewBox="0 0 56 56">
+        <circle cx={28} cy={28} r={28} fill={renk} />
+        {ilerleme > 0 && ilerleme < 1 ? (
+          <g fill="#fff">
+            <rect x={19} y={16} width={6} height={24} rx={2} />
+            <rect x={31} y={16} width={6} height={24} rx={2} />
+          </g>
+        ) : (
+          <path d="M22 15 L41 28 L22 41 Z" fill="#fff" />
+        )}
+      </svg>
+      <div style={{ display: "flex", alignItems: "center", gap: 5, height: 50 }}>
+        {Array.from({ length: cubuklar }, (_, i) => {
+          const calan = i / cubuklar < ilerleme;
+          const h = 10 + Math.abs(Math.sin(i * 1.7) * 30) + (calan && ilerleme < 1 ? Math.abs(Math.sin(frame * 0.5 + i)) * 8 : 0);
+          return <div key={i} style={{ width: 6, height: h, borderRadius: 3, background: calan ? renk : "#B8BDB5" }} />;
+        })}
+      </div>
+      <div style={{ font: `800 30px "${BODY_FONT}"`, color: "#5A5F57", whiteSpace: "nowrap" }}>{sure}</div>
+    </div>
+  );
+};
+
+const KoseYuz: React.FC<{ hikaye: Hikaye; z: Zaman[] }> = ({ hikaye, z }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  let ifade: Ifade = "normal";
+  let degisti = 0;
+  hikaye.satirlar.forEach((s, i) => {
+    if (s.yuz && t >= z[i].gelir + 0.3 && s.yuz !== ifade) {
+      ifade = s.yuz;
+      degisti = z[i].gelir + 0.3;
+    }
+  });
+  const pop = spring({ frame: frame - degisti * fps, fps, config: { damping: 9, stiffness: 160 } });
+  return (
+    <div
+      style={{
+        position: "absolute",
+        right: 22,
+        top: 40,
+        width: 210,
+        height: 210,
+        borderRadius: 105,
+        overflow: "hidden",
+        border: "7px solid #FFFFFF",
+        boxShadow: "0 6px 18px rgba(60,30,10,0.35)",
+        background: "#FBF1DD",
+        transform: `scale(${degisti ? interpolate(pop, [0, 1], [0.8, 1]) : 1}) rotate(${Math.sin(frame / 20) * 2}deg)`,
+      }}
+    >
+      <Img src={staticFile(`brand/ifade/${ifade}.png`)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+    </div>
+  );
+};
+
+const KilitEkrani: React.FC<{ hikaye: Hikaye; sonu: number }> = ({ hikaye, sonu }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = frame / fps;
+  const a = hikaye.acilis!;
+  // Unlock: the whole lock screen slides up and away.
+  const kalk = interpolate(t, [sonu, sonu + 0.35], [0, -1920], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  // The phone buzzes twice for missed calls; a message notification just lands.
+  const titre =
+    a.tur === "cevapsiz" && (t % 1.0 < 0.35) ? Math.sin(frame * 2.6) * 9 : 0;
+  const cevapsiz = a.tur === "cevapsiz";
+  return (
+    <AbsoluteFill style={{ transform: `translateY(${kalk}px)` }}>
+      <Img
+        src={staticFile("brand/sohbet-sahne.webp")}
+        style={{ width: 1080, height: 1920, filter: "blur(28px) brightness(0.4)", transform: "scale(1.35)", transformOrigin: "50% 100%" }}
+      />
+      <div style={{ position: "absolute", top: 250, width: 1080, textAlign: "center", color: "#fff" }}>
+        <div style={{ font: `800 190px/1 "${BODY_FONT}"`, letterSpacing: -4 }}>{hikaye.saat}</div>
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          left: 60,
+          top: 720,
+          width: 960,
+          borderRadius: 48,
+          background: "rgba(255,255,255,0.96)",
+          padding: "40px 44px",
+          boxShadow: "0 20px 50px rgba(0,0,0,0.45)",
+          transform: `translateX(${titre}px)`,
+          display: "flex",
+          gap: 34,
+          alignItems: "center",
+        }}
+      >
+        <div
+          style={{
+            width: 150,
+            height: 150,
+            borderRadius: 75,
+            overflow: "hidden",
+            flexShrink: 0,
+            background: "#E51C0F",
+            position: "relative",
+          }}
+        >
+          {hikaye.kisiFoto ? (
+            <Img src={staticFile(hikaye.kisiFoto)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          ) : null}
+        </div>
+        <div style={{ minWidth: 0 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 12, font: `700 32px "${BODY_FONT}"`, color: "#6B6F68" }}>
+            <span
+              style={{
+                width: 38,
+                height: 38,
+                borderRadius: 10,
+                background: cevapsiz ? "#E51C0F" : "#1FA855",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+              }}
+            >
+              <svg width={24} height={24} viewBox="0 0 24 24">
+                {cevapsiz ? (
+                  <path
+                    d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"
+                    fill="#fff"
+                  />
+                ) : (
+                  <path d="M4 4h16v12H7l-3 3z" fill="#fff" />
+                )}
+              </svg>
+            </span>
+            {cevapsiz ? "TELEFON · şimdi" : "MESAJ · şimdi"}
+          </div>
+          <div style={{ font: `800 58px/1.15 "${BODY_FONT}"`, color: "#1F1F1F", marginTop: 10 }}>{a.gonderen}</div>
+          <div style={{ font: `800 68px/1.15 "${BODY_FONT}"`, color: cevapsiz ? "#E51C0F" : "#1F1F1F", marginTop: 8 }}>
+            {cevapsiz ? `${a.sayi} cevapsız arama` : hikaye.satirlar[0].metin}
+          </div>
+        </div>
+      </div>
+    </AbsoluteFill>
   );
 };

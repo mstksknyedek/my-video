@@ -1,0 +1,46 @@
+[
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Anne dişçideydim! Ne oldu, kötü bir şey mi var?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Yok kızım. Akşam ne yiyorsun?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "On dört kere bunu sormak için mi aradın?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Açmayınca merak ettim, iş yerini aradım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Anne! İş yerimi mi aradın?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Müdürün çok tatlı adammış. Yarım saat konuştuk."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Bebeklik fotoğraflarını gönderdim, çok beğendi."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Anne, o benim müdürüm!"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Biliyorum. Pazar günü yemeğe geliyor."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Ne? Ben onunla ne konuşacağım?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Sen bir şey deme. Müdürün seni arıyor, açsana!"
+  }
+]

@@ -1,0 +1,465 @@
+[
+  {
+    "dosya": "voice/y102-eniste-nakliyat/01-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Ne istiyorsun? Üç kere aramışsın.",
+    "ton": null,
+    "sure": 1.776,
+    "kelimeler": [
+      {
+        "kelime": "Ne",
+        "baslangic": 0.0,
+        "bitis": 0.167
+      },
+      {
+        "kelime": "istiyorsun?",
+        "baslangic": 0.167,
+        "bitis": 0.777
+      },
+      {
+        "kelime": "Üç",
+        "baslangic": 0.777,
+        "bitis": 0.944
+      },
+      {
+        "kelime": "kere",
+        "baslangic": 0.944,
+        "bitis": 1.221
+      },
+      {
+        "kelime": "aramışsın.",
+        "baslangic": 1.221,
+        "bitis": 1.776
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Cumartesi taşınıyorum. Kamyonetini verebilir misin?",
+    "ton": null,
+    "sure": 3.12,
+    "kelimeler": [
+      {
+        "kelime": "Cumartesi",
+        "baslangic": 0.0,
+        "bitis": 0.624
+      },
+      {
+        "kelime": "taşınıyorum.",
+        "baslangic": 0.624,
+        "bitis": 1.373
+      },
+      {
+        "kelime": "Kamyonetini",
+        "baslangic": 1.373,
+        "bitis": 2.122
+      },
+      {
+        "kelime": "verebilir",
+        "baslangic": 2.122,
+        "bitis": 2.746
+      },
+      {
+        "kelime": "misin?",
+        "baslangic": 2.746,
+        "bitis": 3.12
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/03-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Veririm. Benzini senden.",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Veririm.",
+        "baslangic": 0.0,
+        "bitis": 0.568
+      },
+      {
+        "kelime": "Benzini",
+        "baslangic": 0.568,
+        "bitis": 1.135
+      },
+      {
+        "kelime": "senden.",
+        "baslangic": 1.135,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/05-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Köprü parası da senden. Gidiş dönüş.",
+    "ton": null,
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Köprü",
+        "baslangic": 0.0,
+        "bitis": 0.477
+      },
+      {
+        "kelime": "parası",
+        "baslangic": 0.477,
+        "bitis": 1.034
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.034,
+        "bitis": 1.273
+      },
+      {
+        "kelime": "senden.",
+        "baslangic": 1.273,
+        "bitis": 1.829
+      },
+      {
+        "kelime": "Gidiş",
+        "baslangic": 1.829,
+        "bitis": 2.307
+      },
+      {
+        "kelime": "dönüş.",
+        "baslangic": 2.307,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Olur enişte.",
+    "ton": null,
+    "sure": 1.104,
+    "kelimeler": [
+      {
+        "kelime": "Olur",
+        "baslangic": 0.0,
+        "bitis": 0.46
+      },
+      {
+        "kelime": "enişte.",
+        "baslangic": 0.46,
+        "bitis": 1.104
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/07-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Şoför de ben olurum. Öğle yemeği senden, Adana kebap.",
+    "ton": null,
+    "sure": 3.192,
+    "kelimeler": [
+      {
+        "kelime": "Şoför",
+        "baslangic": 0.0,
+        "bitis": 0.376
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.376,
+        "bitis": 0.563
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.563,
+        "bitis": 0.814
+      },
+      {
+        "kelime": "olurum.",
+        "baslangic": 0.814,
+        "bitis": 1.252
+      },
+      {
+        "kelime": "Öğle",
+        "baslangic": 1.252,
+        "bitis": 1.565
+      },
+      {
+        "kelime": "yemeği",
+        "baslangic": 1.565,
+        "bitis": 2.003
+      },
+      {
+        "kelime": "senden,",
+        "baslangic": 2.003,
+        "bitis": 2.441
+      },
+      {
+        "kelime": "Adana",
+        "baslangic": 2.441,
+        "bitis": 2.816
+      },
+      {
+        "kelime": "kebap.",
+        "baslangic": 2.816,
+        "bitis": 3.192
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, kebap da benden.",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.589
+      },
+      {
+        "kelime": "kebap",
+        "baslangic": 0.589,
+        "bitis": 1.178
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.178,
+        "bitis": 1.473
+      },
+      {
+        "kelime": "benden.",
+        "baslangic": 1.473,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/09-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Kolileri de taşırım. Kat başı yüz lira.",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Kolileri",
+        "baslangic": 0.0,
+        "bitis": 0.608
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.608,
+        "bitis": 0.811
+      },
+      {
+        "kelime": "taşırım.",
+        "baslangic": 0.811,
+        "bitis": 1.352
+      },
+      {
+        "kelime": "Kat",
+        "baslangic": 1.352,
+        "bitis": 1.622
+      },
+      {
+        "kelime": "başı",
+        "baslangic": 1.622,
+        "bitis": 1.96
+      },
+      {
+        "kelime": "yüz",
+        "baslangic": 1.96,
+        "bitis": 2.23
+      },
+      {
+        "kelime": "lira.",
+        "baslangic": 2.23,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Enişte, yeni ev beşinci kat!",
+    "ton": null,
+    "sure": 2.568,
+    "kelimeler": [
+      {
+        "kelime": "Enişte,",
+        "baslangic": 0.0,
+        "bitis": 0.666
+      },
+      {
+        "kelime": "yeni",
+        "baslangic": 0.666,
+        "bitis": 1.141
+      },
+      {
+        "kelime": "ev",
+        "baslangic": 1.141,
+        "bitis": 1.427
+      },
+      {
+        "kelime": "beşinci",
+        "baslangic": 1.427,
+        "bitis": 2.188
+      },
+      {
+        "kelime": "kat!",
+        "baslangic": 2.188,
+        "bitis": 2.568
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/11-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "O zaman beş yüz. Asansör varsa indirim var.",
+    "ton": null,
+    "sure": 2.688,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.128
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.128,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 0.512,
+        "bitis": 0.768
+      },
+      {
+        "kelime": "yüz.",
+        "baslangic": 0.768,
+        "bitis": 1.024
+      },
+      {
+        "kelime": "Asansör",
+        "baslangic": 1.024,
+        "bitis": 1.536
+      },
+      {
+        "kelime": "varsa",
+        "baslangic": 1.536,
+        "bitis": 1.92
+      },
+      {
+        "kelime": "indirim",
+        "baslangic": 1.92,
+        "bitis": 2.432
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 2.432,
+        "bitis": 2.688
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Nakliyeci her şey dahil bin lira istedi.",
+    "ton": null,
+    "sure": 2.952,
+    "kelimeler": [
+      {
+        "kelime": "Nakliyeci",
+        "baslangic": 0.0,
+        "bitis": 0.738
+      },
+      {
+        "kelime": "her",
+        "baslangic": 0.738,
+        "bitis": 1.033
+      },
+      {
+        "kelime": "şey",
+        "baslangic": 1.033,
+        "bitis": 1.328
+      },
+      {
+        "kelime": "dahil",
+        "baslangic": 1.328,
+        "bitis": 1.771
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 1.771,
+        "bitis": 2.066
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 2.066,
+        "bitis": 2.435
+      },
+      {
+        "kelime": "istedi.",
+        "baslangic": 2.435,
+        "bitis": 2.952
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y102-eniste-nakliyat/13-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Ben bin dokuz yüz diyorum, akraba indirimiyle. Başka ne istiyorsun?",
+    "ton": null,
+    "sure": 3.624,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.223
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 0.223,
+        "bitis": 0.446
+      },
+      {
+        "kelime": "dokuz",
+        "baslangic": 0.446,
+        "bitis": 0.781
+      },
+      {
+        "kelime": "yüz",
+        "baslangic": 0.781,
+        "bitis": 1.004
+      },
+      {
+        "kelime": "diyorum,",
+        "baslangic": 1.004,
+        "bitis": 1.45
+      },
+      {
+        "kelime": "akraba",
+        "baslangic": 1.45,
+        "bitis": 1.84
+      },
+      {
+        "kelime": "indirimiyle.",
+        "baslangic": 1.84,
+        "bitis": 2.509
+      },
+      {
+        "kelime": "Başka",
+        "baslangic": 2.509,
+        "bitis": 2.843
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 2.843,
+        "bitis": 3.011
+      },
+      {
+        "kelime": "istiyorsun?",
+        "baslangic": 3.011,
+        "bitis": 3.624
+      }
+    ]
+  }
+]

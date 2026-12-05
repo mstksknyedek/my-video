@@ -1,0 +1,50 @@
+[
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Ne istiyorsun? Üç kere aramışsın."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Cumartesi taşınıyorum. Kamyonetini verebilir misin?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Veririm. Benzini senden."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Köprü parası da senden. Gidiş dönüş."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Olur enişte."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Şoför de ben olurum. Öğle yemeği senden, Adana kebap."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, kebap da benden."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Kolileri de taşırım. Kat başı yüz lira."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Enişte, yeni ev beşinci kat!"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "O zaman beş yüz. Asansör varsa indirim var."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Nakliyeci her şey dahil bin lira istedi."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Ben bin dokuz yüz diyorum, akraba indirimiyle. Başka ne istiyorsun?"
+  }
+]
