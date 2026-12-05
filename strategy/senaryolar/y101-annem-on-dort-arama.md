@@ -1,6 +1,6 @@
 # Y101 – Annem Dosyaları 1
 
-Kural kitabına göre teslim (strategy/yaziyor/KURAL-KITABI.md, bölüm 9). Video: `out/y101-annem-on-dort-arama.mp4`.
+Kural kitabına göre 12 maddelik teslim (strategy/yaziyor/KURAL-KITABI.md, bölüm 9). Video: `out/y101-annem-on-dort-arama.mp4`.
 
 ## 1. Seri ve bölüm
 Karakter: Annem ❤️ · Seri: Annem Dosyaları · Bölüm: 1
@@ -54,6 +54,25 @@ Annenizin sizi arka arkaya en çok kaç kere aradığını yazın.
 ## 10. Toplam süre
 32,8 saniye
 
+## 11. YouTube etiketleri
+20 etiket, 297 karakter:
+```
+annem dosyaları, annem, anne mesajları, anne kız mesajlaşma, cevapsız arama, annem aradı, annemin sesli mesajı, komik mesajlaşma, whatsapp mesajları, komik anne, türk anneleri, anne komik video, iş yeri, müdür, aile komedisi, kısacası, kısacasıtv, komik shorts, türkçe shorts, mesajlaşma videoları
+```
+
+## 12. Kapak promptu
+Gemini'ye eklenecek referanslar (Drive klasöründe): `Kapak referansı 1 - Annem.png` (public/brand/avatar/anne.png) ve `Kapak referansı 2 - Telefon sahibi (panik).png` (public/brand/ifade/panik.png).
+```
+Ekteki iki görseldeki karakterleri, aynı sıcak tonlu el çizimi çizgi film stilinde (yumuşak gölgeler, temiz koyu kontur) kullanarak dikey 9:16 bir YouTube Shorts kapağı çiz.
+
+Sahne: İkinci görseldeki genç kadın diş hekimi koltuğunda oturuyor, boynunda mavi diş önlüğü, yanağı uyuşmuş ve hafif şiş. Elindeki telefona panikle bakıyor: gözleri kocaman, bir eli yanağında.
+
+Telefon ekranı büyük ve okunaklı, kapağın orta-üst kısmında öne çıkıyor. Kilit ekranında tek bir kırmızı bildirim var: üstte küçük yuvarlak profil fotoğrafı olarak ilk görseldeki anne, yanında kalın harflerle "Annem ❤️", altında büyük kırmızı yazıyla "14 cevapsız arama". Telefon titriyormuş gibi kenarlarında küçük titreşim çizgileri olsun.
+
+Arka plan sade ve bulanık: diş hekimi lambası, açık turkuaz ve krem tonlar. Ekrandaki yazı dışında başka hiçbir yazı, logo, filigran ya da çerçeve olmasın. Yüzler ve telefon ekranı kapağın üst üçte ikisinde dursun; alt kısımda sade bir alan kalsın. Karakterler kurgusal, gerçek bir kişiye benzemesin.
+```
+Not: Gemini "14 cevapsız arama" yazısındaki ı/ç harflerini bozarsa: "Telefon ekranındaki yazıyı harfi harfine '14 cevapsız arama' olarak düzelt." Müdür ve pazar yemeği kapakta yok; videonun esprileri.
+
 ## Kontrol listesi
 - [x] Süre 28–35 saniye (32,8).
 - [x] Karakterler sabit rehberden (Annem ❤️).
@@ -69,3 +88,6 @@ Annenizin sizi arka arkaya en çok kaç kere aradığını yazın.
 - [x] Sabit yorum yazıldı.
 - [x] Gerçek kişiye ait ses kaydı ya da gerçek isim yok.
 - [x] Açılış türü: cevapsız arama. Y102'de bildirim kullanıldı; ikisi art arda yayınlanabilir.
+- [x] YouTube etiketleri yazıldı (20 etiket, 297 karakter).
+- [x] Kapak promptu yazıldı; tek yazısı ilk karedeki bildirim, esprinin sonunu vermiyor.
+- [x] Video, teslim belgesi ve kapak referansları Drive klasörüne yüklendi.

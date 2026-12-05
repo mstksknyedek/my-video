@@ -113,7 +113,7 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
 5. Devam bölümü yalnızca izlemeye devam oranı %70'i geçen videolar için yazılır; devam videosu tek başına da
    anlaşılır olmalı.
 
-## 7. Başlık, açıklama ve sabit yorum
+## 7. Başlık, açıklama, sabit yorum, etiketler ve kapak
 
 **Başlık**
 1. Başlık çatışmayı tek cümleyle söylesin ve en fazla 60 karakter olsun.
@@ -141,6 +141,28 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
 3. Haftada bir videoda şu çağrıyı kullan: "Sizin başınıza gelen en efsane mesajı yazın, en iyisini videoya
    çeviriyoruz."
 
+**YouTube etiketleri** (kanal sahibinin eki, 05.12.2026)
+1. Her video için YouTube Studio'daki "Etiketler" alanına yapıştırılacak, virgülle ayrılmış bir liste yaz. Bu alan
+   açıklamadaki 3 hashtag'den ayrıdır.
+2. 15–20 etiket, toplam 500 karakterin altında (YouTube sınırı).
+3. Sıra: seri adı ("annem dosyaları"), karakter ("annem"), konu ve nesneler ("cevapsız arama", "kamyonet"), format
+   ("komik mesajlaşma", "whatsapp mesajları"), kanal ("kısacası", "kısacasıtv"), Shorts ("komik shorts",
+   "türkçe shorts").
+4. Küçük harf ve Türkçe karakterlerle yaz; esprinin sonunu ele veren etiket yazma.
+
+**Kapak promptu** (kanal sahibinin eki, 05.12.2026)
+1. Her video için Gemini'ye (Nano Banana) verilecek Türkçe bir kapak promptu yaz.
+2. Dikey 9:16; kanalın avatar stilinde (sıcak tonlu el çizimi çizgi film, yumuşak gölge, temiz koyu kontur).
+3. Prompta eklenecek referans görselleri adıyla belirt ve Drive klasörüne koy: videodaki karakterin avatarı
+   (`public/brand/avatar/`) ve telefon sahibinin o videoya uyan yüz ifadesi (`public/brand/ifade/`). Karakterler
+   videodan videoya aynı görünür (kural 3.1).
+4. Kapaktaki tek yazı, videonun ilk karesindeki bildirim ya da mesajdır (en fazla 8 kelime). Başka yazı, rakam,
+   logo, filigran ya da çerçeve olmasın.
+5. Esprinin sonunu ve ters köşeleri kapakta gösterme; çatışmayı göster.
+6. Yüzler ve telefon ekranı kapağın üst üçte ikisinde dursun; alt kısımdaki Shorts düğmeleri için sade alan kalsın.
+7. Prompt, Gemini'nin Türkçe harfleri bozabileceği yazıyı ve nasıl düzeltileceğini not etsin. Prompt hiçbir zaman
+   açıklama alanına yazılmaz (kural 7, açıklama 6).
+
 ## 8. Yasaklar
 
 Aşağıdakilerin her biri kanalda yaşanmış ya da veride görülmüş bir hatadır. Hiçbirini tekrar etme.
@@ -162,7 +184,7 @@ Aşağıdakilerin her biri kanalda yaşanmış ya da veride görülmüş bir hat
 
 ## 9. Teslim şablonu ve kontrol listesi
 
-Her senaryoyu aşağıdaki sırayla teslim et; başka bölüm ekleme.
+Her senaryoyu aşağıdaki sırayla teslim et; başka bölüm ekleme. (11. ve 12. maddeler kanal sahibinin 05.12.2026 ekidir.)
 
 1. **Seri ve bölüm:** karakter, seri adı, bölüm numarası.
 2. **Tek cümlelik çatışma.**
@@ -175,6 +197,11 @@ Her senaryoyu aşağıdaki sırayla teslim et; başka bölüm ekleme.
 8. **Açıklama metni.**
 9. **Sabit yorum.**
 10. **Toplam süre** (saniye).
+11. **YouTube etiketleri:** Studio'ya yapıştırılacak liste ve karakter sayısı.
+12. **Kapak promptu:** Gemini promptu ve eklenecek referans görsellerin adları.
+
+Teslim, Google Drive'daki "Kural Kitabına Göre Videolar" klasörüne kendiliğinden yüklenir: video, 12 maddelik
+teslim belgesi ve kapak referans görselleri (klasörde aynı adla zaten varsa tekrar yüklenmez).
 
 Teslimden önce her maddeyi kontrol et; biri eksikse senaryoyu düzeltmeden gönderme.
 
@@ -192,3 +219,6 @@ Teslimden önce her maddeyi kontrol et; biri eksikse senaryoyu düzeltmeden gön
 - [ ] Sabit yorum yazıldı.
 - [ ] Gerçek kişiye ait ses kaydı ya da gerçek isim yok.
 - [ ] Son iki videoyla aynı açılış türü kullanılmadı.
+- [ ] YouTube etiketleri yazıldı: 15–20 etiket, 500 karakterin altında.
+- [ ] Kapak promptu yazıldı; tek yazısı ilk karedeki bildirim, esprinin sonunu vermiyor.
+- [ ] Video, teslim belgesi ve kapak referansları Drive klasörüne yüklendi.

@@ -1,6 +1,6 @@
 # Y102 – Enişte Dosyaları 1
 
-Kural kitabına göre teslim (strategy/yaziyor/KURAL-KITABI.md, bölüm 9). Video: `out/y102-eniste-nakliyat.mp4`.
+Kural kitabına göre 12 maddelik teslim (strategy/yaziyor/KURAL-KITABI.md, bölüm 9). Video: `out/y102-eniste-nakliyat.mp4`.
 
 ## 1. Seri ve bölüm
 Karakter: Enişte (alışkanlığı: her konuşmayı "Ne istiyorsun?" diye açar) · Seri: Enişte Dosyaları · Bölüm: 1
@@ -54,6 +54,27 @@ Her iyiliğe bir şart koyan eniştenizi etiketleyin.
 ## 10. Toplam süre
 33,6 saniye
 
+## 11. YouTube etiketleri
+19 etiket, 261 karakter:
+```
+enişte dosyaları, enişte, enişte mesajları, eniştem, taşınma, ev taşıma, nakliyat, kamyonet, akraba indirimi, komik mesajlaşma, whatsapp mesajları, aile komedisi, akraba komedisi, pazarlık, kısacası, kısacasıtv, komik shorts, türkçe shorts, mesajlaşma videoları
+```
+
+## 12. Kapak promptu
+Gemini'ye eklenecek referanslar (Drive klasöründe): `Kapak referansı 3 - Enişte.png` (public/brand/avatar/eniste.png) ve `Kapak referansı 4 - Telefon sahibi (bıkkın).png` (public/brand/ifade/bikkin.png).
+```
+Ekteki iki görseldeki karakterleri, aynı sıcak tonlu el çizimi çizgi film stilinde (yumuşak gölgeler, temiz koyu kontur) kullanarak dikey 9:16 bir YouTube Shorts kapağı çiz.
+
+Sahne: İkinci görseldeki genç kadın, üst üste yığılmış taşınma kolilerinin önünde duruyor; kucağında bir koli, yüzünde bıkkın bir ifade. Diğer eliyle telefonunu kameraya doğru tutuyor.
+
+Telefon ekranı büyük ve okunaklı, kapağın orta-üst kısmında öne çıkıyor. Kilit ekranında tek bir yeşil mesaj bildirimi var: küçük yuvarlak profil fotoğrafı olarak ilk görseldeki enişte, yanında kalın harflerle "Enişte", altında büyük siyah yazıyla "Ne istiyorsun?".
+
+Arka planda, biraz bulanık: ilk görseldeki enişte eski beyaz bir kamyonete yaslanmış, kollarını kavuşturmuş, sinsi ve memnun bir gülümsemeyle bakıyor. Elinde yere kadar uzanan uzun bir kâğıt liste var; listenin üzerindeki satırlar okunmayan çizgilerden ibaret olsun.
+
+Ekrandaki yazı dışında başka hiçbir yazı, rakam, logo, filigran ya da çerçeve olmasın. Renkler sıcak: krem, karton kahvesi, akşamüstü turuncusu. Yüzler ve telefon ekranı kapağın üst üçte ikisinde dursun; alt kısımda sade bir alan kalsın. Karakterler kurgusal, gerçek bir kişiye benzemesin.
+```
+Not: Gemini listeye yazı koyarsa: "Listedeki yazıları kaldır, sadece çizgi olsun." "Enişte"deki ş bozulursa düzeltmesini iste. 1.900 lira ve akraba indirimi kapakta yok; videonun son esprisi.
+
 ## Kontrol listesi
 - [x] Süre 28–35 saniye (33,6).
 - [x] Karakterler sabit rehberden (Enişte).
@@ -69,3 +90,6 @@ Her iyiliğe bir şart koyan eniştenizi etiketleyin.
 - [x] Sabit yorum yazıldı.
 - [x] Gerçek kişiye ait ses kaydı ya da gerçek isim yok.
 - [x] Açılış türü: bildirim. Y101'de cevapsız arama kullanıldı.
+- [x] YouTube etiketleri yazıldı (19 etiket, 261 karakter).
+- [x] Kapak promptu yazıldı; tek yazısı ilk karedeki bildirim, esprinin sonunu vermiyor.
+- [x] Video, teslim belgesi ve kapak referansları Drive klasörüne yüklendi.

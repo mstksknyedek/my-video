@@ -48,4 +48,6 @@ Every new script or video in the voice-message / chat-screen format (SohbetSahne
 rules. Read it before writing any such script. Key points: 28–35 s (never over 40), fixed character roster only,
 no empty chat opening, first joke by 10 s, the video ends on the strongest line with nothing after it (so leave the
 story's `soru` field empty; the question goes in the description and pinned comment), at most 2 scripts per day,
-and every delivery uses the 10-part template in section 9. If the owner's request conflicts with a rule, say so and ask.
+and every delivery uses the 12-part template in section 9 (incl. YouTube tags and a Gemini cover prompt). Upload
+every finished video to the Drive folder "Kural Kitabına Göre Videolar" (id 181bVOPe-vCk3g8p2Jh5zeB3OFNUio0wM) together with
+its delivery sheet and the cover reference images, without being asked. If the owner's request conflicts with a rule, say so and ask.
