@@ -4,6 +4,10 @@
 > video için bağlayıcı kural olarak tanımladı: bu kuralların dışında senaryo yazılmaz, video üretilmez.
 > Bir kural ile kanal sahibinin o günkü isteği çelişirse çelişkiyi belirt ve kanal sahibine sor.
 > Kaynak: "Kısacası – Sesli Mesaj Videoları Kural Kitabı" PDF'i, kanalın ilk 7 günlük paylaşım verisine dayanır.
+> Ek (07.12.2026, kanal sahibinin onayıyla): kural 4.2 ve 4.8 (ilk karede somut konu), bölüm 10 (yayın saati ve
+> 48 saat kontrolü). Dayanağı: Y102–Y104'ün ilk saat verisi ve "Kısacası – Acımasız Kanal Raporu" (son 28 gün).
+> Aynı gün kanal sahibinin kararı: seslendirme bugünkü yöntemle sürer (her satır karakterin sabit sesiyle); kanal
+> sahibinin kendi sesiyle seslendirme yapılmaz.
 
 ## 1. Amaç ve dayandığı veri
 
@@ -68,14 +72,20 @@ videoyu hiç açmayanlardan geliyor.
 
 1. İlk kare boş sohbet ekranı olmasın. Kilit ekranında tek bir bildirimle ya da ekranda duran tek bir güçlü
    mesajla aç.
-2. İlk karede çatışma okunmalı. Örnekler: "Annem ❤️: 14 cevapsız arama", "Ev Sahibi Kemal Bey: Müsait misin?
-   Kısa bir konu var", "Enişte: Ne istiyorsun?"
+2. İlk karede çatışma okunmalı: izleyici konuyu (para, eşya, şifre, kira, yemek, düğün…) ilk saniyede anlamalı.
+   İyi örnekler: "Annem ❤️: 14 cevapsız arama", "Aile Grubu – Annem ❤️: Cumartesi düğüne ne takıyoruz?",
+   "Babam: Kızım, e-Devlet şifrem neydi?". Zayıf örnekler (07.12.2026 verisi): "Enişte: Ne istiyorsun? Üç kere
+   aramışsın." (%39 izlemeye devam) ve "Ev Sahibi Kemal Bey · Sesli mesaj · 3:12" (%21); ikisi de konuyu vermiyor.
+   Aynı gün konuyu ilk karede veren Aile Grubu 1 %59'da kaldı.
 3. İlk karedeki yazı en fazla 8 kelime olsun ve telefonda 1 saniyede okunacak büyüklükte dursun.
 4. İlk 2 saniyede selamlaşma, logo, kanal adı, "merhaba", "nasılsın" olmasın.
 5. İlk ses 0,5 saniye içinde gelsin: bildirim sesi ya da karakterin ilk kelimesi.
 6. Her senaryo için 2 farklı ilk kare öner; hangisinin daha güçlü olduğunu bir cümleyle gerekçelendir.
 7. Art arda iki videoda aynı açılış türünü kullanma (bildirim, cevapsız arama, sesli mesaj, grup mesajı, silinen
    mesaj arasında dönüşümlü git).
+8. Karakterin alışkanlığı ("Ne istiyorsun?", "Müsait misin? Kısa bir konu var") ya da yalnızca "Sesli mesaj · süre"
+   tek başına ilk kare olamaz. Alışkanlık konuyla birlikte kullanılır: "Kemal Bey: Müsait misin? Kira konusu var."
+   Sesli mesaj açılışında bildirimde konuyu söyleyen bir yazı da bulunur.
 
 ## 5. Senaryo akışı ve espri zamanlaması
 
@@ -181,6 +191,10 @@ Aşağıdakilerin her biri kanalda yaşanmış ya da veride görülmüş bir hat
 | Soyut, merak uyandırmayan başlık | En çok izlenen beş videonun başlığı somut bir çatışmayı tek cümleyle söylüyor |
 | Bilgi, stand-up ya da duygusal hikâye formatına kaymak | Bu belge yalnızca sesli mesaj ve sohbet formatı içindir; diğerleri ayrı istenir |
 | Günde 2'den fazla senaryo teslim etmek | Günde 4–5 video yüklenen dönemde 30 videonun 7'si 15 görüntülemenin altında kaldı |
+| Konusu olmayan ilk kare (yalnızca alışkanlık cümlesi ya da sesli mesaj süresi) | Enişte 1 %39, Kemal Bey 1 %21 izlemeye devam; konulu Aile Grubu 1 %59 |
+| Gece yarısı ya da aynı saate iki video koymak | 01:00'de çıkan Annem 1 akıştan 7 görüntüleme aldı; aynı dakikada çıkan iki video birbiriyle yarışır |
+| Videonun sonuna ekranda soru ya da "Devamı yarın" eklemek | Kural 6.1 ve 6.5; soru açıklamaya ve sabit yoruma yazılır |
+| Tutmayan videoyu aynı hikâyeyle yeniden yüklemek | "37 yıl sonra gelen mektup" 3 kez yüklendi; özgün olmayan içerik riski. Konu yeni bir hikâyeyle yazılır |
 
 ## 9. Teslim şablonu ve kontrol listesi
 
@@ -208,6 +222,7 @@ Teslimden önce her maddeyi kontrol et; biri eksikse senaryoyu düzeltmeden gön
 - [ ] Süre 28–35 saniye.
 - [ ] Karakterler sabit rehberden.
 - [ ] İlk kare 8 kelimeyi geçmiyor ve çatışmayı gösteriyor.
+- [ ] İlk karede somut konu var; yalnızca alışkanlık cümlesi ya da sesli mesaj süresi değil (kural 4.8).
 - [ ] İlk 2 saniyede selamlaşma ya da logo yok.
 - [ ] İlk espri 10. saniyeden önce.
 - [ ] Her 5–7 saniyede yeni bir bilgi ya da ters köşe var.
@@ -222,3 +237,27 @@ Teslimden önce her maddeyi kontrol et; biri eksikse senaryoyu düzeltmeden gön
 - [ ] YouTube etiketleri yazıldı: 15–20 etiket, 500 karakterin altında.
 - [ ] Kapak promptu yazıldı; tek yazısı ilk karedeki bildirim, esprinin sonunu vermiyor.
 - [ ] Video, teslim belgesi ve kapak referansları Drive klasörüne yüklendi.
+- [ ] Önerilen yayın saati 12:30 ya da 20:30; o saate başka video konmadı (bölüm 10).
+
+## 10. Yayın saati ve 48 saat kontrolü
+
+(Kanal sahibinin 07.12.2026 eki.)
+
+**Yayın saati**
+1. Günde en fazla 2 video yayınlanır: biri 12:30'da, biri 20:30'da (Türkiye saati). Analytics verisi geldikçe
+   saatler değişebilir.
+2. Her saate tek video konur; iki video aynı saatte yayınlanmaz.
+3. 23:00 – 08:00 arasına video konmaz. 01:00'de çıkan Annem 1 akıştan yalnızca 7 görüntüleme aldı; aynı
+   şablonla gündüz çıkan Aile Grubu 1 normalin üstüne çıktı.
+
+**48 saat kontrolü**
+Her video yayınından 48 saat sonra Studio'daki üç sayıya bakılır ve sonuç haftalık plana yazılır.
+
+| Metrik | Eşik | Altındaysa |
+|---|---|---|
+| İzlemeye devam eden | %65 (hedef %70) | Sorun açılışta. O karakterin sonraki bölümünde ilk kare değişir; aynı video yeniden yüklenmez. |
+| Beğeni oranı | %3 | Son zayıf. Sonraki senaryoda bitiş cümlesi daha güçlü ve ilk kareye bağlı yazılır. |
+| Görüntüleme | 2.000 | O konu bir süre bırakılır. 2.000'i geçen konular yeni hikâyelerle tekrar işlenir. |
+
+Kontrol yalnızca 48 saati dolan videolar için yapılır; ilk saatlerin verisi oynaktır ve tek başına kural
+değiştirmez.

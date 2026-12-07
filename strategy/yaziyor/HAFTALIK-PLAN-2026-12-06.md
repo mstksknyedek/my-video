@@ -7,6 +7,11 @@ Kural kitabına göre hazırlandı (strategy/yaziyor/KURAL-KITABI.md).
 - **Açılış türü:** Ardışık iki paylaşımda aynı tür yok. Sırayla bildirim, cevapsız arama, sesli mesaj, grup mesajı ve silinen mesaj kullanılıyor.
 - **Bölümler:** Seri bölümleri tek başına anlaşılır, birbirinin devamı değil. Kural 6.5 gereği devam bölümü yalnızca izlemeye devam oranı %70'i geçen bir videoya yazılır; o yüzden bu planda yok.
 - **Saatler:** 12:30 ve 20:30 (Türkiye saati) bir başlangıç önerisi. Analytics verisi geldikçe değiştirilir.
+- **Gerçek yayınlar (07.12.2026):** Annem 1 01:00'de; Aile Grubu 1 7 Ara 12:30'da; Enişte 1 ve Kemal Bey 1 ikisi
+  birden 7 Ara 20:30'da. Bundan sonra kural kitabı bölüm 10 geçerli: her saate tek video, gece yarısı yok.
+- **İlk saat verisi (7 Ara 21:14):** Aile Grubu 1 %58,7 izlemeye devam; Enişte 1 %39,1; Kemal Bey 1 %21,2.
+  Ders (kural 4.8): ilk karede somut konu olmalı. Kalan bütün slotların ilk karesi buna göre yazılır.
+- **48 saat kontrolleri:** Aile Grubu 1 → 9 Ara 12:30; Enişte 1 ve Kemal Bey 1 → 9 Ara 20:30.
 
 | Gün | Saat | Video | Açılış türü | Tek cümlelik çatışma | Durum |
 |---|---|---|---|---|---|
