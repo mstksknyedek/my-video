@@ -11,6 +11,9 @@ Kural kitabına göre hazırlandı (strategy/yaziyor/KURAL-KITABI.md).
   birden 7 Ara 20:30'da. Bundan sonra kural kitabı bölüm 10 geçerli: her saate tek video, gece yarısı yok.
 - **İlk saat verisi (7 Ara 21:14):** Aile Grubu 1 %58,7 izlemeye devam; Enişte 1 %39,1; Kemal Bey 1 %21,2.
   Ders (kural 4.8): ilk karede somut konu olmalı. Kalan bütün slotların ilk karesi buna göre yazılır.
+- **Metricool (07.12.2026):** Eski 100 videoluk seri Metricool'dan kendiliğinden paylaşılıyordu. Kanal sahibi bütün
+  Metricool planlarını sildi. Bundan sonra yalnızca bu plandaki videolar yayınlanır. 7 Aralık öncesi kanal verisi
+  bu eski paylaşımları da içerir.
 - **48 saat kontrolleri:** Aile Grubu 1 → 9 Ara 12:30; Enişte 1 ve Kemal Bey 1 → 9 Ara 20:30.
 
 | Gün | Saat | Video | Açılış türü | Tek cümlelik çatışma | Durum |
