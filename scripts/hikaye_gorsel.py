@@ -62,12 +62,12 @@ SAYFALAR = {
         "alone on the worn dark-red back seat of the minibus, its brass lock closed, the faint glow of a phone screen "
         "leaking through the seam. Close-up, tense.")),
     "remzi": dict(oran="16:9", ref=["nevzat"], tarif=(
-        "Character reference sheet of REMZI, the 63-year-old dispatcher (durak sefi) of the minibus line: round "
+        "Character reference sheet of REMZI, the 63-year-old head of the minibus stop (durak kahyasi): round "
         "jovial face, big warm smile, thick black-rimmed glasses, bald on top with neat white hair at the sides, "
-        "white moustache, a heavy belly, a worn brown leather jacket over a checked shirt, a black walkie-talkie "
+        "white moustache, a heavy belly, a worn brown leather jacket over a checked shirt, a modern smartphone "
         "in one hand and a large ring of keys on his belt. Friendly, fatherly, but his eyes do not quite smile. "
         "Plain dark-blue background: front, three-quarter, side and back views, plus 4 head close-ups: big "
-        "laugh, talking into the walkie-talkie, a brief cold stare, fake concern. Same art style as the attached sheet.")),
+        "laugh, talking on his phone, a brief cold stare, fake concern. Same art style as the attached sheet.")),
     "garaj": dict(oran="9:16", ref=["dolmus-ic", "son-durak"], tarif=(
         "Set reference: the line's old minibus garage at 4 a.m.: a high corrugated-iron hangar, rain dripping "
         "through the roof, two old yellow minibuses (like the one in the attached image) parked in the dark, and a "

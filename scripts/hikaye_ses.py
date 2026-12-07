@@ -6,7 +6,7 @@
 The owner's sound rule: never voice line by line. Gemini takes at most two speakers per request, so the
 narrator and the other main speaker of the episode are voiced together in ONE take (the whole episode),
 then cut at the pauses; a third speaker's few words are voiced on their own. Lines marked "telsiz" get a
-walkie-talkie filter. Output: public/voice/<ad>/NN-<kim>.wav and zamanlama.json (as scripts/tts.py).
+phone-speaker filter. Output: public/voice/<ad>/NN-<kim>.wav and zamanlama.json (as scripts/tts.py).
 """
 import json, subprocess, sys
 from collections import Counter
@@ -45,7 +45,7 @@ def main():
         af = ("silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-40dB:stop_silence=0.45,"
               "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05:detection=peak,"
               "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08:detection=peak,areverse")
-        if l.get("telsiz"):
+        if l.get("telsiz") or l.get("telefon"):
             af += ",highpass=f=400,lowpass=f=3200,acrusher=bits=10:mix=0.25,volume=1.4"
         f = out / f"{i:02d}-{l['kim']}.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", af, str(f)], check=True)

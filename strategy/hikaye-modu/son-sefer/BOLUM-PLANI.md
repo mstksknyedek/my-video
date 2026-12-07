@@ -1,5 +1,8 @@
 # Son Sefer – İlk 3 Bölümün Planı
 
+> Düzeltme (07.12.2026, kanal sahibinin uyarısı): hikâye bugün geçer; eski banknot çıkarıldı (yerine yolcunun
+> Nevzat'ın adını bilmesi), dolmuşta telsiz kullanılmaz (Remzi telefonla arar).
+
 > Taslak, 07.12.2026. Kural kitabı: `strategy/hikaye-modu/KURAL-KITABI.md`. Karakterler ve mekânlar:
 > `KARAKTER-VE-MEKAN.md`. Onaydan sonra Bölüm 1'in kare promptları (`b01-gemini.txt`) ve seslendirmesi hazırlanır.
 
@@ -13,10 +16,10 @@ Yedek dal (kararsız kalınırsa): **AÇ**.
 | 1 | 0–3 | İmza karesi: aynada Nevzat'ın gözleri, arka koltukta bulanık bir çanta, kırmızı etiket (dikiz-aynasi, canta). Yazı: **"Son yolcu indi. Çantası inmedi."** | N: "Son yolcu indi. Çantası inmedi." | Yağmur, silecek, rölantideki motor |
 | 2 | 3–7 | Dolmuş sahil yolunda tek başına (dolmus-dis) | N: "Yirmi altı yıldır bu hattayım. Gece ikiden sonra kimse binmez." | Yağmur, geçen motor sesi |
 | 3 | 7–11 | Kapı açılıyor, gri paltolu biniyor; yalnızca silueti ve şemsiyesi (dolmus-ic, gri-paltolu) | N: "O gece biri bindi." · Gri: "Son durak." | Sürgülü kapı, şemsiye silkelenmesi |
-| 4 | 11–15 | Yakın çekim: eldivenli el, para tablasına soluk, çok sıfırlı eski bir banknot bırakıyor | N: "Bir milyon lira uzattı. 2005'ten beri geçmeyen para." | Kâğıt hışırtısı |
-| 5 | 15–19 | Ayna: Nevzat bakıyor; arkada adamın yüzü şapkanın gölgesinde (dikiz-aynasi, gri-paltolu) | N: "Yüzünü göremedim. Ama bir şey tanıdıktı." | Gerilim alt tonu girer |
-| 6 | 19–23 | Nevzat'ın eli telsizde, ön cam (dolmus-ic) | Remzi (telsizden): "Nevzat, son sefer mi? Kapat gel, çay demledim." · N: "Geliyorum abi." | Telsiz cızırtısı |
-| 7 | 23–27 | Son durak; adam sırtı dönük iniyor, yağmurda (son-durak) | N: "Son durakta indi. Teşekkür bile etmedi." | Kapı, yağmurda ayak sesi |
+| 4 | 11–17 | Yakın çekim: Nevzat dönmeden elini uzatıyor; eldivenli el bugünün parasını avucuna bırakıyor (dolmus-ic, gri-paltolu) | N: "Parayı uzatırken adımı söyledi." · Gri: "Sağ ol, Nevzat." · N: "Ben ona adımı hiç söylememiştim." | Para hışırtısı |
+| 5 | 15–19 | Ayna: Nevzat bakıyor; arkada adamın yüzü şapkanın gölgesinde (dikiz-aynasi, gri-paltolu) | N: "Yüzünü göremedim. Ama sesi tanıdıktı." | Gerilim alt tonu girer |
+| 6 | 19–23 | Torpidodaki telefon tutucuda gelen arama ("Remzi Abi"), hoparlörde; Nevzat iki eli direksiyonda (dolmus-ic) | Remzi (telefondan): "Nevzat, son sefer mi? Kapat gel, çay demledim." · N: "Geliyorum abi." | Telefon zili, hoparlör sesi |
+| 7 | 23–27 | Son durak; adam sırtı dönük iniyor, yağmurda (son-durak) | N: "Son durakta indi. Arkasına bile bakmadı." | Kapı, yağmurda ayak sesi |
 | 8 | 27–31 | Ayna: arka koltukta çanta duruyor (dikiz-aynasi, canta) | N: "Aynaya baktım…" (duraklama) "…çantası oradaydı." | Ses kesilir, yalnızca yağmur |
 | 9 | 31–35 | Nevzat dışarı fırlamış; durak boş, lamba yanıp sönüyor (nevzat, son-durak) | N: "Dışarı fırladım. Kimse yoktu. Ne ayak sesi, ne şemsiye." | Lamba vızıltısı |
 | 10 | 35–39 | Çanta yakın: dış cebindeki telefonun ışığı; çantanın kilidi kapalı (canta) | N: "Sonra çanta titredi." | Titreşim |
@@ -46,8 +49,8 @@ seçtik."** Yüzdeler örnektir; gerçek oy sayısı yazılır.
   3. Eski bir kasa defterinin yırtık son sayfası.
 - Nevzat fotoğraftaki adamı tanır: "Kenan." İzleyici ismi ilk kez duyar.
 - Telefon: "17 numara. Eski garaj. Saat 4."
-- Telsiz, Remzi: "Nevzat, neredesin oğlum? Garajı kilitliyorum." Remzi'nin ilk görünüşü telsizi tutarken: arka
-  planda, kısa bir soğuk bakış (remzi: brief cold stare). Bu ilk ipucu.
+- Telefon, Remzi: "Nevzat, neredesin oğlum? Garajı kilitliyorum." Remzi'nin ilk görünüşü durakta telefonla
+  konuşurken: kısa bir soğuk bakış (remzi: brief cold stare). Bu ilk ipucu.
 - **İkilem: GARAJ mı, REMZİ mi?** (Garaja tek başına mı gitsin, yoksa yıllardır güvendiği Remzi abiye mi anlatsın?)
   Yedek dal: GARAJ.
 

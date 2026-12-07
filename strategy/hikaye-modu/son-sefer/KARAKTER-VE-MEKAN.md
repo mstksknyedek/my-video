@@ -23,7 +23,7 @@ Dış ses Nevzat'tır: birinci tekil şahıs, alçak, yorgun ve az kelimeli konu
 |---|---|---|---|---|
 | **Nevzat** (ana karakter) | `nevzat.png` ✅ | 52 yaşında. Gri kasket, kalın siyah bıyık, sol kaşında küçük yara izi, bordo örgü yelek, kolları kıvrık açık mavi gömlek, eski çelik saat | İyi kalpli, az konuşur, bir şeyden suçluluk duyuyor. Ses: 50'lerinde, kısık ve sakin bir erkek | Bölüm 1 |
 | **Gri Paltolu** | `gri-paltolu.png` ✅ | Uzun boylu, zayıf, 60 yaşında. Kömür grisi palto, yakası kalkık; gri fötr şapka, gözleri hep gölgede; siyah eldiven; kırmızı etiketli eski kahverengi evrak çantası | Neredeyse hiç konuşmaz ("Son durak."). Ses: derin, yavaş | Bölüm 1 |
-| **Durak Şefi Remzi** | `remzi.png` ✅ | 63 yaşında. Göbekli; kalın siyah çerçeveli gözlük; tepesi kel, yanları beyaz; beyaz bıyık; kahverengi deri mont, ekose gömlek, telsiz ve büyük anahtarlık | Babacan, şakacı ve herkesin sevdiği biri. Ses: neşeli ve gür. Bölüm 1'de yalnızca telsizden duyulur | Bölüm 1 (ses), Bölüm 2 |
+| **Durak Kâhyası Remzi** | `remzi.png` ⚠️ yeniden çizilecek (elinde telsiz var, telefon olmalı) | 63 yaşında. Göbekli; kalın siyah çerçeveli gözlük; tepesi kel, yanları beyaz; beyaz bıyık; kahverengi deri mont, ekose gömlek, elinde akıllı telefon, kemerinde büyük anahtarlık | Babacan, şakacı ve herkesin sevdiği biri. Ses: neşeli ve gür. Bölüm 1'de yalnızca telefondan duyulur | Bölüm 1 (ses), Bölüm 2 |
 | **Komiser Yardımcısı Defne** | `defne.png` (çizilmedi, yalnızca B dalı) | 32 yaşında. Sıkı topuz saç, tek gümüş halka küpe, lacivert polis kazağı (yazısız), kulağının arkasında kalem, karton bardakta çay | Sakin, şüpheci ve hızlı düşünür. Ses: net bir genç kadın | Bölüm 2 (B dalı) |
 
 ## Mekânlar
@@ -44,12 +44,15 @@ Sorun olursa kare promptuna "no taxi roof light, no checker pattern" eklenir.
 ## Gizli ana hikâye (izleyiciye bölüm bölüm açılır; dallar bununla çelişmez)
 
 - 1999 kışında Nevzat ve arkadaşı **Kenan** aynı hatta dolmuş çalıştırıyordu. Bir gece hattın kasası kayboldu:
-  bütün şoförlerin bir yıllık ortak birikimi. Aynı gece Kenan da ortadan kayboldu ve herkes onu suçladı.
+  kooperatifin kasası, bütün şoförlerin bir yıllık ortak birikimi. Aynı gece Kenan da ortadan kayboldu ve herkes onu suçladı.
 - Nevzat o gece garajda bir şey gördü ama sustu: kasayı Kenan'ın değil, **Remzi'nin** elinde görmüştü. Remzi o
-  zaman da durak şefiydi ve Nevzat'ın borcunu kapatıp onu susturdu. Nevzat'ın suçluluğu buradan geliyor.
+  zaman da durak kâhyasıydı ve Nevzat'ın borcunu kapatıp onu susturdu. Nevzat'ın suçluluğu buradan geliyor.
 - **Gri Paltolu, Kenan'dır.** 26 yıl sonra adını temizlemek için döndü. Çantada kanıt var: 1999 tarihli fotoğraf,
   eski garajdaki **17 numaralı dolabın** anahtarı ve kasa defterinin yırtık son sayfası.
-- Telsizdeki dost ses Remzi asıl suçludur. İzleyici bunu en erken 4. bölümde anlar; 2. ve 3. bölümde yalnızca küçük
+- Telefondaki dost ses Remzi asıl suçludur. İzleyici bunu en erken 4. bölümde anlar; 2. ve 3. bölümde yalnızca küçük
   ipuçları verilir (soğuk bakış, garajı kilitlemek istemesi).
-- Eski 1 milyon liralık banknot (2005'ten beri geçmiyor), Kenan'ın 1999'dan kalan cüzdanından çıkar ve onun
-  "zamanda takılı kalmış" olduğunu ima eder. Hikâyede doğaüstü bir şey yoktur.
+- Hikâye bugün (2026) geçer: para, telefon ve araçlar bugünün. 1999'dan kalan tek şeyler çantadaki kanıtlardır
+  (fotoğraf, anahtar, defter sayfası, kaset). Hikâyede doğaüstü bir şey yoktur.
+- Gri Paltolu, Nevzat'ın adını bilir ve sesi ona tanıdık gelir (Kenan olduğu için).
+- Gerçekçilik: dolmuşçular telsiz kullanmaz, telefonla haberleşir; durağın başında "durak kâhyası" olur; ortak para
+  kooperatifin kasasındadır.

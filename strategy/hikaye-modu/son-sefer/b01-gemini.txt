@@ -1,19 +1,30 @@
-SON SEFER – BÖLÜM 1: YENİDEN ÇİZİLECEK 5 KARE (Gemini uygulaması, Nano Banana)
+SON SEFER – BÖLÜM 1: YENİDEN ÇİZİLECEK 7 KARE (Gemini uygulaması, Nano Banana)
 
 Nasıl: her kare için Gemini'de YENİ bir sohbet aç, 'Ekler' satırındaki görselleri yükle
-(Drive: Son Sefer / referans klasörü, ya da repo: public/hikaye/son-sefer/referans/), promptu aynen yapıştır.
-Oranı dikey (9:16) seç. Çıkan görseli kNN.png adıyla Drive'daki 'Son Sefer / b01 düzeltme' klasörüne koy.
-Kontrol: karede yazı olmasın; aynalı karelerde Nevzat öne baksın ve arkadaki her şey sadece aynanın içinde görünsün.
+(Drive: Son Sefer / referans klasörü), promptu aynen yapıştır. Oranı dikey (9:16) seç.
+Çıkan görseli kNN.png adıyla Drive'daki 'Son Sefer / b01 düzeltme' klasörüne koy.
+Kontrol: karede yazı olmasın; aynalı karelerde Nevzat öne baksın ve arkadaki her şey sadece aynanın içinde görünsün;
+hikâye bugün (2026) geçiyor: para ve telefon bugünün; telsiz yok.
 
 === k01 ===
 Ekler: dikiz-aynasi.png, canta.png
 Prompt:
 Use the attached image(s) as the reference for the characters, the minibus and the art style; keep them identical. Vertical frame. CAMERA AND LOGIC: the camera is just behind the driver's headrest, looking at the rear-view mirror. Nevzat faces forward and drives; we only see the back of his cap and shoulder at the frame edge. Everything behind him (back seats, passengers, the briefcase) appears ONLY as a reflection inside the mirror glass, never in the cabin outside the mirror. Extreme close-up of the rear-view mirror with the blue evil-eye bead hanging in front. In the mirror glass: Nevzat's tired eyes and scarred left eyebrow, and behind him, reflected on the dark-red back seat, the brown briefcase with its small blank red tag. Orange street light sweeping across. Tense opening shot. No taxi roof light, no checker pattern. Style: modern graphic-novel / comic-book illustration, bold confident black ink outlines, flat colour with cel shading, subtle halftone dot texture in the shadows, cinematic film-noir lighting. Limited night palette: deep night blue (#0E1A2B), sodium-orange street-light glow (#F28C28), taxi-yellow (#F2C200) for the minibus, one red accent (#D7263D) reserved for story clues. Rainy Istanbul night mood. No text, no letters, no logos, no watermark, no speech bubbles. Fictional people, must not resemble any real person.
 
+=== k04 ===
+Ekler: gri-paltolu.png, dolmus-ic.png
+Prompt:
+Use the attached image(s) as the reference for the characters, the minibus and the art style; keep them identical. Vertical frame. Present day (2026). CAMERA AND LOGIC: close-up beside the driver's seat; Nevzat's hand (steel wristwatch, rolled light-blue sleeve) reaches back over his shoulder without turning round, and a black leather-gloved hand from the back seat places today's ordinary modern paper money and a few coins in his open palm (generic design, no readable text or portraits). A modern smartphone sits in a holder on the dashboard, screen dark. Rain-streaked windscreen glowing orange behind. No taxi roof light, no checker pattern. Style: modern graphic-novel / comic-book illustration, bold confident black ink outlines, flat colour with cel shading, subtle halftone dot texture in the shadows, cinematic film-noir lighting. Limited night palette: deep night blue (#0E1A2B), sodium-orange street-light glow (#F28C28), taxi-yellow (#F2C200) for the minibus, one red accent (#D7263D) reserved for story clues. Rainy Istanbul night mood. No text, no letters, no logos, no watermark, no speech bubbles. Fictional people, must not resemble any real person.
+
 === k05 ===
 Ekler: dikiz-aynasi.png, gri-paltolu.png
 Prompt:
 Use the attached image(s) as the reference for the characters, the minibus and the art style; keep them identical. Vertical frame. CAMERA AND LOGIC: the camera is just behind the driver's headrest, looking at the rear-view mirror. Nevzat faces forward and drives; we only see the back of his cap and shoulder at the frame edge. Everything behind him (back seats, passengers, the briefcase) appears ONLY as a reflection inside the mirror glass, never in the cabin outside the mirror. Close-up of the rear-view mirror: Nevzat's eyes look back suspiciously (one eyebrow raised); inside the mirror reflection, behind him, the grey-coated passenger sits upright on the back seat, his face completely hidden in the shadow of his fedora, the briefcase on his knees. No taxi roof light, no checker pattern. Style: modern graphic-novel / comic-book illustration, bold confident black ink outlines, flat colour with cel shading, subtle halftone dot texture in the shadows, cinematic film-noir lighting. Limited night palette: deep night blue (#0E1A2B), sodium-orange street-light glow (#F28C28), taxi-yellow (#F2C200) for the minibus, one red accent (#D7263D) reserved for story clues. Rainy Istanbul night mood. No text, no letters, no logos, no watermark, no speech bubbles. Fictional people, must not resemble any real person.
+
+=== k06 ===
+Ekler: nevzat.png, dolmus-ic.png
+Prompt:
+Use the attached image(s) as the reference for the characters, the minibus and the art style; keep them identical. Vertical frame. Present day (2026). CAMERA AND LOGIC: over-the-shoulder shot from beside Nevzat at the wheel, he faces forward and drives. His modern smartphone is in a holder on the dashboard with an incoming call on speaker (the screen glows; no readable text), Nevzat glances at it, both hands on the wheel. No walkie-talkie, no radio handset anywhere. Rain-streaked windscreen with the wipers mid-swing and the dark coastal road ahead. No taxi roof light, no checker pattern. Style: modern graphic-novel / comic-book illustration, bold confident black ink outlines, flat colour with cel shading, subtle halftone dot texture in the shadows, cinematic film-noir lighting. Limited night palette: deep night blue (#0E1A2B), sodium-orange street-light glow (#F28C28), taxi-yellow (#F2C200) for the minibus, one red accent (#D7263D) reserved for story clues. Rainy Istanbul night mood. No text, no letters, no logos, no watermark, no speech bubbles. Fictional people, must not resemble any real person.
 
 === k09 ===
 Ekler: nevzat.png, son-durak.png

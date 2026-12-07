@@ -22,12 +22,19 @@ Hedefler (ilk 6 bölüm için):
 1. Süre 50–65 saniye; en fazla 75 saniye. Sohbet videolarında 40 saniyeyi geçenler zayıf kaldı, ama bir hikâyenin
    bir ikilemi kurabilmesi için bu kadar süre gerekiyor. İlk 3 bölümün verisine göre süre yeniden ayarlanır.
 2. Her bölüm tek bir gece, tek bir olay anlatır ve **tek bir ikilemle** biter.
-3. Anlatım ana karakterin birinci tekil şahıstaki dış sesiyle yapılır ("O gece son yolcuyu indirdim…"). Kısa
+3. Anlatım ana karakterin birinci tekil şahıstaki dış sesiyle, net ve normal ses yüksekliğinde (fısıltı ya da
+   kısık ses değil) yapılır ("O gece son yolcuyu indirdim…"). Kısa
    diyaloglar kendi sesleriyle araya girer. Bir bölümde en fazla 3 kişi konuşur.
 4. Bölümler sohbet ekranı (SohbetSahnesi), sohbet karakterleri (Annem, Babam, Enişte, Kemal Bey, Aile Grubu) ya
    da sohbet formatının görsel dili kullanılmadan yapılır.
 5. Mekânlar ve kişiler kurgusaldır. Gerçek bir hat, firma, plaka ya da kişi adı kullanılmaz.
-6. Her seri kendi `strategy/hikaye-modu/<seri>/` klasöründe tutulur: karakter ve mekân rehberi, bölüm planı ve oy
+6. **Dünya gerçekçiliği** (kanal sahibinin uyarısı, 07.12.2026: eski para ile dokunmatik telefon bir arada, dolmuşta
+   taksici telsizi). Hikâyenin geçtiği yıl serinin rehberinde yazılıdır; para, telefon, araç ve kıyafet o yıla
+   uyar. Geçmişten kalan bir nesne yalnızca hikâyenin açıkça gösterdiği bir ipucuysa kullanılır. Karakterin mesleği
+   gerçekte nasıl yapılıyorsa öyle gösterilir (ör. dolmuşçu telsiz kullanmaz, telefonla haberleşir; durağın başında
+   kâhya olur). Her bölüm yazılırken "Türkiye'de bu iş gerçekten böyle mi yapılır, bu yılda bu nesne olur mu?" diye
+   satır satır kontrol edilir; emin olunamayan ayrıntı kanal sahibine sorulur.
+7. Her seri kendi `strategy/hikaye-modu/<seri>/` klasöründe tutulur: karakter ve mekân rehberi, bölüm planı ve oy
    kayıtları bu klasördedir.
 
 ## 3. Görsel dil
@@ -179,6 +186,7 @@ Kontrol listesi:
 - [ ] İlk kare en fazla 6 kelime; bölüm 2'den itibaren seçimin sonucunu gösteriyor.
 - [ ] Her kare serinin referanslarıyla çizildi; karelerde yazı yok.
 - [ ] Her kare mantık kontrolünden geçti (kural 3.8).
+- [ ] Dönem ve meslek gerçekliği kontrol edildi (kural 2.6).
 - [ ] İmza karesi bölümde var.
 - [ ] İkilemin iki seçeneği de makul, tek kelimelik ve birbirine benzemiyor.
 - [ ] İki dal ve yedek dal yazıldı.
