@@ -107,19 +107,14 @@
     "kisi": "a 32-year-old woman, an older sister"
   },
   "hikaye-nevzat": {
-    "motor": "gemini",
-    "ses": "Enceladus",
-    "kisi": "a tired 52-year-old night-shift minibus driver narrating his own story, low, husky and calm",
-    "_not": "Son Sefer dış sesi (07.12.2026)"
+    "ses": "tr-TR-Chirp3-HD-Charon",
+    "_not": "Son Sefer dış sesi. 07.12.2026: Gemini kredisi bitti ve Gemini sesleri ücretli Cloud TTS'te 403 verdi; Chirp 3 HD. Kanal sahibi kısık sesi beğenmedi: net, normal yükseklik."
   },
   "hikaye-remzi": {
-    "motor": "gemini",
-    "ses": "Sadachbia",
-    "kisi": "a jovial 63-year-old dispatcher speaking over a walkie-talkie, warm and loud"
+    "ses": "tr-TR-Chirp3-HD-Sadachbia"
   },
   "hikaye-gri": {
-    "motor": "gemini",
-    "ses": "Alnilam",
-    "kisi": "a tall silent 60-year-old man with a deep, slow, cold voice"
+    "ses": "tr-TR-Chirp3-HD-Alnilam",
+    "tempo": 0.92
   }
 }

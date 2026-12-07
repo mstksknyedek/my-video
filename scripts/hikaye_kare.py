@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Draw an episode's frames of a "Hikâye modu" series with Gemini, from the series' reference sheets.
+"""(Kept for reference: since 07.12.2026 the owner draws frames in the Gemini app; write prompts only.)
+Draw an episode's frames of a "Hikâye modu" series with Gemini, from the series' reference sheets.
 
   python3 scripts/hikaye_kare.py strategy/hikaye-modu/son-sefer/b01-kareler.json        # missing frames
   python3 scripts/hikaye_kare.py strategy/hikaye-modu/son-sefer/b01-kareler.json k04 k09  # redraw these

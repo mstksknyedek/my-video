@@ -30,7 +30,8 @@ const KIRMIZI = "#D7263D";
 const GECE = "#0E1A2B";
 
 // Pause before each voice line (seconds), so effects have room and never get cut off.
-const ONCE: Record<number, number> = { 0: 0.35, 2: 0.6, 4: 0.8, 6: 1.0, 8: 0.8, 9: 1.0, 10: 0.8, 11: 1.0, 12: 1.0, 13: 0.8, 14: 1.0, 15: 0.9 };
+// Indexes follow strategy/hikaye-modu/son-sefer/b01-ses.json.
+const ONCE: Record<number, number> = { 0: 0.35, 2: 0.6, 4: 0.8, 5: 0.4, 6: 0.5, 7: 0.6, 8: 1.5, 10: 0.8, 11: 1.0, 12: 0.8, 13: 1.0, 14: 1.0, 15: 0.8, 16: 1.0, 17: 0.9 };
 const VARSAYILAN_ARA = 0.45;
 const KART_SURE = 4.6;
 
@@ -50,11 +51,12 @@ const SON_SATIR = satirlar[satirlar.length - 1];
 const KART_BAS = SON_SATIR.son + 0.35;
 export const TOPLAM_SANIYE = KART_BAS + KART_SURE;
 
-// Frames: each starts a little before its first line; k01 starts at 0.
+// Frames: each starts a little before its first line; k01 starts at 0. k06 starts with the phone ringing.
+const ERKEN: Record<string, number> = { k06: 1.65 };
 const kareler = (() => {
   const ilk: { ad: string; bas: number }[] = [];
   for (const s of satirlar) {
-    if (!ilk.find((k) => k.ad === s.kare)) ilk.push({ ad: s.kare, bas: ilk.length === 0 ? 0 : s.bas - 0.3 });
+    if (!ilk.find((k) => k.ad === s.kare)) ilk.push({ ad: s.kare, bas: ilk.length === 0 ? 0 : s.bas - (ERKEN[s.kare] ?? 0.3) });
   }
   return ilk.map((k, i) => ({ ...k, son: i + 1 < ilk.length ? ilk[i + 1].bas : KART_BAS }));
 })();
@@ -64,7 +66,7 @@ const kareBas = (ad: string) => kareler.find((k) => k.ad === ad)!.bas;
 const kareSon = (ad: string) => kareler.find((k) => k.ad === ad)!.son;
 
 // Words shown in yellow and a step larger: the story's objects, numbers and the two choices.
-const ANAHTAR = ["çanta", "milyon", "durak", "doksan", "polise", "karakol", "açma", "açayım", "tanıdık", "kaybol", "titredi"];
+const ANAHTAR = ["nevzat", "adımı", "sesi", "çanta", "milyon", "durak", "doksan", "polise", "karakol", "açma", "açayım", "tanıdık", "kaybol", "titredi"];
 const anahtarMi = (w: string) => ANAHTAR.some((a) => w.toLocaleLowerCase("tr-TR").startsWith(a));
 
 const f = (s: number) => Math.round(s * FPS);
@@ -90,7 +92,7 @@ const Kare: React.FC<{ ad: string; sure: number; i: number }> = ({ ad, sure, i }
 const Sarsinti: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   // A short camera jolt on the shock beat (second notification).
   const frame = useCurrentFrame();
-  const t0 = f(satirBas(13));
+  const t0 = f(satirBas(15));
   const d = frame - t0;
   const amp = d >= 0 && d < 12 ? (12 - d) * 1.6 : 0;
   return (
@@ -109,7 +111,7 @@ const Altyazi: React.FC = () => {
   const kBas = s.bas + k.baslangic;
   const pop = spring({ frame: frame - f(kBas), fps: FPS, config: { damping: 12, stiffness: 260 }, durationInFrames: 8 });
   const vurgu = anahtarMi(k.kelime);
-  const telsiz = s.kim === "hikaye-remzi";
+  const telefon = s.kim === "hikaye-remzi";
   const gri = s.kim === "hikaye-gri";
   return (
     <div
@@ -122,7 +124,7 @@ const Altyazi: React.FC = () => {
         fontFamily: CAPTION_FONT,
         fontSize: vurgu ? 150 : 124,
         letterSpacing: 2,
-        color: vurgu ? SARI : telsiz ? "#9BE7FF" : gri ? "#C9CED6" : "white",
+        color: vurgu ? SARI : telefon ? "#9BE7FF" : gri ? "#C9CED6" : "white",
         WebkitTextStroke: "12px #0a0a0a",
         paintOrder: "stroke fill",
         textShadow: "0 8px 0 rgba(0,0,0,0.55)",
@@ -176,6 +178,29 @@ const Bildirim: React.FC<{ metin: string; ust: number; bas: number }> = ({ metin
         <div style={{ marginLeft: "auto" }}>şimdi</div>
       </div>
       <div style={{ fontSize: 44, fontWeight: 600, marginTop: 14, lineHeight: 1.2 }}>{metin}</div>
+    </div>
+  );
+};
+
+const Arama: React.FC = () => {
+  // Remzi calls Nevzat's phone in the dashboard holder (dolmuş drivers use phones, not radios).
+  const frame = useCurrentFrame();
+  const g = spring({ frame, fps: FPS, config: { damping: 14 } });
+  const nabiz = 0.6 + 0.4 * Math.abs(Math.sin(frame / 8));
+  return (
+    <div
+      style={{
+        position: "absolute", top: 150, left: 120, width: 720, padding: "22px 30px", borderRadius: 60,
+        background: "rgba(20,24,32,0.85)", border: "2px solid rgba(255,255,255,0.12)", color: "white",
+        fontFamily: "Inter, sans-serif", display: "flex", alignItems: "center", gap: 22,
+        transform: `translateY(${interpolate(g, [0, 1], [-60, 0])}px)`, opacity: g,
+      }}
+    >
+      <div style={{ width: 70, height: 70, borderRadius: 35, background: "#2fbf5b", opacity: nabiz }} />
+      <div>
+        <div style={{ fontSize: 44, fontWeight: 700 }}>Remzi Abi</div>
+        <div style={{ fontSize: 30, color: "rgba(255,255,255,0.7)" }}>Durak · hoparlörde</div>
+      </div>
     </div>
   );
 };
@@ -251,9 +276,12 @@ export const SonSeferBolum1: React.FC = () => {
       <Sequence from={0} durationInFrames={f(KART_BAS)}>
         <Altyazi />
       </Sequence>
-      <Sequence from={f(satirBas(12) - 0.5)} durationInFrames={f(kareSon("k12") - satirBas(12) + 0.5)}>
+      <Sequence from={f(satirBas(8) - 1.4)} durationInFrames={f(satirlar[8].son - satirBas(8) + 1.6)}>
+        <Arama />
+      </Sequence>
+      <Sequence from={f(satirBas(14) - 0.5)} durationInFrames={f(kareSon("k12") - satirBas(14) + 0.5)}>
         <Bildirim metin="Çantayı açma. Sabaha kadar sende kalsın." ust={150} bas={0} />
-        <Bildirim metin="Polise gidersen 1999'u herkes öğrenir." ust={420} bas={satirBas(13) - 0.5 - (satirBas(12) - 0.5)} />
+        <Bildirim metin="Polise gidersen 1999'u herkes öğrenir." ust={420} bas={satirBas(15) - satirBas(14)} />
       </Sequence>
       <Sequence from={f(KART_BAS)}>
         <SecimKarti />
@@ -281,20 +309,19 @@ export const SonSeferBolum1: React.FC = () => {
       <Ses src="arac-gecis.wav" at={kareBas("k02") + 0.2} v={0.35} />
       <Ses src="kapi-carpma.wav" at={satirlar[2].son + 0.1} v={0.4} />
       <Ses src="para-hisirti.wav" at={satirBas(4) - 0.7} v={0.55} />
-      <Ses src="telsiz.mp3" at={satirBas(6) - 0.85} v={0.35} />
-      <Ses src="telsiz.mp3" at={satirlar[6].son + 0.05} v={0.3} />
-      <Ses src="kapi-carpma.wav" at={satirBas(8) - 0.7} v={0.35} />
-      <Ses src="adim-su.wav" at={satirBas(8) + 0.4} v={0.3} />
-      <Ses src="adim-su.wav" at={satirBas(8) + 1.1} v={0.25} />
-      <Ses src="adim-su.wav" at={satirBas(8) + 1.8} v={0.2} />
-      <Ses src="adim-su.wav" at={satirBas(10) - 0.6} v={0.4} />
-      <Ses src="adim-su.wav" at={satirBas(10) + 1.4} v={0.3} />
+      <Ses src="telefon-zil.wav" at={satirBas(8) - 1.55} v={0.4} />
+      <Ses src="kapi-carpma.wav" at={satirBas(10) - 0.7} v={0.35} />
+      <Ses src="adim-su.wav" at={satirBas(10) + 0.4} v={0.3} />
+      <Ses src="adim-su.wav" at={satirBas(10) + 1.1} v={0.25} />
+      <Ses src="adim-su.wav" at={satirBas(10) + 1.8} v={0.2} />
+      <Ses src="adim-su.wav" at={satirBas(12) - 0.6} v={0.4} />
+      <Ses src="adim-su.wav" at={satirBas(12) + 1.4} v={0.3} />
       <Ses src="lamba.mp3" at={kareBas("k09")} v={0.12} sure={kareSon("k09") - kareBas("k09")} loop />
-      <Ses src="titresim.mp3" at={satirBas(11) - 0.95} v={0.6} />
-      <Ses src="titresim.mp3" at={satirlar[11].son + 0.05} v={0.5} />
-      <Ses src="bildirim.wav" at={satirBas(12) - 0.5} v={0.45} />
-      <Ses src="bildirim.wav" at={satirBas(13) - 0.5} v={0.45} />
-      <Ses src="vurgu-boom.wav" at={satirlar[13].son + 0.05} v={0.5} />
+      <Ses src="titresim.mp3" at={satirBas(13) - 0.95} v={0.6} />
+      <Ses src="titresim.mp3" at={satirlar[13].son + 0.05} v={0.5} />
+      <Ses src="bildirim.wav" at={satirBas(14) - 0.5} v={0.45} />
+      <Ses src="bildirim.wav" at={satirBas(15) - 0.5} v={0.45} />
+      <Ses src="vurgu-boom.wav" at={satirlar[15].son + 0.05} v={0.5} />
       <Ses src="kart-vurus.wav" at={KART_BAS} v={0.5} />
     </AbsoluteFill>
   );

@@ -1,8 +1,8 @@
 # Son Sefer – Karakter ve Mekân Rehberi
 
-> Taslak, 07.12.2026. Referans sayfaları: `public/hikaye/son-sefer/referans/`. Bunları
-> `scripts/hikaye_gorsel.py` çizer (Gemini, Nano Banana). Bir sayfa beğenilmezse
-> `python3 scripts/hikaye_gorsel.py <ad>` ile yeniden çizilir. Her bölümün karelerinde, o karede görünen
+> Taslak, 07.12.2026. Referans sayfaları: `public/hikaye/son-sefer/referans/`. Kanal sahibi bunları Gemini
+> uygulamasında kendisi çizer; promptları `b01-gemini.txt` dosyasındadır (kaynakları `scripts/hikaye_gorsel.py`).
+> Hikâye bugün (2026) geçer. Her bölümün karelerinde, o karede görünen
 > karakterlerin ve mekânın sayfaları eklenir (kural kitabı 3.3).
 
 ## Stil cümlesi (her kare promptunun sonuna aynen eklenir)
@@ -30,13 +30,13 @@ Dış ses Nevzat'tır: birinci tekil şahıs, alçak, yorgun ve az kelimeli konu
 
 | Mekân | Sayfa | Not |
 |---|---|---|
-| Dolmuşun içi, arka koltuktan bakış | `dolmus-ic.png` ✅ | Koyu kırmızı vinil koltuklar, bozuk para tablası, nazar boncuğu, yağmurlu ön cam |
-| **İmza karesi:** dikiz aynası | `dikiz-aynasi.png` ✅ | Aynada yalnızca Nevzat'ın gözleri ve yaralı kaşı görünür, önünde nazar boncuğu sallanır. Her bölümde en az bir kez |
-| Dolmuşun dışı, sahil yolu | `dolmus-dis.png` ✅ | Sarı dolmuş, ıslak asfalt, deniz, sodyum lambalar. Çatı tabelası boştur (hat adı Remotion'da eklenir) |
-| Son durak | `son-durak.png` ✅ | Paslı durak, yanıp sönen tek lamba, kepenkli simit büfesi, uzakta vapur ışığı |
-| Eski garaj | `garaj.png` ✅ | Oluklu sac hangar, iki eski dolmuş, sıra sıra dolaplar (17 numara), sallanan tek ampul |
+| Dolmuşun içi, arka koltuktan bakış | `dolmus-ic.png` ⚠️ yeniden çizilecek (araç eski model) | 2020'lerin sarı İstanbul dolmuşu: tavanda LED şerit, torpidoda telefon tutucu ve USB şarj, para tablası, koyu kırmızı koltuklar, nazar boncuğu |
+| **İmza karesi:** dikiz aynası | `dikiz-aynasi.png` ⚠️ yeniden çizilecek | Kamera arka koltukta. Nevzat öne bakar; aynada yalnızca gözleri ve yaralı kaşı görünür. Arka koltuktaki eşya aynada değil, ön planda kameranın yanında olur. Her bölümde en az bir kez |
+| Dolmuşun dışı, sahil yolu | `dolmus-dis.png` ⚠️ yeniden çizilecek | 2020'lerin sarı dolmuşu, çatıda tabela ya da taksi lambası yok, ıslak asfalt, deniz, sodyum lambalar. Çatı tabelası boştur (hat adı Remotion'da eklenir) |
+| Son durak | `son-durak.png` ⚠️ yeniden çizilecek | Bugünün metal-cam durağı, sönük reklam panosu, yanıp sönen tek lamba, kepenkli simit büfesi, uzakta vapur ışığı |
+| Kooperatif garajı | `garaj.png` ⚠️ yeniden çizilecek | Oluklu sac çatı, iki yeni model dolmuş, güvenlik kamerası, sıra sıra dolaplar (17 numara), sallanan tek ampul |
 | Karakol | `karakol.png` (çizilmedi, yalnızca B dalı) | Ahşap tezgâh, floresan lamba, duvar saati, yazı ya da amblem yok |
-| Çanta (eşya) | `canta.png` ✅ | Kırmızı etiket; telefonun ışığı ek yerinden sızar |
+| Çanta (eşya) | `canta.png` ⚠️ yeniden çizilecek | Bilerek eski (ipucu). Kırmızı etiket; telefon dış cepte, kilit kapalı |
 
 Bilinen kusurlar: Gemini dolmuşa taksi tepe lambası koyuyor, Remzi'nin sayfasında da arkada damalı bir taksi var.
 Sorun olursa kare promptuna "no taxi roof light, no checker pattern" eklenir.

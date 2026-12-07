@@ -27,7 +27,8 @@ Hedefler (ilk 6 bölüm için):
    diyaloglar kendi sesleriyle araya girer. Bir bölümde en fazla 3 kişi konuşur.
 4. Bölümler sohbet ekranı (SohbetSahnesi), sohbet karakterleri (Annem, Babam, Enişte, Kemal Bey, Aile Grubu) ya
    da sohbet formatının görsel dili kullanılmadan yapılır.
-5. Mekânlar ve kişiler kurgusaldır. Gerçek bir hat, firma, plaka ya da kişi adı kullanılmaz.
+5. Hikâyeler her zaman günümüzde (bugünün Türkiye'sinde) geçer; mekân, araç, telefon, para ve kıyafet bugünün
+   gerçeğine göre hayal edilir (kanal sahibinin kararı, 07.12.2026). Mekânlar ve kişiler kurgusaldır. Gerçek bir hat, firma, plaka ya da kişi adı kullanılmaz.
 6. **Dünya gerçekçiliği** (kanal sahibinin uyarısı, 07.12.2026: eski para ile dokunmatik telefon bir arada, dolmuşta
    taksici telsizi). Hikâyenin geçtiği yıl serinin rehberinde yazılıdır; para, telefon, araç ve kıyafet o yıla
    uyar. Geçmişten kalan bir nesne yalnızca hikâyenin açıkça gösterdiği bir ipucuysa kullanılır. Karakterin mesleği
@@ -45,6 +46,10 @@ Hedefler (ilk 6 bölüm için):
    yarım ton nokta dokusu, sınırlı bir palet. Her karenin promptu serinin stil cümlesini aynen içerir.
 3. Her kare çizilirken o karedeki karakterlerin ve mekânın referans sayfaları eklenir. Referans eklenmemiş kare
    kullanılmaz.
+   **Görselleri kanal sahibi üretir** (kararı, 07.12.2026): referans sayfalarını ve kareleri kanal sahibi Gemini
+   uygulamasında (Nano Banana) kendisi çizer ve kontrol eder. Claude görsel üretmez; her bölüm için
+   `strategy/hikaye-modu/<seri>/bNN-gemini.txt` dosyasını yazar: her görselin eklenecek referansları, İngilizce
+   promptu ve kanal sahibinin bakacağı Türkçe "Kontrol" satırı. Promptlarda mantık hatası olmaz (kural 3.8, 2.6).
 4. Karakterin görünüşü bölümden bölüme değişmez: yüz, kıyafet ve imza eşyası aynı kalır. Kıyafet ancak hikâye
    gerektirirse ve rehbere yazılarak değişir.
 5. Karelerde yazı, harf, logo ya da konuşma balonu olmaz. Ekrandaki tüm yazılar Remotion'da eklenir; Gemini Türkçe
@@ -56,7 +61,9 @@ Hedefler (ilk 6 bölüm için):
    tuttuğunu açıkça yazar. Çizilen her kare yayından önce şu sorularla tek tek incelenir; bir hata varsa kare
    yeniden çizilir:
    - Kamera nerede? Bu açıdan görünen her şey fiziksel olarak orada görünebilir mi?
-   - Aynalı karelerde sürücü öne bakıyor mu? Arkadaki kişiler ve eşyalar yalnızca aynanın içinde mi?
+   - Aynalı karelerde sürücü öne bakıyor mu? Kamera arka koltukta mı? Dikiz aynasında şoförün gözlerini yalnızca
+     arkada oturan biri görür; bu açıda aynada yalnızca gözler vardır, arka koltuktaki kişi ya da eşya aynada değil
+     kameranın yanında, ön planda görünür.
    - Karakter bir önceki karede nerede duruyordu, ne tutuyordu? Eşyalar (çanta, telefon, şemsiye, para) bir
      önceki ve bir sonraki kareyle aynı yerde ve aynı durumda mı? Kapalı çantanın içindeki bir şey dışarıda
      görünüyor mu?

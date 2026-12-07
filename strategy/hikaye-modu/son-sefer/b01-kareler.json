@@ -1,102 +1,41 @@
 [
- {
-  "ad": "k01",
-  "ref": [
-   "dikiz-aynasi",
-   "canta"
-  ],
-  "tarif": "Vertical frame. CAMERA AND LOGIC: the camera is just behind the driver's headrest, looking at the rear-view mirror. Nevzat faces forward and drives; we only see the back of his cap and shoulder at the frame edge. Everything behind him (back seats, passengers, the briefcase) appears ONLY as a reflection inside the mirror glass, never in the cabin outside the mirror. Extreme close-up of the rear-view mirror with the blue evil-eye bead hanging in front. In the mirror glass: Nevzat's tired eyes and scarred left eyebrow, and behind him, reflected on the dark-red back seat, the brown briefcase with its small blank red tag. Orange street light sweeping across. Tense opening shot."
- },
- {
-  "ad": "k02",
-  "ref": [
-   "dolmus-dis"
-  ],
-  "tarif": "Vertical frame. Wide shot: the lone yellow minibus driving along the wet coastal road at night in the rain, high angle, sea on the left, a long row of orange street lights, the road completely empty."
- },
- {
-  "ad": "k03",
-  "ref": [
-   "dolmus-ic",
-   "gri-paltolu"
-  ],
-  "tarif": "Vertical frame. Shot from inside the minibus, looking at the open sliding side door on the right side of the vehicle: the tall grey-coated passenger is climbing in through the side door from the rainy street, one foot on the step, bending his head, his face hidden under the fedora, a closed dripping black umbrella in his gloved hand, the brown briefcase with the small blank red tag in the other. Orange street light behind him, rain falling outside the doorway, dark-red seats in the foreground."
- },
- {
-  "ad": "k04",
-  "ref": [
-   "gri-paltolu",
-   "dolmus-ic"
-  ],
-  "tarif": "Vertical frame. Present day (2026). CAMERA AND LOGIC: close-up beside the driver's seat; Nevzat's hand (steel wristwatch, rolled light-blue sleeve) reaches back over his shoulder without turning round, and a black leather-gloved hand from the back seat places today's ordinary modern paper money and a few coins in his open palm (generic design, no readable text or portraits). A modern smartphone sits in a holder on the dashboard, screen dark. Rain-streaked windscreen glowing orange behind."
- },
- {
-  "ad": "k05",
-  "ref": [
-   "dikiz-aynasi",
-   "gri-paltolu"
-  ],
-  "tarif": "Vertical frame. CAMERA AND LOGIC: the camera is just behind the driver's headrest, looking at the rear-view mirror. Nevzat faces forward and drives; we only see the back of his cap and shoulder at the frame edge. Everything behind him (back seats, passengers, the briefcase) appears ONLY as a reflection inside the mirror glass, never in the cabin outside the mirror. Close-up of the rear-view mirror: Nevzat's eyes look back suspiciously (one eyebrow raised); inside the mirror reflection, behind him, the grey-coated passenger sits upright on the back seat, his face completely hidden in the shadow of his fedora, the briefcase on his knees."
- },
- {
-  "ad": "k06",
-  "ref": [
-   "nevzat",
-   "dolmus-ic"
-  ],
-  "tarif": "Vertical frame. Present day (2026). CAMERA AND LOGIC: over-the-shoulder shot from beside Nevzat at the wheel, he faces forward and drives. His modern smartphone is in a holder on the dashboard with an incoming call on speaker (the screen glows; no readable text), Nevzat glances at it, both hands on the wheel. No walkie-talkie, no radio handset anywhere. Rain-streaked windscreen with the wipers mid-swing and the dark coastal road ahead."
- },
- {
-  "ad": "k07",
-  "ref": [
-   "son-durak",
-   "gri-paltolu"
-  ],
-  "tarif": "Vertical frame. The last stop at night: the grey-coated passenger walks away from the open minibus door into the rain, seen from behind, umbrella closed in his hand, heading past the rusty shelter and the flickering lamp toward the dark sea."
- },
- {
-  "ad": "k08",
-  "ref": [
-   "dikiz-aynasi",
-   "canta"
-  ],
-  "tarif": "Vertical frame. CAMERA AND LOGIC: the camera is just behind the driver's headrest, looking at the rear-view mirror. Nevzat faces forward and drives; we only see the back of his cap and shoulder at the frame edge. Everything behind him (back seats, passengers, the briefcase) appears ONLY as a reflection inside the mirror glass, never in the cabin outside the mirror. The rear-view mirror again: Nevzat's eyes widen slightly; in the mirror reflection the back seat is empty except for the brown briefcase with the small red tag, left behind alone."
- },
- {
-  "ad": "k09",
-  "ref": [
-   "nevzat",
-   "son-durak"
-  ],
-  "tarif": "Vertical frame. Nevzat has jumped out of the minibus into the rain at the last stop, standing in a puddle, looking left and right; the stop is completely empty, the street lamp flickering, the minibus side door open behind him with its interior light on. Nothing lies on the ground: no bag, no box, no paper."
- },
- {
-  "ad": "k10",
-  "ref": [
-   "canta"
-  ],
-  "tarif": "Vertical frame. Close-up of the closed brown briefcase on the dark-red back seat of the minibus: a phone sits in the briefcase's OUTER front leather pocket, its screen glowing cold blue-white through the pocket opening, small comic-style vibration lines around the pocket, the red tag trembling. The brass lock stays shut."
- },
- {
-  "ad": "k11",
-  "ref": [
-   "nevzat",
-   "dolmus-ic"
-  ],
-  "tarif": "Vertical frame. CAMERA AND LOGIC: Nevzat sits sideways on the back seat of the parked minibus next to the CLOSED briefcase (brass lock shut, the outer pocket now empty); he holds the phone he took from the outer pocket, its screen facing away from us, and its cold blue-white light illuminates his face from below. He is not at the wheel; no rear-view mirror in this shot. Rain on the side window behind him, his expression grave."
- },
- {
-  "ad": "k12",
-  "ref": [
-   "nevzat"
-  ],
-  "tarif": "Vertical frame. Extreme close-up of Nevzat, startled: eyes wide, the scar through his left eyebrow visible, a drop of rain running down his temple, cold phone light on his face, dramatic comic-book speed lines in the dark background."
- },
- {
-  "ad": "k13",
-  "ref": [
-   "dikiz-aynasi"
-  ],
-  "tarif": "Vertical frame. CAMERA AND LOGIC: the camera is just behind the driver's headrest, looking at the rear-view mirror. Nevzat faces forward and drives; we only see the back of his cap and shoulder at the frame edge. Everything behind him (back seats, passengers, the briefcase) appears ONLY as a reflection inside the mirror glass, never in the cabin outside the mirror. The signature shot: the rear-view mirror with the swinging blue evil-eye bead; in the mirror Nevzat's eyes now show quiet determination. Only empty seats behind him in the reflection. Orange light, rain shadows."
- }
+ {"ad":"k01","ref":["dikiz-aynasi","dolmus-ic","canta"],
+  "tarif":"Vertical frame, present day. CAMERA AND LOGIC: the minibus is parked at night with the engine on. The camera sits on the back seat looking forward. Foreground, on the back seat right next to the camera: the old brown briefcase with the small blank red tag, lock closed (real object, not a reflection). Middle: Nevzat at the wheel facing forward, seen from behind (grey cap, shoulders, burgundy vest). In the rear-view mirror we see only his eyes and scarred eyebrow, looking back toward the briefcase. The blue evil-eye bead hangs under the mirror. Orange street light sweeping across. Tense opening shot.",
+  "kontrol":"Nevzat öne bakıyor; aynada yalnızca gözleri var. Çanta aynada değil, kameranın yanında koltukta. Arka koltukta başka kimse yok."},
+ {"ad":"k02","ref":["dolmus-dis"],
+  "tarif":"Vertical frame, present day. Wide high-angle shot: the lone yellow 2020s dolmus minibus driving along the wet coastal road at night in the rain, the sea on the left, a long row of warm orange street lights, the road completely empty. Only the driver is inside; all passenger windows show empty seats.",
+  "kontrol":"Araç referanstaki dolmuşla aynı; çatısında taksi lambası ya da yazı yok; içeride sadece şoför."},
+ {"ad":"k03","ref":["dolmus-ic","gri-paltolu"],
+  "tarif":"Vertical frame, present day. CAMERA AND LOGIC: the minibus has stopped at the roadside; the camera is on a back seat looking at the open sliding passenger door on the right side of the vehicle. The tall grey-coated passenger is climbing in through that door from the rainy street, one foot on the step, head bowed, face hidden under the fedora; he is closing his dripping black umbrella with one gloved hand and holds the old brown briefcase with the blank red tag in the other. At the left edge, Nevzat sits at the wheel, his head turned slightly toward the door. The rear-view mirror is not visible in this frame.",
+  "kontrol":"Yolcu sağdaki sürgülü kapıdan giriyor (ön camdan değil). Yüzü görünmüyor. Bir elinde kapanan şemsiye, öbüründe çanta."},
+ {"ad":"k04","ref":["dolmus-ic","gri-paltolu","nevzat"],
+  "tarif":"Vertical frame, present day (2026). CAMERA AND LOGIC: the minibus is driving. Close-up beside the driver's seat: Nevzat keeps his eyes on the road and reaches his right hand back over his shoulder without turning round (his face is not visible, only his arm with the rolled light-blue sleeve, the burgundy vest edge and the steel wristwatch). A black leather-gloved hand from the seat behind him places ordinary modern paper money and a few coins in his open palm (generic design, no readable text, no portraits). A modern smartphone sits in a holder on the dashboard, screen dark. Rain-streaked windscreen glowing orange ahead.",
+  "kontrol":"Para bugünün parası gibi; eski, çok sıfırlı banknot yok. Nevzat dönmüyor. Torpidoda modern telefon."},
+ {"ad":"k05","ref":["dikiz-aynasi","dolmus-ic","gri-paltolu"],
+  "tarif":"Vertical frame, present day. CAMERA AND LOGIC: the minibus is driving; the camera is on the back seat just over the grey-coated passenger's left shoulder. Foreground: the shoulder of his charcoal-grey coat, the brim of his grey fedora and his gloved hands resting on the briefcase on his knees (his face is not visible). Middle: Nevzat at the wheel facing forward, seen from behind. In the rear-view mirror only Nevzat's eyes, one eyebrow raised in suspicion, looking back at the passenger. Blue evil-eye bead under the mirror.",
+  "kontrol":"Yolcu kameranın önünde, yalnızca omzu ve şapkası görünüyor; yüzü yok. Nevzat öne bakıyor, aynada sadece gözleri."},
+ {"ad":"k06","ref":["nevzat","dolmus-ic"],
+  "tarif":"Vertical frame, present day (2026). CAMERA AND LOGIC: the minibus is driving; over-the-shoulder shot from just behind and beside Nevzat at the wheel. He faces forward with both hands on the steering wheel and glances at his modern smartphone in a holder on the dashboard: an incoming call on speaker, the screen glowing (no readable text). No walkie-talkie, no radio handset anywhere. Rain-streaked windscreen with the wipers mid-swing and the dark coastal road ahead.",
+  "kontrol":"Telsiz yok; arama torpidodaki telefonda. İki eli direksiyonda."},
+ {"ad":"k07","ref":["son-durak","gri-paltolu","dolmus-dis"],
+  "tarif":"Vertical frame, present day. The last stop at night in the rain. The yellow minibus stands at the kerb with its sliding passenger door open and its interior dimly lit; Nevzat is at the wheel inside. The grey-coated passenger has just stepped out and walks away from the minibus toward the dark sea, seen from behind, opening his black umbrella. He carries NOTHING else: his hands hold only the umbrella. Through the open door, the old brown briefcase with the red tag is visible left on the back seat.",
+  "kontrol":"Yolcunun elinde çanta YOK, sadece açılan şemsiye. Çanta dolmuşun arka koltuğunda görünüyor."},
+ {"ad":"k08","ref":["dikiz-aynasi","dolmus-ic","canta"],
+  "tarif":"Vertical frame, present day. CAMERA AND LOGIC: same viewpoint as the opening shot: the minibus is parked at the last stop, the sliding door now closed; the camera is on the back seat looking forward. Foreground, right next to the camera on the back seat: the old brown briefcase with the small red tag, alone. Middle: Nevzat at the wheel facing forward, seen from behind. In the rear-view mirror only his eyes, now widened, looking back at the briefcase. No passenger anywhere.",
+  "kontrol":"Kapı kapalı. Çanta koltukta, kameranın yanında. Nevzat öne bakıyor, aynada gözleri açılmış."},
+ {"ad":"k09","ref":["nevzat","son-durak","dolmus-dis"],
+  "tarif":"Vertical frame, present day. Nevzat has jumped out of the driver's door into the rain at the last stop and stands in a puddle beside the yellow minibus, looking left and right, rain on his cap. The driver's door is open behind him. The stop is completely empty: no person, no umbrella, nothing on the ground (no bag, no box, no paper). The street lamp flickers; the sea is dark.",
+  "kontrol":"Yerde hiçbir eşya yok. Etrafta kimse yok. Nevzat'ın elleri boş."},
+ {"ad":"k10","ref":["canta","dolmus-ic"],
+  "tarif":"Vertical frame, present day. CAMERA AND LOGIC: inside the parked minibus, close-up of the closed old brown briefcase on the dark-red back seat: a modern smartphone sits in the briefcase's OUTER front leather pocket, its screen glowing cold blue-white through the pocket opening, small comic-style vibration lines around the pocket, the red tag trembling. The brass lock stays shut. No people in the frame.",
+  "kontrol":"Telefon çantanın DIŞ cebinde. Çanta kapalı, kilit kapalı."},
+ {"ad":"k11","ref":["nevzat","dolmus-ic","canta"],
+  "tarif":"Vertical frame, present day. CAMERA AND LOGIC: the minibus is parked, the dim interior light on. Nevzat sits sideways on the back seat next to the CLOSED briefcase (brass lock shut, its outer pocket now empty). In his hands he holds the smartphone he has just taken from that outer pocket; its screen faces him (away from us) and its cold blue-white light illuminates his face from below. He is not at the wheel, and no rear-view mirror is visible in this shot. Rain on the side window behind him. Grave expression.",
+  "kontrol":"Nevzat arka koltukta, direksiyonda değil. Aynada kimse yok (ayna karede yok). Çanta kapalı, telefon onun elinde."},
+ {"ad":"k12","ref":["nevzat"],
+  "tarif":"Vertical frame, present day. Extreme close-up of Nevzat, startled: eyes wide, the scar through his LEFT eyebrow visible, a drop of rain running down his temple, cold blue-white phone light on his face from below, dramatic comic-book speed lines in the dark background.",
+  "kontrol":"Kaş yarası sol kaşta. Işık aşağıdan, telefondan geliyor."},
+ {"ad":"k13","ref":["dikiz-aynasi","dolmus-ic","canta"],
+  "tarif":"Vertical frame, present day. CAMERA AND LOGIC: the signature shot. The minibus is parked at the last stop, engine on, wipers moving. The camera is on the back seat looking forward. Foreground beside the camera: the closed old brown briefcase with the red tag, the smartphone lying on top of it, screen dark. Middle: Nevzat back at the wheel facing forward, seen from behind. In the rear-view mirror only his eyes, now showing quiet determination. The blue evil-eye bead swings under the mirror. Orange light, rain shadows.",
+  "kontrol":"Nevzat direksiyonda öne bakıyor, aynada gözleri. Telefon çantanın üstünde."}
 ]
