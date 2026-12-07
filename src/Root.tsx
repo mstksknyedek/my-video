@@ -13,12 +13,23 @@ import { Video05AnneninKaplari } from "./kisacasi/videolar/Video05AnneninKaplari
 import { Video06KarincaDogdun } from "./kisacasi/videolar/Video06KarincaDogdun";
 import { SohbetSahnesi, sohbetMetadata } from "./kisacasi/sohbet/SohbetSahnesi";
 import { HIKAYELER } from "./kisacasi/sohbet/hikayeler";
+import { SonSeferBolum1, TOPLAM_SANIYE as SON_SEFER_1_SN, FPS as HIKAYE_FPS } from "./hikaye/SonSeferBolum1";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="HikayeModu">
+        <Composition
+          id="SonSefer01"
+          component={SonSeferBolum1}
+          durationInFrames={Math.ceil(SON_SEFER_1_SN * HIKAYE_FPS)}
+          fps={HIKAYE_FPS}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
       <Folder name="Kisacasi">
         <Composition
           id="KisacasiShort"

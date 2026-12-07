@@ -19,8 +19,8 @@ Yedek dal (kararsız kalınırsa): **AÇ**.
 | 7 | 23–27 | Son durak; adam sırtı dönük iniyor, yağmurda (son-durak) | N: "Son durakta indi. Teşekkür bile etmedi." | Kapı, yağmurda ayak sesi |
 | 8 | 27–31 | Ayna: arka koltukta çanta duruyor (dikiz-aynasi, canta) | N: "Aynaya baktım…" (duraklama) "…çantası oradaydı." | Ses kesilir, yalnızca yağmur |
 | 9 | 31–35 | Nevzat dışarı fırlamış; durak boş, lamba yanıp sönüyor (nevzat, son-durak) | N: "Dışarı fırladım. Kimse yoktu. Ne ayak sesi, ne şemsiye." | Lamba vızıltısı |
-| 10 | 35–39 | Çanta yakın: ek yerinden telefon ışığı (canta) | N: "Sonra çanta titredi." | Titreşim |
-| 11 | 39–44 | Nevzat'ın yüzü telefon ışığında (nevzat). Remotion'da kilit ekranı bildirimi: **"Çantayı açma. Sabaha kadar sende kalsın."** | (N okur) | Bildirim sesi |
+| 10 | 35–39 | Çanta yakın: dış cebindeki telefonun ışığı; çantanın kilidi kapalı (canta) | N: "Sonra çanta titredi." | Titreşim |
+| 11 | 39–44 | Nevzat arka koltukta, telefonu çantanın dış cebinden almış, yüzü ekran ışığında; çanta kapalı (nevzat). Remotion'da kilit ekranı bildirimi: **"Çantayı açma. Sabaha kadar sende kalsın."** | (N okur) | Bildirim sesi |
 | 12 | 44–50 | Nevzat irkilmiş, yakın çekim (nevzat: startled). İkinci bildirim: **"Polise gidersen 1999'u herkes öğrenir."** | N: "1999… Bunu bilen tek kişi yıllar önce kaybolmuştu." | Vurgu sesi, ardından sessizlik |
 | 13 | 50–54 | İmza karesi: aynada Nevzat'ın kararlı gözleri (dikiz-aynasi) | N: "Açayım mı, karakola mı götüreyim? Siz söyleyin." | Silecek sesi |
 | 14 | 54–58 | **Seçim kartı:** AÇ (sarı) / KARAKOL (kırmızı). "Yorumlara yaz: AÇ ya da KARAKOL" | — | Tek bir alçak vuruş; video kartla biter |

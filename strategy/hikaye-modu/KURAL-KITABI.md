@@ -44,6 +44,17 @@ Hedefler (ilk 6 bölüm için):
    harfleri bozar.
 6. Serinin bir imza karesi olur ve her bölümde en az bir kez görünür (Son Sefer'de dikiz aynasındaki gözler).
 7. Kırmızı renk yalnızca hikâyenin ipuçları için kullanılır. İzleyici zamanla kırmızıya bakmayı öğrenir.
+8. **Kare mantık kontrolü** (kanal sahibinin uyarısı, 07.12.2026: "şoför arkasına dönmüş ama dikiz aynasında
+   gözleri ile bakıyor"). Her kare promptu kameranın nerede durduğunu, her karakterin nereye baktığını ve elinde ne
+   tuttuğunu açıkça yazar. Çizilen her kare yayından önce şu sorularla tek tek incelenir; bir hata varsa kare
+   yeniden çizilir:
+   - Kamera nerede? Bu açıdan görünen her şey fiziksel olarak orada görünebilir mi?
+   - Aynalı karelerde sürücü öne bakıyor mu? Arkadaki kişiler ve eşyalar yalnızca aynanın içinde mi?
+   - Karakter bir önceki karede nerede duruyordu, ne tutuyordu? Eşyalar (çanta, telefon, şemsiye, para) bir
+     önceki ve bir sonraki kareyle aynı yerde ve aynı durumda mı? Kapalı çantanın içindeki bir şey dışarıda
+     görünüyor mu?
+   - Karede hikâyede olmayan ve izleyiciyi yanıltacak bir nesne (yerde paket, fazladan yolcu) var mı?
+   - Karakterin yüzü, kıyafeti ve imza işaretleri (Nevzat'ın kaş yarası, bordo yelek) referansla aynı mı?
 
 ## 4. Altyazı ve ekran yazısı
 
@@ -167,6 +178,7 @@ Kontrol listesi:
 - [ ] Süre 50–65 saniye (en fazla 75).
 - [ ] İlk kare en fazla 6 kelime; bölüm 2'den itibaren seçimin sonucunu gösteriyor.
 - [ ] Her kare serinin referanslarıyla çizildi; karelerde yazı yok.
+- [ ] Her kare mantık kontrolünden geçti (kural 3.8).
 - [ ] İmza karesi bölümde var.
 - [ ] İkilemin iki seçeneği de makul, tek kelimelik ve birbirine benzemiyor.
 - [ ] İki dal ve yedek dal yazıldı.

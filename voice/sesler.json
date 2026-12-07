@@ -105,5 +105,21 @@
     "motor": "gemini",
     "ses": "Despina",
     "kisi": "a 32-year-old woman, an older sister"
+  },
+  "hikaye-nevzat": {
+    "motor": "gemini",
+    "ses": "Enceladus",
+    "kisi": "a tired 52-year-old night-shift minibus driver narrating his own story, low, husky and calm",
+    "_not": "Son Sefer dış sesi (07.12.2026)"
+  },
+  "hikaye-remzi": {
+    "motor": "gemini",
+    "ses": "Sadachbia",
+    "kisi": "a jovial 63-year-old dispatcher speaking over a walkie-talkie, warm and loud"
+  },
+  "hikaye-gri": {
+    "motor": "gemini",
+    "ses": "Alnilam",
+    "kisi": "a tall silent 60-year-old man with a deep, slow, cold voice"
   }
 }

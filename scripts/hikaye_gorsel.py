@@ -86,7 +86,8 @@ SAYFALAR = {
 }
 
 
-def ciz(ad):
+def ciz(ad, hedef=None):
+    hedef = hedef or OUT
     s = SAYFALAR[ad]
     parts = []
     for r in s["ref"]:
@@ -113,8 +114,8 @@ def ciz(ad):
             print("  no image in the answer, retrying...")
     else:
         sys.exit(f"could not draw {ad}")
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"{ad}.png").write_bytes(base64.b64decode(part["inlineData"]["data"]))
+    hedef.mkdir(parents=True, exist_ok=True)
+    (hedef / f"{ad}.png").write_bytes(base64.b64decode(part["inlineData"]["data"]))
     print(f"{ad}.png")
 
 
