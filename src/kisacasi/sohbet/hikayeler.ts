@@ -415,6 +415,54 @@ export const Y104AileGrubuCeyrek: Hikaye = {
   ],
 };
 
+// Babam 1. Opening: a notification that names the topic (KURAL-KITABI 4.8). His habit: one-word answers, "kapat aç".
+export const Y105BabamEdevlet: Hikaye = {
+  kisiAdi: "Babam",
+  kisiFoto: "brand/avatar/baba.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y105-babam-edevlet",
+  saat: "10:12",
+  acilis: { tur: "bildirim", gonderen: "Babam" },
+  satirlar: [
+    { kim: "sohbet-baba", metin: "Kızım, e-Devlet şifrem neydi?" },
+    { kim: "sohbet-kadin", metin: "Baba, bu ay yedinci kez soruyorsun!", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Buzdolabının üstüne yazmıştık ya?" },
+    { kim: "sohbet-baba", metin: "Annen buzdolabını sildi.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Tamam, yeni şifre aldım. Bu sefer bir yere yaz.", yuz: "bikkin" },
+    { kim: "sohbet-baba", metin: "Yazdım.", yuz: "normal" },
+    { kim: "sohbet-kadin", metin: "Nereye yazdın?" },
+    { kim: "sohbet-baba", metin: "Aile grubuna.", yuz: "panik", sars: true, efekt: HIT },
+    { kim: "sohbet-kadin", metin: "Baba! Grupta kırk kişi var!", yuz: "panik" },
+    { kim: "sohbet-baba", metin: "Kırk bir. Enişte de girdi.", yuz: "panik", efekt: VURGU },
+    { kim: "sohbet-baba", metin: "Dur, telefonu kapatıp açayım.", yuz: "bikkin" },
+    { kim: "sohbet-kadin", metin: "Telefonu değil, mesajı sil baba!", yuz: "panik" },
+    { kim: "sohbet-baba", metin: "Sildim. Kızım, e-Devlet şifrem neydi?", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
+// Annem Dosyaları 2. Opening: a deleted message whose text names the topic before it disappears.
+export const Y106AnnemBorek: Hikaye = {
+  kisiAdi: "Annem ❤️",
+  kisiFoto: "brand/avatar/anne.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y106-annem-borek",
+  saat: "19:47",
+  acilis: { tur: "silindi", gonderen: "Annem ❤️" },
+  satirlar: [
+    { kim: "sohbet-anne", metin: "Kapına üç tepsi börek bıraktım.", tur: "silindi" },
+    { kim: "sohbet-kadin", metin: "Anne gördüm, neden sildin?", yuz: "saskin" },
+    { kim: "sohbet-anne", metin: "Diyettesin ya. Görme diye sildim.", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Kapıda üç tepsi börek duruyor anne!", yuz: "panik" },
+    { kim: "sohbet-anne", metin: "Biri ıspanaklı. Sebze, diyete uygun.", yuz: "sinsi", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Diyeti nereden duydun? Kimseye söylemedim.", yuz: "saskin" },
+    { kim: "sohbet-anne", metin: "Komşu seni asansörde salatayla görmüş.", yuz: "panik", sars: true, efekt: HIT },
+    { kim: "sohbet-kadin", metin: "Anne, komşu her şeyi sana mı anlatıyor?", yuz: "bikkin" },
+    { kim: "sohbet-anne", metin: "Anlatıyor. Ona da üç tepsi bıraktım.", yuz: "sinsi" },
+    { kim: "sohbet-kadin", metin: "Onun kapısına neden börek bıraktın?", yuz: "saskin" },
+    { kim: "sohbet-anne", metin: "O da diyete başlamış. Ona da yazıp sildim.", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
 /* Stories Y13-Y100 live in strategy/yaziyor/parti-*.json in a compact form:
  * { id, ad (chat header), foto (public/brand/avatar/<foto>.png), ben, o (the two characters), saat, soru,
  *   s: ["b|text", "o|text", ...] } where b = the phone's owner, o = the other person, and flags before the
@@ -467,4 +515,6 @@ export const HIKAYELER: readonly { id: string; hikaye: Hikaye }[] = [
   { id: "Y102EnisteNakliyat", hikaye: Y102EnisteNakliyat },
   { id: "Y103KemalBeyKombi", hikaye: Y103KemalBeyKombi },
   { id: "Y104AileGrubuCeyrek", hikaye: Y104AileGrubuCeyrek },
+  { id: "Y105BabamEdevlet", hikaye: Y105BabamEdevlet },
+  { id: "Y106AnnemBorek", hikaye: Y106AnnemBorek },
 ];

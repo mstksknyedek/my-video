@@ -22,8 +22,8 @@ Kural kitabına göre hazırlandı (strategy/yaziyor/KURAL-KITABI.md).
 | Pazar 6 Ara | 20:30 | Enişte Dosyaları 1 | bildirim | Kamyonet istedim; nakliyeci bin, enişte bin dokuz yüz dedi. | Hazır (Y102) |
 | Pazartesi 7 Ara | 12:30 | Kemal Bey Dosyaları 1 | sesli mesaj | Kombi bozuldu; Kemal Bey'in 3:12'lik sesli mesajı tamir değil zam haberi. | Hazır (Y103) |
 | Pazartesi 7 Ara | 20:30 | Aile Grubu 1 | grup mesajı | Düğünde takılacak tek çeyrek altını gruptaki herkes birbirine yıkıyor. | Hazır (Y104) |
-| Salı 8 Ara | 12:30 | Babam 1 | bildirim | Babam e-Devlet şifresini bu ay yedinci kez sordu. | 7 Ara'da üretilecek |
-| Salı 8 Ara | 20:30 | Annem Dosyaları 2 | silinen mesaj | "Diyetteyim" dedim; annem kapıya üç tepsi börek bıraktı. | 7 Ara'da üretilecek |
+| Salı 8 Ara | 12:30 | Babam 1 | bildirim | Babam e-Devlet şifresini bu ay yedinci kez sordu. | Hazır (Y105) |
+| Salı 8 Ara | 20:30 | Annem Dosyaları 2 | silinen mesaj | "Diyetteyim" dedim; annem kapıya üç tepsi börek bıraktı. | Hazır (Y106) |
 | Çarşamba 9 Ara | 12:30 | Enişte Dosyaları 2 | cevapsız arama | Enişte bu kez borç istedi, faizini de kendisi belirledi. | 8 Ara'da üretilecek |
 | Çarşamba 9 Ara | 20:30 | Ev Sahibi Kemal Bey 2 | bildirim | "Müsait misin? Kısa bir konu var." Kira bin lira arttı. | 8 Ara'da üretilecek |
 | Perşembe 10 Ara | 12:30 | Aile Grubu 2 | silinen mesaj | Enişte hakkındaki mesajı yanlışlıkla aile grubuna attım. | 9 Ara'da üretilecek |
@@ -38,7 +38,7 @@ Kural kitabına göre hazırlandı (strategy/yaziyor/KURAL-KITABI.md).
 **Aile Grubu 1**'in sabit yorumunda kullanılır. Diğer videolarda soru ya da etiketleme çağrısı olur.
 
 ## Şablona eklenecekler
-- **Sesli mesaj ve silinen mesaj açılışları:** Kilit ekranına eklenecek.
+- **Sesli mesaj ve silinen mesaj açılışları:** Eklendi (silinen mesaj 07.12.2026: bildirim konuyu gösterir, ses bitince "Bu mesaj silindi"ye döner).
 - **Grup sohbeti:** Balonların üstünde gönderenin adı ve rengi gösterilecek. En fazla 4 konuşan olacak; ses rolleri Annem, Babam ve Enişte'nin sabit sesleri.
 - **Babam:** "Ben" yine aynı kişi, yani köşedeki yüz değişmiyor. Babam'ın sabit sesi `sohbet-baba`, profil fotoğrafı `avatar/baba.png`.
 

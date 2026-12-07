@@ -1,0 +1,394 @@
+[
+  {
+    "dosya": "voice/y105-babam-edevlet/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Kızım, e-Devlet şifrem neydi?",
+    "ton": null,
+    "sure": 2.856,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.612
+      },
+      {
+        "kelime": "e-Devlet",
+        "baslangic": 0.612,
+        "bitis": 1.53
+      },
+      {
+        "kelime": "şifrem",
+        "baslangic": 1.53,
+        "bitis": 2.244
+      },
+      {
+        "kelime": "neydi?",
+        "baslangic": 2.244,
+        "bitis": 2.856
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Baba, bu ay yedinci kez soruyorsun!",
+    "ton": null,
+    "sure": 2.712,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.399
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 0.399,
+        "bitis": 0.638
+      },
+      {
+        "kelime": "ay",
+        "baslangic": 0.638,
+        "bitis": 0.877
+      },
+      {
+        "kelime": "yedinci",
+        "baslangic": 0.877,
+        "bitis": 1.516
+      },
+      {
+        "kelime": "kez",
+        "baslangic": 1.516,
+        "bitis": 1.835
+      },
+      {
+        "kelime": "soruyorsun!",
+        "baslangic": 1.835,
+        "bitis": 2.712
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/03-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Buzdolabının üstüne yazmıştık ya?",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Buzdolabının",
+        "baslangic": 0.0,
+        "bitis": 0.69
+      },
+      {
+        "kelime": "üstüne",
+        "baslangic": 0.69,
+        "bitis": 1.062
+      },
+      {
+        "kelime": "yazmıştık",
+        "baslangic": 1.062,
+        "bitis": 1.593
+      },
+      {
+        "kelime": "ya?",
+        "baslangic": 1.593,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/04-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Annen buzdolabını sildi.",
+    "ton": null,
+    "sure": 1.728,
+    "kelimeler": [
+      {
+        "kelime": "Annen",
+        "baslangic": 0.0,
+        "bitis": 0.432
+      },
+      {
+        "kelime": "buzdolabını",
+        "baslangic": 0.432,
+        "bitis": 1.296
+      },
+      {
+        "kelime": "sildi.",
+        "baslangic": 1.296,
+        "bitis": 1.728
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/05-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, yeni şifre aldım. Bu sefer bir yere yaz.",
+    "ton": null,
+    "sure": 3.264,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.435
+      },
+      {
+        "kelime": "yeni",
+        "baslangic": 0.435,
+        "bitis": 0.798
+      },
+      {
+        "kelime": "şifre",
+        "baslangic": 0.798,
+        "bitis": 1.233
+      },
+      {
+        "kelime": "aldım.",
+        "baslangic": 1.233,
+        "bitis": 1.668
+      },
+      {
+        "kelime": "Bu",
+        "baslangic": 1.668,
+        "bitis": 1.886
+      },
+      {
+        "kelime": "sefer",
+        "baslangic": 1.886,
+        "bitis": 2.321
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 2.321,
+        "bitis": 2.611
+      },
+      {
+        "kelime": "yere",
+        "baslangic": 2.611,
+        "bitis": 2.974
+      },
+      {
+        "kelime": "yaz.",
+        "baslangic": 2.974,
+        "bitis": 3.264
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/06-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Yazdım.",
+    "ton": null,
+    "sure": 0.6,
+    "kelimeler": [
+      {
+        "kelime": "Yazdım.",
+        "baslangic": 0.0,
+        "bitis": 0.6
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/07-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Nereye yazdın?",
+    "ton": null,
+    "sure": 0.984,
+    "kelimeler": [
+      {
+        "kelime": "Nereye",
+        "baslangic": 0.0,
+        "bitis": 0.492
+      },
+      {
+        "kelime": "yazdın?",
+        "baslangic": 0.492,
+        "bitis": 0.984
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/08-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Aile grubuna.",
+    "ton": null,
+    "sure": 1.08,
+    "kelimeler": [
+      {
+        "kelime": "Aile",
+        "baslangic": 0.0,
+        "bitis": 0.415
+      },
+      {
+        "kelime": "grubuna.",
+        "baslangic": 0.415,
+        "bitis": 1.08
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/09-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Baba! Grupta kırk kişi var!",
+    "ton": null,
+    "sure": 2.232,
+    "kelimeler": [
+      {
+        "kelime": "Baba!",
+        "baslangic": 0.0,
+        "bitis": 0.429
+      },
+      {
+        "kelime": "Grupta",
+        "baslangic": 0.429,
+        "bitis": 1.03
+      },
+      {
+        "kelime": "kırk",
+        "baslangic": 1.03,
+        "bitis": 1.459
+      },
+      {
+        "kelime": "kişi",
+        "baslangic": 1.459,
+        "bitis": 1.889
+      },
+      {
+        "kelime": "var!",
+        "baslangic": 1.889,
+        "bitis": 2.232
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/10-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Kırk bir. Enişte de girdi.",
+    "ton": null,
+    "sure": 1.656,
+    "kelimeler": [
+      {
+        "kelime": "Kırk",
+        "baslangic": 0.0,
+        "bitis": 0.331
+      },
+      {
+        "kelime": "bir.",
+        "baslangic": 0.331,
+        "bitis": 0.596
+      },
+      {
+        "kelime": "Enişte",
+        "baslangic": 0.596,
+        "bitis": 1.06
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.06,
+        "bitis": 1.259
+      },
+      {
+        "kelime": "girdi.",
+        "baslangic": 1.259,
+        "bitis": 1.656
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Dur, telefonu kapatıp açayım.",
+    "ton": null,
+    "sure": 1.632,
+    "kelimeler": [
+      {
+        "kelime": "Dur,",
+        "baslangic": 0.0,
+        "bitis": 0.233
+      },
+      {
+        "kelime": "telefonu",
+        "baslangic": 0.233,
+        "bitis": 0.758
+      },
+      {
+        "kelime": "kapatıp",
+        "baslangic": 0.758,
+        "bitis": 1.224
+      },
+      {
+        "kelime": "açayım.",
+        "baslangic": 1.224,
+        "bitis": 1.632
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/12-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Telefonu değil, mesajı sil baba!",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Telefonu",
+        "baslangic": 0.0,
+        "bitis": 0.725
+      },
+      {
+        "kelime": "değil,",
+        "baslangic": 0.725,
+        "bitis": 1.208
+      },
+      {
+        "kelime": "mesajı",
+        "baslangic": 1.208,
+        "bitis": 1.771
+      },
+      {
+        "kelime": "sil",
+        "baslangic": 1.771,
+        "bitis": 2.093
+      },
+      {
+        "kelime": "baba!",
+        "baslangic": 2.093,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y105-babam-edevlet/13-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Sildim. Kızım, e-Devlet şifrem neydi?",
+    "ton": null,
+    "sure": 3.552,
+    "kelimeler": [
+      {
+        "kelime": "Sildim.",
+        "baslangic": 0.0,
+        "bitis": 0.71
+      },
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.71,
+        "bitis": 1.319
+      },
+      {
+        "kelime": "e-Devlet",
+        "baslangic": 1.319,
+        "bitis": 2.233
+      },
+      {
+        "kelime": "şifrem",
+        "baslangic": 2.233,
+        "bitis": 2.943
+      },
+      {
+        "kelime": "neydi?",
+        "baslangic": 2.943,
+        "bitis": 3.552
+      }
+    ]
+  }
+]

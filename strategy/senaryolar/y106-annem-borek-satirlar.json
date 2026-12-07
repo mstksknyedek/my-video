@@ -1,0 +1,46 @@
+[
+  {
+    "kim": "sohbet-anne",
+    "metin": "Kapına üç tepsi börek bıraktım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Anne gördüm, neden sildin?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Diyettesin ya. Görme diye sildim."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Kapıda üç tepsi börek duruyor anne!"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Biri ıspanaklı. Sebze, diyete uygun."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Diyeti nereden duydun? Kimseye söylemedim."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Komşu seni asansörde salatayla görmüş."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Anne, komşu her şeyi sana mı anlatıyor?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Anlatıyor. Ona da üç tepsi bıraktım."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Onun kapısına neden börek bıraktın?"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "O da diyete başlamış. Ona da yazıp sildim."
+  }
+]

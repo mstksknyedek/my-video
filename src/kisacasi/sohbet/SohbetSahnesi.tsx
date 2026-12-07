@@ -54,7 +54,9 @@ export type Acilis =
   /** The first message is a voice message ("Sesli mesaj · 3:12"); it plays on the lock screen. */
   | { readonly tur: "sesli"; readonly gonderen: string; readonly sure: string }
   /** A group message: the group's name, then "<writer>: <text>"; the first message plays on the lock screen. */
-  | { readonly tur: "grup"; readonly gonderen: string };
+  | { readonly tur: "grup"; readonly gonderen: string }
+  /** The first message lands as a notification, is read aloud, then turns into "Bu mesaj silindi" on the lock screen. */
+  | { readonly tur: "silindi"; readonly gonderen: string };
 
 /** Group chat members other than the phone owner: the name and colour shown above their bubbles. */
 export type GrupUyesi = { readonly ad: string; readonly renk: string };
@@ -121,6 +123,8 @@ const SORU_SURESI = 3.5;
 const tahminiSure = (metin: string) => Math.max(1.1, metin.length / 13);
 // The lock screen covers the whole frame (and the logo) for at least the first 2 s (KURAL-KITABI 4.4).
 const ACILIS_EN_AZ = 2.0;
+// A deleted-message opening keeps the lock screen up a little longer so "Bu mesaj silindi" can be read.
+const SILINDI_EK = 0.9;
 
 type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
 
@@ -130,7 +134,7 @@ const zamanla = (h: Hikaye, sesler: SohbetProps["sesler"]): Zaman[] => {
     if (i === 0 && sesliAcilis(h.acilis)) {
       // First message is read aloud on the lock screen, right after the notification sound.
       const sure = sesler?.[0]?.sure ?? tahminiSure(s.metin);
-      t = Math.max(ACILIS_EN_AZ, 0.35 + sure + 0.15);
+      t = Math.max(ACILIS_EN_AZ, 0.35 + sure + 0.15) + (h.acilis?.tur === "silindi" ? SILINDI_EK : 0);
       return { yazmaBaslar: 0, gelir: 0.35, sure };
     }
     t += s.bekle ?? 0;
@@ -218,7 +222,11 @@ const balonYuksekligi = (h: Hikaye, s: SohbetSatiri) =>
 
 /** When the lock screen lifts (0 = no lock screen). */
 const acilisSonu = (h: Hikaye, z: Zaman[]) =>
-  !h.acilis ? 0 : !sesliAcilis(h.acilis) ? ACILIS_EN_AZ : Math.max(ACILIS_EN_AZ, z[0].gelir + z[0].sure + 0.15);
+  !h.acilis
+    ? 0
+    : !sesliAcilis(h.acilis)
+      ? ACILIS_EN_AZ
+      : Math.max(ACILIS_EN_AZ, z[0].gelir + z[0].sure + 0.15) + (h.acilis.tur === "silindi" ? SILINDI_EK : 0);
 
 const saatEkle = (saat: string, dk: number) => {
   const [h, m] = saat.split(":").map(Number);
@@ -891,6 +899,14 @@ const KilitEkrani: React.FC<{ hikaye: Hikaye; sonu: number }> = ({ hikaye, sonu 
                   <path d="M5 11a7 7 0 0 0 14 0M12 18v4" stroke="#1FA855" strokeWidth={2.4} fill="none" strokeLinecap="round" />
                 </svg>
                 Sesli mesaj · {a.sure}
+              </span>
+            ) : a.tur === "silindi" && t >= sonu - SILINDI_EK ? (
+              <span style={{ display: "inline-flex", alignItems: "center", gap: 16, fontStyle: "italic", color: "#8A8F87", fontWeight: 600 }}>
+                <svg width={56} height={56} viewBox="0 0 40 40">
+                  <circle cx={20} cy={20} r={16} stroke="#8A8F87" strokeWidth={4} fill="none" />
+                  <path d="M9 31 L31 9" stroke="#8A8F87" strokeWidth={4} />
+                </svg>
+                Bu mesaj silindi
               </span>
             ) : a.tur === "grup" ? (
               `${hikaye.grup?.[hikaye.satirlar[0].kim]?.ad ?? ""}: ${hikaye.satirlar[0].metin}`

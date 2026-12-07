@@ -1,0 +1,406 @@
+[
+  {
+    "dosya": "voice/y106-annem-borek/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kapına üç tepsi börek bıraktım.",
+    "ton": null,
+    "sure": 1.92,
+    "kelimeler": [
+      {
+        "kelime": "Kapına",
+        "baslangic": 0.0,
+        "bitis": 0.434
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 0.434,
+        "bitis": 0.619
+      },
+      {
+        "kelime": "tepsi",
+        "baslangic": 0.619,
+        "bitis": 0.991
+      },
+      {
+        "kelime": "börek",
+        "baslangic": 0.991,
+        "bitis": 1.363
+      },
+      {
+        "kelime": "bıraktım.",
+        "baslangic": 1.363,
+        "bitis": 1.92
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne gördüm, neden sildin?",
+    "ton": null,
+    "sure": 1.752,
+    "kelimeler": [
+      {
+        "kelime": "Anne",
+        "baslangic": 0.0,
+        "bitis": 0.35
+      },
+      {
+        "kelime": "gördüm,",
+        "baslangic": 0.35,
+        "bitis": 0.841
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.841,
+        "bitis": 1.261
+      },
+      {
+        "kelime": "sildin?",
+        "baslangic": 1.261,
+        "bitis": 1.752
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Diyettesin ya. Görme diye sildim.",
+    "ton": null,
+    "sure": 2.352,
+    "kelimeler": [
+      {
+        "kelime": "Diyettesin",
+        "baslangic": 0.0,
+        "bitis": 0.808
+      },
+      {
+        "kelime": "ya.",
+        "baslangic": 0.808,
+        "bitis": 1.029
+      },
+      {
+        "kelime": "Görme",
+        "baslangic": 1.029,
+        "bitis": 1.47
+      },
+      {
+        "kelime": "diye",
+        "baslangic": 1.47,
+        "bitis": 1.837
+      },
+      {
+        "kelime": "sildim.",
+        "baslangic": 1.837,
+        "bitis": 2.352
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kapıda üç tepsi börek duruyor anne!",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Kapıda",
+        "baslangic": 0.0,
+        "bitis": 0.451
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 0.451,
+        "bitis": 0.645
+      },
+      {
+        "kelime": "tepsi",
+        "baslangic": 0.645,
+        "bitis": 1.031
+      },
+      {
+        "kelime": "börek",
+        "baslangic": 1.031,
+        "bitis": 1.418
+      },
+      {
+        "kelime": "duruyor",
+        "baslangic": 1.418,
+        "bitis": 1.934
+      },
+      {
+        "kelime": "anne!",
+        "baslangic": 1.934,
+        "bitis": 2.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Biri ıspanaklı. Sebze, diyete uygun.",
+    "ton": null,
+    "sure": 2.712,
+    "kelimeler": [
+      {
+        "kelime": "Biri",
+        "baslangic": 0.0,
+        "bitis": 0.399
+      },
+      {
+        "kelime": "ıspanaklı.",
+        "baslangic": 0.399,
+        "bitis": 1.196
+      },
+      {
+        "kelime": "Sebze,",
+        "baslangic": 1.196,
+        "bitis": 1.675
+      },
+      {
+        "kelime": "diyete",
+        "baslangic": 1.675,
+        "bitis": 2.233
+      },
+      {
+        "kelime": "uygun.",
+        "baslangic": 2.233,
+        "bitis": 2.712
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Diyeti nereden duydun? Kimseye söylemedim.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "Diyeti",
+        "baslangic": 0.0,
+        "bitis": 0.43
+      },
+      {
+        "kelime": "nereden",
+        "baslangic": 0.43,
+        "bitis": 0.922
+      },
+      {
+        "kelime": "duydun?",
+        "baslangic": 0.922,
+        "bitis": 1.352
+      },
+      {
+        "kelime": "Kimseye",
+        "baslangic": 1.352,
+        "bitis": 1.844
+      },
+      {
+        "kelime": "söylemedim.",
+        "baslangic": 1.844,
+        "bitis": 2.52
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Komşu seni asansörde salatayla görmüş.",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Komşu",
+        "baslangic": 0.0,
+        "bitis": 0.387
+      },
+      {
+        "kelime": "seni",
+        "baslangic": 0.387,
+        "bitis": 0.709
+      },
+      {
+        "kelime": "asansörde",
+        "baslangic": 0.709,
+        "bitis": 1.353
+      },
+      {
+        "kelime": "salatayla",
+        "baslangic": 1.353,
+        "bitis": 1.997
+      },
+      {
+        "kelime": "görmüş.",
+        "baslangic": 1.997,
+        "bitis": 2.448
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne, komşu her şeyi sana mı anlatıyor?",
+    "ton": null,
+    "sure": 2.328,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.306
+      },
+      {
+        "kelime": "komşu",
+        "baslangic": 0.306,
+        "bitis": 0.674
+      },
+      {
+        "kelime": "her",
+        "baslangic": 0.674,
+        "bitis": 0.919
+      },
+      {
+        "kelime": "şeyi",
+        "baslangic": 0.919,
+        "bitis": 1.225
+      },
+      {
+        "kelime": "sana",
+        "baslangic": 1.225,
+        "bitis": 1.532
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 1.532,
+        "bitis": 1.715
+      },
+      {
+        "kelime": "anlatıyor?",
+        "baslangic": 1.715,
+        "bitis": 2.328
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Anlatıyor. Ona da üç tepsi bıraktım.",
+    "ton": null,
+    "sure": 2.328,
+    "kelimeler": [
+      {
+        "kelime": "Anlatıyor.",
+        "baslangic": 0.0,
+        "bitis": 0.665
+      },
+      {
+        "kelime": "Ona",
+        "baslangic": 0.665,
+        "bitis": 0.931
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.931,
+        "bitis": 1.131
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 1.131,
+        "bitis": 1.33
+      },
+      {
+        "kelime": "tepsi",
+        "baslangic": 1.33,
+        "bitis": 1.729
+      },
+      {
+        "kelime": "bıraktım.",
+        "baslangic": 1.729,
+        "bitis": 2.328
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Onun kapısına neden börek bıraktın?",
+    "ton": null,
+    "sure": 1.944,
+    "kelimeler": [
+      {
+        "kelime": "Onun",
+        "baslangic": 0.0,
+        "bitis": 0.278
+      },
+      {
+        "kelime": "kapısına",
+        "baslangic": 0.278,
+        "bitis": 0.778
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 0.778,
+        "bitis": 1.111
+      },
+      {
+        "kelime": "börek",
+        "baslangic": 1.111,
+        "bitis": 1.444
+      },
+      {
+        "kelime": "bıraktın?",
+        "baslangic": 1.444,
+        "bitis": 1.944
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y106-annem-borek/11-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "O da diyete başlamış. Ona da yazıp sildim.",
+    "ton": null,
+    "sure": 2.52,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.123
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.123,
+        "bitis": 0.307
+      },
+      {
+        "kelime": "diyete",
+        "baslangic": 0.307,
+        "bitis": 0.738
+      },
+      {
+        "kelime": "başlamış.",
+        "baslangic": 0.738,
+        "bitis": 1.291
+      },
+      {
+        "kelime": "Ona",
+        "baslangic": 1.291,
+        "bitis": 1.537
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.537,
+        "bitis": 1.721
+      },
+      {
+        "kelime": "yazıp",
+        "baslangic": 1.721,
+        "bitis": 2.09
+      },
+      {
+        "kelime": "sildim.",
+        "baslangic": 2.09,
+        "bitis": 2.52
+      }
+    ]
+  }
+]
