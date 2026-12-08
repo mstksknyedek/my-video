@@ -11,14 +11,16 @@ Hikâye günlerinde (Salı, Perşembe, Cumartesi) 20:30 Son Sefer bölümününd
 |---|---|---|
 | Salı 8 Ara 12:30 | Babam 1 (zaten yayında) | – |
 | Salı 8 Ara 20:30 | Son Sefer 1 + Annem Dosyaları 2 (kanal sahibi Studio'dan ayrıca yükledi; ikisi aynı anda çıktı) | Son Sefer 1 |
-| Çarşamba 9 Ara 12:30 | (boş: Annem Dosyaları 2 zaten yayında, Metricool planı taslağa alındı) | Annem Dosyaları 2 |
-| Çarşamba 9 Ara 20:30 | (Enişte Dosyaları 2, üretilince) | Aile Grubu 1 |
+| Çarşamba 9 Ara 12:30 | Enişte Dosyaları 2 (borç ve faiz) | Annem Dosyaları 2 |
+| Çarşamba 9 Ara 20:30 | Kemal Bey Dosyaları 2 (satılık ev) | Aile Grubu 1 |
 | Perşembe 10 Ara 12:30 | (sıradaki sohbet videosu) | Babam 1 |
 | Perşembe 10 Ara 20:30 | Son Sefer 2 (oylama 16:00'da kapanınca) | Son Sefer 2 |
 | Cuma 11 Ara 12:30 | (sohbet) | Annem Dosyaları 1 |
 | Cuma 11 Ara 20:30 | (sohbet) | Enişte Dosyaları 1 |
 | Cumartesi 12 Ara 12:30 | (sohbet) | Kemal Bey Dosyaları 1 |
 | Cumartesi 12 Ara 20:30 | Son Sefer 3 | Son Sefer 3 |
+| Pazar 13 Ara 12:30 | (sohbet) | Enişte Dosyaları 2 |
+| Pazar 13 Ara 20:30 | (sohbet) | Kemal Bey Dosyaları 2 |
 
 Hepsi Metricool'da (Kısacası Tv) planlı; parantezli olanlar henüz üretilmedi.
 
@@ -262,3 +264,8 @@ Metricool sabit yorumu Instagram'da ilk yorum olarak atar. Yorumu sabitleme (pin
 ## Açık kalanlar (8 Aralık 2026)
 - **Drive paylaşımı:** Metricool videoyu yalnızca "Bağlantıya sahip herkes" ile çekebiliyor. Kanal sahibinin izniyle "Kural Kitabına Göre Videolar" klasörü ve Son Sefer 1 videosu bu şekilde paylaşıldı (8 Ara).
 - **Kapaklar:** Gemini API ön ödemeli kredisi bitti (402). Kredi yüklenince 6 kapak, teslim belgelerindeki promptlarla üretilip Drive'a ve Metricool'a (kapak görseli olarak) eklenecek. Aynı kredi seslendirmeyi de etkiliyor.
+
+## Enişte Dosyaları 2 ve Kemal Bey Dosyaları 2 (09.12.2026 eki)
+Başlık, açıklama, etiketler ve sabit yorum teslim belgelerinde: `strategy/senaryolar/y107-eniste-borc.md`, `strategy/senaryolar/y108-kemal-bey-satilik.md`.
+Metricool (Kısacası Tv): YouTube 459968088 (9 Ara 12:30), 459968177 (9 Ara 20:30); Instagram 459968359 / TikTok 459968412 (13 Ara 12:30), Instagram 459968591 / TikTok 459968638 (13 Ara 20:30).
+Kapaklar kanal sahibi tarafından Gemini uygulamasında çizilir; çizilmezse videonun otomatik karesi kullanılır.

@@ -1,0 +1,460 @@
+[
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/01-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Evi satıyorum. Pazar dokuzda alıcı geliyor.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Evi",
+        "baslangic": 0.0,
+        "bitis": 0.238
+      },
+      {
+        "kelime": "satıyorum.",
+        "baslangic": 0.238,
+        "bitis": 0.832
+      },
+      {
+        "kelime": "Pazar",
+        "baslangic": 0.832,
+        "bitis": 1.189
+      },
+      {
+        "kelime": "dokuzda",
+        "baslangic": 1.189,
+        "bitis": 1.664
+      },
+      {
+        "kelime": "alıcı",
+        "baslangic": 1.664,
+        "bitis": 2.021
+      },
+      {
+        "kelime": "geliyor.",
+        "baslangic": 2.021,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kemal Bey gördüm, neden sildiniz?",
+    "ton": null,
+    "sure": 2.592,
+    "kelimeler": [
+      {
+        "kelime": "Kemal",
+        "baslangic": 0.0,
+        "bitis": 0.486
+      },
+      {
+        "kelime": "Bey",
+        "baslangic": 0.486,
+        "bitis": 0.81
+      },
+      {
+        "kelime": "gördüm,",
+        "baslangic": 0.81,
+        "bitis": 1.377
+      },
+      {
+        "kelime": "neden",
+        "baslangic": 1.377,
+        "bitis": 1.863
+      },
+      {
+        "kelime": "sildiniz?",
+        "baslangic": 1.863,
+        "bitis": 2.592
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/03-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Müsait misin kızım? Kısa bir konu var.",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Müsait",
+        "baslangic": 0.0,
+        "bitis": 0.404
+      },
+      {
+        "kelime": "misin",
+        "baslangic": 0.404,
+        "bitis": 0.75
+      },
+      {
+        "kelime": "kızım?",
+        "baslangic": 0.75,
+        "bitis": 1.097
+      },
+      {
+        "kelime": "Kısa",
+        "baslangic": 1.097,
+        "bitis": 1.386
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.386,
+        "bitis": 1.616
+      },
+      {
+        "kelime": "konu",
+        "baslangic": 1.616,
+        "bitis": 1.905
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.905,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Evi satıyorsunuz, gördüm dedim ya!",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Evi",
+        "baslangic": 0.0,
+        "bitis": 0.308
+      },
+      {
+        "kelime": "satıyorsunuz,",
+        "baslangic": 0.308,
+        "bitis": 1.311
+      },
+      {
+        "kelime": "gördüm",
+        "baslangic": 1.311,
+        "bitis": 1.85
+      },
+      {
+        "kelime": "dedim",
+        "baslangic": 1.85,
+        "bitis": 2.313
+      },
+      {
+        "kelime": "ya!",
+        "baslangic": 2.313,
+        "bitis": 2.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/05-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Pazar dokuzda evi sen gezdireceksin. Kahve de yap.",
+    "ton": null,
+    "sure": 3.024,
+    "kelimeler": [
+      {
+        "kelime": "Pazar",
+        "baslangic": 0.0,
+        "bitis": 0.37
+      },
+      {
+        "kelime": "dokuzda",
+        "baslangic": 0.37,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "evi",
+        "baslangic": 0.864,
+        "bitis": 1.111
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.111,
+        "bitis": 1.358
+      },
+      {
+        "kelime": "gezdireceksin.",
+        "baslangic": 1.358,
+        "bitis": 2.222
+      },
+      {
+        "kelime": "Kahve",
+        "baslangic": 2.222,
+        "bitis": 2.592
+      },
+      {
+        "kelime": "de",
+        "baslangic": 2.592,
+        "bitis": 2.777
+      },
+      {
+        "kelime": "yap.",
+        "baslangic": 2.777,
+        "bitis": 3.024
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Pazar benim tek tatil günüm!",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Pazar",
+        "baslangic": 0.0,
+        "bitis": 0.437
+      },
+      {
+        "kelime": "benim",
+        "baslangic": 0.437,
+        "bitis": 0.874
+      },
+      {
+        "kelime": "tek",
+        "baslangic": 0.874,
+        "bitis": 1.166
+      },
+      {
+        "kelime": "tatil",
+        "baslangic": 1.166,
+        "bitis": 1.603
+      },
+      {
+        "kelime": "günüm!",
+        "baslangic": 1.603,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/07-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Rutubet sorarlarsa «hiç yok» de.",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Rutubet",
+        "baslangic": 0.0,
+        "bitis": 0.528
+      },
+      {
+        "kelime": "sorarlarsa",
+        "baslangic": 0.528,
+        "bitis": 1.254
+      },
+      {
+        "kelime": "«hiç",
+        "baslangic": 1.254,
+        "bitis": 1.584
+      },
+      {
+        "kelime": "yok»",
+        "baslangic": 1.584,
+        "bitis": 1.914
+      },
+      {
+        "kelime": "de.",
+        "baslangic": 1.914,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Banyo duvarında mantar çıktı Kemal Bey!",
+    "ton": null,
+    "sure": 2.664,
+    "kelimeler": [
+      {
+        "kelime": "Banyo",
+        "baslangic": 0.0,
+        "bitis": 0.41
+      },
+      {
+        "kelime": "duvarında",
+        "baslangic": 0.41,
+        "bitis": 1.093
+      },
+      {
+        "kelime": "mantar",
+        "baslangic": 1.093,
+        "bitis": 1.571
+      },
+      {
+        "kelime": "çıktı",
+        "baslangic": 1.571,
+        "bitis": 1.981
+      },
+      {
+        "kelime": "Kemal",
+        "baslangic": 1.981,
+        "bitis": 2.391
+      },
+      {
+        "kelime": "Bey!",
+        "baslangic": 2.391,
+        "bitis": 2.664
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/09-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Ona «doğal dekor» dersin.",
+    "ton": null,
+    "sure": 1.704,
+    "kelimeler": [
+      {
+        "kelime": "Ona",
+        "baslangic": 0.0,
+        "bitis": 0.273
+      },
+      {
+        "kelime": "«doğal",
+        "baslangic": 0.273,
+        "bitis": 0.75
+      },
+      {
+        "kelime": "dekor»",
+        "baslangic": 0.75,
+        "bitis": 1.227
+      },
+      {
+        "kelime": "dersin.",
+        "baslangic": 1.227,
+        "bitis": 1.704
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Ev satılırsa ben ne olacağım?",
+    "ton": null,
+    "sure": 2.112,
+    "kelimeler": [
+      {
+        "kelime": "Ev",
+        "baslangic": 0.0,
+        "bitis": 0.218
+      },
+      {
+        "kelime": "satılırsa",
+        "baslangic": 0.218,
+        "bitis": 0.947
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.947,
+        "bitis": 1.238
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.238,
+        "bitis": 1.457
+      },
+      {
+        "kelime": "olacağım?",
+        "baslangic": 1.457,
+        "bitis": 2.112
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/11-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Satmayacağım kızım. Değeri yükselsin diye gösteriyorum.",
+    "ton": null,
+    "sure": 2.904,
+    "kelimeler": [
+      {
+        "kelime": "Satmayacağım",
+        "baslangic": 0.0,
+        "bitis": 0.699
+      },
+      {
+        "kelime": "kızım.",
+        "baslangic": 0.699,
+        "bitis": 1.022
+      },
+      {
+        "kelime": "Değeri",
+        "baslangic": 1.022,
+        "bitis": 1.398
+      },
+      {
+        "kelime": "yükselsin",
+        "baslangic": 1.398,
+        "bitis": 1.936
+      },
+      {
+        "kelime": "diye",
+        "baslangic": 1.936,
+        "bitis": 2.205
+      },
+      {
+        "kelime": "gösteriyorum.",
+        "baslangic": 2.205,
+        "bitis": 2.904
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y108-kemal-bey-satilik/12-sohbet-ev-sahibi.mp3",
+    "kim": "sohbet-ev-sahibi",
+    "metin": "Değeri yükselince kira da yükselir. Pazar dokuzda kahve!",
+    "ton": null,
+    "sure": 3.312,
+    "kelimeler": [
+      {
+        "kelime": "Değeri",
+        "baslangic": 0.0,
+        "bitis": 0.422
+      },
+      {
+        "kelime": "yükselince",
+        "baslangic": 0.422,
+        "bitis": 1.084
+      },
+      {
+        "kelime": "kira",
+        "baslangic": 1.084,
+        "bitis": 1.385
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.385,
+        "bitis": 1.566
+      },
+      {
+        "kelime": "yükselir.",
+        "baslangic": 1.566,
+        "bitis": 2.108
+      },
+      {
+        "kelime": "Pazar",
+        "baslangic": 2.108,
+        "bitis": 2.469
+      },
+      {
+        "kelime": "dokuzda",
+        "baslangic": 2.469,
+        "bitis": 2.951
+      },
+      {
+        "kelime": "kahve!",
+        "baslangic": 2.951,
+        "bitis": 3.312
+      }
+    ]
+  }
+]

@@ -463,6 +463,51 @@ export const Y106AnnemBorek: Hikaye = {
   ],
 };
 
+export const Y107EnisteBorc: Hikaye = {
+  kisiAdi: "Enişte",
+  kisiFoto: "brand/avatar/eniste.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y107-eniste-borc",
+  saat: "18:26",
+  acilis: { tur: "bildirim", gonderen: "Enişte" },
+  satirlar: [
+    { kim: "sohbet-eniste", metin: "Beş bin lira borç lazım. Faizini ben belirledim." },
+    { kim: "sohbet-kadin", metin: "Borcu alan sensin, faizi sen mi belirliyorsun?", yuz: "saskin" },
+    { kim: "sohbet-eniste", metin: "Tabii. Sıfır. Akrabadan faiz alınmaz.", yuz: "sinsi", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Peki ne zaman ödeyeceksin?", yuz: "bikkin" },
+    { kim: "sohbet-eniste", metin: "Vadeyi de ben belirledim. Bayramdan bayrama.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Hangi bayram enişte?", yuz: "panik" },
+    { kim: "sohbet-eniste", metin: "Hangisi denk gelirse.", yuz: "bikkin" },
+    { kim: "sohbet-kadin", metin: "Geçen bayram aldığın üç bin ne oldu?", yuz: "sinsi" },
+    { kim: "sohbet-eniste", metin: "Onu da ekle, sekiz bin olsun. Yuvarlak dursun.", yuz: "panik", sars: true, efekt: HIT },
+    { kim: "sohbet-kadin", metin: "Enişte, borçlu olan ben miyim, sen misin?", yuz: "panik" },
+    { kim: "sohbet-eniste", metin: "Faizi ben belirlediğime göre sen. Başka ne istiyorsun?", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
+export const Y108KemalBeySatilik: Hikaye = {
+  kisiAdi: "Ev Sahibi Kemal Bey",
+  kisiFoto: "brand/avatar/ev-sahibi.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y108-kemal-bey-satilik",
+  saat: "21:05",
+  acilis: { tur: "silindi", gonderen: "Ev Sahibi Kemal Bey" },
+  satirlar: [
+    { kim: "sohbet-ev-sahibi", metin: "Evi satıyorum. Pazar dokuzda alıcı geliyor.", tur: "silindi" },
+    { kim: "sohbet-kadin", metin: "Kemal Bey gördüm, neden sildiniz?", yuz: "saskin" },
+    { kim: "sohbet-ev-sahibi", metin: "Müsait misin kızım? Kısa bir konu var.", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Evi satıyorsunuz, gördüm dedim ya!", yuz: "panik" },
+    { kim: "sohbet-ev-sahibi", metin: "Pazar dokuzda evi sen gezdireceksin. Kahve de yap.", yuz: "saskin" },
+    { kim: "sohbet-kadin", metin: "Pazar benim tek tatil günüm!", yuz: "bikkin" },
+    { kim: "sohbet-ev-sahibi", metin: "Rutubet sorarlarsa «hiç yok» de.", yuz: "sinsi" },
+    { kim: "sohbet-kadin", metin: "Banyo duvarında mantar çıktı Kemal Bey!", yuz: "panik" },
+    { kim: "sohbet-ev-sahibi", metin: "Ona «doğal dekor» dersin.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Ev satılırsa ben ne olacağım?", yuz: "panik" },
+    { kim: "sohbet-ev-sahibi", metin: "Satmayacağım kızım. Değeri yükselsin diye gösteriyorum.", yuz: "sinsi", efekt: VURGU },
+    { kim: "sohbet-ev-sahibi", metin: "Değeri yükselince kira da yükselir. Pazar dokuzda kahve!", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
 /* Stories Y13-Y100 live in strategy/yaziyor/parti-*.json in a compact form:
  * { id, ad (chat header), foto (public/brand/avatar/<foto>.png), ben, o (the two characters), saat, soru,
  *   s: ["b|text", "o|text", ...] } where b = the phone's owner, o = the other person, and flags before the
@@ -517,4 +562,6 @@ export const HIKAYELER: readonly { id: string; hikaye: Hikaye }[] = [
   { id: "Y104AileGrubuCeyrek", hikaye: Y104AileGrubuCeyrek },
   { id: "Y105BabamEdevlet", hikaye: Y105BabamEdevlet },
   { id: "Y106AnnemBorek", hikaye: Y106AnnemBorek },
+  { id: "Y107EnisteBorc", hikaye: Y107EnisteBorc },
+  { id: "Y108KemalBeySatilik", hikaye: Y108KemalBeySatilik },
 ];

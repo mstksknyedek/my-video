@@ -1,0 +1,46 @@
+[
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Beş bin lira borç lazım. Faizini ben belirledim."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Borcu alan sensin, faizi sen mi belirliyorsun?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Tabii. Sıfır. Akrabadan faiz alınmaz."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Peki ne zaman ödeyeceksin?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Vadeyi de ben belirledim. Bayramdan bayrama."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Hangi bayram enişte?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Hangisi denk gelirse."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Geçen bayram aldığın üç bin ne oldu?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Onu da ekle, sekiz bin olsun. Yuvarlak dursun."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Enişte, borçlu olan ben miyim, sen misin?"
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Faizi ben belirlediğime göre sen. Başka ne istiyorsun?"
+  }
+]

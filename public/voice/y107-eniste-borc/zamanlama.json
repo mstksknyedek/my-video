@@ -1,0 +1,431 @@
+[
+  {
+    "dosya": "voice/y107-eniste-borc/01-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Beş bin lira borç lazım. Faizini ben belirledim.",
+    "ton": null,
+    "sure": 2.976,
+    "kelimeler": [
+      {
+        "kelime": "Beş",
+        "baslangic": 0.0,
+        "bitis": 0.253
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 0.253,
+        "bitis": 0.507
+      },
+      {
+        "kelime": "lira",
+        "baslangic": 0.507,
+        "bitis": 0.823
+      },
+      {
+        "kelime": "borç",
+        "baslangic": 0.823,
+        "bitis": 1.14
+      },
+      {
+        "kelime": "lazım.",
+        "baslangic": 1.14,
+        "bitis": 1.52
+      },
+      {
+        "kelime": "Faizini",
+        "baslangic": 1.52,
+        "bitis": 2.026
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 2.026,
+        "bitis": 2.279
+      },
+      {
+        "kelime": "belirledim.",
+        "baslangic": 2.279,
+        "bitis": 2.976
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Borcu alan sensin, faizi sen mi belirliyorsun?",
+    "ton": null,
+    "sure": 3.0,
+    "kelimeler": [
+      {
+        "kelime": "Borcu",
+        "baslangic": 0.0,
+        "bitis": 0.4
+      },
+      {
+        "kelime": "alan",
+        "baslangic": 0.4,
+        "bitis": 0.733
+      },
+      {
+        "kelime": "sensin,",
+        "baslangic": 0.733,
+        "bitis": 1.2
+      },
+      {
+        "kelime": "faizi",
+        "baslangic": 1.2,
+        "bitis": 1.6
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 1.6,
+        "bitis": 1.867
+      },
+      {
+        "kelime": "mi",
+        "baslangic": 1.867,
+        "bitis": 2.067
+      },
+      {
+        "kelime": "belirliyorsun?",
+        "baslangic": 2.067,
+        "bitis": 3.0
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/03-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Tabii. Sıfır. Akrabadan faiz alınmaz.",
+    "ton": null,
+    "sure": 2.976,
+    "kelimeler": [
+      {
+        "kelime": "Tabii.",
+        "baslangic": 0.0,
+        "bitis": 0.51
+      },
+      {
+        "kelime": "Sıfır.",
+        "baslangic": 0.51,
+        "bitis": 1.02
+      },
+      {
+        "kelime": "Akrabadan",
+        "baslangic": 1.02,
+        "bitis": 1.871
+      },
+      {
+        "kelime": "faiz",
+        "baslangic": 1.871,
+        "bitis": 2.296
+      },
+      {
+        "kelime": "alınmaz.",
+        "baslangic": 2.296,
+        "bitis": 2.976
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Peki ne zaman ödeyeceksin?",
+    "ton": null,
+    "sure": 1.44,
+    "kelimeler": [
+      {
+        "kelime": "Peki",
+        "baslangic": 0.0,
+        "bitis": 0.277
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 0.277,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "zaman",
+        "baslangic": 0.443,
+        "bitis": 0.775
+      },
+      {
+        "kelime": "ödeyeceksin?",
+        "baslangic": 0.775,
+        "bitis": 1.44
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/05-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Vadeyi de ben belirledim. Bayramdan bayrama.",
+    "ton": null,
+    "sure": 2.592,
+    "kelimeler": [
+      {
+        "kelime": "Vadeyi",
+        "baslangic": 0.0,
+        "bitis": 0.422
+      },
+      {
+        "kelime": "de",
+        "baslangic": 0.422,
+        "bitis": 0.603
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.603,
+        "bitis": 0.844
+      },
+      {
+        "kelime": "belirledim.",
+        "baslangic": 0.844,
+        "bitis": 1.507
+      },
+      {
+        "kelime": "Bayramdan",
+        "baslangic": 1.507,
+        "bitis": 2.11
+      },
+      {
+        "kelime": "bayrama.",
+        "baslangic": 2.11,
+        "bitis": 2.592
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Hangi bayram enişte?",
+    "ton": null,
+    "sure": 1.608,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.482
+      },
+      {
+        "kelime": "bayram",
+        "baslangic": 0.482,
+        "bitis": 1.045
+      },
+      {
+        "kelime": "enişte?",
+        "baslangic": 1.045,
+        "bitis": 1.608
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/07-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Hangisi denk gelirse.",
+    "ton": null,
+    "sure": 1.296,
+    "kelimeler": [
+      {
+        "kelime": "Hangisi",
+        "baslangic": 0.0,
+        "bitis": 0.494
+      },
+      {
+        "kelime": "denk",
+        "baslangic": 0.494,
+        "bitis": 0.802
+      },
+      {
+        "kelime": "gelirse.",
+        "baslangic": 0.802,
+        "bitis": 1.296
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Geçen bayram aldığın üç bin ne oldu?",
+    "ton": null,
+    "sure": 2.136,
+    "kelimeler": [
+      {
+        "kelime": "Geçen",
+        "baslangic": 0.0,
+        "bitis": 0.356
+      },
+      {
+        "kelime": "bayram",
+        "baslangic": 0.356,
+        "bitis": 0.771
+      },
+      {
+        "kelime": "aldığın",
+        "baslangic": 0.771,
+        "bitis": 1.246
+      },
+      {
+        "kelime": "üç",
+        "baslangic": 1.246,
+        "bitis": 1.424
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 1.424,
+        "bitis": 1.661
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 1.661,
+        "bitis": 1.839
+      },
+      {
+        "kelime": "oldu?",
+        "baslangic": 1.839,
+        "bitis": 2.136
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/09-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Onu da ekle, sekiz bin olsun. Yuvarlak dursun.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Onu",
+        "baslangic": 0.0,
+        "bitis": 0.227
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.227,
+        "bitis": 0.397
+      },
+      {
+        "kelime": "ekle,",
+        "baslangic": 0.397,
+        "bitis": 0.681
+      },
+      {
+        "kelime": "sekiz",
+        "baslangic": 0.681,
+        "bitis": 1.021
+      },
+      {
+        "kelime": "bin",
+        "baslangic": 1.021,
+        "bitis": 1.248
+      },
+      {
+        "kelime": "olsun.",
+        "baslangic": 1.248,
+        "bitis": 1.588
+      },
+      {
+        "kelime": "Yuvarlak",
+        "baslangic": 1.588,
+        "bitis": 2.099
+      },
+      {
+        "kelime": "dursun.",
+        "baslangic": 2.099,
+        "bitis": 2.496
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Enişte, borçlu olan ben miyim, sen misin?",
+    "ton": null,
+    "sure": 2.88,
+    "kelimeler": [
+      {
+        "kelime": "Enişte,",
+        "baslangic": 0.0,
+        "bitis": 0.517
+      },
+      {
+        "kelime": "borçlu",
+        "baslangic": 0.517,
+        "bitis": 1.034
+      },
+      {
+        "kelime": "olan",
+        "baslangic": 1.034,
+        "bitis": 1.403
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 1.403,
+        "bitis": 1.698
+      },
+      {
+        "kelime": "miyim,",
+        "baslangic": 1.698,
+        "bitis": 2.142
+      },
+      {
+        "kelime": "sen",
+        "baslangic": 2.142,
+        "bitis": 2.437
+      },
+      {
+        "kelime": "misin?",
+        "baslangic": 2.437,
+        "bitis": 2.88
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y107-eniste-borc/11-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Faizi ben belirlediğime göre sen. Başka ne istiyorsun?",
+    "ton": null,
+    "sure": 3.12,
+    "kelimeler": [
+      {
+        "kelime": "Faizi",
+        "baslangic": 0.0,
+        "bitis": 0.353
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.353,
+        "bitis": 0.589
+      },
+      {
+        "kelime": "belirlediğime",
+        "baslangic": 0.589,
+        "bitis": 1.413
+      },
+      {
+        "kelime": "göre",
+        "baslangic": 1.413,
+        "bitis": 1.707
+      },
+      {
+        "kelime": "sen.",
+        "baslangic": 1.707,
+        "bitis": 1.943
+      },
+      {
+        "kelime": "Başka",
+        "baslangic": 1.943,
+        "bitis": 2.296
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 2.296,
+        "bitis": 2.472
+      },
+      {
+        "kelime": "istiyorsun?",
+        "baslangic": 2.472,
+        "bitis": 3.12
+      }
+    ]
+  }
+]
