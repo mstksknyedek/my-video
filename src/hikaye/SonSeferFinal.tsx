@@ -12,9 +12,8 @@ import {
   useCurrentFrame,
 } from "remotion";
 
-// Son Sefer closing choice, drawn as a comic page (owner's request, 08.12.2026):
-// 1) the episode's panels flip over each other like a comic-book intro while Nevzat asks the question,
-// 2) the "SON SEFER" title slams in, 3) a two-panel comic page with the choice: AÇ MI? / KARAKOL MU?
+// Son Sefer closing choice card as a comic page (owner's request, 08.12.2026: only the question scene, in this
+// typography; the story itself stays as it is). The panels turn in over each other like comic pages.
 // Fonts: Bebas Neue (title, choice lettering, OFL), Special Elite (noir caption boxes, Apache 2.0),
 // Bangers (burst, OFL). All carry the Turkish letters.
 
@@ -25,7 +24,7 @@ await Promise.all([
 ]);
 
 export const FINAL_FPS = 30;
-export const FINAL_SANIYE = 7.4;
+export const FINAL_SANIYE = 4.6; // same length as the episode's old choice card
 
 const MUREKKEP = "#111014";
 const KAGIT = "#EFE6CF";
@@ -45,93 +44,7 @@ const Raster: React.FC<{ opak?: number; boyut?: number }> = ({ opak = 0.28, boyu
   />
 );
 
-// ---------- 1) Flipping panels ----------
-const AKIS = ["k01", "k03", "k04", "k05", "k06", "k07", "k08", "k09", "k10", "k11", "k12", "k13", "k02", "k10", "k12"];
-const SURELER = [9, 8, 7, 7, 6, 5, 5, 4, 4, 3, 3, 3, 3, 2, 2]; // accelerating, in frames
-const BASLAR = SURELER.reduce<number[]>((a, s, i) => [...a, i === 0 ? 0 : a[i - 1] + SURELER[i - 1]], []);
-const AKIS_SON = BASLAR[BASLAR.length - 1] + SURELER[SURELER.length - 1];
-const BASLIK_BAS = 52; // "SON SEFER" slams while the panels are still flipping
-const SAYFA_BAS = 100; // the comic page takes over
-
-const Panel: React.FC<{ ad: string; i: number; yas: number }> = ({ ad, i, yas }) => {
-  // yas = frames since this panel arrived. It turns in like a page from one edge, then stays under the next ones.
-  const soldan = i % 2 === 0;
-  const don = interpolate(yas, [0, 4], [soldan ? -95 : 95, 0], { extrapolateRight: "clamp" });
-  const egim = (random(`e${i}`) - 0.5) * 9;
-  const dx = (random(`x${i}`) - 0.5) * 70;
-  const dy = (random(`y${i}`) - 0.5) * 90;
-  const zoom = 1.02 + yas * 0.004;
-  return (
-    <AbsoluteFill style={{ perspective: 1800 }}>
-      <div
-        style={{
-          position: "absolute",
-          left: 90 + dx,
-          top: 170 + dy,
-          width: 900,
-          height: 1580,
-          transformOrigin: soldan ? "left center" : "right center",
-          transform: `rotate(${egim}deg) rotateY(${don}deg)`,
-          background: "white",
-          padding: 14,
-          border: `7px solid ${MUREKKEP}`,
-          boxShadow: "18px 22px 0 rgba(0,0,0,0.55)",
-        }}
-      >
-        <div style={{ position: "relative", width: "100%", height: "100%", overflow: "hidden", border: `5px solid ${MUREKKEP}` }}>
-          <Img src={kare(ad)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${zoom})` }} />
-          <Raster />
-        </div>
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-const PanelAkisi: React.FC = () => {
-  const frame = useCurrentFrame();
-  // Slow push-in and a slight roll on the whole pile, like the camera rushing through a comic.
-  const kam = interpolate(frame, [0, SAYFA_BAS], [1, 1.18]);
-  const rol = interpolate(frame, [0, SAYFA_BAS], [-2, 2]);
-  // After the list runs out the panels keep coming, fastest, until the page takes over.
-  const hepsi: { ad: string; bas: number; i: number }[] = AKIS.map((ad, i) => ({ ad, bas: BASLAR[i], i }));
-  for (let b = AKIS_SON, j = 0; b < SAYFA_BAS; b += 2, j++) hepsi.push({ ad: AKIS[j % AKIS.length], bas: b, i: AKIS.length + j });
-  const gorunen = hepsi.filter((p) => p.bas <= frame).slice(-4);
-  const flas = hepsi.some((p) => frame - p.bas === 0 && p.i % 3 === 2);
-  return (
-    <AbsoluteFill style={{ background: MUREKKEP, transform: `scale(${kam}) rotate(${rol}deg)` }}>
-      {gorunen.map((p) => (
-        <Panel key={p.i} ad={p.ad} i={p.i} yas={frame - p.bas} />
-      ))}
-      {flas ? <AbsoluteFill style={{ background: KIRMIZI, opacity: 0.35, mixBlendMode: "screen" }} /> : null}
-    </AbsoluteFill>
-  );
-};
-
-const Baslik: React.FC = () => {
-  const frame = useCurrentFrame();
-  const g = spring({ frame, fps: FINAL_FPS, config: { damping: 11, stiffness: 180 } });
-  const olcek = interpolate(g, [0, 1], [2.4, 1]);
-  const cikis = interpolate(frame, [SAYFA_BAS - BASLIK_BAS - 6, SAYFA_BAS - BASLIK_BAS], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return (
-    <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", opacity: cikis }}>
-      <div
-        style={{
-          transform: `scale(${olcek}) rotate(-3deg)`,
-          background: KIRMIZI,
-          border: `8px solid ${MUREKKEP}`,
-          boxShadow: `14px 14px 0 ${MUREKKEP}`,
-          padding: "6px 44px 0",
-          textAlign: "center",
-        }}
-      >
-        <div style={{ fontFamily: "Bebas Neue", fontSize: 250, lineHeight: 0.95, color: "white", letterSpacing: 6 }}>SON SEFER</div>
-        <div style={{ fontFamily: "Special Elite", fontSize: 44, color: KAGIT, paddingBottom: 18, letterSpacing: 4 }}>BÖLÜM 1</div>
-      </div>
-    </AbsoluteFill>
-  );
-};
-
-// ---------- 3) The choice page ----------
+// ---------- The choice page ----------
 type Nokta = [number, number];
 const kirp = (p: Nokta[]) => `polygon(${p.map(([x, y]) => `${x}px ${y}px`).join(",")})`;
 const P1: Nokta[] = [[48, 330], [1032, 330], [1032, 840], [48, 960]];
@@ -142,14 +55,15 @@ const SecimPaneli: React.FC<{
 }> = ({ koseler, resim, konum, yazi, ek, renk, kirmizi, gecikme, soldan, yaziKay = 0 }) => {
   const frame = useCurrentFrame() - gecikme;
   const g = spring({ frame, fps: FINAL_FPS, config: { damping: 13, stiffness: 160 } });
-  const x = interpolate(g, [0, 1], [soldan ? -1150 : 1150, 0]);
-  const don = interpolate(g, [0, 1], [soldan ? -8 : 8, 0]);
+  const x = 0;
+  const don = interpolate(g, [0, 1], [soldan ? -4 : 4, 0]);
+  const sayfa = interpolate(g, [0, 1], [soldan ? -100 : 100, 0]);
   const zoom = interpolate(frame, [0, 120], [1.12, 1.0], { extrapolateRight: "clamp", extrapolateLeft: "clamp" });
   const yaziG = spring({ frame: frame - 7, fps: FINAL_FPS, config: { damping: 9, stiffness: 200 } });
   const ys = Math.min(...koseler.map((k) => k[1]));
   const ya = Math.max(...koseler.map((k) => k[1]));
   return (
-    <AbsoluteFill style={{ transform: `translateX(${x}px) rotate(${don}deg)` }}>
+    <AbsoluteFill style={{ transformOrigin: soldan ? "0px 50%" : "1080px 50%", transform: `perspective(2200px) rotateY(${sayfa}deg) translateX(${x}px) rotate(${don}deg)`, opacity: frame >= 0 ? 1 : 0 }}>
       <AbsoluteFill style={{ clipPath: kirp(koseler) }}>
         <div style={{ position: "absolute", left: 0, top: ys, width: 1080, height: ya - ys, overflow: "hidden" }}>
           <Img src={kare(resim)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: konum, transform: `scale(${zoom})`, filter: kirmizi ? "grayscale(1) contrast(1.25)" : "contrast(1.1) saturate(1.1)" }} />
@@ -245,6 +159,7 @@ const SecimSayfasi: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: KAGIT, transform: `scale(${interpolate(g, [0, 1], [1.25, 1]) * kam})` }}>
       <Raster opak={0.1} boyut={9} />
+      <div style={{ position: "absolute", top: 82, left: 70, fontFamily: "Bebas Neue", fontSize: 54, letterSpacing: 8, color: KIRMIZI, opacity: interpolate(frame, [0, 6], [0, 1], { extrapolateRight: "clamp" }) }}>SON SEFER · BÖLÜM 1</div>
       <AltKutu metin="O gece Nevzat ne yapmalı?" duz="O gece Nevzat ne yapmalı?" gecikme={2} top={150} egim={-1.5} boyut={60} />
       <SecimPaneli koseler={P1} resim="k10" konum="50% 62%" yazi="AÇ" ek="MI?" renk={SARI} gecikme={0} soldan yaziKay={-70} />
       <SecimPaneli koseler={P2} resim="k12" konum="50% 26%" yazi="KARAKOL" ek="MU?" renk="white" kirmizi gecikme={5} soldan={false} yaziKay={95} />
@@ -265,32 +180,16 @@ const Ses: React.FC<{ src: string; at: number; v?: number; sure?: number; loop?:
 
 export const SonSeferFinal: React.FC = () => {
   const toplam = f(FINAL_SANIYE);
-  const sesli = BASLAR.filter((_, i) => i < 10 && i % 2 === 0);
   return (
     <AbsoluteFill style={{ background: MUREKKEP }}>
-      <Sequence durationInFrames={SAYFA_BAS} layout="none">
-        <PanelAkisi />
-      </Sequence>
-      <Sequence from={BASLIK_BAS} durationInFrames={SAYFA_BAS - BASLIK_BAS} layout="none">
-        <Baslik />
-      </Sequence>
-      <Sequence from={SAYFA_BAS} layout="none">
-        <SecimSayfasi />
-      </Sequence>
-
-      {/* Nevzat's closing question over the flipping panels (the same take as the episode). */}
-      <Ses src="voice/son-sefer-b01/18-hikaye-nevzat.wav" at={8} v={1} />
+      <SecimSayfasi />
       <Ses src="sfx/hikaye/yagmur.mp3" at={0} v={0.12} sure={toplam} loop />
-      <Ses src="sfx/hikaye/gerilim-drone.wav" at={0} v={0.25} sure={SAYFA_BAS + 10} />
-      {sesli.map((b) => (
-        <Ses key={b} src="sfx/hikaye/sayfa-cevir.wav" at={b} v={0.35} sure={12} />
-      ))}
-      <Ses src="sfx/hikaye/whoosh-agir.wav" at={BASLIK_BAS - 8} v={0.45} />
-      <Ses src="sfx/hikaye/kitap-kapan.wav" at={BASLIK_BAS} v={0.7} />
-      <Ses src="sfx/hikaye/vurgu-boom.wav" at={SAYFA_BAS} v={0.55} />
-      <Ses src="sfx/hikaye/kitap-kapan.wav" at={SAYFA_BAS + 6} v={0.5} />
-      <Ses src="sfx/hikaye/kitap-kapan.wav" at={SAYFA_BAS + 12} v={0.5} />
-      <Ses src="sfx/hikaye/kart-vurus.wav" at={SAYFA_BAS + 18} v={0.5} />
+      <Ses src="sfx/hikaye/vurgu-boom.wav" at={0} v={0.5} />
+      <Ses src="sfx/hikaye/sayfa-cevir.wav" at={0} v={0.45} sure={14} />
+      <Ses src="sfx/hikaye/kitap-kapan.wav" at={6} v={0.55} />
+      <Ses src="sfx/hikaye/sayfa-cevir.wav" at={5} v={0.45} sure={14} />
+      <Ses src="sfx/hikaye/kitap-kapan.wav" at={11} v={0.55} />
+      <Ses src="sfx/hikaye/kart-vurus.wav" at={14} v={0.5} />
     </AbsoluteFill>
   );
 };
