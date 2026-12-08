@@ -5,14 +5,22 @@ YouTube'da Y101–Y105 zaten yayında; Instagram ve TikTok'ta hiçbiri yok, onla
 Sıra, ilk saat verisine göre güçlüden zayıfa: Aile Grubu 1 (%58,7) önde; ilk karesi konusuz olan Enişte 1 ve Kemal Bey 1 (kural 4.8) sonda.
 Ardışık iki paylaşımda aynı açılış türü yok: silinen mesaj → grup → bildirim → cevapsız arama → bildirim → sesli mesaj.
 
-| Video | Instagram + TikTok | YouTube |
+Hikâye günlerinde (Salı, Perşembe, Cumartesi) 20:30 Son Sefer bölümünündür (hikâye modu kural kitabı bölüm 10); sohbet videoları ona göre kaydırıldı.
+
+| Tarih | YouTube | Instagram + TikTok |
 |---|---|---|
-| Annem Dosyaları 2 | 8 Aralık Salı 20:30 | 8 Aralık Salı 20:30 (Metricool ile) |
-| Aile Grubu 1 | 9 Aralık Çarşamba 12:30 | yayında (7 Ara 12:30) |
-| Babam 1 | 9 Aralık Çarşamba 20:30 | yayında (8 Ara 12:30) |
-| Annem Dosyaları 1 | 10 Aralık Perşembe 12:30 | yayında (6 Ara 01:00) |
-| Enişte Dosyaları 1 | 10 Aralık Perşembe 20:30 | yayında (7 Ara 20:30) |
-| Kemal Bey Dosyaları 1 | 11 Aralık Cuma 12:30 | yayında (7 Ara 20:30) |
+| Salı 8 Ara 12:30 | Babam 1 (zaten yayında) | – |
+| Salı 8 Ara 20:30 | Son Sefer 1 | Son Sefer 1 |
+| Çarşamba 9 Ara 12:30 | Annem Dosyaları 2 | Annem Dosyaları 2 |
+| Çarşamba 9 Ara 20:30 | (Enişte Dosyaları 2, üretilince) | Aile Grubu 1 |
+| Perşembe 10 Ara 12:30 | (sıradaki sohbet videosu) | Babam 1 |
+| Perşembe 10 Ara 20:30 | Son Sefer 2 (oylama 16:00'da kapanınca) | Son Sefer 2 |
+| Cuma 11 Ara 12:30 | (sohbet) | Annem Dosyaları 1 |
+| Cuma 11 Ara 20:30 | (sohbet) | Enişte Dosyaları 1 |
+| Cumartesi 12 Ara 12:30 | (sohbet) | Kemal Bey Dosyaları 1 |
+| Cumartesi 12 Ara 20:30 | Son Sefer 3 | Son Sefer 3 |
+
+Hepsi Metricool'da (Kısacası Tv) planlı; parantezli olanlar henüz üretilmedi.
 
 ## Annem Dosyaları 2
 Video: Drive'da `Annem Dosyaları 2` mp4 · Kapak: Drive'da `Kapak - Annem Dosyaları 2.png` (henüz üretilemedi: Gemini kredisi bitti, en alttaki notlara bakın)
@@ -252,5 +260,5 @@ Karakterler ve olaylar kurgusaldır.
 Metricool sabit yorumu Instagram'da ilk yorum olarak atar. Yorumu sabitleme (pin) Instagram, TikTok ve YouTube'da API ile yapılamıyor; video çıktıktan sonra uygulamadan yoruma basılı tutup "Sabitle" denmeli.
 
 ## Açık kalanlar (8 Aralık 2026)
-- **Metricool videoyu Drive'dan çekemiyor:** Metricool Drive dosyasına yalnızca "Bağlantıya sahip herkes" paylaşımıyla erişebiliyor. Kanal sahibi "Kural Kitabına Göre Videolar" klasörünü bu şekilde paylaşınca planlar Metricool'a girilecek.
+- **Drive paylaşımı:** Metricool videoyu yalnızca "Bağlantıya sahip herkes" ile çekebiliyor. Kanal sahibinin izniyle "Kural Kitabına Göre Videolar" klasörü ve Son Sefer 1 videosu bu şekilde paylaşıldı (8 Ara).
 - **Kapaklar:** Gemini API ön ödemeli kredisi bitti (402). Kredi yüklenince 6 kapak, teslim belgelerindeki promptlarla üretilip Drive'a ve Metricool'a (kapak görseli olarak) eklenecek. Aynı kredi seslendirmeyi de etkiliyor.
