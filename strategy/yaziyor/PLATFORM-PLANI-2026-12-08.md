@@ -1,0 +1,256 @@
+# Platform yayın planı: kural kitabı videoları (8 Aralık 2026)
+
+Her platformda günde en fazla 2 paylaşım, 12:30 ve 20:30 (kural kitabı bölüm 10). Aynı saate iki video konmaz.
+YouTube'da Y101–Y105 zaten yayında; Instagram ve TikTok'ta hiçbiri yok, onlar sırayla bu tablodaki saatlere konuyor.
+Sıra, ilk saat verisine göre güçlüden zayıfa: Aile Grubu 1 (%58,7) önde; ilk karesi konusuz olan Enişte 1 ve Kemal Bey 1 (kural 4.8) sonda.
+Ardışık iki paylaşımda aynı açılış türü yok: silinen mesaj → grup → bildirim → cevapsız arama → bildirim → sesli mesaj.
+
+| Video | Instagram + TikTok | YouTube |
+|---|---|---|
+| Annem Dosyaları 2 | 8 Aralık Salı 20:30 | 8 Aralık Salı 20:30 (Metricool ile) |
+| Aile Grubu 1 | 9 Aralık Çarşamba 12:30 | yayında (7 Ara 12:30) |
+| Babam 1 | 9 Aralık Çarşamba 20:30 | yayında (8 Ara 12:30) |
+| Annem Dosyaları 1 | 10 Aralık Perşembe 12:30 | yayında (6 Ara 01:00) |
+| Enişte Dosyaları 1 | 10 Aralık Perşembe 20:30 | yayında (7 Ara 20:30) |
+| Kemal Bey Dosyaları 1 | 11 Aralık Cuma 12:30 | yayında (7 Ara 20:30) |
+
+## Annem Dosyaları 2
+Video: Drive'da `Annem Dosyaları 2` mp4 · Kapak: Drive'da `Kapak - Annem Dosyaları 2.png` (henüz üretilemedi: Gemini kredisi bitti, en alttaki notlara bakın)
+
+**YouTube başlığı:** Annem Dosyaları 2: Diyetteyim dedim, kapıda üç tepsi börek
+
+**YouTube açıklaması:**
+```
+Diyete başladım, annem de hemen haberi aldı.
+Sizin anneniz diyetinizi nasıl bozuyor?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #annem #diyet
+```
+**YouTube etiketleri:**
+```
+annem dosyaları, annem, anne mesajları, anne kız mesajlaşma, diyet, börek, silinen mesaj, bu mesaj silindi, komşu, komik mesajlaşma, whatsapp mesajları, komik anne, türk anneleri, aile komedisi, kısacası, kısacasıtv, komik shorts, türkçe shorts, mesajlaşma videoları
+```
+**Sabit yorum (YouTube, Instagram ve TikTok'ta aynı):** Annenizin "diyete uygun" dediği en ağır yemek neydi?
+
+**Instagram Reels açıklaması:**
+```
+Diyetteyim dedim, kapıda üç tepsi börek
+
+Diyete başladım, annem de hemen haberi aldı.
+Sizin anneniz diyetinizi nasıl bozuyor?
+Karakterler ve olaylar kurgusaldır.
+
+#Kısacası #annem #diyet #komikmesajlar #börek #reels
+```
+**TikTok başlığı:** Diyetteyim dedim, kapıda üç tepsi börek
+
+**TikTok açıklaması:**
+```
+Diyete başladım, annem de hemen haberi aldı.
+Sizin anneniz diyetinizi nasıl bozuyor?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #annem #diyet #komikmesajlar #börek #keşfet #komedi
+```
+**Ayarlar:** YouTube Shorts, herkese açık, kategori Komedi, çocuklara özel değil. Instagram Reel, akışta göster. TikTok herkese açık. Yapay zekâ etiketi: hayır (seslendirme TTS ama gerçekçi insan görüntüsü yok).
+
+## Aile Grubu 1
+Video: Drive'da `Aile Grubu 1` mp4 · Kapak: Drive'da `Kapak - Aile Grubu 1.png` (henüz üretilemedi: Gemini kredisi bitti, en alttaki notlara bakın)
+
+**YouTube başlığı:** Aile Grubu 1: Çeyrek dört bin lira, parayı kim gönderiyor?
+
+**YouTube açıklaması:**
+```
+Kuzenin düğünü cumartesi, aile grubunda takı tartışması başladı.
+Sizin aile grubunda parayı kim gönderir?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #ailegrubu #düğün
+```
+**YouTube etiketleri:**
+```
+aile grubu, aile whatsapp grubu, düğün, düğün takısı, çeyrek altın, takı, annem, babam, enişte, silinen mesaj, komik mesajlaşma, whatsapp mesajları, aile komedisi, kısacası, kısacasıtv, komik shorts, türkçe shorts, mesajlaşma videoları
+```
+**Sabit yorum (YouTube, Instagram ve TikTok'ta aynı):** Sizin başınıza gelen en efsane mesajı yazın, en iyisini videoya çeviriyoruz.
+
+**Instagram Reels açıklaması:**
+```
+Çeyrek dört bin lira, parayı kim gönderiyor?
+
+Kuzenin düğünü cumartesi, aile grubunda takı tartışması başladı.
+Sizin aile grubunda parayı kim gönderir?
+Karakterler ve olaylar kurgusaldır.
+
+#Kısacası #ailegrubu #düğün #komikmesajlar #çeyrekaltın #reels
+```
+**TikTok başlığı:** Çeyrek dört bin lira, parayı kim gönderiyor?
+
+**TikTok açıklaması:**
+```
+Kuzenin düğünü cumartesi, aile grubunda takı tartışması başladı.
+Sizin aile grubunda parayı kim gönderir?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #ailegrubu #düğün #komikmesajlar #çeyrekaltın #keşfet #komedi
+```
+**Ayarlar:** YouTube Shorts, herkese açık, kategori Komedi, çocuklara özel değil. Instagram Reel, akışta göster. TikTok herkese açık. Yapay zekâ etiketi: hayır (seslendirme TTS ama gerçekçi insan görüntüsü yok).
+
+## Babam 1
+Video: Drive'da `Babam 1` mp4 · Kapak: Drive'da `Kapak - Babam 1.png` (henüz üretilemedi: Gemini kredisi bitti, en alttaki notlara bakın)
+
+**YouTube başlığı:** Babam 1: e-Devlet şifresini bu ay yedinci kez sordu
+
+**YouTube açıklaması:**
+```
+Babam e-Devlet şifresini yine sordu, ben de bu sefer bir yere yazmasını istedim.
+Sizin evde şifreleri kim unutuyor?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #babam #edevlet
+```
+**YouTube etiketleri:**
+```
+babam dosyaları, babam, baba mesajları, baba kız mesajlaşma, e-devlet, e-devlet şifresi, şifre unutmak, aile grubu, komik mesajlaşma, whatsapp mesajları, komik baba, aile komedisi, kısacası, kısacasıtv, komik shorts, türkçe shorts, mesajlaşma videoları
+```
+**Sabit yorum (YouTube, Instagram ve TikTok'ta aynı):** Babanız e-Devlet şifresini bu ay kaç kere sordu? Yazın.
+
+**Instagram Reels açıklaması:**
+```
+e-Devlet şifresini bu ay yedinci kez sordu
+
+Babam e-Devlet şifresini yine sordu, ben de bu sefer bir yere yazmasını istedim.
+Sizin evde şifreleri kim unutuyor?
+Karakterler ve olaylar kurgusaldır.
+
+#Kısacası #babam #edevlet #komikmesajlar #babakız #reels
+```
+**TikTok başlığı:** e-Devlet şifresini bu ay yedinci kez sordu
+
+**TikTok açıklaması:**
+```
+Babam e-Devlet şifresini yine sordu, ben de bu sefer bir yere yazmasını istedim.
+Sizin evde şifreleri kim unutuyor?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #babam #edevlet #komikmesajlar #babakız #keşfet #komedi
+```
+**Ayarlar:** YouTube Shorts, herkese açık, kategori Komedi, çocuklara özel değil. Instagram Reel, akışta göster. TikTok herkese açık. Yapay zekâ etiketi: hayır (seslendirme TTS ama gerçekçi insan görüntüsü yok).
+
+## Annem Dosyaları 1
+Video: Drive'da `Annem Dosyaları 1` mp4 · Kapak: Drive'da `Kapak - Annem Dosyaları 1.png` (henüz üretilemedi: Gemini kredisi bitti, en alttaki notlara bakın)
+
+**YouTube başlığı:** Annem Dosyaları 1: 14 cevapsız arama, tek bir soru
+
+**YouTube açıklaması:**
+```
+Annem 14 kere aradı, ben de en kötüsünü düşündüm.
+Sizin anneniz en çok kaç kere arka arkaya aradı?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #annem #cevapsızarama
+```
+**YouTube etiketleri:**
+```
+annem dosyaları, annem, anne mesajları, anne kız mesajlaşma, cevapsız arama, annem aradı, annemin sesli mesajı, komik mesajlaşma, whatsapp mesajları, komik anne, türk anneleri, anne komik video, iş yeri, müdür, aile komedisi, kısacası, kısacasıtv, komik shorts, türkçe shorts, mesajlaşma videoları
+```
+**Sabit yorum (YouTube, Instagram ve TikTok'ta aynı):** Annenizin sizi arka arkaya en çok kaç kere aradığını yazın.
+
+**Instagram Reels açıklaması:**
+```
+14 cevapsız arama, tek bir soru
+
+Annem 14 kere aradı, ben de en kötüsünü düşündüm.
+Sizin anneniz en çok kaç kere arka arkaya aradı?
+Karakterler ve olaylar kurgusaldır.
+
+#Kısacası #annem #cevapsızarama #annedosyaları #komikmesajlar #annekız #türkanneleri #reels
+```
+**TikTok başlığı:** 14 cevapsız arama, tek bir soru
+
+**TikTok açıklaması:**
+```
+Annem 14 kere aradı, ben de en kötüsünü düşündüm.
+Sizin anneniz en çok kaç kere arka arkaya aradı?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #annem #cevapsızarama #annedosyaları #komikmesajlar #annekız #türkanneleri #keşfet #komedi
+```
+**Ayarlar:** YouTube Shorts, herkese açık, kategori Komedi, çocuklara özel değil. Instagram Reel, akışta göster. TikTok herkese açık. Yapay zekâ etiketi: hayır (seslendirme TTS ama gerçekçi insan görüntüsü yok).
+
+## Enişte Dosyaları 1
+Video: Drive'da `Enişte Dosyaları 1` mp4 · Kapak: Drive'da `Kapak - Enişte Dosyaları 1.png` (henüz üretilemedi: Gemini kredisi bitti, en alttaki notlara bakın)
+
+**YouTube başlığı:** Enişte Dosyaları 1: Nakliyeci bin lira dedi, ya enişte?
+
+**YouTube açıklaması:**
+```
+Taşınmak için eniştemden kamyonet istedim, o da şartlarını sıraladı.
+Sizin evde de her iyiliğe bir şart koyan biri var mı?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #enişte #taşınma
+```
+**YouTube etiketleri:**
+```
+enişte dosyaları, enişte, enişte mesajları, eniştem, taşınma, ev taşıma, nakliyat, kamyonet, akraba indirimi, komik mesajlaşma, whatsapp mesajları, aile komedisi, akraba komedisi, pazarlık, kısacası, kısacasıtv, komik shorts, türkçe shorts, mesajlaşma videoları
+```
+**Sabit yorum (YouTube, Instagram ve TikTok'ta aynı):** Her iyiliğe bir şart koyan eniştenizi etiketleyin.
+
+**Instagram Reels açıklaması:**
+```
+Nakliyeci bin lira dedi, ya enişte?
+
+Taşınmak için eniştemden kamyonet istedim, o da şartlarını sıraladı.
+Sizin evde de her iyiliğe bir şart koyan biri var mı?
+Karakterler ve olaylar kurgusaldır.
+
+#Kısacası #enişte #taşınma #komikmesajlar #akrabalar #reels
+```
+**TikTok başlığı:** Nakliyeci bin lira dedi, ya enişte?
+
+**TikTok açıklaması:**
+```
+Taşınmak için eniştemden kamyonet istedim, o da şartlarını sıraladı.
+Sizin evde de her iyiliğe bir şart koyan biri var mı?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #enişte #taşınma #komikmesajlar #akrabalar #keşfet #komedi
+```
+**Ayarlar:** YouTube Shorts, herkese açık, kategori Komedi, çocuklara özel değil. Instagram Reel, akışta göster. TikTok herkese açık. Yapay zekâ etiketi: hayır (seslendirme TTS ama gerçekçi insan görüntüsü yok).
+
+## Kemal Bey Dosyaları 1
+Video: Drive'da `Kemal Bey Dosyaları 1` mp4 · Kapak: Drive'da `Kapak - Kemal Bey Dosyaları 1.png` (henüz üretilemedi: Gemini kredisi bitti, en alttaki notlara bakın)
+
+**YouTube başlığı:** Kemal Bey Dosyaları 1: «Müsait misin? Kısa bir konu var»
+
+**YouTube açıklaması:**
+```
+Kombi iki gündür çalışmıyordu, ev sahibinden sesli mesaj geldi.
+Sizin ev sahibiniz de "kısa bir konu" diye mi başlar?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #evsahibi #kombi
+```
+**YouTube etiketleri:**
+```
+kemal bey dosyaları, ev sahibi, ev sahibi kiracı, kiracı, kira, kombi, kombi arızası, kombi bozuldu, sesli mesaj, ev sahibi mesajları, komik mesajlaşma, whatsapp mesajları, aile komedisi, kısacası, kısacasıtv, komik shorts, türkçe shorts, mesajlaşma videoları
+```
+**Sabit yorum (YouTube, Instagram ve TikTok'ta aynı):** Ev sahibinizden gelen en uzun sesli mesaj kaç dakikaydı?
+
+**Instagram Reels açıklaması:**
+```
+«Müsait misin? Kısa bir konu var»
+
+Kombi iki gündür çalışmıyordu, ev sahibinden sesli mesaj geldi.
+Sizin ev sahibiniz de "kısa bir konu" diye mi başlar?
+Karakterler ve olaylar kurgusaldır.
+
+#Kısacası #evsahibi #kombi #kiracı #komikmesajlar #reels
+```
+**TikTok başlığı:** «Müsait misin? Kısa bir konu var»
+
+**TikTok açıklaması:**
+```
+Kombi iki gündür çalışmıyordu, ev sahibinden sesli mesaj geldi.
+Sizin ev sahibiniz de "kısa bir konu" diye mi başlar?
+Karakterler ve olaylar kurgusaldır.
+#Kısacası #evsahibi #kombi #kiracı #komikmesajlar #keşfet #komedi
+```
+**Ayarlar:** YouTube Shorts, herkese açık, kategori Komedi, çocuklara özel değil. Instagram Reel, akışta göster. TikTok herkese açık. Yapay zekâ etiketi: hayır (seslendirme TTS ama gerçekçi insan görüntüsü yok).
+
+## Sabit yorum nasıl çıkıyor
+Metricool sabit yorumu Instagram'da ilk yorum olarak atar. Yorumu sabitleme (pin) Instagram, TikTok ve YouTube'da API ile yapılamıyor; video çıktıktan sonra uygulamadan yoruma basılı tutup "Sabitle" denmeli.
+
+## Açık kalanlar (8 Aralık 2026)
+- **Metricool videoyu Drive'dan çekemiyor:** Metricool Drive dosyasına yalnızca "Bağlantıya sahip herkes" paylaşımıyla erişebiliyor. Kanal sahibi "Kural Kitabına Göre Videolar" klasörünü bu şekilde paylaşınca planlar Metricool'a girilecek.
+- **Kapaklar:** Gemini API ön ödemeli kredisi bitti (402). Kredi yüklenince 6 kapak, teslim belgelerindeki promptlarla üretilip Drive'a ve Metricool'a (kapak görseli olarak) eklenecek. Aynı kredi seslendirmeyi de etkiliyor.
