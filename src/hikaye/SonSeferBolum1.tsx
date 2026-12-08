@@ -12,6 +12,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { SATIRLAR } from "./sonSeferB01Veri";
+import { FINAL_SANIYE, SonSeferFinal } from "./SonSeferFinal";
 
 // "Hikâye modu" (strategy/hikaye-modu/KURAL-KITABI.md): Son Sefer, Bölüm 1.
 // Comic frames with slow camera moves, one-word captions, a lock-screen notification and the closing choice card.
@@ -26,14 +27,13 @@ await Promise.all([
 
 export const FPS = 30;
 const SARI = "#F2C200";
-const KIRMIZI = "#D7263D";
 const GECE = "#0E1A2B";
 
 // Pause before each voice line (seconds), so effects have room and never get cut off.
 // Indexes follow strategy/hikaye-modu/son-sefer/b01-ses.json.
 const ONCE: Record<number, number> = { 0: 0.35, 2: 0.6, 4: 0.8, 5: 0.4, 6: 0.5, 7: 0.6, 8: 1.5, 10: 0.8, 11: 1.0, 12: 0.8, 13: 1.0, 14: 1.0, 15: 0.8, 16: 1.0, 17: 0.9 };
 const VARSAYILAN_ARA = 0.45;
-const KART_SURE = 4.6;
+const KART_SURE = FINAL_SANIYE;
 
 type Satir = (typeof SATIRLAR)[number] & { bas: number; son: number };
 
@@ -205,51 +205,6 @@ const Arama: React.FC = () => {
   );
 };
 
-const SecimKarti: React.FC = () => {
-  const frame = useCurrentFrame();
-  const a = spring({ frame, fps: FPS, config: { damping: 15 } });
-  const b = spring({ frame: frame - 5, fps: FPS, config: { damping: 15 } });
-  const alt = interpolate(frame, [14, 24], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const nabiz = 1 + Math.sin(frame / 5) * 0.02;
-  return (
-    <AbsoluteFill>
-      <Img src={staticFile("hikaye/son-sefer/b01/k13.png")} style={{ width: "100%", height: "100%", objectFit: "cover", filter: "blur(6px) brightness(0.35)", transform: "scale(1.1)" }} />
-      <div style={{ position: "absolute", top: 210, left: 60, width: 860, textAlign: "center", fontFamily: CARD_FONT, fontSize: 50, letterSpacing: 8, color: "rgba(255,255,255,0.85)" }}>
-        SON SEFER · BÖLÜM 1
-      </div>
-      <div style={{ position: "absolute", top: 330, left: 60, width: 860, height: 900 }}>
-        <div
-          style={{
-            position: "absolute", inset: 0, background: SARI,
-            clipPath: "polygon(0 0, 100% 0, 100% 38%, 0 58%)",
-            transform: `translateX(${interpolate(a, [0, 1], [-900, 0])}px)`,
-          }}
-        >
-          <div style={{ position: "absolute", top: 70, width: "100%", textAlign: "center", fontFamily: CARD_FONT, fontSize: 230, color: GECE, transform: `scale(${nabiz})` }}>AÇ</div>
-        </div>
-        <div
-          style={{
-            position: "absolute", inset: 0, background: KIRMIZI,
-            clipPath: "polygon(0 62%, 100% 42%, 100% 100%, 0 100%)",
-            transform: `translateX(${interpolate(b, [0, 1], [900, 0])}px)`,
-          }}
-        >
-          <div style={{ position: "absolute", top: 600, width: "100%", textAlign: "center", fontFamily: CARD_FONT, fontSize: 170, color: "white", transform: `scale(${nabiz})` }}>KARAKOL</div>
-        </div>
-        <div style={{ position: "absolute", top: 395, width: "100%", textAlign: "center", fontFamily: CAPTION_FONT, fontSize: 110, color: "white", WebkitTextStroke: "10px #0a0a0a", paintOrder: "stroke fill", opacity: alt }}>
-          MI?
-        </div>
-      </div>
-      <div style={{ position: "absolute", top: 1280, left: 60, width: 860, textAlign: "center", opacity: alt, fontFamily: CARD_FONT, color: "white" }}>
-        <div style={{ fontSize: 64, letterSpacing: 4 }}>YORUMLARA YAZ</div>
-        <div style={{ fontSize: 46, color: "rgba(255,255,255,0.8)", marginTop: 6 }}>
-          <span style={{ color: SARI }}>AÇ</span> ya da <span style={{ color: KIRMIZI }}>KARAKOL</span>
-        </div>
-      </div>
-    </AbsoluteFill>
-  );
-};
-
 const Ses: React.FC<{ src: string; at: number; v?: number; sure?: number; loop?: boolean }> = ({ src, at, v = 0.6, sure, loop }) => (
   <Sequence from={f(at)} durationInFrames={sure ? f(sure) : undefined} layout="none">
     <Audio src={staticFile(`sfx/hikaye/${src}`)} volume={v} loop={loop} />
@@ -284,7 +239,8 @@ export const SonSeferBolum1: React.FC = () => {
         <Bildirim metin="Polise gidersen 1999'u herkes öğrenir." ust={420} bas={satirBas(15) - satirBas(14)} />
       </Sequence>
       <Sequence from={f(KART_BAS)}>
-        <SecimKarti />
+        {/* The comic-page choice card the owner approved on 08.12.2026 (its own effects; rain comes from here). */}
+        <SonSeferFinal yagmur={false} />
       </Sequence>
 
       {/* Voice */}
@@ -322,7 +278,6 @@ export const SonSeferBolum1: React.FC = () => {
       <Ses src="bildirim.wav" at={satirBas(14) - 0.5} v={0.45} />
       <Ses src="bildirim.wav" at={satirBas(15) - 0.5} v={0.45} />
       <Ses src="vurgu-boom.wav" at={satirlar[15].son + 0.05} v={0.5} />
-      <Ses src="kart-vurus.wav" at={KART_BAS} v={0.5} />
     </AbsoluteFill>
   );
 };

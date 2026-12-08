@@ -178,12 +178,12 @@ const Ses: React.FC<{ src: string; at: number; v?: number; sure?: number; loop?:
   </Sequence>
 );
 
-export const SonSeferFinal: React.FC = () => {
+export const SonSeferFinal: React.FC<{ yagmur?: boolean }> = ({ yagmur = true }) => {
   const toplam = f(FINAL_SANIYE);
   return (
     <AbsoluteFill style={{ background: MUREKKEP }}>
       <SecimSayfasi />
-      <Ses src="sfx/hikaye/yagmur.mp3" at={0} v={0.12} sure={toplam} loop />
+      {yagmur ? <Ses src="sfx/hikaye/yagmur.mp3" at={0} v={0.12} sure={toplam} loop /> : null}
       <Ses src="sfx/hikaye/vurgu-boom.wav" at={0} v={0.5} />
       <Ses src="sfx/hikaye/sayfa-cevir.wav" at={0} v={0.45} sure={14} />
       <Ses src="sfx/hikaye/kitap-kapan.wav" at={6} v={0.55} />
