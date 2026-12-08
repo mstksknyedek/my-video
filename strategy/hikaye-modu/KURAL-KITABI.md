@@ -1,7 +1,7 @@
 # Kısacası – Hikâye Modu ("Sen karar ver") Kural Kitabı
 
-> TASLAK (07.12.2026). Kanal sahibi onaylayana kadar bağlayıcı değildir. Onaydan sonra bu formattaki her bölüm
-> bu kurallara göre yazılır ve üretilir.
+> ONAYLANDI (08.12.2026, kanal sahibi: "hepsi uygundur"). Bu formattaki her bölüm bu kurallara göre yazılır ve
+> üretilir.
 > Bu belge yalnızca hikâye modu içindir. Sohbet ve sesli mesaj videolarının kuralları
 > `strategy/yaziyor/KURAL-KITABI.md` dosyasındadır ve bu formata uygulanmaz; ikisi birbirine karıştırılmaz.
 > Kanal sahibinin o günkü isteği bir kuralla çelişirse çelişkiyi belirt ve kanal sahibine sor.
@@ -110,8 +110,12 @@ Bu formatta videonun sonuna ekranda soru konur. Sohbet kural kitabındaki 6.1 ve
 ikilem kartı formatın kendisidir.
 
 1. Kart son 4–5 saniyededir; video kartla biter, sonrasında hiçbir şey olmaz.
-2. Kart düzeni: üstte imza karesi karartılmış olarak arka planda durur. Ortada iki seçenek çapraz bölünmüş iki
-   panelde yer alır (biri sarı, biri kırmızı). Altta: "Yorumlara yaz: AÇ ya da KARAKOL".
+2. Kart bir çizgi roman sayfasıdır (kanal sahibi onayı 08.12.2026; `src/hikaye/SonSeferFinal.tsx`): kâğıt zemin, üstte
+   daktilo yazılı sarı anlatım kutusunda soru ("O gece Nevzat ne yapmalı?"), çapraz kesilmiş iki panel sayfa gibi
+   dönerek üst üste gelir: üstte A seçeneğinin karesi ve sarı yazı ("AÇ MI?"), altta B seçeneğinin karesi kırmızıya
+   boyanmış, beyaz yazı ("KARAKOL MU?"). Ortada sarı patlama balonu "SEN KARAR VER!", altta ikinci kutu "Yorumlara
+   yaz. Çok yazılan olur." Fontlar: Bebas Neue (seçenekler), Special Elite (kutular), Bangers (balon).
+   Kart yalnızca soru sahnesidir; hikâyenin karelerini özetleyen bir giriş eklenmez.
 3. Dış ses soruyu bir kez söyler ("Açayım mı, karakola mı götüreyim? Siz söyleyin.").
 4. Kartta "beğen", "abone ol" ya da "devamı yarın" yazmaz. Bölüm numarası ve seri adı sol üstte küçük durur.
 
@@ -152,9 +156,10 @@ ikilem kartı formatın kendisidir.
 ## 11. Ses
 
 Kanal sahibinin ses kuralları burada da geçerlidir:
-1. Bir sahnenin dış sesi ve diyalogları tek seferde seslendirilir (Gemini TTS, çok konuşmacılı), sonra satırlara
-   bölünür. Satır satır seslendirme yapılmaz.
-2. Her sahnede ortam sesi vardır (yağmur, silecek, rölantideki motor, telsiz cızırtısı), ama konuşmayı asla
+1. Bir sahnenin dış sesi ve diyalogları tek seferde seslendirilir, sonra satırlara bölünür; satır satır seslendirme
+   yapılmaz. Anlatıcı Google Cloud TTS Chirp 3 HD "Charon" (kanal sahibi onayı 08.12.2026); tüm anlatım tek
+   istekte, satırlar arasında `[pause long]` ile seslendirilir (`scripts/hikaye_ses.py`).
+2. Her sahnede ortam sesi vardır (yağmur, silecek, rölantideki motor, durak lambası vızıltısı), ama konuşmayı asla
    bastırmaz.
 3. Her küçük hareketin sesi olur (kapı, bozuk para, çanta kilidi), ve hiçbir ses bitmeden sahneden çıkılmaz.
 4. Her karakterin sesi `voice/sesler.json` dosyasında sabittir ve bölümden bölüme değişmez.
