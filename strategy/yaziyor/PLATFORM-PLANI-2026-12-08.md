@@ -267,5 +267,5 @@ Metricool sabit yorumu Instagram'da ilk yorum olarak atar. Yorumu sabitleme (pin
 
 ## Enişte Dosyaları 2 ve Kemal Bey Dosyaları 2 (09.12.2026 eki)
 Başlık, açıklama, etiketler ve sabit yorum teslim belgelerinde: `strategy/senaryolar/y107-eniste-borc.md`, `strategy/senaryolar/y108-kemal-bey-satilik.md`.
-Metricool (Kısacası Tv): YouTube 459968088 (9 Ara 12:30), 459968177 (9 Ara 20:30); Instagram 459968359 / TikTok 459968412 (13 Ara 12:30), Instagram 459968591 / TikTok 459968638 (13 Ara 20:30).
-Kapaklar kanal sahibi tarafından Gemini uygulamasında çizilir; çizilmezse videonun otomatik karesi kullanılır.
+Metricool (Kısacası Tv): YouTube 459980984 (9 Ara 12:30), 459981250 (9 Ara 20:30); Instagram 459981368 / TikTok 459981492 (13 Ara 12:30), Instagram 459981621 / TikTok 459981663 (13 Ara 20:30).
+Kapaklar kanal sahibinin Gemini uygulamasında çizdiği görseller (Drive'da Gemini_Generated_Image_y2di… Enişte, …6fnk… Kemal Bey); altı paylaşımın hepsine eklendi.
