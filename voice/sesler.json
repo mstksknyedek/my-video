@@ -105,5 +105,16 @@
     "motor": "gemini",
     "ses": "Despina",
     "kisi": "a 32-year-old woman, an older sister"
+  },
+  "hikaye-nevzat": {
+    "ses": "tr-TR-Chirp3-HD-Charon",
+    "_not": "Son Sefer dış sesi. 07.12.2026: Gemini kredisi bitti ve Gemini sesleri ücretli Cloud TTS'te 403 verdi; Chirp 3 HD. Kanal sahibi kısık sesi beğenmedi: net, normal yükseklik."
+  },
+  "hikaye-remzi": {
+    "ses": "tr-TR-Chirp3-HD-Sadachbia"
+  },
+  "hikaye-gri": {
+    "ses": "tr-TR-Chirp3-HD-Alnilam",
+    "tempo": 0.92
   }
 }

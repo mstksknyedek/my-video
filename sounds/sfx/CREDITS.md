@@ -17,3 +17,10 @@ CC BY / CC BY-SA must be credited wherever the video is published.
 - `pop-01.mp3`: "Pop (made by DuffyBro)" by DuffyBro - https://freesound.org/people/DuffyBro/sounds/319107
 - `pop-02.mp3`: "Pop 2" by greenvwbeetle - https://freesound.org/people/greenvwbeetle/sounds/244654
 - `short-ukulele-loop-01.mp3`: "short ukulele loop by rea.mp3" by reasanka - https://freesound.org/people/reasanka/sounds/383023
+- `windshield-wiper-01.mp3`: "car windshield wipers seamless loop 1 fast.wav" by RutgerMuller - https://freesound.org/people/RutgerMuller/sounds/50902
+- `walkie-talkie-static-01.mp3`: "NOISEshort.wav" by ReadeOnly - https://freesound.org/people/ReadeOnly/sounds/47648
+- `footsteps-rain-01.mp3`: "A Step On Dirt.wav" by MATRIXXX_ - https://freesound.org/people/MATRIXXX_/sounds/370367
+- `phone-vibrate-01.mp3`: "Phone vibration" by Breviceps - https://freesound.org/people/Breviceps/sounds/515295
+- `fluorescent-buzz-01.mp3`: "Fluorescent light buzzing" by Rvgerxini - https://freesound.org/people/Rvgerxini/sounds/474312
+- `dark-drone-ambience-01.mp3`: "Cave Ambience" by IanStarGem - https://freesound.org/people/IanStarGem/sounds/269595
+- `heavy-rain-01.mp3`: "Heavy Rain Short" by presidentevil4zombie - https://freesound.org/people/presidentevil4zombie/sounds/241195

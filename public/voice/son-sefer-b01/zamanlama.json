@@ -1,0 +1,654 @@
+[
+  {
+    "kare": "k01",
+    "dosya": "voice/son-sefer-b01/01-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Son yolcu indi. Çantası inmedi.",
+    "sure": 2.39,
+    "kelimeler": [
+      {
+        "kelime": "Son",
+        "baslangic": 0.0,
+        "bitis": 0.319
+      },
+      {
+        "kelime": "yolcu",
+        "baslangic": 0.319,
+        "bitis": 0.797
+      },
+      {
+        "kelime": "indi.",
+        "baslangic": 0.797,
+        "bitis": 1.195
+      },
+      {
+        "kelime": "Çantası",
+        "baslangic": 1.195,
+        "bitis": 1.833
+      },
+      {
+        "kelime": "inmedi.",
+        "baslangic": 1.833,
+        "bitis": 2.39
+      }
+    ]
+  },
+  {
+    "kare": "k02",
+    "dosya": "voice/son-sefer-b01/02-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Yirmi altı yıldır bu hattayım. Gece ikiden sonra kimse binmez.",
+    "sure": 4.026,
+    "kelimeler": [
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.0,
+        "bitis": 0.396
+      },
+      {
+        "kelime": "altı",
+        "baslangic": 0.396,
+        "bitis": 0.726
+      },
+      {
+        "kelime": "yıldır",
+        "baslangic": 0.726,
+        "bitis": 1.188
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 1.188,
+        "bitis": 1.386
+      },
+      {
+        "kelime": "hattayım.",
+        "baslangic": 1.386,
+        "bitis": 1.98
+      },
+      {
+        "kelime": "Gece",
+        "baslangic": 1.98,
+        "bitis": 2.31
+      },
+      {
+        "kelime": "ikiden",
+        "baslangic": 2.31,
+        "bitis": 2.772
+      },
+      {
+        "kelime": "sonra",
+        "baslangic": 2.772,
+        "bitis": 3.168
+      },
+      {
+        "kelime": "kimse",
+        "baslangic": 3.168,
+        "bitis": 3.564
+      },
+      {
+        "kelime": "binmez.",
+        "baslangic": 3.564,
+        "bitis": 4.026
+      }
+    ]
+  },
+  {
+    "kare": "k03",
+    "dosya": "voice/son-sefer-b01/03-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "O gece biri bindi.",
+    "sure": 1.127,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.125
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 0.125,
+        "bitis": 0.438
+      },
+      {
+        "kelime": "biri",
+        "baslangic": 0.438,
+        "bitis": 0.751
+      },
+      {
+        "kelime": "bindi.",
+        "baslangic": 0.751,
+        "bitis": 1.127
+      }
+    ]
+  },
+  {
+    "kare": "k03",
+    "dosya": "voice/son-sefer-b01/04-hikaye-gri.wav",
+    "kim": "hikaye-gri",
+    "metin": "Son durak.",
+    "sure": 0.825,
+    "kelimeler": [
+      {
+        "kelime": "Son",
+        "baslangic": 0.0,
+        "bitis": 0.33
+      },
+      {
+        "kelime": "durak.",
+        "baslangic": 0.33,
+        "bitis": 0.825
+      }
+    ]
+  },
+  {
+    "kare": "k04",
+    "dosya": "voice/son-sefer-b01/05-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Parayı uzatırken adımı söyledi.",
+    "sure": 1.847,
+    "kelimeler": [
+      {
+        "kelime": "Parayı",
+        "baslangic": 0.0,
+        "bitis": 0.417
+      },
+      {
+        "kelime": "uzatırken",
+        "baslangic": 0.417,
+        "bitis": 1.013
+      },
+      {
+        "kelime": "adımı",
+        "baslangic": 1.013,
+        "bitis": 1.37
+      },
+      {
+        "kelime": "söyledi.",
+        "baslangic": 1.37,
+        "bitis": 1.847
+      }
+    ]
+  },
+  {
+    "kare": "k04",
+    "dosya": "voice/son-sefer-b01/06-hikaye-gri.wav",
+    "kim": "hikaye-gri",
+    "metin": "Sağ ol, Nevzat.",
+    "sure": 1.116,
+    "kelimeler": [
+      {
+        "kelime": "Sağ",
+        "baslangic": 0.0,
+        "bitis": 0.319
+      },
+      {
+        "kelime": "ol,",
+        "baslangic": 0.319,
+        "bitis": 0.558
+      },
+      {
+        "kelime": "Nevzat.",
+        "baslangic": 0.558,
+        "bitis": 1.116
+      }
+    ]
+  },
+  {
+    "kare": "k04",
+    "dosya": "voice/son-sefer-b01/07-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Ben ona adımı hiç söylememiştim.",
+    "sure": 2.061,
+    "kelimeler": [
+      {
+        "kelime": "Ben",
+        "baslangic": 0.0,
+        "bitis": 0.258
+      },
+      {
+        "kelime": "ona",
+        "baslangic": 0.258,
+        "bitis": 0.515
+      },
+      {
+        "kelime": "adımı",
+        "baslangic": 0.515,
+        "bitis": 0.902
+      },
+      {
+        "kelime": "hiç",
+        "baslangic": 0.902,
+        "bitis": 1.159
+      },
+      {
+        "kelime": "söylememiştim.",
+        "baslangic": 1.159,
+        "bitis": 2.061
+      }
+    ]
+  },
+  {
+    "kare": "k05",
+    "dosya": "voice/son-sefer-b01/08-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Yüzünü göremedim. Ama sesi tanıdıktı.",
+    "sure": 2.36,
+    "kelimeler": [
+      {
+        "kelime": "Yüzünü",
+        "baslangic": 0.0,
+        "bitis": 0.459
+      },
+      {
+        "kelime": "göremedim.",
+        "baslangic": 0.459,
+        "bitis": 1.114
+      },
+      {
+        "kelime": "Ama",
+        "baslangic": 1.114,
+        "bitis": 1.377
+      },
+      {
+        "kelime": "sesi",
+        "baslangic": 1.377,
+        "bitis": 1.705
+      },
+      {
+        "kelime": "tanıdıktı.",
+        "baslangic": 1.705,
+        "bitis": 2.36
+      }
+    ]
+  },
+  {
+    "kare": "k06",
+    "dosya": "voice/son-sefer-b01/09-hikaye-remzi.wav",
+    "kim": "hikaye-remzi",
+    "metin": "Nevzat, son sefer mi? Kapat gel, çay demledim.",
+    "sure": 3.528,
+    "kelimeler": [
+      {
+        "kelime": "Nevzat,",
+        "baslangic": 0.0,
+        "bitis": 0.574
+      },
+      {
+        "kelime": "son",
+        "baslangic": 0.574,
+        "bitis": 0.903
+      },
+      {
+        "kelime": "sefer",
+        "baslangic": 0.903,
+        "bitis": 1.395
+      },
+      {
+        "kelime": "mi?",
+        "baslangic": 1.395,
+        "bitis": 1.641
+      },
+      {
+        "kelime": "Kapat",
+        "baslangic": 1.641,
+        "bitis": 2.133
+      },
+      {
+        "kelime": "gel,",
+        "baslangic": 2.133,
+        "bitis": 2.462
+      },
+      {
+        "kelime": "çay",
+        "baslangic": 2.462,
+        "bitis": 2.79
+      },
+      {
+        "kelime": "demledim.",
+        "baslangic": 2.79,
+        "bitis": 3.528
+      }
+    ]
+  },
+  {
+    "kare": "k06",
+    "dosya": "voice/son-sefer-b01/10-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Geliyorum abi.",
+    "sure": 0.883,
+    "kelimeler": [
+      {
+        "kelime": "Geliyorum",
+        "baslangic": 0.0,
+        "bitis": 0.631
+      },
+      {
+        "kelime": "abi.",
+        "baslangic": 0.631,
+        "bitis": 0.883
+      }
+    ]
+  },
+  {
+    "kare": "k07",
+    "dosya": "voice/son-sefer-b01/11-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Son durakta indi. Arkasına bile bakmadı.",
+    "sure": 2.5,
+    "kelimeler": [
+      {
+        "kelime": "Son",
+        "baslangic": 0.0,
+        "bitis": 0.256
+      },
+      {
+        "kelime": "durakta",
+        "baslangic": 0.256,
+        "bitis": 0.769
+      },
+      {
+        "kelime": "indi.",
+        "baslangic": 0.769,
+        "bitis": 1.09
+      },
+      {
+        "kelime": "Arkasına",
+        "baslangic": 1.09,
+        "bitis": 1.667
+      },
+      {
+        "kelime": "bile",
+        "baslangic": 1.667,
+        "bitis": 1.987
+      },
+      {
+        "kelime": "bakmadı.",
+        "baslangic": 1.987,
+        "bitis": 2.5
+      }
+    ]
+  },
+  {
+    "kare": "k08",
+    "dosya": "voice/son-sefer-b01/12-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Aynaya baktım. Çantası oradaydı.",
+    "sure": 2.067,
+    "kelimeler": [
+      {
+        "kelime": "Aynaya",
+        "baslangic": 0.0,
+        "bitis": 0.467
+      },
+      {
+        "kelime": "baktım.",
+        "baslangic": 0.467,
+        "bitis": 0.934
+      },
+      {
+        "kelime": "Çantası",
+        "baslangic": 0.934,
+        "bitis": 1.467
+      },
+      {
+        "kelime": "oradaydı.",
+        "baslangic": 1.467,
+        "bitis": 2.067
+      }
+    ]
+  },
+  {
+    "kare": "k09",
+    "dosya": "voice/son-sefer-b01/13-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Dışarı fırladım. Kimse yoktu. Ne ayak sesi, ne şemsiye.",
+    "sure": 3.627,
+    "kelimeler": [
+      {
+        "kelime": "Dışarı",
+        "baslangic": 0.0,
+        "bitis": 0.488
+      },
+      {
+        "kelime": "fırladım.",
+        "baslangic": 0.488,
+        "bitis": 1.116
+      },
+      {
+        "kelime": "Kimse",
+        "baslangic": 1.116,
+        "bitis": 1.535
+      },
+      {
+        "kelime": "yoktu.",
+        "baslangic": 1.535,
+        "bitis": 1.953
+      },
+      {
+        "kelime": "Ne",
+        "baslangic": 1.953,
+        "bitis": 2.162
+      },
+      {
+        "kelime": "ayak",
+        "baslangic": 2.162,
+        "bitis": 2.511
+      },
+      {
+        "kelime": "sesi,",
+        "baslangic": 2.511,
+        "bitis": 2.86
+      },
+      {
+        "kelime": "ne",
+        "baslangic": 2.86,
+        "bitis": 3.069
+      },
+      {
+        "kelime": "şemsiye.",
+        "baslangic": 3.069,
+        "bitis": 3.627
+      }
+    ]
+  },
+  {
+    "kare": "k10",
+    "dosya": "voice/son-sefer-b01/14-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Sonra çanta titredi.",
+    "sure": 1.264,
+    "kelimeler": [
+      {
+        "kelime": "Sonra",
+        "baslangic": 0.0,
+        "bitis": 0.379
+      },
+      {
+        "kelime": "çanta",
+        "baslangic": 0.379,
+        "bitis": 0.758
+      },
+      {
+        "kelime": "titredi.",
+        "baslangic": 0.758,
+        "bitis": 1.264
+      }
+    ]
+  },
+  {
+    "kare": "k11",
+    "dosya": "voice/son-sefer-b01/15-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Çantayı açma. Sabaha kadar sende kalsın.",
+    "sure": 2.719,
+    "kelimeler": [
+      {
+        "kelime": "Çantayı",
+        "baslangic": 0.0,
+        "bitis": 0.558
+      },
+      {
+        "kelime": "açma.",
+        "baslangic": 0.558,
+        "bitis": 0.906
+      },
+      {
+        "kelime": "Sabaha",
+        "baslangic": 0.906,
+        "bitis": 1.394
+      },
+      {
+        "kelime": "kadar",
+        "baslangic": 1.394,
+        "bitis": 1.813
+      },
+      {
+        "kelime": "sende",
+        "baslangic": 1.813,
+        "bitis": 2.231
+      },
+      {
+        "kelime": "kalsın.",
+        "baslangic": 2.231,
+        "bitis": 2.719
+      }
+    ]
+  },
+  {
+    "kare": "k12",
+    "dosya": "voice/son-sefer-b01/16-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Polise gidersen, doksan dokuzu herkes öğrenir.",
+    "sure": 2.847,
+    "kelimeler": [
+      {
+        "kelime": "Polise",
+        "baslangic": 0.0,
+        "bitis": 0.443
+      },
+      {
+        "kelime": "gidersen,",
+        "baslangic": 0.443,
+        "bitis": 1.012
+      },
+      {
+        "kelime": "doksan",
+        "baslangic": 1.012,
+        "bitis": 1.455
+      },
+      {
+        "kelime": "dokuzu",
+        "baslangic": 1.455,
+        "bitis": 1.898
+      },
+      {
+        "kelime": "herkes",
+        "baslangic": 1.898,
+        "bitis": 2.341
+      },
+      {
+        "kelime": "öğrenir.",
+        "baslangic": 2.341,
+        "bitis": 2.847
+      }
+    ]
+  },
+  {
+    "kare": "k12",
+    "dosya": "voice/son-sefer-b01/17-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Doksan dokuz. Bunu bilen tek kişi, yıllar önce kaybolmuştu.",
+    "sure": 3.931,
+    "kelimeler": [
+      {
+        "kelime": "Doksan",
+        "baslangic": 0.0,
+        "bitis": 0.483
+      },
+      {
+        "kelime": "dokuz.",
+        "baslangic": 0.483,
+        "bitis": 0.897
+      },
+      {
+        "kelime": "Bunu",
+        "baslangic": 0.897,
+        "bitis": 1.241
+      },
+      {
+        "kelime": "bilen",
+        "baslangic": 1.241,
+        "bitis": 1.655
+      },
+      {
+        "kelime": "tek",
+        "baslangic": 1.655,
+        "bitis": 1.931
+      },
+      {
+        "kelime": "kişi,",
+        "baslangic": 1.931,
+        "bitis": 2.276
+      },
+      {
+        "kelime": "yıllar",
+        "baslangic": 2.276,
+        "bitis": 2.759
+      },
+      {
+        "kelime": "önce",
+        "baslangic": 2.759,
+        "bitis": 3.103
+      },
+      {
+        "kelime": "kaybolmuştu.",
+        "baslangic": 3.103,
+        "bitis": 3.931
+      }
+    ]
+  },
+  {
+    "kare": "k13",
+    "dosya": "voice/son-sefer-b01/18-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Açayım mı, karakola mı götüreyim? Siz söyleyin.",
+    "sure": 2.491,
+    "kelimeler": [
+      {
+        "kelime": "Açayım",
+        "baslangic": 0.0,
+        "bitis": 0.388
+      },
+      {
+        "kelime": "mı,",
+        "baslangic": 0.388,
+        "bitis": 0.554
+      },
+      {
+        "kelime": "karakola",
+        "baslangic": 0.554,
+        "bitis": 1.052
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 1.052,
+        "bitis": 1.218
+      },
+      {
+        "kelime": "götüreyim?",
+        "baslangic": 1.218,
+        "bitis": 1.772
+      },
+      {
+        "kelime": "Siz",
+        "baslangic": 1.772,
+        "bitis": 1.993
+      },
+      {
+        "kelime": "söyleyin.",
+        "baslangic": 1.993,
+        "bitis": 2.491
+      }
+    ]
+  }
+]

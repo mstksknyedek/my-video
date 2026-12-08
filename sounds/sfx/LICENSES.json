@@ -142,5 +142,89 @@
     "landing_url": "https://freesound.org/people/reasanka/sounds/383023",
     "source": "freesound",
     "query": "short ukulele loop"
+  },
+  {
+    "file": "windshield-wiper-01.mp3",
+    "id": "6aa99d64-e816-478f-86f4-230d4bbc78c2",
+    "title": "car windshield wipers seamless loop 1 fast.wav",
+    "creator": "RutgerMuller",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "landing_url": "https://freesound.org/people/RutgerMuller/sounds/50902",
+    "source": "freesound",
+    "query": "windshield wiper"
+  },
+  {
+    "file": "walkie-talkie-static-01.mp3",
+    "id": "529a4c56-b103-43c0-9cab-8d42ced1a407",
+    "title": "NOISEshort.wav",
+    "creator": "ReadeOnly",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "landing_url": "https://freesound.org/people/ReadeOnly/sounds/47648",
+    "source": "freesound",
+    "query": "walkie talkie static"
+  },
+  {
+    "file": "footsteps-rain-01.mp3",
+    "id": "4b3f6718-befb-472b-83ce-451ff61c33db",
+    "title": "A Step On Dirt.wav",
+    "creator": "MATRIXXX_",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "landing_url": "https://freesound.org/people/MATRIXXX_/sounds/370367",
+    "source": "freesound",
+    "query": "footsteps rain"
+  },
+  {
+    "file": "phone-vibrate-01.mp3",
+    "id": "b9eb1705-3921-4989-b5b0-0521c10dac02",
+    "title": "Phone vibration",
+    "creator": "Breviceps",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "landing_url": "https://freesound.org/people/Breviceps/sounds/515295",
+    "source": "freesound",
+    "query": "phone vibrate"
+  },
+  {
+    "file": "fluorescent-buzz-01.mp3",
+    "id": "e148dbd8-932a-49c8-8407-d09f96548994",
+    "title": "Fluorescent light buzzing",
+    "creator": "Rvgerxini",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "landing_url": "https://freesound.org/people/Rvgerxini/sounds/474312",
+    "source": "freesound",
+    "query": "fluorescent buzz"
+  },
+  {
+    "file": "dark-drone-ambience-01.mp3",
+    "id": "a8deb4d6-a972-4145-bb8d-0211986ef421",
+    "title": "Cave Ambience",
+    "creator": "IanStarGem",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "landing_url": "https://freesound.org/people/IanStarGem/sounds/269595",
+    "source": "freesound",
+    "query": "dark drone ambience"
+  },
+  {
+    "file": "heavy-rain-01.mp3",
+    "id": "82a91d14-cd9f-41b4-b63b-69936fb620de",
+    "title": "Heavy Rain Short",
+    "creator": "presidentevil4zombie",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "landing_url": "https://freesound.org/people/presidentevil4zombie/sounds/241195",
+    "source": "freesound",
+    "query": "heavy rain"
   }
 ]
