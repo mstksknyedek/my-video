@@ -10,8 +10,8 @@ Hikâye günlerinde (Salı, Perşembe, Cumartesi) 20:30 Son Sefer bölümününd
 | Tarih | YouTube | Instagram + TikTok |
 |---|---|---|
 | Salı 8 Ara 12:30 | Babam 1 (zaten yayında) | – |
-| Salı 8 Ara 20:30 | Son Sefer 1 | Son Sefer 1 |
-| Çarşamba 9 Ara 12:30 | Annem Dosyaları 2 | Annem Dosyaları 2 |
+| Salı 8 Ara 20:30 | Son Sefer 1 + Annem Dosyaları 2 (kanal sahibi Studio'dan ayrıca yükledi; ikisi aynı anda çıktı) | Son Sefer 1 |
+| Çarşamba 9 Ara 12:30 | (boş: Annem Dosyaları 2 zaten yayında, Metricool planı taslağa alındı) | Annem Dosyaları 2 |
 | Çarşamba 9 Ara 20:30 | (Enişte Dosyaları 2, üretilince) | Aile Grubu 1 |
 | Perşembe 10 Ara 12:30 | (sıradaki sohbet videosu) | Babam 1 |
 | Perşembe 10 Ara 20:30 | Son Sefer 2 (oylama 16:00'da kapanınca) | Son Sefer 2 |
