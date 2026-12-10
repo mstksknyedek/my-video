@@ -46,22 +46,31 @@ def main():
     sira = [k for k, _ in Counter(l["kim"] for l in lines).most_common()]
     anlatici = sira[0]
     gemini = voices[anlatici].get("motor") == "gemini"
-    birlikte = sira[:2] if gemini else sira[:1]
-    ana = [l for l in lines if l["kim"] in birlikte]
-    dialog = out / "diyalog.wav"
+    # Gemini: narrator + second speaker in one multi-speaker take. Chirp: every speaker with two or more lines
+    # reads all of their lines in one take (owner's rule: no line-by-line voicing), cut at the pauses.
     if gemini:
-        tts.TARZ = TARZ
-        tts.synth_dialog(ana, voices, dialog)
+        gruplar = [sira[:2]]
     else:
-        chirp(" [pause long] ".join(l["metin"] for l in ana), voices[anlatici], dialog)
-    parcalar = iter(tts.split_dialog(dialog, [l["metin"] for l in ana]))
+        gruplar = [[k] for k in sira if sum(l["kim"] == k for l in lines) > 1]
+    parcalar, kaynak = {}, {}
+    for g, grup in enumerate(gruplar):
+        ana = [l for l in lines if l["kim"] in grup]
+        dialog = out / f"diyalog{g}.wav"
+        if gemini:
+            tts.TARZ = TARZ
+            tts.synth_dialog(ana, voices, dialog)
+        else:
+            chirp(" [pause long] ".join(l["metin"] for l in ana), voices[grup[0]], dialog)
+        it = iter(tts.split_dialog(dialog, [l["metin"] for l in ana]))
+        for k in grup:
+            parcalar[k], kaynak[k] = it, dialog
     result = []
     for i, l in enumerate(lines, 1):
         raw = out / f"{i:02d}.raw.wav"
         c = voices[l["kim"]]
-        if l["kim"] in birlikte:
-            a, b = next(parcalar)
-            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(dialog), "-ss", f"{max(0, a - 0.03):.3f}",
+        if l["kim"] in parcalar:
+            a, b = next(parcalar[l["kim"]])
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(kaynak[l["kim"]]), "-ss", f"{max(0, a - 0.03):.3f}",
                             "-to", f"{b + 0.05:.3f}", str(raw)], check=True)
         elif c.get("motor") == "gemini":
             tts.synth_gemini(l["metin"], c["ses"], c["kisi"], raw)
@@ -79,7 +88,8 @@ def main():
         result.append({"kare": l["kare"], "dosya": f"voice/{ad}/{f.name}", "kim": l["kim"], "metin": l["metin"],
                        "sure": round(d, 3), "kelimeler": tts.word_times(l["metin"], d)})
         print(f"{f.name}: {d:.2f}s  {l['metin']}")
-    dialog.unlink()
+    for d in set(kaynak.values()):
+        d.unlink()
     (out / "zamanlama.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"total speech {sum(r['sure'] for r in result):.1f}s")
 

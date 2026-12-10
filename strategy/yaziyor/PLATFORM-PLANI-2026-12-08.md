@@ -14,11 +14,11 @@ Hikâye günlerinde (Salı, Perşembe, Cumartesi) 20:30 Son Sefer bölümününd
 | Çarşamba 9 Ara 12:30 | Enişte Dosyaları 2 (borç ve faiz) | Annem Dosyaları 2 |
 | Çarşamba 9 Ara 20:30 | Kemal Bey Dosyaları 2 (satılık ev) | Aile Grubu 1 |
 | Perşembe 10 Ara 12:30 | (sıradaki sohbet videosu) | Babam 1 |
-| Perşembe 10 Ara 20:30 | Son Sefer 2 (oylama 16:00'da kapanınca) | Son Sefer 2 |
+| Perşembe 10 Ara 20:30 | (Son Sefer 2 yetişmedi; Cumartesi'ye kaydı) | – |
 | Cuma 11 Ara 12:30 | (sohbet) | Annem Dosyaları 1 |
 | Cuma 11 Ara 20:30 | (sohbet) | Enişte Dosyaları 1 |
 | Cumartesi 12 Ara 12:30 | (sohbet) | Kemal Bey Dosyaları 1 |
-| Cumartesi 12 Ara 20:30 | Son Sefer 3 | Son Sefer 3 |
+| Cumartesi 12 Ara 20:30 | Son Sefer 2 (KARAKOL dalı, 2B) | Son Sefer 2 |
 | Pazar 13 Ara 12:30 | (sohbet) | Enişte Dosyaları 2 |
 | Pazar 13 Ara 20:30 | (sohbet) | Kemal Bey Dosyaları 2 |
 
