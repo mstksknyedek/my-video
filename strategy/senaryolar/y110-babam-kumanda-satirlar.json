@@ -1,0 +1,46 @@
+[
+  {
+    "kim": "sohbet-baba",
+    "metin": "Kızım, televizyonun sesi gitti. Usta çağırayım mı?"
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Baba dur! Kumandada sessiz tuşuna bastın mı?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Hangi tuş? Kumandada elli tane tuş var."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Üstü çizili hoparlör olan. Kırmızının yanında."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Bastım, olmadı. Annen de bastı, o da olmadı."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Kumandayı televizyona doğru tutuyor musunuz?"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Tutuyoruz. Annen kumandayı yere de vurdu."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Baba, kumandayı dövmeyin! Fişi çekip takın."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Çektim. Garanti olsun diye modemi de çektim."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Baba, şimdi internet de gitti!"
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Usta geldi. Kumandanın pili bitmiş. Servis ücreti beş yüz lira."
+  }
+]

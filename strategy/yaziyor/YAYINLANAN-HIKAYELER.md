@@ -65,9 +65,13 @@ Türkçe konu özeti yazıldı.
 **Hikâye modu**
 - Son Sefer 1: Son yolcu indi, çantası inmedi
 
+**Yayınlandı 9 Aralık**
+- Enişte Dosyaları 2: borç istiyor, faizi ve vadeyi kendisi belirliyor
+- Kemal Bey Dosyaları 2: evi satılığa çıkarıyor, pazar 9'da alıcıları kiracı gezdiriyor
+
 ## Planlandı (yayına girince yukarıya taşı)
-- Enişte Dosyaları 2: borç istiyor, faizi ve vadeyi kendisi belirliyor (YouTube 9 Ara 12:30)
-- Kemal Bey Dosyaları 2: evi satılığa çıkarıyor, pazar 9'da alıcıları kiracı gezdiriyor (YouTube 9 Ara 20:30)
+- Aile Grubu 2: Annem gece on birde mavi saklama kabını arıyor; evdeki kaplar komşunun (YouTube 11 Ara 12:30)
+- Babam 2: televizyonun sesi gitti, babam modemi çekti, usta pil değiştirdi (YouTube 11 Ara 20:30)
 
 ## Henüz kullanılmamış (08.12.2026 itibarıyla kontrol edildi)
 - Kemal Bey: asansör tamiri aidatını 1. kattaki kiracıya yüklüyor · yeğenine salonu oda olarak öneriyor

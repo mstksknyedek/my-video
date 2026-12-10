@@ -1,0 +1,471 @@
+[
+  {
+    "dosya": "voice/y110-babam-kumanda/01-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Kızım, televizyonun sesi gitti. Usta çağırayım mı?",
+    "ton": null,
+    "sure": 3.264,
+    "kelimeler": [
+      {
+        "kelime": "Kızım,",
+        "baslangic": 0.0,
+        "bitis": 0.408
+      },
+      {
+        "kelime": "televizyonun",
+        "baslangic": 0.408,
+        "bitis": 1.292
+      },
+      {
+        "kelime": "sesi",
+        "baslangic": 1.292,
+        "bitis": 1.632
+      },
+      {
+        "kelime": "gitti.",
+        "baslangic": 1.632,
+        "bitis": 2.04
+      },
+      {
+        "kelime": "Usta",
+        "baslangic": 2.04,
+        "bitis": 2.38
+      },
+      {
+        "kelime": "çağırayım",
+        "baslangic": 2.38,
+        "bitis": 3.06
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 3.06,
+        "bitis": 3.264
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Baba dur! Kumandada sessiz tuşuna bastın mı?",
+    "ton": null,
+    "sure": 3.336,
+    "kelimeler": [
+      {
+        "kelime": "Baba",
+        "baslangic": 0.0,
+        "bitis": 0.388
+      },
+      {
+        "kelime": "dur!",
+        "baslangic": 0.388,
+        "bitis": 0.698
+      },
+      {
+        "kelime": "Kumandada",
+        "baslangic": 0.698,
+        "bitis": 1.474
+      },
+      {
+        "kelime": "sessiz",
+        "baslangic": 1.474,
+        "bitis": 2.017
+      },
+      {
+        "kelime": "tuşuna",
+        "baslangic": 2.017,
+        "bitis": 2.56
+      },
+      {
+        "kelime": "bastın",
+        "baslangic": 2.56,
+        "bitis": 3.103
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 3.103,
+        "bitis": 3.336
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/03-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Hangi tuş? Kumandada elli tane tuş var.",
+    "ton": null,
+    "sure": 2.784,
+    "kelimeler": [
+      {
+        "kelime": "Hangi",
+        "baslangic": 0.0,
+        "bitis": 0.44
+      },
+      {
+        "kelime": "tuş?",
+        "baslangic": 0.44,
+        "bitis": 0.733
+      },
+      {
+        "kelime": "Kumandada",
+        "baslangic": 0.733,
+        "bitis": 1.465
+      },
+      {
+        "kelime": "elli",
+        "baslangic": 1.465,
+        "bitis": 1.832
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 1.832,
+        "bitis": 2.198
+      },
+      {
+        "kelime": "tuş",
+        "baslangic": 2.198,
+        "bitis": 2.491
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 2.491,
+        "bitis": 2.784
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Üstü çizili hoparlör olan. Kırmızının yanında.",
+    "ton": null,
+    "sure": 2.808,
+    "kelimeler": [
+      {
+        "kelime": "Üstü",
+        "baslangic": 0.0,
+        "bitis": 0.312
+      },
+      {
+        "kelime": "çizili",
+        "baslangic": 0.312,
+        "bitis": 0.749
+      },
+      {
+        "kelime": "hoparlör",
+        "baslangic": 0.749,
+        "bitis": 1.31
+      },
+      {
+        "kelime": "olan.",
+        "baslangic": 1.31,
+        "bitis": 1.622
+      },
+      {
+        "kelime": "Kırmızının",
+        "baslangic": 1.622,
+        "bitis": 2.309
+      },
+      {
+        "kelime": "yanında.",
+        "baslangic": 2.309,
+        "bitis": 2.808
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/05-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Bastım, olmadı. Annen de bastı, o da olmadı.",
+    "ton": null,
+    "sure": 3.144,
+    "kelimeler": [
+      {
+        "kelime": "Bastım,",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "olmadı.",
+        "baslangic": 0.537,
+        "bitis": 1.074
+      },
+      {
+        "kelime": "Annen",
+        "baslangic": 1.074,
+        "bitis": 1.534
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.534,
+        "bitis": 1.764
+      },
+      {
+        "kelime": "bastı,",
+        "baslangic": 1.764,
+        "bitis": 2.224
+      },
+      {
+        "kelime": "o",
+        "baslangic": 2.224,
+        "bitis": 2.377
+      },
+      {
+        "kelime": "da",
+        "baslangic": 2.377,
+        "bitis": 2.607
+      },
+      {
+        "kelime": "olmadı.",
+        "baslangic": 2.607,
+        "bitis": 3.144
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Kumandayı televizyona doğru tutuyor musunuz?",
+    "ton": null,
+    "sure": 2.256,
+    "kelimeler": [
+      {
+        "kelime": "Kumandayı",
+        "baslangic": 0.0,
+        "bitis": 0.513
+      },
+      {
+        "kelime": "televizyona",
+        "baslangic": 0.513,
+        "bitis": 1.128
+      },
+      {
+        "kelime": "doğru",
+        "baslangic": 1.128,
+        "bitis": 1.436
+      },
+      {
+        "kelime": "tutuyor",
+        "baslangic": 1.436,
+        "bitis": 1.846
+      },
+      {
+        "kelime": "musunuz?",
+        "baslangic": 1.846,
+        "bitis": 2.256
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/07-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Tutuyoruz. Annen kumandayı yere de vurdu.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Tutuyoruz.",
+        "baslangic": 0.0,
+        "bitis": 0.594
+      },
+      {
+        "kelime": "Annen",
+        "baslangic": 0.594,
+        "bitis": 0.95
+      },
+      {
+        "kelime": "kumandayı",
+        "baslangic": 0.95,
+        "bitis": 1.544
+      },
+      {
+        "kelime": "yere",
+        "baslangic": 1.544,
+        "bitis": 1.841
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.841,
+        "bitis": 2.02
+      },
+      {
+        "kelime": "vurdu.",
+        "baslangic": 2.02,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Baba, kumandayı dövmeyin! Fişi çekip takın.",
+    "ton": null,
+    "sure": 2.832,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.345
+      },
+      {
+        "kelime": "kumandayı",
+        "baslangic": 0.345,
+        "bitis": 1.036
+      },
+      {
+        "kelime": "dövmeyin!",
+        "baslangic": 1.036,
+        "bitis": 1.658
+      },
+      {
+        "kelime": "Fişi",
+        "baslangic": 1.658,
+        "bitis": 2.003
+      },
+      {
+        "kelime": "çekip",
+        "baslangic": 2.003,
+        "bitis": 2.418
+      },
+      {
+        "kelime": "takın.",
+        "baslangic": 2.418,
+        "bitis": 2.832
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/09-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Çektim. Garanti olsun diye modemi de çektim.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Çektim.",
+        "baslangic": 0.0,
+        "bitis": 0.387
+      },
+      {
+        "kelime": "Garanti",
+        "baslangic": 0.387,
+        "bitis": 0.829
+      },
+      {
+        "kelime": "olsun",
+        "baslangic": 0.829,
+        "bitis": 1.16
+      },
+      {
+        "kelime": "diye",
+        "baslangic": 1.16,
+        "bitis": 1.437
+      },
+      {
+        "kelime": "modemi",
+        "baslangic": 1.437,
+        "bitis": 1.823
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.823,
+        "bitis": 1.989
+      },
+      {
+        "kelime": "çektim.",
+        "baslangic": 1.989,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Baba, şimdi internet de gitti!",
+    "ton": null,
+    "sure": 2.16,
+    "kelimeler": [
+      {
+        "kelime": "Baba,",
+        "baslangic": 0.0,
+        "bitis": 0.372
+      },
+      {
+        "kelime": "şimdi",
+        "baslangic": 0.372,
+        "bitis": 0.819
+      },
+      {
+        "kelime": "internet",
+        "baslangic": 0.819,
+        "bitis": 1.49
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.49,
+        "bitis": 1.713
+      },
+      {
+        "kelime": "gitti!",
+        "baslangic": 1.713,
+        "bitis": 2.16
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y110-babam-kumanda/11-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Usta geldi. Kumandanın pili bitmiş. Servis ücreti beş yüz lira.",
+    "ton": null,
+    "sure": 4.008,
+    "kelimeler": [
+      {
+        "kelime": "Usta",
+        "baslangic": 0.0,
+        "bitis": 0.329
+      },
+      {
+        "kelime": "geldi.",
+        "baslangic": 0.329,
+        "bitis": 0.723
+      },
+      {
+        "kelime": "Kumandanın",
+        "baslangic": 0.723,
+        "bitis": 1.446
+      },
+      {
+        "kelime": "pili",
+        "baslangic": 1.446,
+        "bitis": 1.774
+      },
+      {
+        "kelime": "bitmiş.",
+        "baslangic": 1.774,
+        "bitis": 2.234
+      },
+      {
+        "kelime": "Servis",
+        "baslangic": 2.234,
+        "bitis": 2.694
+      },
+      {
+        "kelime": "ücreti",
+        "baslangic": 2.694,
+        "bitis": 3.154
+      },
+      {
+        "kelime": "beş",
+        "baslangic": 3.154,
+        "bitis": 3.417
+      },
+      {
+        "kelime": "yüz",
+        "baslangic": 3.417,
+        "bitis": 3.679
+      },
+      {
+        "kelime": "lira.",
+        "baslangic": 3.679,
+        "bitis": 4.008
+      }
+    ]
+  }
+]

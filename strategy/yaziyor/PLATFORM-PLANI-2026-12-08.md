@@ -269,3 +269,8 @@ Metricool sabit yorumu Instagram'da ilk yorum olarak atar. Yorumu sabitleme (pin
 Başlık, açıklama, etiketler ve sabit yorum teslim belgelerinde: `strategy/senaryolar/y107-eniste-borc.md`, `strategy/senaryolar/y108-kemal-bey-satilik.md`.
 Metricool (Kısacası Tv): YouTube 459980984 (9 Ara 12:30), 459981250 (9 Ara 20:30); Instagram 459981368 / TikTok 459981492 (13 Ara 12:30), Instagram 459981621 / TikTok 459981663 (13 Ara 20:30).
 Kapaklar kanal sahibinin Gemini uygulamasında çizdiği görseller (Drive'da Gemini_Generated_Image_y2di… Enişte, …6fnk… Kemal Bey); altı paylaşımın hepsine eklendi.
+
+## Aile Grubu 2 ve Babam 2 (11.12.2026 eki)
+Metinler teslim belgelerinde: `strategy/senaryolar/y109-aile-grubu-kap.md`, `strategy/senaryolar/y110-babam-kumanda.md`.
+Metricool (Kısacası Tv): YouTube 463082479 (11 Ara 12:30, Aile Grubu 2), 463082705 (11 Ara 20:30, Babam 2); Instagram 463082951 / TikTok 463097192 (14 Ara 12:30), Instagram 463097476 / TikTok 463100494 (14 Ara 20:30). Kapak: kanal sahibi çizerse eklenecek.
+10 Aralık: YouTube'da iki slot boş geçti; Son Sefer 2 üretilmedi (oylama sonucu ve kareler bekleniyor).

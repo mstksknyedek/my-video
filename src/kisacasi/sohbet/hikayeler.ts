@@ -508,6 +508,51 @@ export const Y108KemalBeySatilik: Hikaye = {
   ],
 };
 
+export const Y109AileGrubuKap: Hikaye = {
+  kisiAdi: "Aile Grubu",
+  kisiFoto: "brand/avatar/aile-grubu.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y109-aile-grubu-kap",
+  saat: "23:04",
+  grup: AILE_GRUBU,
+  acilis: { tur: "grup", gonderen: "Aile Grubu" },
+  satirlar: [
+    { kim: "sohbet-anne", metin: "Benim mavi saklama kabımı kim aldı?" },
+    { kim: "sohbet-kadin", metin: "Gece on birde kap mı anne?", yuz: "saskin" },
+    { kim: "sohbet-anne", metin: "Dolma gitsin, kap otuz yıllık.", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-eniste", metin: "Dolmayı ben yedim. Kap sanayide, içinde vida var.", yuz: "sinsi" },
+    { kim: "sohbet-anne", metin: "Otuz yıllık kabımda vida mı duruyor?", yuz: "panik", sars: true, efekt: HIT },
+    { kim: "sohbet-baba", metin: "Hanım, mutfakta yirmi tane kap var.", yuz: "bikkin" },
+    { kim: "sohbet-anne", metin: "Onların hiçbiri bizim değil. Hepsi komşunun.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Komşular kaplarını istemiyor mu?", yuz: "saskin" },
+    { kim: "sohbet-anne", metin: "İstiyorlar. Kabımı getirene veriyorum.", yuz: "sinsi" },
+    { kim: "sohbet-kadin", metin: "Bütün apartman enişteyi bekliyor yani.", yuz: "panik" },
+    { kim: "sohbet-eniste", metin: "Mavi kabı veririm. Dolu gelsin, bu sefer sarma olsun.", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
+export const Y110BabamKumanda: Hikaye = {
+  kisiAdi: "Babam",
+  kisiFoto: "brand/avatar/baba.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y110-babam-kumanda",
+  saat: "20:47",
+  acilis: { tur: "bildirim", gonderen: "Babam" },
+  satirlar: [
+    { kim: "sohbet-baba", metin: "Kızım, televizyonun sesi gitti. Usta çağırayım mı?" },
+    { kim: "sohbet-kadin", metin: "Baba dur! Kumandada sessiz tuşuna bastın mı?", yuz: "bikkin" },
+    { kim: "sohbet-baba", metin: "Hangi tuş? Kumandada elli tane tuş var.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Üstü çizili hoparlör olan. Kırmızının yanında." },
+    { kim: "sohbet-baba", metin: "Bastım, olmadı. Annen de bastı, o da olmadı.", yuz: "bikkin" },
+    { kim: "sohbet-kadin", metin: "Kumandayı televizyona doğru tutuyor musunuz?", yuz: "saskin" },
+    { kim: "sohbet-baba", metin: "Tutuyoruz. Annen kumandayı yere de vurdu.", yuz: "panik", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Baba, kumandayı dövmeyin! Fişi çekip takın.", yuz: "panik" },
+    { kim: "sohbet-baba", metin: "Çektim. Garanti olsun diye modemi de çektim.", yuz: "sinsi", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Baba, şimdi internet de gitti!", yuz: "panik" },
+    { kim: "sohbet-baba", metin: "Usta geldi. Kumandanın pili bitmiş. Servis ücreti beş yüz lira.", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
 /* Stories Y13-Y100 live in strategy/yaziyor/parti-*.json in a compact form:
  * { id, ad (chat header), foto (public/brand/avatar/<foto>.png), ben, o (the two characters), saat, soru,
  *   s: ["b|text", "o|text", ...] } where b = the phone's owner, o = the other person, and flags before the
@@ -564,4 +609,6 @@ export const HIKAYELER: readonly { id: string; hikaye: Hikaye }[] = [
   { id: "Y106AnnemBorek", hikaye: Y106AnnemBorek },
   { id: "Y107EnisteBorc", hikaye: Y107EnisteBorc },
   { id: "Y108KemalBeySatilik", hikaye: Y108KemalBeySatilik },
+  { id: "Y109AileGrubuKap", hikaye: Y109AileGrubuKap },
+  { id: "Y110BabamKumanda", hikaye: Y110BabamKumanda },
 ];

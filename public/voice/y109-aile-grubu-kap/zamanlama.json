@@ -1,0 +1,426 @@
+[
+  {
+    "dosya": "voice/y109-aile-grubu-kap/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Benim mavi saklama kabımı kim aldı?",
+    "ton": null,
+    "sure": 2.616,
+    "kelimeler": [
+      {
+        "kelime": "Benim",
+        "baslangic": 0.0,
+        "bitis": 0.448
+      },
+      {
+        "kelime": "mavi",
+        "baslangic": 0.448,
+        "bitis": 0.822
+      },
+      {
+        "kelime": "saklama",
+        "baslangic": 0.822,
+        "bitis": 1.42
+      },
+      {
+        "kelime": "kabımı",
+        "baslangic": 1.42,
+        "bitis": 1.943
+      },
+      {
+        "kelime": "kim",
+        "baslangic": 1.943,
+        "bitis": 2.242
+      },
+      {
+        "kelime": "aldı?",
+        "baslangic": 2.242,
+        "bitis": 2.616
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Gece on birde kap mı anne?",
+    "ton": null,
+    "sure": 1.8,
+    "kelimeler": [
+      {
+        "kelime": "Gece",
+        "baslangic": 0.0,
+        "bitis": 0.346
+      },
+      {
+        "kelime": "on",
+        "baslangic": 0.346,
+        "bitis": 0.554
+      },
+      {
+        "kelime": "birde",
+        "baslangic": 0.554,
+        "bitis": 0.969
+      },
+      {
+        "kelime": "kap",
+        "baslangic": 0.969,
+        "bitis": 1.246
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 1.246,
+        "bitis": 1.454
+      },
+      {
+        "kelime": "anne?",
+        "baslangic": 1.454,
+        "bitis": 1.8
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Dolma gitsin, kap otuz yıllık.",
+    "ton": null,
+    "sure": 2.328,
+    "kelimeler": [
+      {
+        "kelime": "Dolma",
+        "baslangic": 0.0,
+        "bitis": 0.482
+      },
+      {
+        "kelime": "gitsin,",
+        "baslangic": 0.482,
+        "bitis": 1.044
+      },
+      {
+        "kelime": "kap",
+        "baslangic": 1.044,
+        "bitis": 1.365
+      },
+      {
+        "kelime": "otuz",
+        "baslangic": 1.365,
+        "bitis": 1.766
+      },
+      {
+        "kelime": "yıllık.",
+        "baslangic": 1.766,
+        "bitis": 2.328
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/04-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Dolmayı ben yedim. Kap sanayide, içinde vida var.",
+    "ton": null,
+    "sure": 3.384,
+    "kelimeler": [
+      {
+        "kelime": "Dolmayı",
+        "baslangic": 0.0,
+        "bitis": 0.576
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.576,
+        "bitis": 0.864
+      },
+      {
+        "kelime": "yedim.",
+        "baslangic": 0.864,
+        "bitis": 1.296
+      },
+      {
+        "kelime": "Kap",
+        "baslangic": 1.296,
+        "bitis": 1.584
+      },
+      {
+        "kelime": "sanayide,",
+        "baslangic": 1.584,
+        "bitis": 2.232
+      },
+      {
+        "kelime": "içinde",
+        "baslangic": 2.232,
+        "bitis": 2.736
+      },
+      {
+        "kelime": "vida",
+        "baslangic": 2.736,
+        "bitis": 3.096
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 3.096,
+        "bitis": 3.384
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Otuz yıllık kabımda vida mı duruyor?",
+    "ton": null,
+    "sure": 2.544,
+    "kelimeler": [
+      {
+        "kelime": "Otuz",
+        "baslangic": 0.0,
+        "bitis": 0.353
+      },
+      {
+        "kelime": "yıllık",
+        "baslangic": 0.353,
+        "bitis": 0.848
+      },
+      {
+        "kelime": "kabımda",
+        "baslangic": 0.848,
+        "bitis": 1.413
+      },
+      {
+        "kelime": "vida",
+        "baslangic": 1.413,
+        "bitis": 1.767
+      },
+      {
+        "kelime": "mı",
+        "baslangic": 1.767,
+        "bitis": 1.979
+      },
+      {
+        "kelime": "duruyor?",
+        "baslangic": 1.979,
+        "bitis": 2.544
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/06-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Hanım, mutfakta yirmi tane kap var.",
+    "ton": null,
+    "sure": 2.904,
+    "kelimeler": [
+      {
+        "kelime": "Hanım,",
+        "baslangic": 0.0,
+        "bitis": 0.512
+      },
+      {
+        "kelime": "mutfakta",
+        "baslangic": 0.512,
+        "bitis": 1.281
+      },
+      {
+        "kelime": "yirmi",
+        "baslangic": 1.281,
+        "bitis": 1.794
+      },
+      {
+        "kelime": "tane",
+        "baslangic": 1.794,
+        "bitis": 2.221
+      },
+      {
+        "kelime": "kap",
+        "baslangic": 2.221,
+        "bitis": 2.562
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 2.562,
+        "bitis": 2.904
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Onların hiçbiri bizim değil. Hepsi komşunun.",
+    "ton": null,
+    "sure": 3.312,
+    "kelimeler": [
+      {
+        "kelime": "Onların",
+        "baslangic": 0.0,
+        "bitis": 0.616
+      },
+      {
+        "kelime": "hiçbiri",
+        "baslangic": 0.616,
+        "bitis": 1.232
+      },
+      {
+        "kelime": "bizim",
+        "baslangic": 1.232,
+        "bitis": 1.695
+      },
+      {
+        "kelime": "değil.",
+        "baslangic": 1.695,
+        "bitis": 2.157
+      },
+      {
+        "kelime": "Hepsi",
+        "baslangic": 2.157,
+        "bitis": 2.619
+      },
+      {
+        "kelime": "komşunun.",
+        "baslangic": 2.619,
+        "bitis": 3.312
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Komşular kaplarını istemiyor mu?",
+    "ton": null,
+    "sure": 2.04,
+    "kelimeler": [
+      {
+        "kelime": "Komşular",
+        "baslangic": 0.0,
+        "bitis": 0.574
+      },
+      {
+        "kelime": "kaplarını",
+        "baslangic": 0.574,
+        "bitis": 1.211
+      },
+      {
+        "kelime": "istemiyor",
+        "baslangic": 1.211,
+        "bitis": 1.849
+      },
+      {
+        "kelime": "mu?",
+        "baslangic": 1.849,
+        "bitis": 2.04
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "İstiyorlar. Kabımı getirene veriyorum.",
+    "ton": null,
+    "sure": 2.688,
+    "kelimeler": [
+      {
+        "kelime": "İstiyorlar.",
+        "baslangic": 0.0,
+        "bitis": 0.799
+      },
+      {
+        "kelime": "Kabımı",
+        "baslangic": 0.799,
+        "bitis": 1.308
+      },
+      {
+        "kelime": "getirene",
+        "baslangic": 1.308,
+        "bitis": 1.962
+      },
+      {
+        "kelime": "veriyorum.",
+        "baslangic": 1.962,
+        "bitis": 2.688
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/10-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Bütün apartman enişteyi bekliyor yani.",
+    "ton": null,
+    "sure": 2.304,
+    "kelimeler": [
+      {
+        "kelime": "Bütün",
+        "baslangic": 0.0,
+        "bitis": 0.364
+      },
+      {
+        "kelime": "apartman",
+        "baslangic": 0.364,
+        "bitis": 0.909
+      },
+      {
+        "kelime": "enişteyi",
+        "baslangic": 0.909,
+        "bitis": 1.455
+      },
+      {
+        "kelime": "bekliyor",
+        "baslangic": 1.455,
+        "bitis": 2.001
+      },
+      {
+        "kelime": "yani.",
+        "baslangic": 2.001,
+        "bitis": 2.304
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y109-aile-grubu-kap/11-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Mavi kabı veririm. Dolu gelsin, bu sefer sarma olsun.",
+    "ton": null,
+    "sure": 3.768,
+    "kelimeler": [
+      {
+        "kelime": "Mavi",
+        "baslangic": 0.0,
+        "bitis": 0.369
+      },
+      {
+        "kelime": "kabı",
+        "baslangic": 0.369,
+        "bitis": 0.739
+      },
+      {
+        "kelime": "veririm.",
+        "baslangic": 0.739,
+        "bitis": 1.33
+      },
+      {
+        "kelime": "Dolu",
+        "baslangic": 1.33,
+        "bitis": 1.699
+      },
+      {
+        "kelime": "gelsin,",
+        "baslangic": 1.699,
+        "bitis": 2.216
+      },
+      {
+        "kelime": "bu",
+        "baslangic": 2.216,
+        "bitis": 2.438
+      },
+      {
+        "kelime": "sefer",
+        "baslangic": 2.438,
+        "bitis": 2.881
+      },
+      {
+        "kelime": "sarma",
+        "baslangic": 2.881,
+        "bitis": 3.325
+      },
+      {
+        "kelime": "olsun.",
+        "baslangic": 3.325,
+        "bitis": 3.768
+      }
+    ]
+  }
+]
