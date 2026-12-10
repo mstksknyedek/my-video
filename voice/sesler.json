@@ -116,5 +116,9 @@
   "hikaye-gri": {
     "ses": "tr-TR-Chirp3-HD-Alnilam",
     "tempo": 0.92
+  },
+  "hikaye-defne": {
+    "ses": "tr-TR-Chirp3-HD-Kore",
+    "_not": "Son Sefer, Komiser Yardımcısı Defne (B dalı). Sakin, şüpheci, net genç kadın. Örnekler: Kore, Leda, Aoede, Gacrux (out/defne-ses-ornekleri.mp3)."
   }
 }

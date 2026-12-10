@@ -1,0 +1,603 @@
+[
+  {
+    "kare": "k01",
+    "dosya": "voice/son-sefer-b02b/01-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Siz karakol dediniz. Direksiyonu karakola kırdım.",
+    "sure": 3.207,
+    "kelimeler": [
+      {
+        "kelime": "Siz",
+        "baslangic": 0.0,
+        "bitis": 0.267
+      },
+      {
+        "kelime": "karakol",
+        "baslangic": 0.267,
+        "bitis": 0.802
+      },
+      {
+        "kelime": "dediniz.",
+        "baslangic": 0.802,
+        "bitis": 1.336
+      },
+      {
+        "kelime": "Direksiyonu",
+        "baslangic": 1.336,
+        "bitis": 2.138
+      },
+      {
+        "kelime": "karakola",
+        "baslangic": 2.138,
+        "bitis": 2.739
+      },
+      {
+        "kelime": "kırdım.",
+        "baslangic": 2.739,
+        "bitis": 3.207
+      }
+    ]
+  },
+  {
+    "kare": "k02",
+    "dosya": "voice/son-sefer-b02b/02-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Gece üçte karakolda tek bir ışık yanıyordu.",
+    "sure": 2.81,
+    "kelimeler": [
+      {
+        "kelime": "Gece",
+        "baslangic": 0.0,
+        "bitis": 0.327
+      },
+      {
+        "kelime": "üçte",
+        "baslangic": 0.327,
+        "bitis": 0.654
+      },
+      {
+        "kelime": "karakolda",
+        "baslangic": 0.654,
+        "bitis": 1.307
+      },
+      {
+        "kelime": "tek",
+        "baslangic": 1.307,
+        "bitis": 1.568
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.568,
+        "bitis": 1.83
+      },
+      {
+        "kelime": "ışık",
+        "baslangic": 1.83,
+        "bitis": 2.157
+      },
+      {
+        "kelime": "yanıyordu.",
+        "baslangic": 2.157,
+        "bitis": 2.81
+      }
+    ]
+  },
+  {
+    "kare": "k03",
+    "dosya": "voice/son-sefer-b02b/03-hikaye-defne.wav",
+    "kim": "hikaye-defne",
+    "metin": "Buluntu eşya mı? Bırak tezgâha, tutanak tutalım.",
+    "sure": 3.241,
+    "kelimeler": [
+      {
+        "kelime": "Buluntu",
+        "baslangic": 0.0,
+        "bitis": 0.564
+      },
+      {
+        "kelime": "eşya",
+        "baslangic": 0.564,
+        "bitis": 0.916
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 0.916,
+        "bitis": 1.127
+      },
+      {
+        "kelime": "Bırak",
+        "baslangic": 1.127,
+        "bitis": 1.55
+      },
+      {
+        "kelime": "tezgâha,",
+        "baslangic": 1.55,
+        "bitis": 2.114
+      },
+      {
+        "kelime": "tutanak",
+        "baslangic": 2.114,
+        "bitis": 2.677
+      },
+      {
+        "kelime": "tutalım.",
+        "baslangic": 2.677,
+        "bitis": 3.241
+      }
+    ]
+  },
+  {
+    "kare": "k04",
+    "dosya": "voice/son-sefer-b02b/04-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Kilidi zorlamadı bile. Çanta baştan beri açıkmış.",
+    "sure": 3.722,
+    "kelimeler": [
+      {
+        "kelime": "Kilidi",
+        "baslangic": 0.0,
+        "bitis": 0.543
+      },
+      {
+        "kelime": "zorlamadı",
+        "baslangic": 0.543,
+        "bitis": 1.318
+      },
+      {
+        "kelime": "bile.",
+        "baslangic": 1.318,
+        "bitis": 1.706
+      },
+      {
+        "kelime": "Çanta",
+        "baslangic": 1.706,
+        "bitis": 2.171
+      },
+      {
+        "kelime": "baştan",
+        "baslangic": 2.171,
+        "bitis": 2.714
+      },
+      {
+        "kelime": "beri",
+        "baslangic": 2.714,
+        "bitis": 3.102
+      },
+      {
+        "kelime": "açıkmış.",
+        "baslangic": 3.102,
+        "bitis": 3.722
+      }
+    ]
+  },
+  {
+    "kare": "k05",
+    "dosya": "voice/son-sefer-b02b/05-hikaye-defne.wav",
+    "kim": "hikaye-defne",
+    "metin": "Bir fotoğraf, bir anahtar, bir de yırtık bir defter sayfası.",
+    "sure": 3.668,
+    "kelimeler": [
+      {
+        "kelime": "Bir",
+        "baslangic": 0.0,
+        "bitis": 0.253
+      },
+      {
+        "kelime": "fotoğraf,",
+        "baslangic": 0.253,
+        "bitis": 0.822
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.822,
+        "bitis": 1.075
+      },
+      {
+        "kelime": "anahtar,",
+        "baslangic": 1.075,
+        "bitis": 1.581
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.581,
+        "bitis": 1.834
+      },
+      {
+        "kelime": "de",
+        "baslangic": 1.834,
+        "bitis": 2.024
+      },
+      {
+        "kelime": "yırtık",
+        "baslangic": 2.024,
+        "bitis": 2.466
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 2.466,
+        "bitis": 2.719
+      },
+      {
+        "kelime": "defter",
+        "baslangic": 2.719,
+        "bitis": 3.162
+      },
+      {
+        "kelime": "sayfası.",
+        "baslangic": 3.162,
+        "bitis": 3.668
+      }
+    ]
+  },
+  {
+    "kare": "k06",
+    "dosya": "voice/son-sefer-b02b/06-hikaye-defne.wav",
+    "kim": "hikaye-defne",
+    "metin": "Fotoğraftaki sensin. Yüzünü kırmızıyla çizmişler.",
+    "sure": 3.151,
+    "kelimeler": [
+      {
+        "kelime": "Fotoğraftaki",
+        "baslangic": 0.0,
+        "bitis": 0.853
+      },
+      {
+        "kelime": "sensin.",
+        "baslangic": 0.853,
+        "bitis": 1.313
+      },
+      {
+        "kelime": "Yüzünü",
+        "baslangic": 1.313,
+        "bitis": 1.772
+      },
+      {
+        "kelime": "kırmızıyla",
+        "baslangic": 1.772,
+        "bitis": 2.495
+      },
+      {
+        "kelime": "çizmişler.",
+        "baslangic": 2.495,
+        "bitis": 3.151
+      }
+    ]
+  },
+  {
+    "kare": "k07",
+    "dosya": "voice/son-sefer-b02b/07-hikaye-defne.wav",
+    "kim": "hikaye-defne",
+    "metin": "Arkasında bir not var. Nevzat ve Kenan, doksan dokuz.",
+    "sure": 3.405,
+    "kelimeler": [
+      {
+        "kelime": "Arkasında",
+        "baslangic": 0.0,
+        "bitis": 0.668
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.668,
+        "bitis": 0.935
+      },
+      {
+        "kelime": "not",
+        "baslangic": 0.935,
+        "bitis": 1.202
+      },
+      {
+        "kelime": "var.",
+        "baslangic": 1.202,
+        "bitis": 1.469
+      },
+      {
+        "kelime": "Nevzat",
+        "baslangic": 1.469,
+        "bitis": 1.936
+      },
+      {
+        "kelime": "ve",
+        "baslangic": 1.936,
+        "bitis": 2.137
+      },
+      {
+        "kelime": "Kenan,",
+        "baslangic": 2.137,
+        "bitis": 2.537
+      },
+      {
+        "kelime": "doksan",
+        "baslangic": 2.537,
+        "bitis": 3.004
+      },
+      {
+        "kelime": "dokuz.",
+        "baslangic": 3.004,
+        "bitis": 3.405
+      }
+    ]
+  },
+  {
+    "kare": "k08",
+    "dosya": "voice/son-sefer-b02b/08-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Kenan. Yirmi altı yıldır o adı kimse söylemedi.",
+    "sure": 3.269,
+    "kelimeler": [
+      {
+        "kelime": "Kenan.",
+        "baslangic": 0.0,
+        "bitis": 0.426
+      },
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.426,
+        "bitis": 0.853
+      },
+      {
+        "kelime": "altı",
+        "baslangic": 0.853,
+        "bitis": 1.208
+      },
+      {
+        "kelime": "yıldır",
+        "baslangic": 1.208,
+        "bitis": 1.706
+      },
+      {
+        "kelime": "o",
+        "baslangic": 1.706,
+        "bitis": 1.848
+      },
+      {
+        "kelime": "adı",
+        "baslangic": 1.848,
+        "bitis": 2.132
+      },
+      {
+        "kelime": "kimse",
+        "baslangic": 2.132,
+        "bitis": 2.558
+      },
+      {
+        "kelime": "söylemedi.",
+        "baslangic": 2.558,
+        "bitis": 3.269
+      }
+    ]
+  },
+  {
+    "kare": "k09",
+    "dosya": "voice/son-sefer-b02b/09-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Telefon yine yandı.",
+    "sure": 1.284,
+    "kelimeler": [
+      {
+        "kelime": "Telefon",
+        "baslangic": 0.0,
+        "bitis": 0.541
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 0.541,
+        "bitis": 0.879
+      },
+      {
+        "kelime": "yandı.",
+        "baslangic": 0.879,
+        "bitis": 1.284
+      }
+    ]
+  },
+  {
+    "kare": "k10",
+    "dosya": "voice/son-sefer-b02b/10-hikaye-defne.wav",
+    "kim": "hikaye-defne",
+    "metin": "Bu bir kasa defteri sayfası. Doksan dokuz. Son satırı yırtılmış.",
+    "sure": 4.509,
+    "kelimeler": [
+      {
+        "kelime": "Bu",
+        "baslangic": 0.0,
+        "bitis": 0.218
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.218,
+        "bitis": 0.509
+      },
+      {
+        "kelime": "kasa",
+        "baslangic": 0.509,
+        "bitis": 0.873
+      },
+      {
+        "kelime": "defteri",
+        "baslangic": 0.873,
+        "bitis": 1.455
+      },
+      {
+        "kelime": "sayfası.",
+        "baslangic": 1.455,
+        "bitis": 2.036
+      },
+      {
+        "kelime": "Doksan",
+        "baslangic": 2.036,
+        "bitis": 2.545
+      },
+      {
+        "kelime": "dokuz.",
+        "baslangic": 2.545,
+        "bitis": 2.982
+      },
+      {
+        "kelime": "Son",
+        "baslangic": 2.982,
+        "bitis": 3.273
+      },
+      {
+        "kelime": "satırı",
+        "baslangic": 3.273,
+        "bitis": 3.782
+      },
+      {
+        "kelime": "yırtılmış.",
+        "baslangic": 3.782,
+        "bitis": 4.509
+      }
+    ]
+  },
+  {
+    "kare": "k10",
+    "dosya": "voice/son-sefer-b02b/11-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "O gece kooperatifin kasası kaybolmuştu.",
+    "sure": 2.525,
+    "kelimeler": [
+      {
+        "kelime": "O",
+        "baslangic": 0.0,
+        "bitis": 0.129
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 0.129,
+        "bitis": 0.453
+      },
+      {
+        "kelime": "kooperatifin",
+        "baslangic": 0.453,
+        "bitis": 1.295
+      },
+      {
+        "kelime": "kasası",
+        "baslangic": 1.295,
+        "bitis": 1.748
+      },
+      {
+        "kelime": "kaybolmuştu.",
+        "baslangic": 1.748,
+        "bitis": 2.525
+      }
+    ]
+  },
+  {
+    "kare": "k11",
+    "dosya": "voice/son-sefer-b02b/12-hikaye-defne.wav",
+    "kim": "hikaye-defne",
+    "metin": "Sen o gece neredeydin, Nevzat?",
+    "sure": 1.867,
+    "kelimeler": [
+      {
+        "kelime": "Sen",
+        "baslangic": 0.0,
+        "bitis": 0.258
+      },
+      {
+        "kelime": "o",
+        "baslangic": 0.258,
+        "bitis": 0.386
+      },
+      {
+        "kelime": "gece",
+        "baslangic": 0.386,
+        "bitis": 0.708
+      },
+      {
+        "kelime": "neredeydin,",
+        "baslangic": 0.708,
+        "bitis": 1.416
+      },
+      {
+        "kelime": "Nevzat?",
+        "baslangic": 1.416,
+        "bitis": 1.867
+      }
+    ]
+  },
+  {
+    "kare": "k11",
+    "dosya": "voice/son-sefer-b02b/13-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Yirmi altı yıldır bunu kimseye anlatmadım.",
+    "sure": 2.566,
+    "kelimeler": [
+      {
+        "kelime": "Yirmi",
+        "baslangic": 0.0,
+        "bitis": 0.367
+      },
+      {
+        "kelime": "altı",
+        "baslangic": 0.367,
+        "bitis": 0.672
+      },
+      {
+        "kelime": "yıldır",
+        "baslangic": 0.672,
+        "bitis": 1.1
+      },
+      {
+        "kelime": "bunu",
+        "baslangic": 1.1,
+        "bitis": 1.405
+      },
+      {
+        "kelime": "kimseye",
+        "baslangic": 1.405,
+        "bitis": 1.894
+      },
+      {
+        "kelime": "anlatmadım.",
+        "baslangic": 1.894,
+        "bitis": 2.566
+      }
+    ]
+  },
+  {
+    "kare": "k12",
+    "dosya": "voice/son-sefer-b02b/14-hikaye-nevzat.wav",
+    "kim": "hikaye-nevzat",
+    "metin": "Anlatayım mı, yine susayım mı? Siz söyleyin.",
+    "sure": 2.71,
+    "kelimeler": [
+      {
+        "kelime": "Anlatayım",
+        "baslangic": 0.0,
+        "bitis": 0.645
+      },
+      {
+        "kelime": "mı,",
+        "baslangic": 0.645,
+        "bitis": 0.839
+      },
+      {
+        "kelime": "yine",
+        "baslangic": 0.839,
+        "bitis": 1.162
+      },
+      {
+        "kelime": "susayım",
+        "baslangic": 1.162,
+        "bitis": 1.678
+      },
+      {
+        "kelime": "mı?",
+        "baslangic": 1.678,
+        "bitis": 1.871
+      },
+      {
+        "kelime": "Siz",
+        "baslangic": 1.871,
+        "bitis": 2.13
+      },
+      {
+        "kelime": "söyleyin.",
+        "baslangic": 2.13,
+        "bitis": 2.71
+      }
+    ]
+  }
+]

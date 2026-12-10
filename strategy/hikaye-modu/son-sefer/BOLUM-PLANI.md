@@ -54,7 +54,11 @@ seçtik."** Yüzdeler örnektir; gerçek oy sayısı yazılır.
 - **İkilem: GARAJ mı, REMZİ mi?** (Garaja tek başına mı gitsin, yoksa yıllardır güvendiği Remzi abiye mi anlatsın?)
   Yedek dal: GARAJ.
 
-### 2B – KARAKOL seçilirse: "Tutanak" (yaklaşık 60 sn)
+### 2B – KARAKOL seçilirse: "Tutanak" (yaklaşık 60 sn) — SEÇİLDİ (11.12.2026)
+
+Uygulanan senaryo: `b02b-ses.json` (14 satır), kareler `b02b-kareler.json`, promptlar `b02b-gemini.txt`.
+İlk kare yazısı: "SİZ SEÇTİNİZ: KARAKOL". Kilit zorlanmadan açılır (çanta hiç kilitli değilmiş); Defne
+fotoğrafın arkasındaki notu okur ("Nevzat ve Kenan, doksan dokuz"), defter sayfasının son satırı yırtıktır.
 
 - Karakolda nöbetçi Komiser Yardımcısı Defne, tutanak tutarak çantayı Nevzat'ın gözü önünde açar. Fotoğraf,
   anahtar ve defter sayfası çıkar (2A ile aynı üç ipucu).
@@ -90,8 +94,8 @@ bıraksın?
 
 | Gün | 20:30 | Oylama |
 |---|---|---|
-| Salı | Son Sefer 1 | Perşembe 16:00'da kapanır |
-| Perşembe | Son Sefer 2 (kazanan dal) | Cumartesi 16:00'da kapanır |
-| Cumartesi | Son Sefer 3 | Pazartesi 16:00'da kapanır |
+| Salı 08.12 | Son Sefer 1 | Perşembe 10.12 16:00'da kapandı: KARAKOL |
+| ~~Perşembe 10.12~~ Cumartesi 12.12 | Son Sefer 2B (yetişmedi, kaydı) | Salı 15.12 16:00'da kapanır |
+| Salı 15.12 | Son Sefer 3 | Perşembe 17.12 16:00'da kapanır |
 
 12:30 saati sohbet videolarına kalır; günlük 2 video sınırı aşılmaz.
