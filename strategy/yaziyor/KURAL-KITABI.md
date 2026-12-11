@@ -11,7 +11,7 @@
 > Büyük güncelleme (12.12.2026, kanal sahibinin isteğiyle: "hatalardan ders çıkarıp kural kitabına ekle, bu hataları
 > kesinlikle tekrarlama"): süre, seri başlığı, orta bölüm temposu, paylaşım, karakter odağı, YouTube yükleme ayarları
 > ve yayın sonrası kontroller değişti. Dayanağı: Studio'da en çok izlenen 3 videonun analizi, 9–11 Aralık'ta
-> yüklenen 4 videonun çöküşü ve bölüm 11'deki hata kaydı. Eski kural ile yeni kural çelişirse yenisi geçerlidir.
+> yüklenen 4 videonun çöküşü ve bölüm 12deki hata kaydı. Eski kural ile yeni kural çelişirse yenisi geçerlidir.
 
 ## 1. Amaç ve dayandığı veri
 
@@ -206,9 +206,10 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
    etiketleme çağrısı ("Bunu yapan eniştenizi etiketleyin").
 3. Haftada bir videoda şu çağrıyı kullan: "Sizin başınıza gelen en efsane mesajı yazın, en iyisini videoya
    çeviriyoruz."
-4. Sabit yorum o videonun hikâyesine aittir. Başka videodan kopyalanmaz; teslimden ve her Metricool
-   güncellemesinden önce hikâyeyle karşılaştırılır. (Hata: Kemal Bey 2'nin Instagram gönderisinde başka bir
-   hikâyenin "rutubet" sorusu duruyordu; 12.12.2026'da düzeltildi.)
+4. Sabit yorum o videonun hikâyesine aittir; başka videodan kopyalanmaz. Kurulmuş ya da yayınlanmış bir yorum,
+   başlık veya açıklama "yanlış" görünürse değiştirmeden önce o videonun teslim belgesi ve senaryo satırları
+   okunur. (Hata, 12.12.2026: Kemal Bey 2'nin "rutubet" yorumu yanlış sanılıp değiştirildi; oysa senaryoda
+   "Rutubet sorarlarsa «hiç yok» de" satırı vardı. Yorum aynı gece eski haline döndürüldü.)
 
 **YouTube etiketleri** (kanal sahibinin eki, 05.12.2026)
 1. Her video için YouTube Studio'daki "Etiketler" alanına yapıştırılacak, virgülle ayrılmış bir liste yaz. Bu alan
@@ -261,8 +262,8 @@ Aşağıdakilerin her biri kanalda yaşanmış ya da veride görülmüş bir hat
 | Tek esprili, sonu tahmin edilen hikâye | Babam 2 ("pil bitmiş") ilk saatlerde %21 izlenme, 0 beğeni |
 | 30 saniyeyi geçen video | 30 sn'lik videolar ortalama 14–19 sn izlendi (kural 2.1) |
 | Yayınlanmış bir hikâyeyi başka karakterle ya da başka sözlerle yeniden önermek | Kemal Bey 2 için önerilen "kira +1000" eski bir videonun tekrarıydı (kural 2.8) |
-| Başka videonun sabit yorumunu ya da açıklamasını kopyalamak | Kemal Bey 2'nin Instagram yorumunda başka hikâyenin sorusu vardı (kural 7, sabit yorum 4) |
-| Videoyu "Gizli" ya da "Yüklendi" durumunda bırakmak | "Sınav notunu soran babaya…" Gizli kaldı, 1 görüntüleme aldı (bölüm 11) |
+| Kurulu bir gönderiyi teslim belgesine bakmadan "düzeltmek" | Kemal Bey 2'nin doğru olan "rutubet" yorumu yanlış sanılıp değiştirildi (kural 7, sabit yorum 4) |
+| Videoyu "Gizli" ya da "Yüklendi" durumunda bırakmak | "Sınav notunu soran babaya…" Gizli kaldı, 1 görüntüleme aldı (11.4 madde 2) |
 | Bir yayın saatini boş bırakmak ya da planı kontrol etmeden güne başlamak | 10 Aralık'ta iki YouTube saati de boş geçti (bölüm 10, yayın saati 4) |
 | Yayın sonrası kontrol yapmadan bir sonraki videoyu yüklemek | 11 Aralık'taki iki video 2 ve 7 görüntülemede kaldı, sorun ancak ertesi gün görüldü (bölüm 10, 6 saat kontrolü) |
 
@@ -296,7 +297,7 @@ Teslimden önce her maddeyi kontrol et; biri eksikse senaryoyu düzeltmeden gön
 - [ ] İlk espri 6. saniyeden önce.
 - [ ] Son cümle tek başına okunduğunda komik.
 - [ ] Başlıkta seri adı ve bölüm numarası yok.
-- [ ] Sabit yorum bu videonun hikâyesine ait.
+- [ ] Sabit yorum bu videonun hikâyesine ait (senaryo satırlarıyla karşılaştırıldı).
 - [ ] Karakterler sabit rehberden.
 - [ ] İlk kare 8 kelimeyi geçmiyor ve çatışmayı gösteriyor.
 - [ ] İlk karede somut konu var; yalnızca alışkanlık cümlesi ya da sesli mesaj süresi değil (kural 4.8).
@@ -351,50 +352,102 @@ Her video yayınından 48 saat sonra Studio'daki üç sayıya bakılır ve sonu�
 Kontrol yalnızca 48 saati dolan videolar için yapılır; ilk saatlerin verisi oynaktır ve tek başına kural
 değiştirmez.
 
-## 11. YouTube'a yükleme (Metricool) kuralları
+## 11. Yükleme kuralları: YouTube, Instagram ve TikTok (Metricool)
 
-(12.12.2026 eki. Kanal sahibi 08.12.2026'da yüklemeyi tamamen Claude'a bıraktı; yükleme Metricool'un "Kısacası Tv"
-markası üzerinden yapılır, cmcreklam markasına hiçbir zaman dokunulmaz.)
+(12.12.2026 eki. Kanal sahibi 08.12.2026'da yüklemeyi tamamen Claude'a bıraktı: YouTube, Instagram ve TikTok'un üçü
+de Metricool'un "Kısacası Tv" markası (blogId 8483139) üzerinden Claude tarafından kurulur ve kontrol edilir.
+cmcreklam markasına hiçbir zaman dokunulmaz. Üç platformun her biri ayrı gönderidir; birindeki hata diğerlerinde
+de aranır.)
 
-**Neden bu bölüm var:** Metricool ile yüklemeye başlanan 8 Aralık'tan sonra yeni videolar giderek daha az gösterildi:
-Son Sefer 1 24, Kemal Bey 2 412, Enişte 2 1.052, Aile Grubu 2 2 ve Babam 2 7 görüntüleme (11 Aralık videoları
-ilk 6–12 saat). Öncesindeki videolar 1.300–3.800 aldı. Nedeni kesin değil: başlıktaki seri numarası, Metricool'un
-yükleme yolu ya da içerik olabilir. Bu yüzden aşağıdaki ayarlar sabitlenir ve test kuralı uygulanır.
+**Neden bu bölüm var:** Metricool ile yüklemeye başlanan 8 Aralık'tan sonra YouTube'daki yeni videolar giderek daha
+az gösterildi: Son Sefer 1 24, Kemal Bey 2 412, Enişte 2 1.052, Aile Grubu 2 2 ve Babam 2 7 görüntüleme (11 Aralık
+videoları ilk 6–12 saat). Öncesindeki videolar 1.300–3.800 aldı. Nedeni kesin değil: başlıktaki seri numarası,
+Metricool'un yükleme yolu ya da içerik olabilir. Bu yüzden ayarlar sabitlenir, her gönderi doğrulanır ve test
+kuralı uygulanır.
 
-**Her YouTube gönderisinde sabit ayarlar (youtubeData)**
+### 11.1 Takvim
+
+1. YouTube önce çıkar (12:30 ya da 20:30). Aynı video Instagram ve TikTok'a en erken ertesi gün, aynı saat
+   kuralıyla (12:30 / 20:30) çıkar. Instagram ile TikTok aynı saatte çıkabilir (farklı platform), ama aynı
+   platforma aynı saatte iki video konmaz.
+2. Her platformda günde en fazla 2 video; 23:00–08:00 arası hiçbir platforma video konmaz.
+3. Plan dosyası (`strategy/yaziyor/PLATFORM-PLANI-*.md`) her video için üç satır tutar: YouTube, Instagram, TikTok;
+   her birinin saati ve güncel Metricool id'si yazılır.
+
+### 11.2 Her platformun sabit ayarları
+
+**YouTube (youtubeData)**
 
 | Alan | Değer |
 |---|---|
 | type | `short` |
 | privacy | `public` |
-| madeForKids | `false` (çocuklara özel değil; true olursa yorum kapanır ve akış daralır) |
+| madeForKids | `false` (true olursa yorum kapanır ve akış daralır) |
 | category | `COMEDY` (sohbet videoları); Son Sefer için `ENTERTAINMENT` |
 | title | Kural 7'ye uygun başlık; seri adı ve numara yok; en fazla 60 karakter |
 | tags | Teslim belgesinin 11. maddesindeki liste, birebir |
-| isAiGeneratedContent | `false`. Çizgi film ve sohbet ekranı gerçekçi bir kişi ya da olay gibi görünmüyor; YouTube'un etiket şartı gerçekçi sentetik içerik için. Seslendirme yapay ses olsa da karakterler kurgusaldır ve açıklamada "Karakterler ve olaylar kurgusaldır." yazar. Bu karar değişirse kanal sahibine sorulur. |
+| isAiGeneratedContent | `false`. Çizgi film ve sohbet ekranı gerçekçi bir kişi ya da olay gibi görünmüyor; YouTube'un etiket şartı gerçekçi sentetik içerik için. Açıklamada "Karakterler ve olaylar kurgusaldır." yazar. Bu karar değişirse kanal sahibine sorulur. |
 | notifySubscribers | Gönderilmez (varsayılan: abonelere bildirilir) |
-| text (açıklama) | Kural 7'deki 4 satırlık açıklama |
-| media | Drive'daki videonun "bağlantıya sahip herkes" paylaşımlı adresi ya da Metricool'un static.metricool.com kopyası |
-| videoThumbnailUrl | Kanal sahibinin çizdiği kapak varsa eklenir; yoksa gönderilmez. Shorts akışında kapak değil ilk kare görünür; kapak kanal sayfası ve arama içindir. |
+| text | Kural 7'deki açıklama: özet, soru, "Karakterler ve olaylar kurgusaldır.", 3 hashtag (#Kısacası + 2 konu) |
+| firstCommentText | Sabit yorum. Metricool bunu yayında ilk yorum olarak yazar; sabitleme API ile yapılamaz, kanal sahibine "şu yorumu sabitle" diye yazılır. |
 
-**Yükleme sırası**
+**Instagram (instagramData)**
+
+| Alan | Değer |
+|---|---|
+| type | `REEL` |
+| showReelOnFeed | `true` |
+| isAiGenerated | `false` (YouTube ile aynı gerekçe) |
+| text | 1. satır başlık (YouTube başlığıyla aynı), boş satır, özet, soru, "Karakterler ve olaylar kurgusaldır.", boş satır, 5–6 hashtag: #Kısacası, 2–3 konu, #komikmesajlar, #reels |
+| firstCommentText | Sabit yorum (YouTube'dakiyle aynı) |
+
+**TikTok (tiktokData)**
+
+| Alan | Değer |
+|---|---|
+| title | YouTube başlığıyla aynı |
+| privacyOption | `PUBLIC_TO_EVERYONE` |
+| yorum, düet, stitch | Açık (disableComment / disableDuet / disableStitch gönderilmez ya da `false`) |
+| autoAddMusic | `false` (videonun kendi sesi bozulmaz) |
+| isAigc | `false` (YouTube ile aynı gerekçe) |
+| text | Özet, soru, "Karakterler ve olaylar kurgusaldır.", 6–7 hashtag: #Kısacası, 2–3 konu, #komikmesajlar, #keşfet, #komedi |
+| firstCommentText | Boş. TikTok ilk yorumu API ile kabul etmiyor; soru açıklamada durur. |
+
+**Üç platformda ortak**
+- media: Drive'daki videonun "bağlantıya sahip herkes" paylaşımlı adresi ya da Metricool'un static.metricool.com
+  kopyası. Üç platform aynı video dosyasını kullanır.
+- videoThumbnailUrl: kanal sahibinin çizdiği kapak varsa üç platforma da eklenir; yoksa gönderilmez. Shorts ve
+  Reels akışında kapak değil ilk kare görünür; kapak profil sayfası ve arama içindir.
+- Başlık, soru ve sabit yorum üç platformda aynıdır; yalnızca hashtag'ler platforma göre değişir.
+
+### 11.3 Yükleme sırası ve doğrulama
+
 1. Video Drive'a yüklenir, paylaşım "bağlantıya sahip herkes" yapılır.
-2. Her platform için ayrı gönderi kurulur: YouTube, Instagram (REEL, ilk yorum = sabit yorum), TikTok.
-3. Kurduktan hemen sonra `getScheduledPosts` ile üç gönderinin de listede olduğu, saatin, başlığın ve sabit yorumun
-   doğru olduğu kontrol edilir. Kontrol edilmeyen gönderi kurulmuş sayılmaz. (Hata: bir oturum kopması 14 Aralık
-   20:30'daki Instagram ve TikTok gönderilerini düşürmüştü.)
+2. Üç gönderi kurulur: YouTube, Instagram, TikTok.
+3. Kurduktan hemen sonra `getScheduledPosts` ile üçünün de listede olduğu ve her birinin saati, başlığı, açıklaması,
+   sabit yorumu, kapağı ve ayarları 11.2 ile karşılaştırılır. Kontrol edilmeyen gönderi kurulmuş sayılmaz.
+   (Hata: bir oturum kopması 14 Aralık 20:30'daki Instagram ve TikTok gönderilerini düşürmüştü.)
 4. Gönderi güncellenince Metricool yeni id verir; plan dosyasına yeni id yazılır.
-5. YouTube'da sabit yorum API ile sabitlenemez. Yayından sonra kanal sahibine "şu yorumu sabitle" diye tek satır
-   yazılır.
+5. Kurulu bir gönderide bir alan yanlış görünürse değiştirmeden önce teslim belgesi ve senaryo okunur (kural 7,
+   sabit yorum 4).
+6. Taslakta (draft) kalan ya da tarihi geçmiş eski gönderiler listelenir ve plan dosyasına not edilir; yayına
+   çıkması gereken bir gönderi taslakta unutulmaz.
 
-**Yayından sonra**
-1. Yayından 1 saat sonra videonun Studio'da "Herkese açık" olduğu doğrulanır (kanal sahibinin ekran görüntüsü ya da
-   Metricool analitiği). "Gizli", "Liste dışı" ya da "Yüklendi" durumunda kalan video aynı gün kanal sahibine
-   bildirilir. ("Sınav notunu soran babaya…" Gizli kaldı ve fark edilmedi.)
-2. 6 saat ve 48 saat kontrolleri bölüm 10'a göre yapılır.
+### 11.4 Yayından sonra
 
-**Yükleme yolu testi (12–19 Aralık)**
-1. Bu hafta YouTube'a çıkan videolarda başlıkta numara olmaz; ayarlar yukarıdaki tablodadır.
+1. Yayından sonraki ilk kontrolde `getScheduledPosts` ile üç gönderinin durumu okunur: `PUBLISHED` ve bir
+   `publicUrl` olmalı. `ERROR`, `PENDING` (saati geçmiş) ya da eksik gönderi aynı gün yeniden kurulur ve kanal
+   sahibine bildirilir.
+2. YouTube'da videonun Studio'da "Herkese açık" olduğu doğrulanır. "Gizli", "Liste dışı" ya da "Yüklendi" durumunda
+   kalan video aynı gün kanal sahibine bildirilir. ("Sınav notunu soran babaya…" Gizli kaldı ve fark edilmedi.)
+3. 6 saat kontrolü (bölüm 10): YouTube'da 100 görüntülemenin altı dağıtım sorunudur. Instagram ve TikTok için
+   Metricool analitiğinden görüntüleme okunur; 6 saatte 100'ün altı orada da aynı şekilde not edilir.
+4. 48 saat kontrolü üç platform için ayrı yazılır. YouTube eşikleri bölüm 10'dadır; Instagram ve TikTok'ta
+   görüntüleme, beğeni ve paylaşım sayısı yazılır, iki hafta biriktikten sonra eşik konur.
+
+### 11.5 Yükleme yolu testi (12–19 Aralık)
+
+1. Bu hafta YouTube'a çıkan videolarda başlıkta numara olmaz; ayarlar 11.2'dedir.
 2. Numarasız başlıkla Metricool'dan çıkan videolar 6 saatte yine 100'ün altında kalırsa sorun yükleme yoludur.
    O zaman kanal sahibine sorulur: YouTube videoları Studio'dan elle (ya da Studio'nun kendi zamanlamasıyla)
    yüklenir, Instagram ve TikTok Metricool'da kalır.
@@ -415,13 +468,13 @@ tablo baştan sona okunur.
 | 6 | Altı karakter eşit dağıtıldı | %90+ izleyici yeni, abone oranı %0,06 | 3.6 |
 | 7 | Yayınlanmış hikâye yeniden önerildi (kira +1000) | Kanal sahibi yakaladı, iş boşa gitti | 2.8 |
 | 8 | Yayınlanmış videolar için yeniden kapak promptu yazıldı | Kanal sahibinin zamanı boşa gitti | 9: kapak promptu yalnızca yeni video için |
-| 9 | Sabit yorum başka hikâyeden kaldı (rutubet) | Yorum hikâyeyle uyuşmuyordu | 7 sabit yorum 4 |
+| 9 | Doğru bir sabit yorum, senaryoya bakılmadan "yanlış" sanılıp değiştirildi (rutubet) | Geri alındı | 7 sabit yorum 4 |
 | 10 | Başlık 60 karakteri aştı, biri esprinin sonunu verdi | Teslimden önce düzeltildi | 7 başlık 1, 3 |
 | 11 | Etiket karakter sayısı yanlış hesaplandı | Teslimden önce düzeltildi | 9: sayı script ile ölçülür |
 | 12 | Senaryo seslendirmeden sonra 38 sn çıktı (Aile Grubu 2) | Yeniden yazılıp seslendirildi | 2.1: süre ölçülür |
 | 13 | 10 Aralık'ın iki YouTube saati boş geçti; 12 Aralık 20:30'un YouTube gönderisi kurulmadı | Kanal 1 gün videosuz kaldı | 10 yayın saati 4, 5 |
-| 14 | Oturum kopmasıyla düşen gönderiler fark edilmedi | Doğrulamayla yakalandı, yeniden kuruldu | 11 yükleme sırası 3 |
-| 15 | Video "Gizli" kaldı | 1 görüntüleme | 11 yayından sonra 1 |
+| 14 | Oturum kopmasıyla düşen gönderiler fark edilmedi | Doğrulamayla yakalandı, yeniden kuruldu | 11.3 madde 3 |
+| 15 | Video "Gizli" kaldı | 1 görüntüleme | 11.4 madde 2 |
 | 16 | Gece, sabah erken ve aynı anda iki video yayınlandı | 11 video 1–16 görüntülemede kaldı | 10 yayın saati 1–3 |
 | 17 | Aynı hikâye üç kez yüklendi ("37 yıl") | 284–889 görüntüleme, özgün olmayan içerik riski | 8 |
 | 18 | Teşhis tek veriyle konuldu ("sorun ilk saniyede") | Studio verisi açılışın iyi (%70) olduğunu gösterdi | Karar Studio'nun izlemeye devam, izlenen kısım ve trafik kaynağı verisiyle verilir; tahmin "kesin değil" diye yazılır |
