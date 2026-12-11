@@ -69,9 +69,14 @@ Türkçe konu özeti yazıldı.
 - Enişte Dosyaları 2: borç istiyor, faizi ve vadeyi kendisi belirliyor
 - Kemal Bey Dosyaları 2: evi satılığa çıkarıyor, pazar 9'da alıcıları kiracı gezdiriyor
 
+**Yayınlandı 11 Aralık**
+- Aile Grubu 2: Annem gece on birde mavi saklama kabını arıyor; evdeki kaplar komşunun
+- Babam 2: televizyonun sesi gitti, babam modemi çekti, usta pil değiştirdi
+
 ## Planlandı (yayına girince yukarıya taşı)
-- Aile Grubu 2: Annem gece on birde mavi saklama kabını arıyor; evdeki kaplar komşunun (YouTube 11 Ara 12:30)
-- Babam 2: televizyonun sesi gitti, babam modemi çekti, usta pil değiştirdi (YouTube 11 Ara 20:30)
+- Annem: "gelirken bir demet maydanoz al", liste pazar, kasap ve halıcıya uzuyor (Y111, YouTube 13 Ara 12:30)
+- Aile Grubu: Annem "bugün kimse aramadı" diyor; sabah, damat ve yanındaki babamın araması sayılmıyor
+  (Y112, YouTube 13 Ara 20:30)
 
 ## Henüz kullanılmamış (08.12.2026 itibarıyla kontrol edildi)
 - Kemal Bey: asansör tamiri aidatını 1. kattaki kiracıya yüklüyor · yeğenine salonu oda olarak öneriyor

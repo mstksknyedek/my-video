@@ -9,9 +9,9 @@
 > Aynı gün kanal sahibinin kararı: seslendirme bugünkü yöntemle sürer (her satır karakterin sabit sesiyle); kanal
 > sahibinin kendi sesiyle seslendirme yapılmaz.
 > Büyük güncelleme (12.12.2026, kanal sahibinin isteğiyle: "hatalardan ders çıkarıp kural kitabına ekle, bu hataları
-> kesinlikle tekrarlama"): süre, seri başlığı, orta bölüm temposu, paylaşım, karakter odağı, YouTube yükleme ayarları
+> kesinlikle tekrarlama"): süre, seri başlığı, orta bölüm temposu, paylaşım, karakter odağı, üç platformun yükleme ayarları
 > ve yayın sonrası kontroller değişti. Dayanağı: Studio'da en çok izlenen 3 videonun analizi, 9–11 Aralık'ta
-> yüklenen 4 videonun çöküşü ve bölüm 12deki hata kaydı. Eski kural ile yeni kural çelişirse yenisi geçerlidir.
+> yüklenen 4 videonun çöküşü ve bölüm 12'deki hata kaydı. Eski kural ile yeni kural çelişirse yenisi geçerlidir.
 
 ## 1. Amaç ve dayandığı veri
 

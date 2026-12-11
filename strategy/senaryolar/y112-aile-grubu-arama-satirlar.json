@@ -1,0 +1,38 @@
+[
+  {
+    "kim": "sohbet-anne",
+    "metin": "Bugün kimse aramadı. Sorun değil."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Anne, sabah aradım, yarım saat konuştuk!"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Sabah araması sayılmaz. Akşam aranır."
+  },
+  {
+    "kim": "sohbet-eniste",
+    "metin": "Anne, ben öğlen aradım, açmadın."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Damat araması da sayılmaz."
+  },
+  {
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, şimdi arıyorum!"
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Şimdi olmaz, dizim başladı. Reklamda ara."
+  },
+  {
+    "kim": "sohbet-baba",
+    "metin": "Hanım, ben yanındayım zaten."
+  },
+  {
+    "kim": "sohbet-anne",
+    "metin": "Yanımdasın ama aramıyorsun."
+  }
+]

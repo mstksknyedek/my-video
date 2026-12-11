@@ -553,6 +553,47 @@ export const Y110BabamKumanda: Hikaye = {
   ],
 };
 
+export const Y111AnnemMaydanoz: Hikaye = {
+  kisiAdi: "Annem ❤️",
+  kisiFoto: "brand/avatar/anne.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y111-annem-maydanoz",
+  saat: "17:42",
+  acilis: { tur: "silindi", gonderen: "Annem ❤️" },
+  satirlar: [
+    { kim: "sohbet-anne", metin: "Gelirken bir demet maydanoz al.", tur: "silindi" },
+    { kim: "sohbet-anne", metin: "Sildim, çünkü liste uzayacak.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-anne", metin: "Yanına iki kilo domates, bir kova yoğurt.", yuz: "bikkin" },
+    { kim: "sohbet-kadin", metin: "Anne, işten çıktım. Minibüsle geliyorum!", yuz: "panik" },
+    { kim: "sohbet-anne", metin: "Minibüs pazarın önünden geçiyor. İn, kabak bak.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-anne", metin: "Kasap da orada. Yarım kilo kıyma, yağsız.", yuz: "bikkin" },
+    { kim: "sohbet-anne", metin: "Halıcıya da uğra, salon halısı yıkanmış.", yuz: "sinsi", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Anne, halıyla minibüse binemem!", yuz: "panik" },
+    { kim: "sohbet-anne", metin: "Maydanozu halının üstüne koy, ezilmesin.", yuz: "panik", sars: true, efekt: HIT },
+  ],
+};
+
+export const Y112AileGrubuArama: Hikaye = {
+  kisiAdi: "Aile Grubu",
+  kisiFoto: "brand/avatar/aile-grubu.png",
+  ben: "sohbet-kadin",
+  sesKlasoru: "y112-aile-grubu-arama",
+  saat: "21:12",
+  grup: AILE_GRUBU,
+  acilis: { tur: "grup", gonderen: "Aile Grubu" },
+  satirlar: [
+    { kim: "sohbet-anne", metin: "Bugün kimse aramadı. Sorun değil." },
+    { kim: "sohbet-kadin", metin: "Anne, sabah aradım, yarım saat konuştuk!", yuz: "saskin" },
+    { kim: "sohbet-anne", metin: "Sabah araması sayılmaz. Akşam aranır.", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-eniste", metin: "Anne, ben öğlen aradım, açmadın.", yuz: "sinsi" },
+    { kim: "sohbet-anne", metin: "Damat araması da sayılmaz.", yuz: "saskin", efekt: VURGU },
+    { kim: "sohbet-kadin", metin: "Tamam, şimdi arıyorum!", yuz: "panik" },
+    { kim: "sohbet-anne", metin: "Şimdi olmaz, dizim başladı. Reklamda ara.", yuz: "bikkin", efekt: VURGU },
+    { kim: "sohbet-baba", metin: "Hanım, ben yanındayım zaten.", yuz: "saskin" },
+    { kim: "sohbet-anne", metin: "Yanımdasın ama aramıyorsun.", yuz: "panik", bekle: 0.6, sars: true, efekt: HIT },
+  ],
+};
+
 /* Stories Y13-Y100 live in strategy/yaziyor/parti-*.json in a compact form:
  * { id, ad (chat header), foto (public/brand/avatar/<foto>.png), ben, o (the two characters), saat, soru,
  *   s: ["b|text", "o|text", ...] } where b = the phone's owner, o = the other person, and flags before the
@@ -611,4 +652,6 @@ export const HIKAYELER: readonly { id: string; hikaye: Hikaye }[] = [
   { id: "Y108KemalBeySatilik", hikaye: Y108KemalBeySatilik },
   { id: "Y109AileGrubuKap", hikaye: Y109AileGrubuKap },
   { id: "Y110BabamKumanda", hikaye: Y110BabamKumanda },
+  { id: "Y111AnnemMaydanoz", hikaye: Y111AnnemMaydanoz },
+  { id: "Y112AileGrubuArama", hikaye: Y112AileGrubuArama },
 ];

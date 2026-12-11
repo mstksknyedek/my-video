@@ -1,0 +1,288 @@
+[
+  {
+    "dosya": "voice/y112-aile-grubu-arama/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Bugün kimse aramadı. Sorun değil.",
+    "ton": null,
+    "sure": 2.376,
+    "kelimeler": [
+      {
+        "kelime": "Bugün",
+        "baslangic": 0.0,
+        "bitis": 0.446
+      },
+      {
+        "kelime": "kimse",
+        "baslangic": 0.446,
+        "bitis": 0.891
+      },
+      {
+        "kelime": "aramadı.",
+        "baslangic": 0.891,
+        "bitis": 1.485
+      },
+      {
+        "kelime": "Sorun",
+        "baslangic": 1.485,
+        "bitis": 1.93
+      },
+      {
+        "kelime": "değil.",
+        "baslangic": 1.93,
+        "bitis": 2.376
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y112-aile-grubu-arama/02-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne, sabah aradım, yarım saat konuştuk!",
+    "ton": null,
+    "sure": 2.76,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.363
+      },
+      {
+        "kelime": "sabah",
+        "baslangic": 0.363,
+        "bitis": 0.799
+      },
+      {
+        "kelime": "aradım,",
+        "baslangic": 0.799,
+        "bitis": 1.307
+      },
+      {
+        "kelime": "yarım",
+        "baslangic": 1.307,
+        "bitis": 1.743
+      },
+      {
+        "kelime": "saat",
+        "baslangic": 1.743,
+        "bitis": 2.106
+      },
+      {
+        "kelime": "konuştuk!",
+        "baslangic": 2.106,
+        "bitis": 2.76
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y112-aile-grubu-arama/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Sabah araması sayılmaz. Akşam aranır.",
+    "ton": null,
+    "sure": 2.856,
+    "kelimeler": [
+      {
+        "kelime": "Sabah",
+        "baslangic": 0.0,
+        "bitis": 0.476
+      },
+      {
+        "kelime": "araması",
+        "baslangic": 0.476,
+        "bitis": 1.111
+      },
+      {
+        "kelime": "sayılmaz.",
+        "baslangic": 1.111,
+        "bitis": 1.825
+      },
+      {
+        "kelime": "Akşam",
+        "baslangic": 1.825,
+        "bitis": 2.301
+      },
+      {
+        "kelime": "aranır.",
+        "baslangic": 2.301,
+        "bitis": 2.856
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y112-aile-grubu-arama/04-sohbet-eniste.mp3",
+    "kim": "sohbet-eniste",
+    "metin": "Anne, ben öğlen aradım, açmadın.",
+    "ton": null,
+    "sure": 2.28,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.38
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.38,
+        "bitis": 0.684
+      },
+      {
+        "kelime": "öğlen",
+        "baslangic": 0.684,
+        "bitis": 1.14
+      },
+      {
+        "kelime": "aradım,",
+        "baslangic": 1.14,
+        "bitis": 1.672
+      },
+      {
+        "kelime": "açmadın.",
+        "baslangic": 1.672,
+        "bitis": 2.28
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y112-aile-grubu-arama/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Damat araması da sayılmaz.",
+    "ton": null,
+    "sure": 1.992,
+    "kelimeler": [
+      {
+        "kelime": "Damat",
+        "baslangic": 0.0,
+        "bitis": 0.46
+      },
+      {
+        "kelime": "araması",
+        "baslangic": 0.46,
+        "bitis": 1.073
+      },
+      {
+        "kelime": "da",
+        "baslangic": 1.073,
+        "bitis": 1.302
+      },
+      {
+        "kelime": "sayılmaz.",
+        "baslangic": 1.302,
+        "bitis": 1.992
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y112-aile-grubu-arama/06-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Tamam, şimdi arıyorum!",
+    "ton": null,
+    "sure": 1.536,
+    "kelimeler": [
+      {
+        "kelime": "Tamam,",
+        "baslangic": 0.0,
+        "bitis": 0.439
+      },
+      {
+        "kelime": "şimdi",
+        "baslangic": 0.439,
+        "bitis": 0.878
+      },
+      {
+        "kelime": "arıyorum!",
+        "baslangic": 0.878,
+        "bitis": 1.536
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y112-aile-grubu-arama/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Şimdi olmaz, dizim başladı. Reklamda ara.",
+    "ton": null,
+    "sure": 3.264,
+    "kelimeler": [
+      {
+        "kelime": "Şimdi",
+        "baslangic": 0.0,
+        "bitis": 0.502
+      },
+      {
+        "kelime": "olmaz,",
+        "baslangic": 0.502,
+        "bitis": 1.004
+      },
+      {
+        "kelime": "dizim",
+        "baslangic": 1.004,
+        "bitis": 1.506
+      },
+      {
+        "kelime": "başladı.",
+        "baslangic": 1.506,
+        "bitis": 2.176
+      },
+      {
+        "kelime": "Reklamda",
+        "baslangic": 2.176,
+        "bitis": 2.929
+      },
+      {
+        "kelime": "ara.",
+        "baslangic": 2.929,
+        "bitis": 3.264
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y112-aile-grubu-arama/08-sohbet-baba.mp3",
+    "kim": "sohbet-baba",
+    "metin": "Hanım, ben yanındayım zaten.",
+    "ton": null,
+    "sure": 1.68,
+    "kelimeler": [
+      {
+        "kelime": "Hanım,",
+        "baslangic": 0.0,
+        "bitis": 0.373
+      },
+      {
+        "kelime": "ben",
+        "baslangic": 0.373,
+        "bitis": 0.622
+      },
+      {
+        "kelime": "yanındayım",
+        "baslangic": 0.622,
+        "bitis": 1.307
+      },
+      {
+        "kelime": "zaten.",
+        "baslangic": 1.307,
+        "bitis": 1.68
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y112-aile-grubu-arama/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Yanımdasın ama aramıyorsun.",
+    "ton": null,
+    "sure": 2.448,
+    "kelimeler": [
+      {
+        "kelime": "Yanımdasın",
+        "baslangic": 0.0,
+        "bitis": 0.997
+      },
+      {
+        "kelime": "ama",
+        "baslangic": 0.997,
+        "bitis": 1.36
+      },
+      {
+        "kelime": "aramıyorsun.",
+        "baslangic": 1.36,
+        "bitis": 2.448
+      }
+    ]
+  }
+]

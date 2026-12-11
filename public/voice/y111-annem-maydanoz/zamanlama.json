@@ -1,0 +1,333 @@
+[
+  {
+    "dosya": "voice/y111-annem-maydanoz/01-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Gelirken bir demet maydanoz al.",
+    "ton": null,
+    "sure": 1.848,
+    "kelimeler": [
+      {
+        "kelime": "Gelirken",
+        "baslangic": 0.0,
+        "bitis": 0.537
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 0.537,
+        "bitis": 0.775
+      },
+      {
+        "kelime": "demet",
+        "baslangic": 0.775,
+        "bitis": 1.133
+      },
+      {
+        "kelime": "maydanoz",
+        "baslangic": 1.133,
+        "bitis": 1.669
+      },
+      {
+        "kelime": "al.",
+        "baslangic": 1.669,
+        "bitis": 1.848
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y111-annem-maydanoz/02-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Sildim, çünkü liste uzayacak.",
+    "ton": null,
+    "sure": 1.896,
+    "kelimeler": [
+      {
+        "kelime": "Sildim,",
+        "baslangic": 0.0,
+        "bitis": 0.474
+      },
+      {
+        "kelime": "çünkü",
+        "baslangic": 0.474,
+        "bitis": 0.88
+      },
+      {
+        "kelime": "liste",
+        "baslangic": 0.88,
+        "bitis": 1.287
+      },
+      {
+        "kelime": "uzayacak.",
+        "baslangic": 1.287,
+        "bitis": 1.896
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y111-annem-maydanoz/03-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Yanına iki kilo domates, bir kova yoğurt.",
+    "ton": null,
+    "sure": 2.976,
+    "kelimeler": [
+      {
+        "kelime": "Yanına",
+        "baslangic": 0.0,
+        "bitis": 0.521
+      },
+      {
+        "kelime": "iki",
+        "baslangic": 0.521,
+        "bitis": 0.818
+      },
+      {
+        "kelime": "kilo",
+        "baslangic": 0.818,
+        "bitis": 1.19
+      },
+      {
+        "kelime": "domates,",
+        "baslangic": 1.19,
+        "bitis": 1.786
+      },
+      {
+        "kelime": "bir",
+        "baslangic": 1.786,
+        "bitis": 2.083
+      },
+      {
+        "kelime": "kova",
+        "baslangic": 2.083,
+        "bitis": 2.455
+      },
+      {
+        "kelime": "yoğurt.",
+        "baslangic": 2.455,
+        "bitis": 2.976
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y111-annem-maydanoz/04-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne, işten çıktım. Minibüsle geliyorum!",
+    "ton": null,
+    "sure": 3.24,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.426
+      },
+      {
+        "kelime": "işten",
+        "baslangic": 0.426,
+        "bitis": 0.938
+      },
+      {
+        "kelime": "çıktım.",
+        "baslangic": 0.938,
+        "bitis": 1.535
+      },
+      {
+        "kelime": "Minibüsle",
+        "baslangic": 1.535,
+        "bitis": 2.387
+      },
+      {
+        "kelime": "geliyorum!",
+        "baslangic": 2.387,
+        "bitis": 3.24
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y111-annem-maydanoz/05-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Minibüs pazarın önünden geçiyor. İn, kabak bak.",
+    "ton": null,
+    "sure": 3.024,
+    "kelimeler": [
+      {
+        "kelime": "Minibüs",
+        "baslangic": 0.0,
+        "bitis": 0.538
+      },
+      {
+        "kelime": "pazarın",
+        "baslangic": 0.538,
+        "bitis": 1.075
+      },
+      {
+        "kelime": "önünden",
+        "baslangic": 1.075,
+        "bitis": 1.613
+      },
+      {
+        "kelime": "geçiyor.",
+        "baslangic": 1.613,
+        "bitis": 2.15
+      },
+      {
+        "kelime": "İn,",
+        "baslangic": 2.15,
+        "bitis": 2.352
+      },
+      {
+        "kelime": "kabak",
+        "baslangic": 2.352,
+        "bitis": 2.755
+      },
+      {
+        "kelime": "bak.",
+        "baslangic": 2.755,
+        "bitis": 3.024
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y111-annem-maydanoz/06-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Kasap da orada. Yarım kilo kıyma, yağsız.",
+    "ton": null,
+    "sure": 3.072,
+    "kelimeler": [
+      {
+        "kelime": "Kasap",
+        "baslangic": 0.0,
+        "bitis": 0.473
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.473,
+        "bitis": 0.709
+      },
+      {
+        "kelime": "orada.",
+        "baslangic": 0.709,
+        "bitis": 1.182
+      },
+      {
+        "kelime": "Yarım",
+        "baslangic": 1.182,
+        "bitis": 1.654
+      },
+      {
+        "kelime": "kilo",
+        "baslangic": 1.654,
+        "bitis": 2.048
+      },
+      {
+        "kelime": "kıyma,",
+        "baslangic": 2.048,
+        "bitis": 2.521
+      },
+      {
+        "kelime": "yağsız.",
+        "baslangic": 2.521,
+        "bitis": 3.072
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y111-annem-maydanoz/07-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Halıcıya da uğra, salon halısı yıkanmış.",
+    "ton": null,
+    "sure": 2.856,
+    "kelimeler": [
+      {
+        "kelime": "Halıcıya",
+        "baslangic": 0.0,
+        "bitis": 0.659
+      },
+      {
+        "kelime": "da",
+        "baslangic": 0.659,
+        "bitis": 0.879
+      },
+      {
+        "kelime": "uğra,",
+        "baslangic": 0.879,
+        "bitis": 1.245
+      },
+      {
+        "kelime": "salon",
+        "baslangic": 1.245,
+        "bitis": 1.684
+      },
+      {
+        "kelime": "halısı",
+        "baslangic": 1.684,
+        "bitis": 2.197
+      },
+      {
+        "kelime": "yıkanmış.",
+        "baslangic": 2.197,
+        "bitis": 2.856
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y111-annem-maydanoz/08-sohbet-kadin.mp3",
+    "kim": "sohbet-kadin",
+    "metin": "Anne, halıyla minibüse binemem!",
+    "ton": null,
+    "sure": 2.4,
+    "kelimeler": [
+      {
+        "kelime": "Anne,",
+        "baslangic": 0.0,
+        "bitis": 0.4
+      },
+      {
+        "kelime": "halıyla",
+        "baslangic": 0.4,
+        "bitis": 1.04
+      },
+      {
+        "kelime": "minibüse",
+        "baslangic": 1.04,
+        "bitis": 1.76
+      },
+      {
+        "kelime": "binemem!",
+        "baslangic": 1.76,
+        "bitis": 2.4
+      }
+    ]
+  },
+  {
+    "dosya": "voice/y111-annem-maydanoz/09-sohbet-anne.mp3",
+    "kim": "sohbet-anne",
+    "metin": "Maydanozu halının üstüne koy, ezilmesin.",
+    "ton": null,
+    "sure": 2.496,
+    "kelimeler": [
+      {
+        "kelime": "Maydanozu",
+        "baslangic": 0.0,
+        "bitis": 0.64
+      },
+      {
+        "kelime": "halının",
+        "baslangic": 0.64,
+        "bitis": 1.152
+      },
+      {
+        "kelime": "üstüne",
+        "baslangic": 1.152,
+        "bitis": 1.6
+      },
+      {
+        "kelime": "koy,",
+        "baslangic": 1.6,
+        "bitis": 1.856
+      },
+      {
+        "kelime": "ezilmesin.",
+        "baslangic": 1.856,
+        "bitis": 2.496
+      }
+    ]
+  }
+]

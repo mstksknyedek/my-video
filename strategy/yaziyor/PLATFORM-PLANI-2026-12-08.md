@@ -274,3 +274,21 @@ Kapaklar kanal sahibinin Gemini uygulamasında çizdiği görseller (Drive'da Ge
 Metinler teslim belgelerinde: `strategy/senaryolar/y109-aile-grubu-kap.md`, `strategy/senaryolar/y110-babam-kumanda.md`.
 Metricool (Kısacası Tv): YouTube 463082479 (11 Ara 12:30, Aile Grubu 2), 463082705 (11 Ara 20:30, Babam 2); Instagram 463082951 / TikTok 463097192 (14 Ara 12:30), Instagram 463097476 / TikTok 463100494 (14 Ara 20:30). Kapak: kanal sahibi çizerse eklenecek.
 10 Aralık: YouTube'da iki slot boş geçti; Son Sefer 2 üretilmedi (oylama sonucu ve kareler bekleniyor).
+
+## Y111 ve Y112 (12.12.2026'da üretildi, kural kitabının 12.12 güncellemesiyle)
+
+| Video | Platform | Saat | Metricool id |
+|---|---|---|---|
+| Y111 Annem – maydanoz | YouTube | Pazar 13 Ara 12:30 | 464662563 |
+| Y112 Aile Grubu – kimse aramadı | YouTube | Pazar 13 Ara 20:30 | 464662604 |
+| Y111 Annem – maydanoz | Instagram | Salı 15 Ara 12:30 | 464665587 |
+| Y111 Annem – maydanoz | TikTok | Salı 15 Ara 12:30 | 464665618 |
+| Y112 Aile Grubu – kimse aramadı | Instagram | Salı 15 Ara 20:30 | 464665636 |
+| Y112 Aile Grubu – kimse aramadı | TikTok | Salı 15 Ara 20:30 | 464665657 |
+
+Drive: Y111 video 1028qT_flqS5FZaPprlSynolny_T2Ewfq, Y112 video 1IMMyYwz6lMmZYkPBuvHi-080XsZO73cF; teslim belgeleri
+aynı klasörde. Altı gönderi kurulduktan sonra getScheduledPosts ile doğrulandı (kural 11.3).
+
+Not (12.12.2026 02:50): YouTube'da 12 Aralık 12:30 boş. 12 Aralık 20:30'da planlanan Son Sefer 2'nin YouTube
+gönderisi Metricool'da yok; diğer oturumun işi, kanal sahibine bildirildi. Kemal Bey 2 Instagram gönderisinin yeni
+id'si 464652987 (yorum bir kez değiştirilip geri alındı; içerik aynı).
