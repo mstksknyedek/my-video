@@ -74,9 +74,9 @@ Türkçe konu özeti yazıldı.
 - Babam 2: televizyonun sesi gitti, babam modemi çekti, usta pil değiştirdi
 
 ## Planlandı (yayına girince yukarıya taşı)
-- Annem: "gelirken bir demet maydanoz al", liste pazar, kasap ve halıcıya uzuyor (Y111, YouTube 13 Ara 12:30)
+- Annem: "gelirken bir demet maydanoz al", liste pazar, kasap ve halıcıya uzuyor (Y111, YouTube 12 Ara 12:30)
 - Aile Grubu: Annem "bugün kimse aramadı" diyor; sabah, damat ve yanındaki babamın araması sayılmıyor
-  (Y112, YouTube 13 Ara 20:30)
+  (Y112, YouTube 12 Ara 20:30)
 
 ## Henüz kullanılmamış (08.12.2026 itibarıyla kontrol edildi)
 - Kemal Bey: asansör tamiri aidatını 1. kattaki kiracıya yüklüyor · yeğenine salonu oda olarak öneriyor

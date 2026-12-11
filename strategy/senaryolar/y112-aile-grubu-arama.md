@@ -108,4 +108,4 @@ kimse aramadı. Sorun değil.' olarak düzelt." Babam ve dizi kapakta yok; video
 - [x] Açılış türü: grup mesajı. Bir önceki sohbet videosu silinen mesajla açılıyor.
 - [x] YouTube etiketleri yazıldı (18 etiket, 251 karakter).
 - [x] Kapak promptu yazıldı; tek yazısı ilk karedeki bildirim.
-- [x] Yayın: YouTube 13 Aralık 20:30; Instagram ve TikTok 15 Aralık 20:30 (bölüm 11.1).
+- [x] Yayın: YouTube 12 Aralık 20:30; Instagram ve TikTok 15 Aralık 20:30 (bölüm 11.1).

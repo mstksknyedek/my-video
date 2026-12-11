@@ -279,8 +279,8 @@ Metricool (Kısacası Tv): YouTube 463082479 (11 Ara 12:30, Aile Grubu 2), 46308
 
 | Video | Platform | Saat | Metricool id |
 |---|---|---|---|
-| Y111 Annem – maydanoz | YouTube | Pazar 13 Ara 12:30 | 464662563 |
-| Y112 Aile Grubu – kimse aramadı | YouTube | Pazar 13 Ara 20:30 | 464662604 |
+| Y111 Annem – maydanoz | YouTube | Cumartesi 12 Ara 12:30 | 464667408 |
+| Y112 Aile Grubu – kimse aramadı | YouTube | Cumartesi 12 Ara 20:30 | 464667458 |
 | Y111 Annem – maydanoz | Instagram | Salı 15 Ara 12:30 | 464665587 |
 | Y111 Annem – maydanoz | TikTok | Salı 15 Ara 12:30 | 464665618 |
 | Y112 Aile Grubu – kimse aramadı | Instagram | Salı 15 Ara 20:30 | 464665636 |
@@ -292,3 +292,8 @@ aynı klasörde. Altı gönderi kurulduktan sonra getScheduledPosts ile doğrula
 Not (12.12.2026 02:50): YouTube'da 12 Aralık 12:30 boş. 12 Aralık 20:30'da planlanan Son Sefer 2'nin YouTube
 gönderisi Metricool'da yok; diğer oturumun işi, kanal sahibine bildirildi. Kemal Bey 2 Instagram gönderisinin yeni
 id'si 464652987 (yorum bir kez değiştirilip geri alındı; içerik aynı).
+
+Güncelleme (12.12.2026 02:50, kanal sahibinin isteği): Y111 ve Y112'nin YouTube gönderileri 13 Aralık'tan 12 Aralık
+12:30 ve 20:30'a alındı (yeni id'ler yukarıda, getScheduledPosts ile doğrulandı). Instagram ve TikTok 15 Aralık'ta
+kaldı. Bu yüzden Son Sefer 2'nin YouTube'u 12 Aralık 20:30'a KONMAZ (aynı saate iki video olur, kural 10.2);
+YouTube'da boş olan 13 Aralık 12:30 ya da 20:30'a konur. YouTube 13 Aralık'ta şu an iki saat de boş.

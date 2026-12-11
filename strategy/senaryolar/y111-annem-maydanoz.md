@@ -107,4 +107,4 @@ demet maydanoz al.' olarak düzelt." Halı, kasap ve pazar kapakta yok; videonun
 - [x] Açılış türü: silinen mesaj. Bir önceki sohbet videosu bildirimle açıldı.
 - [x] YouTube etiketleri yazıldı (19 etiket, 283 karakter).
 - [x] Kapak promptu yazıldı; tek yazısı ilk karedeki bildirim.
-- [x] Yayın: YouTube 13 Aralık 12:30; Instagram ve TikTok 15 Aralık 12:30 (bölüm 11.1).
+- [x] Yayın: YouTube 12 Aralık 12:30; Instagram ve TikTok 15 Aralık 12:30 (bölüm 11.1).
