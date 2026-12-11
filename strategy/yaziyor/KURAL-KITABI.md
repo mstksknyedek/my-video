@@ -367,9 +367,10 @@ kuralı uygulanır.
 
 ### 11.1 Takvim
 
-1. YouTube önce çıkar (12:30 ya da 20:30). Aynı video Instagram ve TikTok'a en erken ertesi gün, aynı saat
-   kuralıyla (12:30 / 20:30) çıkar. Instagram ile TikTok aynı saatte çıkabilir (farklı platform), ama aynı
-   platforma aynı saatte iki video konmaz.
+1. Bir video YouTube, Instagram ve TikTok'a **aynı gün, aynı saatte** çıkar (12:30 ya da 20:30). (Kanal sahibinin
+   kararı, 12.12.2026: "YouTube ve Instagram + TikTok için aynı gün paylaş." Önceki uygulamada Instagram ve TikTok
+   YouTube'dan 1–3 gün sonra çıkıyordu; o sıra kaldırıldı.) Bir video için üç gönderi birlikte kurulur, birlikte
+   doğrulanır; biri eksikse video kurulmuş sayılmaz.
 2. Her platformda günde en fazla 2 video; 23:00–08:00 arası hiçbir platforma video konmaz.
 3. Plan dosyası (`strategy/yaziyor/PLATFORM-PLANI-*.md`) her video için üç satır tutar: YouTube, Instagram, TikTok;
    her birinin saati ve güncel Metricool id'si yazılır.

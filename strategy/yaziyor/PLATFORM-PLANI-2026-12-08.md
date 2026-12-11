@@ -297,3 +297,21 @@ Güncelleme (12.12.2026 02:50, kanal sahibinin isteği): Y111 ve Y112'nin YouTub
 12:30 ve 20:30'a alındı (yeni id'ler yukarıda, getScheduledPosts ile doğrulandı). Instagram ve TikTok 15 Aralık'ta
 kaldı. Bu yüzden Son Sefer 2'nin YouTube'u 12 Aralık 20:30'a KONMAZ (aynı saate iki video olur, kural 10.2);
 YouTube'da boş olan 13 Aralık 12:30 ya da 20:30'a konur. YouTube 13 Aralık'ta şu an iki saat de boş.
+
+## Takvim değişikliği (12.12.2026 02:55, kanal sahibinin kararı)
+
+Bundan sonra her video YouTube, Instagram ve TikTok'a aynı gün aynı saatte çıkar (kural kitabı 11.1).
+
+12 Aralık (Metricool'da doğrulandı):
+| Saat | YouTube | Instagram | TikTok |
+|---|---|---|---|
+| 12:30 | Y111 maydanoz (464667408) | Y111 (464669640) | Y111 (464669672) |
+| 20:30 | Y112 kimse aramadı (464667458) | Y112 (464669713) | Y112 (464669734) |
+
+Taslağa alınan (yayınlanmayacak) eski Instagram/TikTok gönderileri: Kemal Bey 1 (12 Ara 12:30: 464669800,
+464669828), Enişte 2 (13 Ara 12:30: 464669873, 464669922), Kemal Bey 2 (13 Ara 20:30: 464669971, 464670014),
+Aile Grubu 2 (14 Ara 12:30: 464670054, 464670087), Babam 2 (14 Ara 20:30: 464670123, 464670149). Metricool'da
+silme aracı yok; taslaktaki gönderi yayınlanmaz. Kanal sahibi isterse ileride yeniden kurulabilir.
+
+13 Aralık ve sonrası: üç platformda da boş. 13 Aralık videoları sonra üretilip eklenecek. Son Sefer 2 (diğer oturum)
+12 Aralık 20:30'a konmaz; o saat Y112'nin.
