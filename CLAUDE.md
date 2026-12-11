@@ -45,9 +45,9 @@ social-content-engine, data-visualization, canvas-design, algorithmic-art, theme
 
 Every new script or video in the voice-message / chat-screen format (SohbetSahnesi, `yaziyor` series) must follow
 `strategy/yaziyor/KURAL-KITABI.md`, which the owner set as binding on 05.12.2026: no script or video outside these
-rules. Read it before writing any such script. Key points: 28–35 s (never over 40), fixed character roster only,
-no empty chat opening, the first frame names the concrete topic (not just a catchphrase or "voice message 3:12"), first joke by 10 s, the video ends on the strongest line with nothing after it (so leave the
+rules. Read it before writing any such script. Key points: 24–30 s (never over 32), fixed character roster only (Annem is the lead), no series number in titles,
+no empty chat opening, the first frame names the concrete topic (not just a catchphrase or "voice message 3:12"), first joke by 6 s, every line is a joke or an escalation, the video ends on the strongest line with nothing after it (so leave the
 story's `soru` field empty; the question goes in the description and pinned comment), at most 2 scripts per day, at most 2 posts per day at 12:30 and 20:30 (never two at once, never 23:00–08:00), a 48-hour check per video (section 10),
-and every delivery uses the 12-part template in section 9 (incl. YouTube tags and a Gemini cover prompt). Upload
+and every delivery uses the 12-part template in section 9 (incl. YouTube tags and a Gemini cover prompt). Metricool YouTube uploads follow section 11 (fixed settings, verify every post, 6-hour check) and the error log in section 12 is read before each new script. Upload
 every finished video to the Drive folder "Kural Kitabına Göre Videolar" (id 181bVOPe-vCk3g8p2Jh5zeB3OFNUio0wM) together with
 its delivery sheet and the cover reference images, without being asked. If the owner's request conflicts with a rule, say so and ask.

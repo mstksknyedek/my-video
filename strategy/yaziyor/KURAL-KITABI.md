@@ -8,6 +8,10 @@
 > 48 saat kontrolü). Dayanağı: Y102–Y104'ün ilk saat verisi ve "Kısacası – Acımasız Kanal Raporu" (son 28 gün).
 > Aynı gün kanal sahibinin kararı: seslendirme bugünkü yöntemle sürer (her satır karakterin sabit sesiyle); kanal
 > sahibinin kendi sesiyle seslendirme yapılmaz.
+> Büyük güncelleme (12.12.2026, kanal sahibinin isteğiyle: "hatalardan ders çıkarıp kural kitabına ekle, bu hataları
+> kesinlikle tekrarlama"): süre, seri başlığı, orta bölüm temposu, paylaşım, karakter odağı, YouTube yükleme ayarları
+> ve yayın sonrası kontroller değişti. Dayanağı: Studio'da en çok izlenen 3 videonun analizi, 9–11 Aralık'ta
+> yüklenen 4 videonun çöküşü ve bölüm 11'deki hata kaydı. Eski kural ile yeni kural çelişirse yenisi geçerlidir.
 
 ## 1. Amaç ve dayandığı veri
 
@@ -20,21 +24,52 @@ gününde (29 Kasım – 5 Aralık 2026, 32 video, 30,6 B görüntüleme) görü
 | %65 – %70 | 2.000 – 2.300 | Battaniye savaşında kedinin yeri garanti (%69,8) |
 | %61 ve altı | yaklaşık 1.000'de durdu | Patron haftaya teslim edilecek raporu bu gece istedi (%56,5) |
 
-Hedefler:
-- İzlemeye devam eden oranı: en az %65, hedef %70.
-- Ortalama izlenme yüzdesi: en az %90.
-- Video başına en az 3 yorum ve en az 1 paylaşım. Şu an paylaşım her videoda 0.
-- 1.000 görüntülemede 2–3 abone. Şu an yaklaşık 1.400 görüntülemede 1 abone.
+**12.12.2026 verisi: en çok izlenen 3 video (Studio, yayından bu yana)**
 
-Kitle: %60 Türkiye, %12 Azerbaycan; %52 kadın; %58'i 25–44 yaş; izlenmenin %61'i telefondan, %21'i televizyondan.
+| Video | Görüntüleme | İzlemeye devam | Ort. izlenen kısım | Beğeni oranı | Abone |
+|---|---|---|---|---|---|
+| «Azaltarak bırakıyorum» hesabı 2031'e çıktı (29 sn) | 5.020 | %73,8 | ~%65 (19 sn) | %1,7 | +2 |
+| Diyetteyim dedim, kapıda üç tepsi börek (30 sn) | 3.845 | %67,7 | ~%48 (14 sn) | %0,9 | +2 |
+| e-Devlet şifresini bu ay yedinci kez sordu (31 sn) | 3.224 | %70,9 | ~%48 (15 sn) | %0,7 | +3 |
+
+Bu tablodan çıkan ders:
+- **Açılış çalışıyor.** İzleyicinin yaklaşık %70'i kaydırmadan izlemeye başlıyor; ilk karede somut konu kuralı
+  (4.8) doğru.
+- **Asıl kayıp ortada.** 30 saniyelik videonun yarısı izleniyor. İzleyici espriye hazırlık yapan satırlarda gidiyor.
+- **Tepki yok.** Beğeni %0,7–1,7, paylaşım 0'a yakın. Espriler gülümsetiyor ama "bunu birine göndermeliyim"
+  dedirtmiyor. Videoyu 3 binden 30 bine taşıyacak sinyal bu.
+- **Bağlanma yok.** İzleyicilerin %87–97'si kanalı ilk kez görüyor; 57.600 görüntülemeye 35 abone (%0,06).
+  İzleyiciyi karakterler değil durumlar çekiyor.
+- **Videolar geç açılabiliyor.** Diyetteyim ve e-Devlet yayından 3 gün sonra izlenmelerini ikiye katladı. Zayıf
+  başlayan video silinmez, yeniden yüklenmez.
+
+Hedefler (48 saat kontrolünde bakılır):
+- İzlemeye devam eden oranı: en az %70, hedef %75.
+- Ortalama izlenen kısım: en az %70, hedef %90 ve üstü (videonun başa dönüp tekrar izlenmesi).
+- Beğeni oranı: en az %3.
+- Video başına en az 3 yorum ve en az 1 paylaşım.
+- 1.000 görüntülemede en az 2 abone.
+
+Kitle: en çok izlenen videolarda 35–44 yaş; Diyetteyim ve e-Devlet'te ağırlıkla kadın, Azaltarak'ta erkek.
+Ülke: Türkiye %51–73, Azerbaycan %8–18. İzlenmenin %61'i telefondan, %21'i televizyondan.
 
 ## 2. Format kuralları
 
-1. Süre 28–35 saniye. 40 saniyeyi geçen senaryo yazma. En iyi beş videonun hepsi 28–42 saniye arasındaydı;
-   1 dakikalık videolar ortalama yarısı kadar izlendi.
+1. Süre 24–30 saniye; 32 saniyeyi geçen video yayınlanmaz. (12.12.2026 değişikliği; önceki kural 28–35 sn idi.)
+   Gerekçe: en iyi üç video bile 30 saniyenin ancak 14–19 saniyesini izletti. Aynı espriler daha kısa sürede
+   verilirse izlenen kısım yükselir. Seslendirme bittikten sonra süre ölçülür; 30 saniyeyi geçen senaryo satır
+   kısaltılarak yeniden seslendirilir, hızlandırılmaz.
 2. Tek sahne, tek çatışma, tek espri hattı. Yan hikâye ekleme.
 3. Konu aile ve gündelik hayat olsun: anne, baba, enişte, teyze, ev sahibi, kiracı, komşu, patron, market, düğün,
    bayram, diyet, kombi, e-Devlet. Kitle bu durumları kendi evinden tanıyor.
+   Öncelik sırası (12.12.2026 verisi): 1) annenin hayatımıza karışması (diyet, yemek, komşu haberi), 2) herkesin
+   evindeki alışkanlık (sigarayı "azaltarak" bırakmak, şifre unutmak), 3) aile grubu ve resmî işler. Ev sahibi ve
+   enişte konuları daha zayıf kaldı; haftada en fazla birer kez.
+8. Konu seçilmeden önce iki soru sorulur ve senaryo belgesine yazılır:
+   - "İzleyici bunu kime gönderir?" Cevap somut bir kişi olmalı (annesine, kardeşine, eşine, aile grubuna).
+     Cevap yoksa konu yazılmaz.
+   - "Bu konu daha önce yayınlandı mı?" `strategy/yaziyor/YAYINLANAN-HIKAYELER.md` ve kanalın güncel Shorts
+     listesi kontrol edilir. Aynı durum başka bir karakterle de olsa tekrar yazılmaz.
 4. Çatışma somut ve tek cümleyle anlatılabilir olsun. İyi örnek: "Bir ekmek almaya gitti, üç mangalla döndü."
    Zayıf örnek: "Kapı önündeki gölgeyi açıklamaya çalışan baba."
 5. Somut sayı, tarih veya nesne kullan: "2031", "bin lira", "üç mangal", "4:37'lik sesli mesaj". Soyut ifadelerden kaçın.
@@ -63,7 +98,12 @@ Kurallar:
    İzleyici bunu bekler hale gelsin.
 3. Bir videoda en fazla 2 karakter konuşur; Aile Grubu videolarında en fazla 4.
 4. Yeni karakter yalnızca kanal sahibi onaylarsa rehbere eklenir.
-5. Aynı karakterle çekilen videoları numaralı seri olarak düşün: "Enişte Dosyaları 4".
+5. Seri adı ve bölüm numarası yalnızca iç takip içindir (dosya adı, teslim belgesi, plan). Başlıkta, ilk karede ve
+   açıklamada yer almaz (12.12.2026 değişikliği; bkz. 7. bölüm, başlık 4). İzleyicilerin %90'dan fazlası kanalı
+   ilk kez görüyor; "2" numarası onlara bir şey söylemiyor, "1'ini kaçırdım" hissi veriyor.
+6. Ana karakter Annem ❤️'dir. Haftadaki videoların en az yarısında Annem ya konuşan ya da konu olan kişidir.
+   Amaç izleyicinin bir yüzü tanıyıp onun için geri gelmesidir; altı karakter eşit dağıtıldığında hiçbiri
+   tanınmıyor.
 
 ## 4. İlk kare ve açılış
 
@@ -94,13 +134,20 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
 | Saniye | Ne olur |
 |---|---|
 | 0 – 2 | İlk kare: çatışmayı gösteren bildirim ya da mesaj |
-| 2 – 10 | Durum netleşir ve ilk espri gelir |
-| 10 – 25 | Çatışma her mesajda bir adım büyür; en az 2 espri daha |
-| 25 – 33 | En güçlü cümle; video bu cümlede biter |
+| 2 – 6 | İlk espri |
+| 6 – 22 | Her 4–5 saniyede yeni bir gülme anı; her biri bir öncekinden daha absürt |
+| 22 – 30 | En güçlü cümle; video bu cümlede biter |
 
-1. İlk espri en geç 10. saniyede gelsin. «Kum beji mi fildişi mi?» videosunda espri geç geldi, izleyici baştan
-   sona azar azar koptu ve ortalama izlenme %76'da kaldı.
-2. Her 5–7 saniyede yeni bir bilgi ya da ters köşe olsun. Aynı espriyi iki kez söyleme.
+1. İlk espri en geç 6. saniyede gelsin (12.12.2026 değişikliği; önceki sınır 10. saniyeydi). İzleyici açılışı
+   geçiyor (%70) ama ilk espriyi beklerken gidiyor.
+2. Her 4–5 saniyede yeni bir gülme anı ya da ters köşe olsun. Aynı espriyi iki kez söyleme.
+2a. **Satır testi (orta bölüm kuralı).** Her satır için senaryo belgesine bir kelime yazılır: "espri" ya da
+   "yükseltme". İkisi de değilse satır silinir. Hazırlık, açıklama, selam, "tamam", "anladım" satırı yazılmaz.
+   En iyi üç videoda izleyicinin yarısı tam bu satırlarda gitti.
+2b. **Yükselen zincir.** Çatışma her mesajda bir basamak büyür; aynı basamakta iki mesaj olmaz. Zayıf örnek:
+   "pil bitmiş" (tek espri, sonda). Güçlü örnek: "pil bitmiş" → "usta 500 lira istedi" → "babam ustaya çay da
+   koydu" → "ustaya kumandanın yedeğini de sipariş etti".
+2c. Bir videoda en fazla 9 mesaj balonu olur. Fazlası ortayı uzatır.
 3. Uygulamanın kendi anlarını espri olarak kullan: uzun süre "yazıyor…" görünüp kaybolması, "Bu mesaj silindi",
    mavi tik olup cevap gelmemesi, yanlış gruba atılan mesaj, sesli mesajın 2x hızda dinlenmesi, "son görülme" saati.
 4. Sesli mesaj süresini espri malzemesi yap ama ekranda dinletilen kısım 8 saniyeyi geçmesin.
@@ -119,7 +166,11 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
    %102 ortalama izlenmesi, izleyicinin videoyu baştan tekrar izlediğini gösteriyor.
 3. Son cümle bir soruyu açık bıraksın ya da izleyicinin kendi hayatından bir cevabı tetiklesin.
 4. Her senaryoda izleyicinin "bu tam bizim enişte" deyip birine göndereceği bir an olsun. Senaryoyu teslim ederken
-   bu anı ayrıca işaretle.
+   bu anı ayrıca işaretle ve kime gönderileceğini yaz (kural 2.8).
+4a. Son cümle bir gülümseme değil, kahkaha ya da "aynen bizim ev" tepkisi hedefler. Son cümle tek başına
+   okunduğunda komik değilse son cümle değildir; senaryodaki en komik satır sona taşınır.
+4b. Video sonunda ekranda paylaşım ya da abone çağrısı yazılmaz (6.1). Paylaşım çağrısı yalnızca sabit yorumda ve
+   açıklamanın soru satırında olur: "Bunu annesi böyle olan birine gönderin."
 5. Devam bölümü yalnızca izlemeye devam oranı %70'i geçen videolar için yazılır; devam videosu tek başına da
    anlaşılır olmalı.
 
@@ -130,8 +181,13 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
 2. Somut ayrıntı içersin: sayı, tarih, nesne ya da kişi. İyi örnekler: "Bir ekmek almaya gitti, üç mangalla
    döndü", "Ev sahibi «bin lira» dedi, kiracı rahatladı sanıyordu".
 3. Esprinin sonunu başlıkta verme.
-4. Seri videolarında seri adı ve bölüm numarası başlıkta yer alsın. Aynı serinin iki bölümüne birbirine benzeyen
-   başlık yazma.
+4. Başlıkta seri adı ve bölüm numarası yer almaz ("Babam 2:", "Enişte Dosyaları 2:" yazılmaz). (12.12.2026
+   değişikliği.) Numaralı başlıkla yüklenen 4 video 2, 7, 412 ve 1.052 görüntülemede kaldı; numarasız
+   başlıklı en iyi 6 video 1.300–3.800 aldı. Aynı karakterin iki videosuna birbirine benzeyen başlık yazma.
+6. Başlık izleyicinin kendi hayatını işaret edebilir: "Annesi böyle olan herkes bilir", "Her evde bir e-Devlet
+   şifresi soran var". Bu kalıp haftada en az 2 videoda denenir.
+7. Başlık, Instagram ve TikTok başlıklarıyla aynıdır; platforma göre değişen tek şey açıklamanın sonundaki
+   etiketlerdir.
 5. Başlıkta en fazla 1 emoji; tamamı büyük harf yok.
 
 **Açıklama**
@@ -150,6 +206,9 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
    etiketleme çağrısı ("Bunu yapan eniştenizi etiketleyin").
 3. Haftada bir videoda şu çağrıyı kullan: "Sizin başınıza gelen en efsane mesajı yazın, en iyisini videoya
    çeviriyoruz."
+4. Sabit yorum o videonun hikâyesine aittir. Başka videodan kopyalanmaz; teslimden ve her Metricool
+   güncellemesinden önce hikâyeyle karşılaştırılır. (Hata: Kemal Bey 2'nin Instagram gönderisinde başka bir
+   hikâyenin "rutubet" sorusu duruyordu; 12.12.2026'da düzeltildi.)
 
 **YouTube etiketleri** (kanal sahibinin eki, 05.12.2026)
 1. Her video için YouTube Studio'daki "Etiketler" alanına yapıştırılacak, virgülle ayrılmış bir liste yaz. Bu alan
@@ -161,7 +220,9 @@ Her senaryo aşağıdaki zaman çizelgesine otursun.
 4. Küçük harf ve Türkçe karakterlerle yaz; esprinin sonunu ele veren etiket yazma.
 
 **Kapak promptu** (kanal sahibinin eki, 05.12.2026)
-1. Her video için Gemini'ye (Nano Banana) verilecek Türkçe bir kapak promptu yaz.
+1. Her yeni video için Gemini'ye (Nano Banana) verilecek Türkçe bir kapak promptu yaz. Yayınlanmış ya da kapağı
+   zaten çizilmiş video için prompt yazılmaz; önce Drive klasöründe kapak var mı bakılır. Kapakları kanal sahibi
+   çizer; Claude görsel üretmez, görsel API'si çağırmaz.
 2. Dikey 9:16; kanalın avatar stilinde (sıcak tonlu el çizimi çizgi film, yumuşak gölge, temiz koyu kontur).
 3. Prompta eklenecek referans görselleri adıyla belirt ve Drive klasörüne koy: videodaki karakterin avatarı
    (`public/brand/avatar/`) ve telefon sahibinin o videoya uyan yüz ifadesi (`public/brand/ifade/`). Karakterler
@@ -195,6 +256,15 @@ Aşağıdakilerin her biri kanalda yaşanmış ya da veride görülmüş bir hat
 | Gece yarısı ya da aynı saate iki video koymak | 01:00'de çıkan Annem 1 akıştan 7 görüntüleme aldı; aynı dakikada çıkan iki video birbiriyle yarışır |
 | Videonun sonuna ekranda soru ya da "Devamı yarın" eklemek | Kural 6.1 ve 6.5; soru açıklamaya ve sabit yoruma yazılır |
 | Tutmayan videoyu aynı hikâyeyle yeniden yüklemek | "37 yıl sonra gelen mektup" 3 kez yüklendi; özgün olmayan içerik riski. Konu yeni bir hikâyeyle yazılır |
+| Başlığa seri adı ve bölüm numarası yazmak | 9–11 Aralık'taki 4 numaralı başlık 2–1.052 görüntülemede kaldı (kural 7, başlık 4) |
+| Hazırlık satırı yazmak (selam, açıklama, "tamam", "anladım") | En iyi üç videoda bile izleyicinin yarısı ortada gitti (kural 5.2a) |
+| Tek esprili, sonu tahmin edilen hikâye | Babam 2 ("pil bitmiş") ilk saatlerde %21 izlenme, 0 beğeni |
+| 30 saniyeyi geçen video | 30 sn'lik videolar ortalama 14–19 sn izlendi (kural 2.1) |
+| Yayınlanmış bir hikâyeyi başka karakterle ya da başka sözlerle yeniden önermek | Kemal Bey 2 için önerilen "kira +1000" eski bir videonun tekrarıydı (kural 2.8) |
+| Başka videonun sabit yorumunu ya da açıklamasını kopyalamak | Kemal Bey 2'nin Instagram yorumunda başka hikâyenin sorusu vardı (kural 7, sabit yorum 4) |
+| Videoyu "Gizli" ya da "Yüklendi" durumunda bırakmak | "Sınav notunu soran babaya…" Gizli kaldı, 1 görüntüleme aldı (bölüm 11) |
+| Bir yayın saatini boş bırakmak ya da planı kontrol etmeden güne başlamak | 10 Aralık'ta iki YouTube saati de boş geçti (bölüm 10, yayın saati 4) |
+| Yayın sonrası kontrol yapmadan bir sonraki videoyu yüklemek | 11 Aralık'taki iki video 2 ve 7 görüntülemede kaldı, sorun ancak ertesi gün görüldü (bölüm 10, 6 saat kontrolü) |
 
 ## 9. Teslim şablonu ve kontrol listesi
 
@@ -219,13 +289,19 @@ teslim belgesi ve kapak referans görselleri (klasörde aynı adla zaten varsa t
 
 Teslimden önce her maddeyi kontrol et; biri eksikse senaryoyu düzeltmeden gönderme.
 
-- [ ] Süre 28–35 saniye.
+- [ ] Süre 24–30 saniye (seslendirme sonrası ölçüldü; 32'yi geçmiyor).
+- [ ] Konu YAYINLANAN-HIKAYELER.md ve kanalın güncel Shorts listesiyle karşılaştırıldı; tekrar değil.
+- [ ] "Kime gönderilir?" sorusunun somut cevabı yazıldı.
+- [ ] Her satırın yanında "espri" ya da "yükseltme" yazıyor; hazırlık satırı yok; en fazla 9 balon.
+- [ ] İlk espri 6. saniyeden önce.
+- [ ] Son cümle tek başına okunduğunda komik.
+- [ ] Başlıkta seri adı ve bölüm numarası yok.
+- [ ] Sabit yorum bu videonun hikâyesine ait.
 - [ ] Karakterler sabit rehberden.
 - [ ] İlk kare 8 kelimeyi geçmiyor ve çatışmayı gösteriyor.
 - [ ] İlk karede somut konu var; yalnızca alışkanlık cümlesi ya da sesli mesaj süresi değil (kural 4.8).
 - [ ] İlk 2 saniyede selamlaşma ya da logo yok.
-- [ ] İlk espri 10. saniyeden önce.
-- [ ] Her 5–7 saniyede yeni bir bilgi ya da ters köşe var.
+- [ ] Her 4–5 saniyede yeni bir gülme anı ya da ters köşe var.
 - [ ] Video en güçlü cümlede bitiyor; sonrasında hiçbir şey yok.
 - [ ] Son cümle ilk kareye bağlanıyor.
 - [ ] Paylaşılacak an işaretli.
@@ -249,15 +325,106 @@ Teslimden önce her maddeyi kontrol et; biri eksikse senaryoyu düzeltmeden gön
 2. Her saate tek video konur; iki video aynı saatte yayınlanmaz.
 3. 23:00 – 08:00 arasına video konmaz. 01:00'de çıkan Annem 1 akıştan yalnızca 7 görüntüleme aldı; aynı
    şablonla gündüz çıkan Aile Grubu 1 normalin üstüne çıktı.
+4. Her gün 12:00'den önce Metricool'da o günün ve ertesi günün YouTube, Instagram ve TikTok gönderileri listelenir.
+   Boş saat varsa ya o gün video üretilir ya da kanal sahibine "bu saat boş kalacak" diye yazılır. Saat sessizce
+   boş bırakılmaz. (Hata: 10 Aralık'ta iki YouTube saati de boş geçti; 12 Aralık 20:30'daki Son Sefer 2'nin YouTube
+   gönderisi kurulmamıştı.)
+5. Plan dosyası (`strategy/yaziyor/PLATFORM-PLANI-*.md`) ile Metricool aynı olmalı. Planda olup Metricool'da olmayan
+   gönderi, kurulmamış gönderidir.
+
+**6 saat kontrolü (12.12.2026 eki)**
+YouTube'a çıkan her videonun yayından 6 saat sonra Studio'daki görüntüleme sayısına bakılır (kanal sahibinden ekran
+görüntüsü ya da Metricool'un YouTube analitiği). 100'ün altındaysa video akışa girmemiştir; bu içerik değil dağıtım
+sorunudur. O zaman bölüm 11'deki ayarlar o videoda tek tek kontrol edilir ve kanal sahibine aynı gün bildirilir.
+Sonraki video, sorun bulunmadan aynı yolla yüklenmez.
 
 **48 saat kontrolü**
 Her video yayınından 48 saat sonra Studio'daki üç sayıya bakılır ve sonuç haftalık plana yazılır.
 
 | Metrik | Eşik | Altındaysa |
 |---|---|---|
-| İzlemeye devam eden | %65 (hedef %70) | Sorun açılışta. O karakterin sonraki bölümünde ilk kare değişir; aynı video yeniden yüklenmez. |
+| İzlemeye devam eden | %70 (hedef %75) | Sorun açılışta. O karakterin sonraki bölümünde ilk kare değişir; aynı video yeniden yüklenmez. |
+| Ortalama izlenen kısım | %70 | Sorun ortada. Sonraki senaryoda satır testi (5.2a) daha sert uygulanır, süre 26 saniyenin altına iner. |
 | Beğeni oranı | %3 | Son zayıf. Sonraki senaryoda bitiş cümlesi daha güçlü ve ilk kareye bağlı yazılır. |
 | Görüntüleme | 2.000 | O konu bir süre bırakılır. 2.000'i geçen konular yeni hikâyelerle tekrar işlenir. |
 
 Kontrol yalnızca 48 saati dolan videolar için yapılır; ilk saatlerin verisi oynaktır ve tek başına kural
 değiştirmez.
+
+## 11. YouTube'a yükleme (Metricool) kuralları
+
+(12.12.2026 eki. Kanal sahibi 08.12.2026'da yüklemeyi tamamen Claude'a bıraktı; yükleme Metricool'un "Kısacası Tv"
+markası üzerinden yapılır, cmcreklam markasına hiçbir zaman dokunulmaz.)
+
+**Neden bu bölüm var:** Metricool ile yüklemeye başlanan 8 Aralık'tan sonra yeni videolar giderek daha az gösterildi:
+Son Sefer 1 24, Kemal Bey 2 412, Enişte 2 1.052, Aile Grubu 2 2 ve Babam 2 7 görüntüleme (11 Aralık videoları
+ilk 6–12 saat). Öncesindeki videolar 1.300–3.800 aldı. Nedeni kesin değil: başlıktaki seri numarası, Metricool'un
+yükleme yolu ya da içerik olabilir. Bu yüzden aşağıdaki ayarlar sabitlenir ve test kuralı uygulanır.
+
+**Her YouTube gönderisinde sabit ayarlar (youtubeData)**
+
+| Alan | Değer |
+|---|---|
+| type | `short` |
+| privacy | `public` |
+| madeForKids | `false` (çocuklara özel değil; true olursa yorum kapanır ve akış daralır) |
+| category | `COMEDY` (sohbet videoları); Son Sefer için `ENTERTAINMENT` |
+| title | Kural 7'ye uygun başlık; seri adı ve numara yok; en fazla 60 karakter |
+| tags | Teslim belgesinin 11. maddesindeki liste, birebir |
+| isAiGeneratedContent | `false`. Çizgi film ve sohbet ekranı gerçekçi bir kişi ya da olay gibi görünmüyor; YouTube'un etiket şartı gerçekçi sentetik içerik için. Seslendirme yapay ses olsa da karakterler kurgusaldır ve açıklamada "Karakterler ve olaylar kurgusaldır." yazar. Bu karar değişirse kanal sahibine sorulur. |
+| notifySubscribers | Gönderilmez (varsayılan: abonelere bildirilir) |
+| text (açıklama) | Kural 7'deki 4 satırlık açıklama |
+| media | Drive'daki videonun "bağlantıya sahip herkes" paylaşımlı adresi ya da Metricool'un static.metricool.com kopyası |
+| videoThumbnailUrl | Kanal sahibinin çizdiği kapak varsa eklenir; yoksa gönderilmez. Shorts akışında kapak değil ilk kare görünür; kapak kanal sayfası ve arama içindir. |
+
+**Yükleme sırası**
+1. Video Drive'a yüklenir, paylaşım "bağlantıya sahip herkes" yapılır.
+2. Her platform için ayrı gönderi kurulur: YouTube, Instagram (REEL, ilk yorum = sabit yorum), TikTok.
+3. Kurduktan hemen sonra `getScheduledPosts` ile üç gönderinin de listede olduğu, saatin, başlığın ve sabit yorumun
+   doğru olduğu kontrol edilir. Kontrol edilmeyen gönderi kurulmuş sayılmaz. (Hata: bir oturum kopması 14 Aralık
+   20:30'daki Instagram ve TikTok gönderilerini düşürmüştü.)
+4. Gönderi güncellenince Metricool yeni id verir; plan dosyasına yeni id yazılır.
+5. YouTube'da sabit yorum API ile sabitlenemez. Yayından sonra kanal sahibine "şu yorumu sabitle" diye tek satır
+   yazılır.
+
+**Yayından sonra**
+1. Yayından 1 saat sonra videonun Studio'da "Herkese açık" olduğu doğrulanır (kanal sahibinin ekran görüntüsü ya da
+   Metricool analitiği). "Gizli", "Liste dışı" ya da "Yüklendi" durumunda kalan video aynı gün kanal sahibine
+   bildirilir. ("Sınav notunu soran babaya…" Gizli kaldı ve fark edilmedi.)
+2. 6 saat ve 48 saat kontrolleri bölüm 10'a göre yapılır.
+
+**Yükleme yolu testi (12–19 Aralık)**
+1. Bu hafta YouTube'a çıkan videolarda başlıkta numara olmaz; ayarlar yukarıdaki tablodadır.
+2. Numarasız başlıkla Metricool'dan çıkan videolar 6 saatte yine 100'ün altında kalırsa sorun yükleme yoludur.
+   O zaman kanal sahibine sorulur: YouTube videoları Studio'dan elle (ya da Studio'nun kendi zamanlamasıyla)
+   yüklenir, Instagram ve TikTok Metricool'da kalır.
+3. Test sonucu bu bölüme yazılır.
+
+## 12. Hata kaydı ve alınan dersler (12.12.2026)
+
+Aşağıdaki hatalar bu kanalda yapıldı. Her biri yukarıdaki bir kurala bağlandı; yeni senaryo ve video üretirken bu
+tablo baştan sona okunur.
+
+| # | Hata | Sonucu | Kural |
+|---|---|---|---|
+| 1 | Başlığa seri adı ve numara yazıldı ("Babam 2:", "Aile Grubu 2:") | Son 4 video 2–1.052 görüntüleme | 3.5, 7 başlık 4 |
+| 2 | Espriye hazırlık yapan satırlar | İzleyicinin yarısı ortada gidiyor (ort. %48 izlenme) | 5.2a, 5.2b |
+| 3 | Tek esprili, sonu tahmin edilen hikâye (pil bitmiş) | Babam 2: %21 izlenme, 0 beğeni | 5.2b, 6.4a |
+| 4 | 30–35 saniyelik videolar | Ortalama 14–19 sn izleniyor | 2.1 |
+| 5 | Paylaşılacak an "kime" sorusu olmadan yazıldı | Paylaşım ~0, beğeni %0,7–1,7 | 2.8, 6.4 |
+| 6 | Altı karakter eşit dağıtıldı | %90+ izleyici yeni, abone oranı %0,06 | 3.6 |
+| 7 | Yayınlanmış hikâye yeniden önerildi (kira +1000) | Kanal sahibi yakaladı, iş boşa gitti | 2.8 |
+| 8 | Yayınlanmış videolar için yeniden kapak promptu yazıldı | Kanal sahibinin zamanı boşa gitti | 9: kapak promptu yalnızca yeni video için |
+| 9 | Sabit yorum başka hikâyeden kaldı (rutubet) | Yorum hikâyeyle uyuşmuyordu | 7 sabit yorum 4 |
+| 10 | Başlık 60 karakteri aştı, biri esprinin sonunu verdi | Teslimden önce düzeltildi | 7 başlık 1, 3 |
+| 11 | Etiket karakter sayısı yanlış hesaplandı | Teslimden önce düzeltildi | 9: sayı script ile ölçülür |
+| 12 | Senaryo seslendirmeden sonra 38 sn çıktı (Aile Grubu 2) | Yeniden yazılıp seslendirildi | 2.1: süre ölçülür |
+| 13 | 10 Aralık'ın iki YouTube saati boş geçti; 12 Aralık 20:30'un YouTube gönderisi kurulmadı | Kanal 1 gün videosuz kaldı | 10 yayın saati 4, 5 |
+| 14 | Oturum kopmasıyla düşen gönderiler fark edilmedi | Doğrulamayla yakalandı, yeniden kuruldu | 11 yükleme sırası 3 |
+| 15 | Video "Gizli" kaldı | 1 görüntüleme | 11 yayından sonra 1 |
+| 16 | Gece, sabah erken ve aynı anda iki video yayınlandı | 11 video 1–16 görüntülemede kaldı | 10 yayın saati 1–3 |
+| 17 | Aynı hikâye üç kez yüklendi ("37 yıl") | 284–889 görüntüleme, özgün olmayan içerik riski | 8 |
+| 18 | Teşhis tek veriyle konuldu ("sorun ilk saniyede") | Studio verisi açılışın iyi (%70) olduğunu gösterdi | Karar Studio'nun izlemeye devam, izlenen kısım ve trafik kaynağı verisiyle verilir; tahmin "kesin değil" diye yazılır |
+
+**Sayılar elle değil script ile ölçülür.** Başlık uzunluğu, etiket karakter sayısı ve video süresi teslimden önce
+komutla ölçülür; teslim belgesine ölçülen sayı yazılır.
