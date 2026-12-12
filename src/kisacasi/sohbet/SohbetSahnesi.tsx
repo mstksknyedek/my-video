@@ -96,6 +96,9 @@ export type Hikaye = {
 };
 
 // CC0 (reasanka, Freesound 383023), no credit needed. Kept very quiet under the voices.
+// KURAL-KITABI v2 10.5: channel handle shown as a faint watermark.
+const FILIGRAN = "@kısacasıtv";
+
 const VARSAYILAN_MUZIK: Efekt = { dosya: "short-ukulele-loop-01.mp3", ses: 0.07 };
 
 export type SohbetProps = {
@@ -126,7 +129,11 @@ const ACILIS_EN_AZ = 2.0;
 // A deleted-message opening keeps the lock screen up a little longer so "Bu mesaj silindi" can be read.
 const SILINDI_EK = 0.9;
 
-type Zaman = { yazmaBaslar: number; gelir: number; sure: number };
+// KURAL-KITABI v2 10.3: every bubble is on screen, fully readable, at least 0.2 s before its voice starts.
+const OKUMA_ONCESI = 0.2;
+
+/** gelir: the bubble lands; ses: its voice starts (OKUMA_ONCESI later, except on the lock screen). */
+type Zaman = { yazmaBaslar: number; gelir: number; ses: number; sure: number };
 
 const zamanla = (h: Hikaye, sesler: SohbetProps["sesler"]): Zaman[] => {
   let t = h.acilis?.tur === "cevapsiz" ? ACILIS_EN_AZ : 0.15;
@@ -135,14 +142,15 @@ const zamanla = (h: Hikaye, sesler: SohbetProps["sesler"]): Zaman[] => {
       // First message is read aloud on the lock screen, right after the notification sound.
       const sure = sesler?.[0]?.sure ?? tahminiSure(s.metin);
       t = Math.max(ACILIS_EN_AZ, 0.35 + sure + 0.15) + (h.acilis?.tur === "silindi" ? SILINDI_EK : 0);
-      return { yazmaBaslar: 0, gelir: 0.35, sure };
+      return { yazmaBaslar: 0, gelir: 0.35, ses: 0.35, sure };
     }
     t += s.bekle ?? 0;
     const yazmaBaslar = t;
     const gelir = t + yazmaSuresi(s.metin);
+    const ses = gelir + OKUMA_ONCESI;
     const sure = sesler?.[i]?.sure ?? tahminiSure(s.metin);
-    t = gelir + Math.max(0.5, sure + ARA);
-    return { yazmaBaslar, gelir, sure };
+    t = ses + Math.max(0.5, sure + ARA);
+    return { yazmaBaslar, gelir, ses, sure };
   });
 };
 
@@ -172,7 +180,7 @@ export const sohbetMetadata: CalculateMetadataFunction<SohbetProps> = async ({ p
   const son = z[z.length - 1];
   return {
     durationInFrames: Math.ceil(
-      (son.gelir + son.sure + (hikaye.soru ? SORU_GECIKME + SORU_SURESI : SON_BEKLEME)) * FPS,
+      (son.ses + son.sure + (hikaye.soru ? SORU_GECIKME + SORU_SURESI : SON_BEKLEME)) * FPS,
     ),
     props: { ...props, hikaye, sesler },
   };
@@ -183,9 +191,12 @@ export const sohbetMetadata: CalculateMetadataFunction<SohbetProps> = async ({ p
 /* ------------------------------------------------------------------------------------------ */
 
 const SOHBET = { x: 118, y: 462, w: 844, h: 1205 };
-const BALON_MAX = 640;
-const YAZI = 44;
-const SATIR = 56;
+// KURAL-KITABI v2 10.2: big text (at least 60 px on the 1080 px frame), at most 3 lines per bubble,
+// at most 5 bubbles on screen at once.
+const BALON_MAX = 770;
+const YAZI = 60;
+const SATIR = 74;
+const EN_FAZLA_BALON = 5;
 const DOLGU_X = 30;
 const DOLGU_Y = 22;
 const SAAT_SATIRI = 34;
@@ -382,7 +393,9 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
   const kilitSonu = acilisSonu(hikaye, z);
   const altlar: number[] = [];
   yukseklik.reduce((y, h, i) => ((altlar[i] = y + BOSLUK + h), altlar[i]), 0);
-  const kaydirma = (i: number) => Math.max(0, altlar[i] + BOSLUK - SOHBET.h);
+  // Keep the newest bubble in view and push everything older than the last EN_FAZLA_BALON above the top.
+  const kaydirma = (i: number) =>
+    Math.max(0, altlar[i] + BOSLUK - SOHBET.h, i >= EN_FAZLA_BALON ? altlar[i - EN_FAZLA_BALON] + BOSLUK / 2 : 0);
 
   let gorunen = -1;
   z.forEach((zi, i) => {
@@ -394,22 +407,6 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
     const p = spring({ frame: frame - z[gorunen].gelir * fps, fps, config: { damping: 200 }, durationInFrames: 12 });
     kayma = interpolate(p, [0, 1], [once, kaydirma(gorunen)]);
   }
-
-  // Words spoken so far in line i: from the voice's word timings, else spread over the estimated duration.
-  const soylenen = (i: number) => {
-    const kelimeler = hikaye.satirlar[i].metin.split(" ");
-    const gecen = t - z[i].gelir;
-    const zaman = sesler?.[i]?.kelimeler;
-    if (zaman && zaman.length === kelimeler.length) return zaman.filter((k) => k.baslangic <= gecen).length;
-    const agirlik = kelimeler.map((k) => k.length + 1);
-    const toplam = agirlik.reduce((a, b) => a + b, 0);
-    let birikim = 0;
-    return agirlik.filter((a) => {
-      const bas = (birikim / toplam) * z[i].sure;
-      birikim += a;
-      return bas <= gecen;
-    }).length;
-  };
 
   // Who is typing right now?
   const yazan = z.findIndex((zi) => t >= zi.yazmaBaslar && t < zi.gelir);
@@ -479,11 +476,11 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
                 ben={s.kim === hikaye.ben}
                 saat={saatEkle(hikaye.saat, Math.floor(z[i].gelir / 12))}
                 giris={spring({ frame: frame - z[i].gelir * fps, fps, config: { damping: 14, stiffness: 180 } })}
-                kelime={soylenen(i)}
+                kelime={Infinity}
                 tur={s.tur}
                 sesliSure={s.sesliSure}
-                ilerleme={Math.min(1, Math.max(0, (t - z[i].gelir) / Math.max(0.1, z[i].sure)))}
-                silindi={s.tur === "silindi" && t >= z[i].gelir + z[i].sure + 0.5}
+                ilerleme={Math.min(1, Math.max(0, (t - z[i].ses) / Math.max(0.1, z[i].sure)))}
+                silindi={s.tur === "silindi" && t >= z[i].ses + z[i].sure + 0.5}
                 uye={hikaye.grup?.[s.kim]}
                 sarsinti={
                   s.sars
@@ -523,10 +520,10 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
 
       {/* End question to the viewer, then the always-moving like / comment / subscribe row */}
       {hikaye.soru ? (
-        <SoruKarti soru={hikaye.soru} baslar={z[z.length - 1].gelir + z[z.length - 1].sure + SORU_GECIKME} />
+        <SoruKarti soru={hikaye.soru} baslar={z[z.length - 1].ses + z[z.length - 1].sure + SORU_GECIKME} />
       ) : null}
       <EtkilesimCubugu
-        soruBaslar={hikaye.soru ? z[z.length - 1].gelir + z[z.length - 1].sure + SORU_GECIKME : null}
+        soruBaslar={hikaye.soru ? z[z.length - 1].ses + z[z.length - 1].sure + SORU_GECIKME : null}
       />
 
       {/* Phone owner's reaction in the corner (KURAL-KITABI 5.5) */}
@@ -536,6 +533,22 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
       {hikaye.acilis && t < kilitSonu + 0.4 ? (
         <KilitEkrani hikaye={hikaye} sonu={kilitSonu} />
       ) : null}
+
+      {/* KURAL-KITABI v2 10.5: faint channel watermark in the middle of the screen */}
+      <div
+        style={{
+          position: "absolute",
+          top: 900,
+          width: 1080,
+          textAlign: "center",
+          font: `800 72px "${BODY_FONT}"`,
+          color: "#000000",
+          opacity: 0.17,
+          pointerEvents: "none",
+        }}
+      >
+        {FILIGRAN}
+      </div>
 
       {/* Sound */}
       {hikaye.acilis ? (
@@ -563,7 +576,7 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
         />
       ) : null}
       {hikaye.soru ? (
-        <Sequence from={Math.round((z[z.length - 1].gelir + z[z.length - 1].sure + SORU_GECIKME) * fps)}>
+        <Sequence from={Math.round((z[z.length - 1].ses + z[z.length - 1].sure + SORU_GECIKME) * fps)}>
           <Audio name="Soru" src={staticFile("sfx/pop.mp3")} volume={0.35} />
         </Sequence>
       ) : null}
@@ -591,7 +604,7 @@ export const SohbetSahnesi: React.FC<SohbetProps> = ({ hikaye, sesler }) => {
               </Sequence>
             ) : null}
             {ses ? (
-              <Sequence from={Math.round(z[i].gelir * fps)}>
+              <Sequence from={Math.round(z[i].ses * fps)}>
                 <Audio name={`${i + 1} ${s.kim}: ${s.metin.slice(0, 20)}`} src={staticFile(ses.dosya)} volume={0.95} />
               </Sequence>
             ) : null}

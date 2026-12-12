@@ -44,7 +44,7 @@ bile listede. Başa dönünce sitem baştan okunur.
 "Damat araması da sayılmaz." ve son cümle. Kime: kardeşe ya da aile grubuna.
 
 ## 7. Başlık (3 seçenek)
-1. Annesi «bugün kimse aramadı» diyen herkes bilir *(önerilen, 47 karakter; kural 7.6 denemesi)*
+1. Annem: Bugün kimse aramadı *(yayındaki başlık, 26 karakter; 12.12.2026 v2 kural 12.1 için 47 karakterlik «Annesi «bugün kimse aramadı» diyen herkes bilir» yerine)*
 2. Annem aile grubuna yazdı: Bugün kimse aramadı (45)
 3. Sabah yarım saat konuştuk, annem «kimse aramadı» dedi (53)
 

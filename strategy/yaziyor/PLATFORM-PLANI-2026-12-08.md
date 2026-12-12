@@ -315,3 +315,9 @@ silme aracı yok; taslaktaki gönderi yayınlanmaz. Kanal sahibi isterse ileride
 
 13 Aralık ve sonrası: üç platformda da boş. 13 Aralık videoları sonra üretilip eklenecek. Son Sefer 2 (diğer oturum)
 12 Aralık 20:30'a konmaz; o saat Y112'nin.
+
+## 12 Aralık 16:09 – Y112 başlığı v2 kuralına göre kısaltıldı
+
+Kural kitabı v2 (başlık en fazla 45 karakter) için "Annesi «bugün kimse aramadı» diyen herkes bilir" (47) üç
+platformda "Annem: Bugün kimse aramadı" (26) yapıldı. Yeni Metricool id'leri (20:30): YouTube 465167198,
+Instagram 465167345, TikTok 465167430. Son Sefer kanal sahibinin kararıyla askıda; bu kanala yüklenmiyor.
