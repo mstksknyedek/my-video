@@ -44,10 +44,14 @@ social-content-engine, data-visualization, canvas-design, algorithmic-art, theme
 ## Sesli mesaj / sohbet videoları: KESİN KURAL
 
 Every new script or video in the voice-message / chat-screen format (SohbetSahnesi, `yaziyor` series) must follow
-`strategy/yaziyor/KURAL-KITABI.md`, which the owner set as binding on 05.12.2026: no script or video outside these
-rules. Read it before writing any such script. Key points: 24–30 s (never over 32), fixed character roster only (Annem is the lead), no series number in titles,
-no empty chat opening, the first frame names the concrete topic (not just a catchphrase or "voice message 3:12"), first joke by 6 s, every line is a joke or an escalation, the video ends on the strongest line with nothing after it (so leave the
-story's `soru` field empty; the question goes in the description and pinned comment), at most 2 scripts per day, at most 2 posts per day at 12:30 and 20:30 (never two at once, never 23:00–08:00), a 48-hour check per video (section 10),
-and every delivery uses the 12-part template in section 9 (incl. YouTube tags and a Gemini cover prompt). Metricool uploads to YouTube, Instagram and TikTok (all three are Claude's job) follow section 11 (fixed settings per platform, verify every post, post-publish status and 6-hour checks) and the error log in section 12 is read before each new script. Upload
+`strategy/yaziyor/KURAL-KITABI.md` (v2, 12.12.2026; first set binding by the owner on 05.12.2026): no script or video
+outside these rules. Read it before writing any such script. Key points: the owner approves every script first via the
+one-screen approval package (11.1); topics pass the three share-gate questions and score 7+/10 (4.2, 4.3); 20–28 s
+(never over 30); fixed roster shown by role name (Annem is the lead); first joke by 5 s; bubbles max 8 words (9 per
+one-to-one chat, 11 per group); every line is a joke or an escalation; at least one "aynen bizim ev" line; the video ends
+on the strongest line with nothing after it (leave the story's `soru` field empty); titles max 45 characters with no
+series number; at most 2 posts per day at 12:30 and 20:30, same day and time on YouTube, Instagram and TikTok via
+Metricool (section 13, verify every post); 6-hour and 48-hour checks (section 14); the error log (section 17) is read
+before each new script; every delivery uses the template in 11.2. Upload
 every finished video to the Drive folder "Kural Kitabına Göre Videolar" (id 181bVOPe-vCk3g8p2Jh5zeB3OFNUio0wM) together with
 its delivery sheet and the cover reference images, without being asked. If the owner's request conflicts with a rule, say so and ask.
