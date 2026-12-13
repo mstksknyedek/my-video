@@ -26,7 +26,7 @@ Kanal sahibinin tek işi senaryoyu onaylamaktır. Onaydan önceki ve sonraki her
 2. **Konu bul.** Bölüm 4'teki konu havuzundan ve güncel takvimden (4.6) 5 aday çıkar. Her adayı konu puanıyla (4.3)
    puanla. 7'nin altındakiler elenir. `YAYINLANAN-HIKAYELER.md` ve kanalın güncel Shorts listesiyle tekrar kontrolü
    yapılır (4.4).
-3. **Onay paketi hazırla.** En yüksek puanlı 2 konu için senaryo yaz (bölüm 5–9) ve kanal sahibine **onay paketi**
+3. **Onay paketi hazırla.** En yüksek puanlı 3 konu için senaryo yaz (bölüm 5–9) ve kanal sahibine **onay paketi**
    olarak gönder (bölüm 11.1). Onay paketi tek ekranda okunur: çatışma, ilk kare, balonlar, son cümle, başlık.
 4. **Onayı bekle.** Kanal sahibi "1", "2", "ikisi de" ya da düzeltme yazar. Onaysız senaryo üretilmez.
    Kanal sahibinin düzeltmesi aynı gün uygulanır ve yeniden onaya sunulmaz; yalnızca büyük değişiklikte (çatışma ya
@@ -141,7 +141,7 @@ kalabalık; fark yaratacak şey konu seçimi, tipler ve paylaşım tasarımı.
 | Tek format, net kimlik | Açıklama: "Veli grubu, aile grubu ve WhatsApp sohbetlerinden komik skeçler… her gün 14:00 ve 18:00" | Üç format, açıklama formatı söylemiyor | 3.1, 15 |
 | Sabit yayın saati | Günde 2, saatler açıklamada | 4–6 video/gün dönemleri oldu | 13.1 |
 | Filigran | Ekranın ortasında silik @ailekomedisi | Yok | 10.5 |
-| Hacim | 103 ve 468 video | 44 video | Sabır: kural 13.1 günde 2'yi aşmaz, ama her gün 2 dolu olmalı |
+| Hacim | 103 ve 468 video | 44 video | Kural 13.1: günde 3 video, her saat dolu |
 
 ### 2.3 Kısacası'nın rakipten iyi olduğu yerler (korunacak)
 
@@ -572,10 +572,15 @@ Shorts ("komik shorts", "türkçe shorts"). Esprinin sonunu ele veren etiket yaz
 
 ### 13.1 Takvim
 
-1. **[KORUNDU]** Günde en fazla 2 video: 12:30 ve 20:30 (Türkiye saati). Her saate tek video. 23:00–08:00 arası video
-   konmaz.
-2. **[YENİ]** Günde 2 saat de dolu olmalı; ama kaliteli 2. senaryo yoksa o saat boş bırakılır ve kanal sahibine
-   "20:30 boş kalacak, 2. senaryo puanı 7'nin altında" diye yazılır. Zayıf video, boş saatten kötüdür.
+1. **[DEĞİŞTİ 13.12.2026]** Günde 3 video: 12:30, 17:30 ve 20:30 (Türkiye saati). Her saate tek video. 23:00–08:00
+   arası video konmaz. Gerekçe (Studio, 15 Kasım – 13 Aralık): videoların ~%30'u YouTube'da hiç dağıtılmıyor ve bu oran
+   günde 4–6 video (1–6 Aralık, 28 videodan 8'i) ile günde 2 video (7–12 Aralık, 14 videodan 4–5'i) arasında
+   değişmedi. Günde 2'ye inince kanalın günlük toplam izlenmesi 5.600–7.800'den 425–3.400'e düştü. "Videolar birbirinin
+   kitlesini yiyor" teşhisi veriyle desteklenmedi. Deneme 13–26 Aralık (14 gün); 27 Aralık'ta 14.5 raporuyla
+   değerlendirilir, o güne kadar bu kural değiştirilmez. Kararı kanal sahibi ajana bıraktı ("hangisinde en iyi sonucu
+   alacağız ona sen karar ver").
+2. **[DEĞİŞTİ]** Üç saat de dolu olmalı; ama konu puanı 7'nin altında kalan senaryo yerine o saat boş bırakılır ve
+   kanal sahibine yazılır. Zayıf video, boş saatten kötüdür. Günde en fazla 3 senaryo yazılır.
 3. **[KORUNDU]** Bir video YouTube, Instagram ve TikTok'a aynı gün, aynı saatte çıkar. Üç gönderi birlikte kurulur,
    birlikte doğrulanır; biri eksikse video kurulmuş sayılmaz.
 4. **[KORUNDU]** Her gün 12:00'den önce Metricool'da o günün ve ertesi günün gönderileri listelenir. Plan dosyası
@@ -679,7 +684,7 @@ hashtag'ler değişir.
 | Metrik | Eşik | Hedef | Altındaysa |
 |---|---|---|---|
 | İzlemeye devam eden (YT) | %70 | %75 | Sorun açılışta; sonraki videoda ilk kare değişir |
-| Ortalama izlenen kısım (YT) | %75 | %90+ | Sorun ortada; balonlar kısalır, süre 24 sn altına iner |
+| Ortalama izlenen kısım (YT) | %50 | %65+ | Sorun ortada; balonlar kısalır, süre 24 sn altına iner. Veri (13.12): %60–65 → 2–5 bin; %48 → 3–4 bin; %38–44 → 1–2 bin; %14–23 → 400–1.100 |
 | Paylaşım / 1.000 izlenme | 2 | 10+ | Paylaşım kapısı zayıf; sonraki konuda "kime gönderilir" daha somut |
 | Yorum / 1.000 izlenme | 1 | 5+ | Tartışma sorusu zayıf; taraf seçtiren soruya geç |
 | Abone / 1.000 izlenme | 2 | 5+ | Karakter tanınmıyor; Annem ❤️ oranını artır |
@@ -739,7 +744,7 @@ Her biri kanalda yaşanmış ya da veride görülmüş bir hatadır.
 | Aynı hikâyeyi yeniden yüklemek | "37 yıl" 3 kez yüklendi; özgün olmayan içerik riski |
 | Aynı esprili konuyu 14 günden önce tekrar işlemek [YENİ] | Referans: tekrar 730 binden 14 bine düşürdü |
 | Gerçek kişilere ait viral ses kaydı | Hak talebi ve "yeniden kullanılan içerik" riski |
-| Günde 2'den fazla video, aynı saate iki video, gece video | 2–5 Aralık'ta 11 video 1–20 izlenmede kaldı |
+| Günde 3'ten fazla video, aynı saate iki video, gece video | Aynı saatte iki video ve gece yüklenen videolar 1–20 izlenmede kaldı |
 | Başlığa seri adı ve numara | Numaralı 4 video 2–1.052 izlenme |
 | 45 karakterden uzun başlık [DEĞİŞTİ] | Telefonda kesiliyor |
 | Hazırlık satırı (selam, açıklama, "tamam", "anladım") | İzleyicinin yarısı ortada gidiyor |
@@ -785,6 +790,9 @@ bir kurala bağlanır.
 | 21 | [YENİ] Kanal açıklaması içerikle uyuşmuyor ("güncel konular") | Kanalı açan izleyici formatı anlamıyor | 15.1 |
 | 22 | [YENİ] Günde 4–6 video yüklendi (2–5 Aralık) | Videolar birbirinin kitlesini yedi | 13.1.1 |
 | 23 | [YENİ] "Gölge" videosu eski kitapta zayıf örnek yazıldı | Instagram'da kanalın en iyisiydi | 4.1 |
+
+| 24 | [YENİ 13.12] "Günde 4–6 video birbirini yiyor" teşhisiyle günde 2'ye inildi | Dağıtılmama oranı ~%30'da kaldı, günlük toplam izlenme düştü | 13.1.1 |
+| 25 | [YENİ 13.12] Ortalama izlenen kısım hedefi %75–90 yazıldı, veriyle karşılaştırılmadı | Kanalın en iyi videoları %48–65'te; gerçekçi hedef %50+ | 14.3 |
 
 **Sayılar elle değil script ile ölçülür.** Başlık uzunluğu, balon kelime sayısı, etiket karakter sayısı ve video
 süresi teslimden önce komutla ölçülür; teslim belgesine ölçülen sayı yazılır.
