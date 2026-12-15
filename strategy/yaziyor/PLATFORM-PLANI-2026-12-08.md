@@ -321,3 +321,12 @@ silme aracı yok; taslaktaki gönderi yayınlanmaz. Kanal sahibi isterse ileride
 Kural kitabı v2 (başlık en fazla 45 karakter) için "Annesi «bugün kimse aramadı» diyen herkes bilir" (47) üç
 platformda "Annem: Bugün kimse aramadı" (26) yapıldı. Yeni Metricool id'leri (20:30): YouTube 465167198,
 Instagram 465167345, TikTok 465167430. Son Sefer kanal sahibinin kararıyla askıda; bu kanala yüklenmiyor.
+
+## 16 Aralık 12:30 – Kısacası Sahne: Ozan Taksi (kanal sahibinin isteği, sohbet formatı dışı)
+
+Kanal sahibi kendi hazırladığı stand-up videosunu (57 sn) üç platformda paylaşmamı istedi ("sabah uygun saatte";
+başlık, açıklama, etiketleri ajana bıraktı). Kural 3.1 (kanalda yalnızca sohbet ekranı komedisi) ile çelişiyor;
+kanal sahibine bildirildi. Drive'a 7 MB sınırı için 6,7 MB'a sıkıştırılmış kopya yüklendi
+(10WyhrAGi3gi5F5oROvt6ahW0MJRR7pDD). Başlık "Eve gitmek için havalimanına gittim 🚕". Gerçekçi yapay zekâ insanı
+olduğu için üç platformda yapay zekâ etiketi açık. Metricool: YouTube 470294476, Instagram 470294683,
+TikTok 470294999.
