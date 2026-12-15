@@ -54,4 +54,4 @@ series number; 3 posts per day at 12:30, 17:30 and 20:30 (trial 13–26 Dec), sa
 Metricool (section 13, verify every post); 6-hour and 48-hour checks (section 14); the error log (section 17) is read
 before each new script; every delivery uses the template in 11.2. Upload
 every finished video to the Drive folder "Kural Kitabına Göre Videolar" (id 181bVOPe-vCk3g8p2Jh5zeB3OFNUio0wM) together with
-its delivery sheet and the cover reference images, without being asked. If the owner's request conflicts with a rule, say so and ask.
+its delivery sheet and the cover reference images, without being asked. The only other format allowed on the channel is "Kısacası Sahne" stand-up (rule 3.4: the owner makes the video, Claude packages and posts it with the AI label on). If the owner's request conflicts with a rule, say so and ask.

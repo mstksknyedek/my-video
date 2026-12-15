@@ -174,6 +174,17 @@ kalabalık; fark yaratacak şey konu seçimi, tipler ve paylaşım tasarımı.
    durum kendi cümlelerimizle yeniden yazılır.
 
 ---
+4. **[YENİ 16.12.2026]** İkinci kalıcı format: **Kısacası Sahne** (stand-up). Kanal sahibinin kararı ("Kurala ekle").
+   3.1'deki "yalnızca sohbet ekranı" kuralının tek istisnasıdır; Gecikmiş Mektuplar ve Son Sefer bu istisnaya girmez.
+   - Videoyu kanal sahibi hazırlar; ajan izler, paketler (başlık, açıklama, sabit yorum, etiket) ve yükler.
+   - Sohbet ekranına özel kurallar (balon, açılış türü, 20–28 sn süre, kadro) bu formata uygulanmaz. Süre en fazla
+     60 sn. Başlık (12.1), açıklama (12.2), sabit yorum (12.3), etiket (12.4), takvim (13.1), yükleme (13.2–13.3) ve
+     yayın sonrası kontroller (14) aynen geçerlidir. Bir Sahne videosu günün 3 saatinden birini kullanır.
+   - Gerçekçi görünen yapay zekâ insanı içerdiği için üç platformda yapay zekâ etiketi açılır (YouTube
+     `isAiGeneratedContent: true`, Instagram `isAiGenerated: true`, TikTok `isAigc: true`).
+   - Küfür seste de altyazıda da sansürlü olmalıdır; değilse yüklemeden önce kanal sahibine yazılır.
+   - Açıklamanın ikinci satırı izleyicinin kendi hikâyesini soran sorudur ("Sizi en son hangi taksici…").
+   - Her Sahne videosunun 48 saat sonucu aynı haftanın sohbet videolarıyla karşılaştırılır (14.5 raporunda).
 
 ## 4. Konu seçimi ve paylaşım kapısı
 
@@ -600,7 +611,7 @@ Shorts ("komik shorts", "türkçe shorts"). Esprinin sonunu ele veren etiket yaz
 | category | `COMEDY` |
 | title | 12.1'e uygun başlık |
 | tags | Teslim belgesindeki liste, birebir |
-| isAiGeneratedContent | `false` (çizgi film ve sohbet ekranı gerçekçi kişi/olay gibi görünmüyor; açıklamada "Karakterler ve olaylar kurgusaldır." yazar). Karar değişirse kanal sahibine sorulur. |
+| isAiGeneratedContent | Sohbet videolarında `false` (çizgi film ve sohbet ekranı gerçekçi kişi/olay gibi görünmüyor; açıklamada "Karakterler ve olaylar kurgusaldır." yazar). Kısacası Sahne videolarında `true` (3.4). Karar değişirse kanal sahibine sorulur. |
 | notifySubscribers | Gönderilmez (varsayılan) |
 | text | 12.2'deki açıklama |
 | firstCommentText | Sabit yorum (sabitleme API ile yapılamaz; kanal sahibine "şu yorumu sabitle" yazılır) |
@@ -738,7 +749,7 @@ Her biri kanalda yaşanmış ya da veride görülmüş bir hatadır.
 | 8 kelimeden uzun balon (ilk grup önerisi hariç) [YENİ] | Okuma yükü; rakiplerde balon 1–8 kelime |
 | Her videoda yeni sabit karakter | Geri dönen izleyici yok |
 | Karakteri yalnızca özel isimle göstermek [YENİ] | İzleyici "ev sahibi"ni tanır, "Kemal Bey"i tanımaz |
-| Kanala sohbet ekranı dışında format yüklemek [YENİ] | Kimlik karışıklığı; Son Sefer YouTube'da 24 izlenme |
+| Kanala sohbet ekranı ve Kısacası Sahne (3.4) dışında format yüklemek [YENİ] | Kimlik karışıklığı; Son Sefer YouTube'da 24 izlenme |
 | "Kime gönderilir" ve "hangi taraf" sorusu olmadan konu [DEĞİŞTİ] | 44 videoda 3 paylaşım |
 | Açıklama alanına görsel/kapak tarifi | Yayındaki bir videoda bu hata var |
 | Aynı hikâyeyi yeniden yüklemek | "37 yıl" 3 kez yüklendi; özgün olmayan içerik riski |
