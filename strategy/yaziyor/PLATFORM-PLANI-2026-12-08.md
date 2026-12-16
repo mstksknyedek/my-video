@@ -330,3 +330,9 @@ kanal sahibine bildirildi. Drive'a 7 MB sınırı için 6,7 MB'a sıkıştırıl
 (10WyhrAGi3gi5F5oROvt6ahW0MJRR7pDD). Başlık "Eve gitmek için havalimanına gittim 🚕". Gerçekçi yapay zekâ insanı
 olduğu için üç platformda yapay zekâ etiketi açık. Metricool: YouTube 470294476, Instagram 470294683,
 TikTok 470294999.
+
+## 17 Aralık 12:30 – Kısacası Sahne: Ozan Kahve (kural 3.4)
+
+Başlık "Kafede kahve fotoğrafı çekenler ☕"; yapay zekâ etiketi üç platformda açık. Drive 14RXeid3kJe7yE9_wTZC6m5MN1K3E2Svw
+(6,1 MB kopya). Metricool: YouTube 471881485, Instagram 471882987, TikTok 471883058. Kapak kanal sahibinden bekleniyor;
+gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taksi üç platformda PUBLISHED.
