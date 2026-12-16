@@ -336,3 +336,8 @@ TikTok 470294999.
 Başlık "Kafede kahve fotoğrafı çekenler ☕"; yapay zekâ etiketi üç platformda açık. Drive 14RXeid3kJe7yE9_wTZC6m5MN1K3E2Svw
 (6,1 MB kopya). Metricool: YouTube 471881485, Instagram 471882987, TikTok 471883058. Kapak kanal sahibinden bekleniyor;
 gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taksi üç platformda PUBLISHED.
+
+### Ozan Kahve: cover added (17.12.2026 00:57)
+- Cover: the owner's second image ("KAHVE 40 DAKİKA POZ VERDİ"), Drive 1JFxoOQm_vc6ouhlcAZUIZNGhtJ-Bj1l_ (in "Kural Kitabına Göre Videolar").
+- New ids: YT 471907925, IG 471907797, TT 471907865 (uuids unchanged). Time unchanged: 17 Dec 12:30.
+- The YouTube Shorts cover only shows if YouTube has enabled Shorts thumbnails for the channel.
