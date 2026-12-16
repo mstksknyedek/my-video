@@ -97,7 +97,7 @@ export type Hikaye = {
 
 // CC0 (reasanka, Freesound 383023), no credit needed. Kept very quiet under the voices.
 // KURAL-KITABI v2 10.5: channel handle shown as a faint watermark.
-const FILIGRAN = "@kısacasıtv";
+const FILIGRAN = "@kisacasitv";
 
 const VARSAYILAN_MUZIK: Efekt = { dosya: "short-ukulele-loop-01.mp3", ses: 0.07 };
 

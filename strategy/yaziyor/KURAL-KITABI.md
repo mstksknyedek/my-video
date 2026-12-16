@@ -439,7 +439,7 @@ Açılış şu an iyi çalışıyor (%68–74 kaydırmadan izliyor). Bu bölüm 
 3. **[YENİ]** Her balon, sesi başlamadan en az 0,2 sn önce ekranda belirir; izleyici okurken duyar. Ses hızı
    doğal konuşma hızındadır; hızlandırılmaz.
 4. **[KORUNDU]** Alt kısımda Shorts butonları için sade alan bırakılır; önemli yazı alt %20'ye konmaz.
-5. **[YENİ]** Ekranın ortasında silik (%15–20 opaklık) "@kısacasıtv" filigranı durur. Gerekçe: rakipler kullanıyor;
+5. **[YENİ]** Ekranın ortasında silik (%15–20 opaklık) "@kisacasitv" filigranı durur. Gerekçe: rakipler kullanıyor;
    videonun başka hesaplarca kopyalanmasını zorlaştırır ve kanal adını hatırlatır. Kanal etiketinin doğru yazımı
    kanal sahibine teyit ettirilir (12.2 madde 5).
 6. **[KORUNDU]** Bildirim sesi 0,0 sn'de, ilk ses 0,35 sn'de. Mesaj geliş sesi her balonda aynıdır; kahkaha efekti
@@ -540,8 +540,8 @@ Biri eksikse video gönderilmez.
 2. **[DEĞİŞTİ]** İkinci satır: tartışma sorusu (4.2). Taraf seçtiren soru tercih edilir ("Sizce 500 TL fazla mı?").
 3. **[KORUNDU]** Üçüncü satır: "Karakterler ve olaylar kurgusaldır."
 4. **[KORUNDU]** Son satır: 3 hashtag; biri her zaman #Kısacası, diğer ikisi konu.
-5. **[KORUNDU]** Kanal etiketi yalnızca kanal sahibinin doğruladığı yazımla kullanılır (@Kısacasıtv / @kisacasitv
-   hangisinin tıklanabilir olduğu doğrulanana kadar eklenmez).
+5. **[DEĞİŞTİ 17.12.2026]** Kanal etiketinin doğru yazımı **@kisacasitv** (Türkçe karakter yok; kanal sahibi
+   doğruladı). Filigranda, açıklamada ve her yerde bu yazım kullanılır.
 6. **[KORUNDU]** Açıklama alanına görsel tarifi, kapak tarifi, prompt ya da üretim notu asla yazılmaz.
    (Gecikmiş Mektuplar videosunda bu hata yayında.)
 
@@ -814,7 +814,7 @@ süresi teslimden önce komutla ölçülür; teslim belgesine ölçülen sayı y
 
 1. ~~YouTube'da 20'nin altında kalan 11 videonun Studio'daki trafik kaynağı ve kısıtlama durumu (14.2.3).~~
    12 Aralık'ta cevaplandı: kısıtlama yok, akış denemesi yapılmadı (bkz. 14.2 "Studio verileri").
-2. Kanal etiketinin tıklanabilir yazımı: @Kısacasıtv mı, @kisacasitv mi.
+2. ~~Kanal etiketinin tıklanabilir yazımı.~~ 17 Aralık'ta cevaplandı: @kisacasitv.
 3. Gecikmiş Mektuplar ve Son Sefer'in geleceği: ayrı kanal mı, bırakılsın mı, gizlensin mi (3.1, 15.3).
 4. Filigran ve büyük yazı değişikliği video şablonunda uygulanabiliyor mu (10.2, 10.5).
 5. TikTok'ta For You trafiği Metricool'da boş geliyor; TikTok uygulamasındaki video analitiğinden "Senin İçin"
