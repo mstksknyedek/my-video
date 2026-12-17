@@ -348,3 +348,10 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Title "Karısına park ettiren adam 🚗"; AI label on all three; first comment on YT/IG: "Park ederken 'biraz daha, biraz daha' diyen kişiyi etiketleyin 🚗".
 - Ids: YT 473605097 (uuid -2025614717044375383), IG 473605264 (uuid -8388948887164140862), TT 473605295 (uuid 4322658599108300746).
 - Cover: owner's Gemini image ("'DUR' DEMEYİ UNUTTUM"), Drive 1q8K1X-oTWIzdwIsq8nU4liejsd-cNgOB, attached 18.12 01:16. New ids: YT 473609494, IG 473609746, TT 473609824 (uuids unchanged).
+
+### Ozan Berber (Kısacası Sahne), 19 Dec 2026 12:30
+- Video: Ozan_Berber_altyazili_v2.mp4 (22.4 s). Swear audible once (9.95–11.1 s); bleeped the same way as Park (owner chose the bleep for Park). Drive 1Iu476zja2HHGfCH5c_UZe5z13nLQ6UIY (Ozan_Berber_bipli.mp4).
+- Metricool media: https://static.metricool.com/planner/202612/8483139-file-15799422294783132120.mp4
+- Title "Berberde "süper olmuş" diyen adam ✂️"; AI label on all three; first comment YT/IG: "Berbere 'süper olmuş' deyip kapüşonla gezen arkadaşınızı etiketleyin ✂️".
+- Ids: YT 473680629 (uuid 6683667559199231987), IG 473681646 (uuid 2342215484737077988), TT 473681754 (uuid -4269779189872767801).
+- Cover: prompt given to the owner; attach when the image arrives.
