@@ -347,4 +347,4 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Metricool media: https://static.metricool.com/planner/202612/8483139-file-5306461112195441626.mp4
 - Title "Karısına park ettiren adam 🚗"; AI label on all three; first comment on YT/IG: "Park ederken 'biraz daha, biraz daha' diyen kişiyi etiketleyin 🚗".
 - Ids: YT 473605097 (uuid -2025614717044375383), IG 473605264 (uuid -8388948887164140862), TT 473605295 (uuid 4322658599108300746).
-- Cover: prompt given to the owner; attach when the image arrives.
+- Cover: owner's Gemini image ("'DUR' DEMEYİ UNUTTUM"), Drive 1q8K1X-oTWIzdwIsq8nU4liejsd-cNgOB, attached 18.12 01:16. New ids: YT 473609494, IG 473609746, TT 473609824 (uuids unchanged).
