@@ -341,3 +341,10 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Cover: the owner's second image ("KAHVE 40 DAKİKA POZ VERDİ"), Drive 1JFxoOQm_vc6ouhlcAZUIZNGhtJ-Bj1l_ (in "Kural Kitabına Göre Videolar").
 - New ids: YT 471907925, IG 471907797, TT 471907865 (uuids unchanged). Time unchanged: 17 Dec 12:30.
 - The YouTube Shorts cover only shows if YouTube has enabled Shorts thumbnails for the channel.
+
+### Ozan Park (Kısacası Sahne), 18 Dec 2026 12:30
+- Video: Ozan_Park_altyazili.mp4 (28.7 s). The swear was audible twice in the audio (6.0 s, 20 s); with the owner's approval a 1 kHz bleep was added at 6.0–6.7 s and 19.85–20.8 s. Drive 1cgxQO0dzIfjRAExJrZi2hac7AaEQwoM_ (Ozan_Park_bipli.mp4).
+- Metricool media: https://static.metricool.com/planner/202612/8483139-file-5306461112195441626.mp4
+- Title "Karısına park ettiren adam 🚗"; AI label on all three; first comment on YT/IG: "Park ederken 'biraz daha, biraz daha' diyen kişiyi etiketleyin 🚗".
+- Ids: YT 473605097 (uuid -2025614717044375383), IG 473605264 (uuid -8388948887164140862), TT 473605295 (uuid 4322658599108300746).
+- Cover: prompt given to the owner; attach when the image arrives.
