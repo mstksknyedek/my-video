@@ -354,4 +354,4 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Metricool media: https://static.metricool.com/planner/202612/8483139-file-15799422294783132120.mp4
 - Title "Berberde "süper olmuş" diyen adam ✂️"; AI label on all three; first comment YT/IG: "Berbere 'süper olmuş' deyip kapüşonla gezen arkadaşınızı etiketleyin ✂️".
 - Ids: YT 473680629 (uuid 6683667559199231987), IG 473681646 (uuid 2342215484737077988), TT 473681754 (uuid -4269779189872767801).
-- Cover: prompt given to the owner; attach when the image arrives.
+- Cover: owner's Gemini image ("'SÜPER OLMUŞ' DEDİM"), Drive 1S3onStlp49E7xhbhJ7u2oXVYjnORel1e, attached 18.12 02:21. New ids: YT 473683783, IG 473683855, TT 473683919 (uuids unchanged).
