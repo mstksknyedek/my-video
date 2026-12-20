@@ -132,7 +132,15 @@ Hedef uzunluk: ~25 dk ≈ 3.400–3.600 İngilizce kelime (sakin tempo, dakikada
 
 ---
 
-## 2. turda yapılacaklar (senaryodan önce)
+## 2. tur sonucu (20.12.2026)
+- ✅ Gaziantep UNESCO gastronomi şehri: Aralık 2015 ([Daily Sabah 14.12.2015](https://dailysabah.com/food/2015/12/14/unesco-announces-gaziantep-as-world-gastronomy-city)).
+- ⚠️ Yoğurt: Ankara Üniv. ders kaynağı Dîvân ve Kutadgu Bilig'de "bugünkü anlamıyla" geçtiğini söylüyor
+  ([Ankara Üniv.](https://acikders.ankara.edu.tr/mod/resource/view.php?id=3125)); birincil metin görülmedi →
+  senaryoda "according to scholars" dili kullanıldı.
+- ⚠️ Simit: 1593 Üsküdar kaydının akademik kaynağı bulunamadı → senaryoda yalnızca "16. yüzyıl kayıtları" denildi.
+- ✅ Selçuklu Anadolusu Türk mutfağının oluşum evresi: [Marmara Üniv. tezi](https://openaccess.marmara.edu.tr/entities/publication/93324d93-e2e7-4e7e-8070-6d7120ebc690), [Batu 2018](https://doaj.org/article/7a195fd5eb6748a685495c158e114da0).
+
+## İlk planda 2. tura bırakılanlar
 1. Dîvân'da "yoğurt" maddesinin birincil metinden teyidi.
 2. Simit 1525 / 1593 kayıtlarının Türkçe akademik kaynakla teyidi.
 3. Gaziantep 2015 tarihinin UNESCO sayfasından teyidi.
