@@ -355,3 +355,10 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Title "Berberde "süper olmuş" diyen adam ✂️"; AI label on all three; first comment YT/IG: "Berbere 'süper olmuş' deyip kapüşonla gezen arkadaşınızı etiketleyin ✂️".
 - Ids: YT 473680629 (uuid 6683667559199231987), IG 473681646 (uuid 2342215484737077988), TT 473681754 (uuid -4269779189872767801).
 - Cover: owner's Gemini image ("'SÜPER OLMUŞ' DEDİM"), Drive 1S3onStlp49E7xhbhJ7u2oXVYjnORel1e, attached 18.12 02:21. New ids: YT 473683783, IG 473683855, TT 473683919 (uuids unchanged).
+
+### Ozan Baba Çocuk (Kısacası Sahne), 21 Dec 2026 12:30
+- Video: ElevenLabs_Ozan_Baba_Cocuk_v2_video_Composition_1.mp4 (46.4 s, under the 60 s Sahne limit). No profanity in subtitles. Compressed to 720x1280 for Drive: 1kyBapYriqboKYLhR6Tc33EH0HOAhmnku (Ozan_Baba_Cocuk.mp4).
+- Metricool media: https://static.metricool.com/planner/202612/8483139-file-7050701205065519357.mp4
+- Title "Oğluma oyunda bilerek yenilmem 🎮"; AI label on all three; first comment YT/IG: "Konsolda çocuğuna hiç acımayan babayı etiketleyin 🎮".
+- Ids: YT 477498304 (uuid -6901413819426780777), IG 477498601 (uuid -4185348023930961618), TT 477498646 (uuid -6371578234030503604).
+- Cover: prompt given to the owner; attach when the image arrives.
