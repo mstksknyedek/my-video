@@ -140,6 +140,22 @@ Hedef uzunluk: ~25 dk ≈ 3.400–3.600 İngilizce kelime (sakin tempo, dakikada
 - ⚠️ Simit: 1593 Üsküdar kaydının akademik kaynağı bulunamadı → senaryoda yalnızca "16. yüzyıl kayıtları" denildi.
 - ✅ Selçuklu Anadolusu Türk mutfağının oluşum evresi: [Marmara Üniv. tezi](https://openaccess.marmara.edu.tr/entities/publication/93324d93-e2e7-4e7e-8070-6d7120ebc690), [Batu 2018](https://doaj.org/article/7a195fd5eb6748a685495c158e114da0).
 
+## 3. tur: genişletme için (20.12.2026)
+- ✅ Helvahane: helva, baklava, şekerleme, şerbet; başhekim burada macun ve ilaç hazırlardı. Şerbethane 2026'da
+  restore edilip açıldı. ⚠️ Sabun üretimi kaynaklarda net değil → söylenmedi.
+  Kaynak: [Daily Sabah](https://www.dailysabah.com/arts/topkapi-palace-reopens-restored-ottoman-sherbet-kitchen/news), [Hürriyet DN](https://www.hurriyetdailynews.com/topkapi-palace-reopens-sherbethane-with-expanded-display-224560).
+- ✅ Tereyağı çoğunlukla Kırım ve Balkanlardan; buz Bursa dağlarından, sarayda toprağa gömülerek saklanırdı; saray
+  sofrasında su yerine şerbet ve hoşaf; pirinç dönemin büyük kısmında seçkinlerin yiyeceği (Tülay Artan).
+  Kaynak: [Artan (Sabancı)](https://research.sabanciuniv.edu/21932/), [Gazi Üniv. kar ve buz temini](https://ataum.gazi.edu.tr/view/page/47355/fax:+903122213202), [Muslim Heritage](https://muslimheritage.com/ottoman-palace-cuisine-of-the-classical-period/).
+  ⚠️ "Pirincin Mısır'dan geldiği" doğrulanamadı → söylenmedi.
+- ✅ Evliya: İstanbul esnafını 1.100 olarak verir, onlarca bölüm ayırır; bozacılar ayrı esnaf; simidi araba
+  tekerleğine benzetir (Dikkaya 2011).
+  Kaynak: [Bilkent](https://repository.bilkent.edu.tr/items/048d10e0-1155-48d5-a88f-55940454f942), [Demirtaş, KU](https://nors.ku.dk/english/research-files/sound-language-and-the-making-of-urban-space/06_dermitas_hearing_sonic_memories_of_evliya_celebi.pdf).
+- ✅ Mısır (bitki) = "mısır buğdayı / Egyptian wheat"; Avrupa'da "Turkish wheat/corn".
+  Kaynak: [Wiktionary](https://kaweah.freedombox.rocks/kiwix/wiktionary_en_all_maxi_2023-04/M%C4%B1s%C4%B1r), [JSTOR Daily](https://daily.jstor.org/translating-corn).
+- ✅ Yeniçeri bölük komutanının adı "çorbacı". Kaynak: [Atlas Obscura](https://atlasobscura.com/articles/what-did-janissaries-eat).
+- ✅ Baklava Alayı'nı Fatih Belediyesi yeniden canlandırdı. Kaynak: [Daily Sabah 2017](https://www.dailysabah.com/feature/2017/06/07/baklava-procession-sweet-ottoman-ramadan-tradition-revived).
+
 ## İlk planda 2. tura bırakılanlar
 1. Dîvân'da "yoğurt" maddesinin birincil metinden teyidi.
 2. Simit 1525 / 1593 kayıtlarının Türkçe akademik kaynakla teyidi.
