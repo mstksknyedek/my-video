@@ -361,4 +361,5 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Metricool media: https://static.metricool.com/planner/202612/8483139-file-7050701205065519357.mp4
 - Title "Oğluma oyunda bilerek yenilmem 🎮"; AI label on all three; first comment YT/IG: "Konsolda çocuğuna hiç acımayan babayı etiketleyin 🎮".
 - Ids: YT 477498304 (uuid -6901413819426780777), IG 477498601 (uuid -4185348023930961618), TT 477498646 (uuid -6371578234030503604).
-- Cover: owner's Gemini image ("RÖVANŞTA 6-0 YEDİM"), Drive 1i2xCtS_yS5WW902t0rpoXIZTpD03DKRl, attached 21.12 00:02. New ids: YT 477504474, IG 477505200, TT 477506359 (uuids unchanged). The TV in the cover shows an EA logo and two real club crests (Gemini added them); flagged to the owner.
+- Cover: owner's Gemini image ("RÖVANŞTA 6-0 YEDİM"), Drive 1i2xCtS_yS5WW902t0rpoXIZTpD03DKRl, attached 21.12 00:02. New ids: YT 477504474, IG 477505200, TT 477506359 (uuids unchanged). The TV in that cover showed an EA logo and two real club crests (Gemini added them); flagged to the owner, who sent a logo-free version.
+- Cover replaced 21.12 00:04 with the logo-free version, Drive 1m4gwLztGDw5cik3-N7Chp86xfq05LVw6. New ids: YT 477508698, IG 477508776, TT 477508899.
