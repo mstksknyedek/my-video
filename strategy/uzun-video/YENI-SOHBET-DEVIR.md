@@ -41,6 +41,8 @@ Hazırlanma: 20.12.2026. Bu dosyayı yeni sohbetin başında Claude'a okut.
 
 ## 4. Açık kararlar (yeni sohbette ilk iş)
 
+> **20.12.2026 güncellemesi:** Kararlar verildi, bkz. `KARARLAR-2026-12-20.md` (Kısacası, İngilizce + ek sesler, Turkish Food pilotu, haftada 1). Açık kalan: kural kitabı maddesinin onayı ve yükleme günü/saati.
+
 1. **Kanal:** Ayrı kanal mı, Kısacası mı? Öneri: ayrı kanal. Kısacası'nın kural kitabı (`strategy/yaziyor/KURAL-KITABI.md`) yalnızca sohbet videolarına ve Kısacası Sahne'ye izin veriyor; Kısacası'nda yayınlanacaksa kural kitabına yeni madde eklenmesi ve sahibin onayı gerekir.
 2. **Ana dil:** İngilizce mi? Öneri: İngilizce ana ses; ek sesler İspanyolca, Portekizce, sonra Arapça ve Türkçe.
 3. **Pilot konu:** Öneri: **"The Entire History of Turkish Food in 25 Minutes"** (Fork Lore'un aynı kalıptaki Kore, Çin, Japon videoları kanalının en iyileri; bu taramada Türk mutfağı versiyonu görünmedi). Diğer adaylar raporun 9. bölümünde.
