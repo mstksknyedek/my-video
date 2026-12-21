@@ -372,4 +372,5 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Başlık: "Her şeyi tek seferde taşıyan adam 🍽️". İlk yorum: "Her şeyi tek seferde taşımaya çalışan o kişiyi etiketleyin 🍽️" (YouTube'da sabitlenecek).
 - AI etiketi: üç platformda açık.
 - Gönderiler: YouTube 479390502 (uuid 470690088658423725), Instagram 479390714 (uuid -2370952667792127540), TikTok 479390757 (uuid -6869565556482225810).
-- Kapak: sahibinden bekleniyor (Gemini promptu verildi).
+- Kapak: "BİZ BALKONDA YİYORDUK YA", Drive 1ee-XQ6lnoDxz8hJhcHkdQk8pbgKwBpLf, üç gönderiye eklendi.
+- Son id'ler: YouTube 479394126, Instagram 479394217, TikTok 479394998 (uuid'ler aynı).
