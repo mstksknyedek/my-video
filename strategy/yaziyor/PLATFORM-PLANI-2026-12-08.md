@@ -363,3 +363,13 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Ids: YT 477498304 (uuid -6901413819426780777), IG 477498601 (uuid -4185348023930961618), TT 477498646 (uuid -6371578234030503604).
 - Cover: owner's Gemini image ("RÖVANŞTA 6-0 YEDİM"), Drive 1i2xCtS_yS5WW902t0rpoXIZTpD03DKRl, attached 21.12 00:02. New ids: YT 477504474, IG 477505200, TT 477506359 (uuids unchanged). The TV in that cover showed an EA logo and two real club crests (Gemini added them); flagged to the owner, who sent a logo-free version.
 - Cover replaced 21.12 00:04 with the logo-free version, Drive 1m4gwLztGDw5cik3-N7Chp86xfq05LVw6. New ids: YT 477508698, IG 477508776, TT 477508899.
+
+## Kısacası Sahne: Ozan Balkon (22.12.2026 12:30, YT + IG + TikTok)
+
+- Kaynak: Ozan_Balkon_v3_altyazili_1.mp4, 47,0 sn (kural 3.4: 60 sn altı).
+- Küfür: 39,4 sn'de "hassiktir". Sesinde 39,35–39,82 sn arası bip, altyazıda 39,35–40,35 sn arası kelime bulanık (sahibin Park için seçtiği bipli yol).
+- Drive video: 1IiVVIRsn_XwqrfXXURzz9s56efFiZ8gJ. Metricool medya: https://static.metricool.com/planner/202612/8483139-file-8943599883466594284.mp4
+- Başlık: "Her şeyi tek seferde taşıyan adam 🍽️". İlk yorum: "Her şeyi tek seferde taşımaya çalışan o kişiyi etiketleyin 🍽️" (YouTube'da sabitlenecek).
+- AI etiketi: üç platformda açık.
+- Gönderiler: YouTube 479390502 (uuid 470690088658423725), Instagram 479390714 (uuid -2370952667792127540), TikTok 479390757 (uuid -6869565556482225810).
+- Kapak: sahibinden bekleniyor (Gemini promptu verildi).
