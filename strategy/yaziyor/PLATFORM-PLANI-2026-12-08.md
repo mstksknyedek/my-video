@@ -374,3 +374,12 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Gönderiler: YouTube 479390502 (uuid 470690088658423725), Instagram 479390714 (uuid -2370952667792127540), TikTok 479390757 (uuid -6869565556482225810).
 - Kapak: "BİZ BALKONDA YİYORDUK YA", Drive 1ee-XQ6lnoDxz8hJhcHkdQk8pbgKwBpLf, üç gönderiye eklendi.
 - Son id'ler: YouTube 479394126, Instagram 479394217, TikTok 479394998 (uuid'ler aynı).
+
+## Kısacası Sahne: Ozan Dede ÖTV (23.12.2026 12:30, YT + IG + TikTok)
+
+- Kaynak: Ozan_Dede_OTV_altyazili.mp4, 27,5 sn. Küfür yok ("boktan" argo, sansürlenmedi; sahibine bildirildi).
+- Drive video: 1AziCD-pSA61YL1rsZUVOxaCNTF7TVJvT. Metricool medya: https://static.metricool.com/planner/202612/8483139-file-1778143037778700753.mp4
+- Başlık: "Dedemin raporu yüzde 90 olsun diye bekliyorum 👴". İlk yorum: "Raporunda yüzde kaç yazdığını ezbere bilen dedeyi etiketleyin 👴" (YouTube'da sabitlenecek).
+- AI etiketi: üç platformda açık.
+- Gönderiler: YouTube 481426884 (uuid -5034677599763217928), Instagram 481427117 (uuid 3070165668094102165), TikTok 481427303 (uuid 1637936026360040026).
+- Kapak: sahibinden bekleniyor (Gemini promptu verildi).
