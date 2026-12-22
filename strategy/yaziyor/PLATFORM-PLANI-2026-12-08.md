@@ -382,4 +382,5 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Başlık: "Dedemin raporu yüzde 90 olsun diye bekliyorum 👴". İlk yorum: "Raporunda yüzde kaç yazdığını ezbere bilen dedeyi etiketleyin 👴" (YouTube'da sabitlenecek).
 - AI etiketi: üç platformda açık.
 - Gönderiler: YouTube 481426884 (uuid -5034677599763217928), Instagram 481427117 (uuid 3070165668094102165), TikTok 481427303 (uuid 1637936026360040026).
-- Kapak: sahibinden bekleniyor (Gemini promptu verildi).
+- Kapak: "KALK DEDE KALDI %13", Drive 1AlLuRHdLfN-OnGW-GNCXA3FjmANw7cxu, üç gönderiye eklendi.
+- Son id'ler: YouTube 481428905, Instagram 481429058, TikTok 481429204 (uuid'ler aynı).
