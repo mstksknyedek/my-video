@@ -393,4 +393,5 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Başlık: "\"Üye olmadan izle\" diyen film siteleri 🎬". İlk yorum: "Film açmak için 7 reklam kapatan o arkadaşı etiketleyin 🎬" (YouTube'da sabitlenecek).
 - AI etiketi: üç platformda açık.
 - Gönderiler: YouTube 483288914 (uuid 4647564883331662051), Instagram 483289083 (uuid -3877898229590373035), TikTok 483289389 (uuid 4500529054341613696).
-- Kapak: sahibinden bekleniyor (Gemini promptu verildi).
+- Kapak: "AMA ÖNCE REKLAMI GEÇ", Drive 1jGhqqFgk-BTyreh41TmXQE1FBJqJds_F, üç gönderiye eklendi.
+- Son id'ler: YouTube 483292102, Instagram 483292323, TikTok 483292800 (uuid'ler aynı).
