@@ -384,3 +384,13 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Gönderiler: YouTube 481426884 (uuid -5034677599763217928), Instagram 481427117 (uuid 3070165668094102165), TikTok 481427303 (uuid 1637936026360040026).
 - Kapak: "KALK DEDE KALDI %13", Drive 1AlLuRHdLfN-OnGW-GNCXA3FjmANw7cxu, üç gönderiye eklendi.
 - Son id'ler: YouTube 481428905, Instagram 481429058, TikTok 481429204 (uuid'ler aynı).
+
+## Kısacası Sahne: Ozan Kaçak Film (24.12.2026 12:30, YT + IG + TikTok)
+
+- Kaynak: Ozan_Kacak_Film_altyazili.mp4, 23,3 sn. Altyazıda "B*K" zaten yıldızlıydı; seste açıktı, 18,05–18,32 sn arası bip eklendi.
+- Not: Videoda uydurma "KUMAR OYNA! 100 TL BONUS" reklam penceresi var (marka ve link yok, hiciv). Başlık, açıklama ve etiketlerde kumar kelimesi kullanılmadı.
+- Drive video: 1GAJzOV6c4P4x8G7w4G51yGBjgy5YbhMG. Metricool medya: https://static.metricool.com/planner/202612/8483139-file-16438082363498290782.mp4
+- Başlık: "\"Üye olmadan izle\" diyen film siteleri 🎬". İlk yorum: "Film açmak için 7 reklam kapatan o arkadaşı etiketleyin 🎬" (YouTube'da sabitlenecek).
+- AI etiketi: üç platformda açık.
+- Gönderiler: YouTube 483288914 (uuid 4647564883331662051), Instagram 483289083 (uuid -3877898229590373035), TikTok 483289389 (uuid 4500529054341613696).
+- Kapak: sahibinden bekleniyor (Gemini promptu verildi).
