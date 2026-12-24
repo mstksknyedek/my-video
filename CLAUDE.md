@@ -50,7 +50,7 @@ one-screen approval package (11.1); topics pass the three share-gate questions a
 (never over 30); fixed roster shown by role name (Annem is the lead); first joke by 5 s; bubbles max 8 words (9 per
 one-to-one chat, 11 per group); every line is a joke or an escalation; at least one "aynen bizim ev" line; the video ends
 on the strongest line with nothing after it (leave the story's `soru` field empty); titles max 45 characters with no
-series number; 3 posts per day at 12:30, 17:30 and 20:30 (trial 13–26 Dec), same day and time on YouTube, Instagram and TikTok via
+series number; posting time weekdays 16:30, weekends 12:30, a second video that day at 20:30 (changed by the owner 25.12.2026; rule 13.1), same day and time on YouTube, Instagram and TikTok via
 Metricool (section 13, verify every post); 6-hour and 48-hour checks (section 14); the error log (section 17) is read
 before each new script; every delivery uses the template in 11.2. Upload
 every finished video to the Drive folder "Kural Kitabına Göre Videolar" (id 181bVOPe-vCk3g8p2Jh5zeB3OFNUio0wM) together with

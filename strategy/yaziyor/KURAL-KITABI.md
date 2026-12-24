@@ -600,7 +600,12 @@ Shorts ("komik shorts", "türkçe shorts"). Esprinin sonunu ele veren etiket yaz
 
 ### 13.1 Takvim
 
-1. **[DEĞİŞTİ 13.12.2026]** Günde 3 video: 12:30, 17:30 ve 20:30 (Türkiye saati). Her saate tek video. 23:00–08:00
+1. **[DEĞİŞTİ 25.12.2026, kanal sahibi onayıyla]** Yayın saati: hafta içi (Pazartesi–Cuma) 16:30, hafta sonu (Cumartesi–Pazar)
+   12:30, Türkiye saati. Aynı gün ikinci video olursa 20:30. Gerekçe (kanal sahibi): hafta içi 12:30'da izleyicinin çoğu
+   YouTube'da değil, yoğunluk 17:00–21:00 arası; hafta sonu yoğunluk 12:00 civarı başlıyor. Aşağıdaki 13–26 Aralık
+   "günde 3 video" denemesi fiilen uygulanamadı (16 Aralık'tan beri günde 1 Ozan videosu) ve bu kararla kapatıldı;
+   metni kayıt için duruyor. 23:00–08:00 arası video konmaz.
+   - *Eski kural (13.12.2026):* Günde 3 video: 12:30, 17:30 ve 20:30 (Türkiye saati). Her saate tek video. 23:00–08:00
    arası video konmaz. Gerekçe (Studio, 15 Kasım – 13 Aralık): videoların ~%30'u YouTube'da hiç dağıtılmıyor ve bu oran
    günde 4–6 video (1–6 Aralık, 28 videodan 8'i) ile günde 2 video (7–12 Aralık, 14 videodan 4–5'i) arasında
    değişmedi. Günde 2'ye inince kanalın günlük toplam izlenmesi 5.600–7.800'den 425–3.400'e düştü. "Videolar birbirinin

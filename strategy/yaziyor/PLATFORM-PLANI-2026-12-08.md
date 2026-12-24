@@ -395,3 +395,8 @@ gelince üç gönderiye videoThumbnailUrl olarak eklenecek. 16 Aralık Ozan Taks
 - Gönderiler: YouTube 483288914 (uuid 4647564883331662051), Instagram 483289083 (uuid -3877898229590373035), TikTok 483289389 (uuid 4500529054341613696).
 - Kapak: "AMA ÖNCE REKLAMI GEÇ", Drive 1jGhqqFgk-BTyreh41TmXQE1FBJqJds_F, üç gönderiye eklendi.
 - Son id'ler: YouTube 483292102, Instagram 483292323, TikTok 483292800 (uuid'ler aynı).
+
+## Yayın saati değişti (25.12.2026, sahibinin onayı)
+
+- Hafta içi 16:30, hafta sonu 12:30 (Türkiye saati); aynı gün ikinci video 20:30. Kural kitabı 13.1 ve CLAUDE.md güncellendi.
+- Değişiklik anında Metricool'da bekleyen gönderi yoktu; yeni saat bir sonraki videodan itibaren geçerli.
