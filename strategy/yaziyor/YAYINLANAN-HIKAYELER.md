@@ -80,3 +80,6 @@ Türkçe konu özeti yazıldı.
 
 ## Henüz kullanılmamış (08.12.2026 itibarıyla kontrol edildi)
 - Kemal Bey: asansör tamiri aidatını 1. kattaki kiracıya yüklüyor · yeğenine salonu oda olarak öneriyor
+
+## Sahibin reddettiği konular (bir daha önerilmez)
+- Saklama kabı / tupperware / kap iadesi konuları, her açıdan (sahip, 24.12.2026: "ya bırak artık şu kab işlerini").
