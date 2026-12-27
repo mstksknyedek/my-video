@@ -40,3 +40,10 @@ social-content-engine, data-visualization, canvas-design, algorithmic-art, theme
 - `social-content-engine` hands finished campaigns to a `canva-creator` skill that is not installed.
 - The owner's voice lives in two files: `.agents/shared/voice-profile.md` (marketing skills) and
   `youtube/voice.md` (yt- skills). Keep them consistent when either changes.
+
+## Web design skill (Impeccable)
+
+`.agents/skills/impeccable/` is a manual copy of https://github.com/pbakaus/impeccable (Apache-2.0, skill 4.13.21), for
+web pages, dashboards and artifacts, not for Remotion videos. Installed without its edit hook and with telemetry off
+(`.impeccable/config.json`); keep both off unless the owner asks. The first run on a new computer downloads its
+checksum-verified engine into `~/.impeccable/bin/`.
